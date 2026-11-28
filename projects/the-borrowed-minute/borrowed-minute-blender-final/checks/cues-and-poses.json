@@ -1,0 +1,212 @@
+{
+  "1": {
+    "time_s": 0.0,
+    "carriage_x": 66.0,
+    "upper_shell_pitch": 0.0,
+    "adult_head_yaw": -2.723,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 0.0
+  },
+  "45": {
+    "time_s": 1.8333,
+    "carriage_x": 54.555,
+    "upper_shell_pitch": 0.0,
+    "adult_head_yaw": -2.723,
+    "adult_jaw_pitch": 0.066,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 0.0
+  },
+  "49": {
+    "time_s": 2.0,
+    "carriage_x": 51.815,
+    "upper_shell_pitch": 0.0,
+    "adult_head_yaw": -2.723,
+    "adult_jaw_pitch": 0.342,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 0.0
+  },
+  "57": {
+    "time_s": 2.3333,
+    "carriage_x": 45.808,
+    "upper_shell_pitch": 0.0,
+    "adult_head_yaw": -2.721,
+    "adult_jaw_pitch": 0.12,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 0.0
+  },
+  "64": {
+    "time_s": 2.625,
+    "carriage_x": 40.142,
+    "upper_shell_pitch": 0.0,
+    "adult_head_yaw": -2.643,
+    "adult_jaw_pitch": 0.12,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 0.0
+  },
+  "79": {
+    "time_s": 3.25,
+    "carriage_x": 27.523,
+    "upper_shell_pitch": 0.0,
+    "adult_head_yaw": -2.442,
+    "adult_jaw_pitch": 0.12,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 0.0
+  },
+  "100": {
+    "time_s": 4.125,
+    "carriage_x": 11.445,
+    "upper_shell_pitch": 1.688,
+    "adult_head_yaw": -0.278,
+    "adult_jaw_pitch": 0.12,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 0.0
+  },
+  "123": {
+    "time_s": 5.0833,
+    "carriage_x": 0.884,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": -0.14,
+    "adult_jaw_pitch": 0.031,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 0.0
+  },
+  "131": {
+    "time_s": 5.4167,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": -0.14,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 1.0
+  },
+  "158": {
+    "time_s": 6.5417,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": -0.14,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 1.0
+  },
+  "162": {
+    "time_s": 6.7083,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": -0.131,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.95,
+    "wing_yaw": -1.833,
+    "brake_press": 1.0
+  },
+  "166": {
+    "time_s": 6.875,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": -0.111,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.129,
+    "wing_yaw": -1.833,
+    "brake_press": 1.0
+  },
+  "170": {
+    "time_s": 7.0417,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": -0.088,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.751,
+    "wing_yaw": -1.833,
+    "brake_press": 1.0
+  },
+  "198": {
+    "time_s": 8.2083,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": -2.67,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 1.0
+  },
+  "212": {
+    "time_s": 8.7917,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": -2.67,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 1.0
+  },
+  "234": {
+    "time_s": 9.7083,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": 0.0,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 1.0
+  },
+  "252": {
+    "time_s": 10.4583,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": 0.0,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.0,
+    "wing_yaw": -1.833,
+    "brake_press": 1.0
+  },
+  "279": {
+    "time_s": 11.5833,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": 0.0,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.0,
+    "wing_yaw": 0.068,
+    "brake_press": 1.0
+  },
+  "320": {
+    "time_s": 13.2917,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": 0.0,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.0,
+    "wing_yaw": 0.068,
+    "brake_press": 1.0
+  },
+  "334": {
+    "time_s": 13.875,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": 0.0,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.915,
+    "wing_yaw": 0.068,
+    "brake_press": 1.0
+  },
+  "350": {
+    "time_s": 14.5417,
+    "carriage_x": 0.0,
+    "upper_shell_pitch": 2.688,
+    "adult_head_yaw": 0.0,
+    "adult_jaw_pitch": 0.0,
+    "chick_gape": 0.0,
+    "wing_yaw": 0.068,
+    "brake_press": 1.0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "A single mellow wooden hinge slowly creaks softly as a carved wooden wing folds around a baby bird. Intimate, gentle little creak. No ambient sounds.",
+    "duration_seconds": 1.25
+  },
+  "sha256": "970e2cb898e1689176ed2c329213f4ad42d7b3ea08450c70e64df405e31981fb"
+}

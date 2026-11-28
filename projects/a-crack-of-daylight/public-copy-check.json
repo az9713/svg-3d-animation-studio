@@ -1,0 +1,44 @@
+{
+  "film": "daylight-film/A-Crack-of-Daylight.mp4",
+  "sha256": "e810878f5f82830de6daed6b191c160f6e07b820b14e106abd201bcb9f6ff22d",
+  "public_mp4_decoded_with_stereo": true,
+  "inventory_files_checked": 552,
+  "release_archive": "a-crack-of-daylight-render-archive.zip",
+  "release_sha256": "ea372c28bf2c7d046cc4f379d6fcad5647d336a63a189e141d8bf5918a0358c7",
+  "archived_frames": 481,
+  "metadata_scrubbed_images_with_identical_decoded_pixels": 488,
+  "scenes_opened": [
+    {
+      "file": "A Crack of Daylight.blend",
+      "scenes": {
+        "A Crack of Daylight": [
+          1,
+          360
+        ],
+        "Master \u2022 picture and stereo mix": [
+          1,
+          360
+        ]
+      },
+      "objects": 417,
+      "images": 6,
+      "sounds": 1
+    },
+    {
+      "file": "A Crack of Daylight.blend",
+      "scenes": {
+        "A Crack of Daylight": [
+          1,
+          360
+        ],
+        "Master \u2022 picture and stereo mix": [
+          1,
+          360
+        ]
+      },
+      "objects": 417,
+      "images": 6,
+      "sounds": 1
+    }
+  ]
+}

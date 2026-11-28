@@ -1,0 +1,37 @@
+{
+  "blender": "5.3.0",
+  "packed_images": [
+    "forest.png",
+    "ground.png",
+    "leaf-surface.jpg",
+    "leaf.png",
+    "shell-lacquer.jpg",
+    "woodland.jpg"
+  ],
+  "packed_audio": "mix.flac",
+  "master_strips": [
+    "Continuous macro shot",
+    "Chamber score and synchronized foley"
+  ],
+  "same_camera_for_all_360_frames": true,
+  "camera_fixed_at_frame_groups": [
+    [
+      1,
+      40,
+      73
+    ],
+    [
+      161,
+      286,
+      360
+    ]
+  ],
+  "rendered_frame": 40,
+  "rerender_mean_absolute_pixel_difference_8bit": 0.2794068287037037,
+  "blend_mixed_audio_rate_hz": 48000,
+  "blend_audio_samples": 720128,
+  "blend_mix_correlation": [
+    1.0,
+    1.0
+  ]
+}

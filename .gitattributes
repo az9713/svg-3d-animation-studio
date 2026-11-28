@@ -13,3 +13,6 @@
 *.zip binary
 *.css text eol=lf
 *.yml text eol=lf
+# Preserve the exact delivery and inventory checksums across platforms.
+projects/a-crack-of-daylight/** -text
+projects/the-borrowed-minute/** -text

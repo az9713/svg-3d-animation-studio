@@ -1,0 +1,45 @@
+{
+  "file": "A-Crack-of-Daylight.mp4",
+  "sha256": "e810878f5f82830de6daed6b191c160f6e07b820b14e106abd201bcb9f6ff22d",
+  "bytes": 7614872,
+  "format": "H.264 / AAC",
+  "dimensions": [
+    1280,
+    720
+  ],
+  "fps": 24,
+  "seconds": 15,
+  "all_frames_decoded": 360,
+  "distinct_decoded_frames": 360,
+  "frame_timestamps": "all 360 within one microsecond of the 24 fps grid",
+  "largest_thumbnail_luma_change": {
+    "frame": 90,
+    "mean_8bit": 5.14
+  },
+  "audio_rate_hz": 48000,
+  "audio_channels": 2,
+  "encoded_audio_master_correlation": [
+    0.996533825117899,
+    0.9974862813835706
+  ],
+  "glass_hits": [
+    {
+      "target_s": 1.625,
+      "peak_s": 1.63008,
+      "peak_dbfs": -0.89
+    },
+    {
+      "target_s": 11.875,
+      "peak_s": 11.8784,
+      "peak_dbfs": -1.09
+    }
+  ],
+  "browser_playback": {
+    "ended": true,
+    "muted": false,
+    "seconds": 15,
+    "videoFrames": 360,
+    "dropped": 0,
+    "decodedAudioBytes": 360823
+  }
+}

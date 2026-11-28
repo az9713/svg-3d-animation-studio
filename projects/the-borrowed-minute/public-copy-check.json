@@ -1,0 +1,136 @@
+{
+  "film": "borrowed-minute-blender-final/The-Borrowed-Minute.mp4",
+  "sha256": "b730b874d0b6ff941652dcbb7cb662b4502c82f7da3e491c8181fc5067a3fb33",
+  "public_mp4_decoded_with_stereo": true,
+  "inventory_files_checked": 1470,
+  "release_archive": "the-borrowed-minute-render-archive.zip",
+  "release_sha256": "083e07dc0dd60652efa714c5138727f8e4b4f42e747d2fd72fa071bc77003901",
+  "archived_frames": 1246,
+  "metadata_scrubbed_images_with_identical_decoded_pixels": 1279,
+  "scenes_opened": [
+    {
+      "file": "The Borrowed Minute.blend",
+      "scenes": {
+        "Master - local picture and stereo": [
+          1,
+          360
+        ],
+        "The Borrowed Minute - full performance": [
+          1,
+          360
+        ]
+      },
+      "objects": 357,
+      "images": 9,
+      "sounds": 1
+    },
+    {
+      "file": "The Borrowed Minute.blend",
+      "scenes": {
+        "Master - local picture and stereo": [
+          1,
+          360
+        ],
+        "The Borrowed Minute - full performance": [
+          1,
+          360
+        ]
+      },
+      "objects": 357,
+      "images": 9,
+      "sounds": 1
+    },
+    {
+      "file": "Rim and wing.blend",
+      "scenes": {
+        "Rim and wing - two second proof": [
+          1,
+          48
+        ]
+      },
+      "objects": 325,
+      "images": 8,
+      "sounds": 0
+    },
+    {
+      "file": "Rim and wing.blend",
+      "scenes": {
+        "Rim and wing - two second proof": [
+          1,
+          48
+        ]
+      },
+      "objects": 325,
+      "images": 8,
+      "sounds": 0
+    },
+    {
+      "file": "Rim and wing.blend",
+      "scenes": {
+        "Rim and wing - two second proof": [
+          1,
+          48
+        ]
+      },
+      "objects": 325,
+      "images": 8,
+      "sounds": 0
+    },
+    {
+      "file": "The Borrowed Minute.blend",
+      "scenes": {
+        "Master - picture and stereo": [
+          1,
+          360
+        ],
+        "The Borrowed Minute": [
+          1,
+          360
+        ]
+      },
+      "objects": 582,
+      "images": 3,
+      "sounds": 1
+    },
+    {
+      "file": "The Borrowed Minute.blend",
+      "scenes": {
+        "Master - picture and stereo": [
+          1,
+          360
+        ],
+        "The Borrowed Minute": [
+          1,
+          360
+        ]
+      },
+      "objects": 582,
+      "images": 3,
+      "sounds": 1
+    },
+    {
+      "file": "The Borrowed Minute - keyframe cut.blend",
+      "scenes": {
+        "The Borrowed Minute": [
+          1,
+          360
+        ]
+      },
+      "objects": 3,
+      "images": 2,
+      "sounds": 1
+    },
+    {
+      "file": "The Borrowed Minute - keyframe cut.blend",
+      "scenes": {
+        "The Borrowed Minute": [
+          1,
+          360
+        ]
+      },
+      "objects": 3,
+      "images": 2,
+      "sounds": 1
+    }
+  ]
+}

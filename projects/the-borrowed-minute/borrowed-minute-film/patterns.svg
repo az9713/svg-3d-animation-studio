@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160">
+ <title>Marquetry feather, leaf-shaped clock hand and wheel tooth templates</title>
+ <g transform="translate(12 32)" fill="#a65222" stroke="#532a17" stroke-width="1">
+ <polygon id="feather" points="0,0 10,-6 24,-13 42,-17 59,-16 76,-12 90,-6 100,0 90,3 76,8 59,13 42,16 24,13 10,6"/>
+ </g>
+ <g transform="translate(12 94)" fill="#303134"><polygon id="hand" points="0,0 10,-3 30,-2 55,-5 70,-2 85,-1 100,0 85,1 70,2 55,5 30,2 10,3"/></g>
+ <g transform="translate(188 85)" fill="#ce9b48"><polygon id="tooth" points="-4,0 -3,-8 3,-8 4,0"/></g>
+</svg>

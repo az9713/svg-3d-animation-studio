@@ -1,0 +1,18 @@
+{
+  "sha256": "f82b820c6f4b7da57e24b1eb0c4f24a93ed404d64ada40544c0928bee41167ce",
+  "approved_reference_sha256": "ff42b348c789498b24fc7d888b2a4cc875ebae0d92db90ec5435df535e601597",
+  "frames": 48,
+  "fps": 24,
+  "seconds": 2.0,
+  "native_scene_sha256": "8a0c44a5b415bf9342c9af2bf40234e3b5816be362acbccdb3a22c3eb913452a",
+  "minimum_psnr_db_against_blender_left": 38.30296884173207,
+  "minimum_psnr_db_against_approved_right": 35.52570766605503,
+  "chrome": {
+    "ended": true,
+    "seconds": 2,
+    "muted": false,
+    "frames": 52,
+    "dropped": 0,
+    "audioBytes": 54886
+  }
+}

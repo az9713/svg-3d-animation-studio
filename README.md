@@ -1,13 +1,17 @@
 # Animation Studio
 
-Twelve peer animation projects share one discovery, evaluation and publication workflow. All use SVG as an editable source layer. The original Butterfly derives its wing geometry from SVG contours. Tooth derives mechanism pin events and soundtrack notes from an SVG score. Blender, compositing and audio tools produce the finished animations, with generated image plates also used in the original Tooth film.
+Fourteen peer animation projects document how the studio moved from a scored concept board to script and keyframe reviews. All use SVG as an editable source layer. The original Butterfly derives its wing geometry from SVG contours. Tooth derives mechanism pin events and soundtrack notes from an SVG score. Blender, compositing and audio tools produce the finished animations, with generated image plates also used in the original Tooth film.
 
 | Project | Film | Sources and development |
 | --- | --- | --- |
 | [Papilio butterfly](projects/butterfly/) | Twelve-second silent kinetic-sculpture loop | Editable Blender scene, SVG wing profiles, source release 1.1.1 and retained reliability receipts. |
 | [The Tooth That Didn’t Sing](projects/tooth/) | Accepted sixteen-second film with sound | SVG pin score, Blender layers, character plates, ElevenLabs audio, scripted edit, prior cuts and acceptance evidence. |
+| [A Crack of Daylight](projects/a-crack-of-daylight/) | [Watch the 15-second film](https://az9713.github.io/svg-3d-animation-studio/projects/a-crack-of-daylight/) | Script, approved artwork, editable Blender scenes, sound, production history and verification. |
+| [The Borrowed Minute](projects/the-borrowed-minute/) | [Watch the 15-second film](https://az9713.github.io/svg-3d-animation-studio/projects/the-borrowed-minute/) | Script, approved artwork, editable Blender scenes, sound, production history and verification. |
 
 [Open the public studio](https://az9713.github.io/svg-3d-animation-studio/) · [Watch Tooth](https://az9713.github.io/svg-3d-animation-studio/projects/tooth/) · [Watch Papilio](https://az9713.github.io/svg-3d-animation-studio/projects/butterfly/)
+
+The beetle and cuckoo projects used script and keyframe review to choose the shots. The Getty AAT scores below document the earlier anthology.
 
 ## Shared documents
 

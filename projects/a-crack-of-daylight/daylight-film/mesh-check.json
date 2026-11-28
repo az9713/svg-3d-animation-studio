@@ -1,0 +1,44 @@
+{
+  "sample_interval_frames": 0.5,
+  "evaluations": 719,
+  "beetle_meshes": 90,
+  "obstacle_meshes": [
+    "Forest floor",
+    "V-notched beech leaf \u2022 SVG outline",
+    "Leaf stem",
+    "Hollow jar \u2022 outer and inner surfaces",
+    "Tapered stipe",
+    "Radially folded cap",
+    "Tapered stipe.001",
+    "Radially folded cap.001",
+    "Tapered stipe.002",
+    "Radially folded cap.002"
+  ],
+  "triangle_intersection_ranges": {},
+  "largest_vertical_steps": [
+    [
+      295,
+      -0.2112
+    ],
+    [
+      291,
+      -0.1506
+    ],
+    [
+      290,
+      -0.1264
+    ],
+    [
+      292,
+      -0.126
+    ],
+    [
+      296,
+      -0.1135
+    ],
+    [
+      294,
+      -0.1134
+    ]
+  ]
+}

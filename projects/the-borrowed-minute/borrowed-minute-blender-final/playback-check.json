@@ -1,0 +1,82 @@
+{
+  "file": "The-Borrowed-Minute.mp4",
+  "sha256": "b730b874d0b6ff941652dcbb7cb662b4502c82f7da3e491c8181fc5067a3fb33",
+  "bytes": 4663858,
+  "format": "H.264 / AAC",
+  "dimensions": [
+    1280,
+    720
+  ],
+  "fps": 24,
+  "seconds": 15,
+  "all_frames_decoded": 360,
+  "distinct_decoded_frames": 360,
+  "frame_timestamps": "all 360 within one microsecond of the 24 fps grid",
+  "largest_thumbnail_luma_change": {
+    "frame": 144,
+    "mean_8bit": 39.44
+  },
+  "audio_rate_hz": 48000,
+  "audio_channels": 2,
+  "encoded_audio_master_correlation": [
+    0.9999526343079305,
+    0.9999506763288446
+  ],
+  "cue_peak_checks": [
+    {
+      "target_s": 1.84,
+      "peak_s": 1.91881,
+      "peak_dbfs": -6.93
+    },
+    {
+      "target_s": 2.39,
+      "peak_s": 2.39056,
+      "peak_dbfs": -7.26
+    },
+    {
+      "target_s": 5.42,
+      "peak_s": 5.42115,
+      "peak_dbfs": -2.52
+    },
+    {
+      "target_s": 6.68,
+      "peak_s": 6.7771,
+      "peak_dbfs": -2.06
+    },
+    {
+      "target_s": 8.21,
+      "peak_s": 8.21081,
+      "peak_dbfs": -5.85
+    },
+    {
+      "target_s": 8.78,
+      "peak_s": 8.78106,
+      "peak_dbfs": -6.09
+    },
+    {
+      "target_s": 13.55,
+      "peak_s": 13.60654,
+      "peak_dbfs": -9.2
+    }
+  ],
+  "browser_playback": {
+    "ended": true,
+    "muted": false,
+    "seconds": 15,
+    "videoFrames": 366,
+    "dropped": 0,
+    "decodedAudioBytes": 363028
+  },
+  "measured_call_peaks_hz": {
+    "adult_CU": 780.0,
+    "chick_coo": 613.33
+  },
+  "independent_dialogue_transcription": {
+    "model": "faster-whisper-small.en",
+    "excerpt_seconds": [
+      6.1,
+      7.95
+    ],
+    "text": "Momma?"
+  }
+}

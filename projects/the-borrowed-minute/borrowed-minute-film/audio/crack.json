@@ -1,0 +1,9 @@
+{
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "A delicate speckled bird egg cracks twice then pieces of thin eggshell gently fall into a soft twig nest. Dry close-miked miniature foley, isolated.",
+    "duration_seconds": 1.3
+  },
+  "sha256": "20c18de725ba7ada34e1baf5218822af1afa9fd3bd3aff65251624474adcfc12"
+}

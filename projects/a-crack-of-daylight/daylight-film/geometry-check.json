@@ -1,0 +1,20 @@
+{
+  "units": "scene units, 1 unit = 10 mm",
+  "sample_interval_frames": 0.125,
+  "evaluations": 2873,
+  "wall_hits": 0,
+  "worst_by_part": {},
+  "ground_hits": 0,
+  "worst_ground": [],
+  "contact_clearance": {
+    "40": [
+      0.001325511932372958,
+      "Mandible"
+    ],
+    "286": [
+      0.00335043907165522,
+      "Mandible"
+    ]
+  },
+  "wall_first_last": []
+}

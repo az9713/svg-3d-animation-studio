@@ -1,0 +1,32 @@
+{
+  "blender": "5.3.0",
+  "packed_images": [
+    "carved-feather.jpg",
+    "clock-workshop.jpg",
+    "hatch-light.jpg"
+  ],
+  "packed_sounds": [
+    "mix.flac"
+  ],
+  "master_components": [
+    "Clock theatre",
+    "Score, voice and foley"
+  ],
+  "rendered_frame": 326,
+  "source_zip_sha256": "c01111d38be22acb336fa93b9eaff930bde46fbadf527223f51bde982cc3ba6d",
+  "generated_mix_identical": true,
+  "packed_mix_correlation": [
+    1.0,
+    1.0
+  ],
+  "rebuilt_outside_git": true,
+  "rebuilt_camera_proofs": [
+    1,
+    57,
+    105,
+    162,
+    205,
+    276,
+    325
+  ]
+}

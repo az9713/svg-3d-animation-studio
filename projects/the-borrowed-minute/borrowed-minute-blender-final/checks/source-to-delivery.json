@@ -1,0 +1,34 @@
+{
+  "release_mp4_sha256": "b730b874d0b6ff941652dcbb7cb662b4502c82f7da3e491c8181fc5067a3fb33",
+  "editable_scene_zip_sha256": "8601d6507dbc060b3ebd164e0f06f992eb97eb0529e7c7f6f4b38dc49ac77ced",
+  "full_blend_sha256": "6a1ab089cca81383171b0cb9ebf69efbd07fc421ad714c2211fe8197ad878660",
+  "approved_base_blend_sha256": "8a0c44a5b415bf9342c9af2bf40234e3b5816be362acbccdb3a22c3eb913452a",
+  "signed_off_motion_frame": 18,
+  "corresponding_finished_frame": 252,
+  "approved_hatch_art_sha256": "10fa6dc52dd0fc27194ee0c238105ea00a60a05da63b32bcf919167d70e0f4b2",
+  "decoded_frames_compared_with_native_renders": 360,
+  "minimum_rgb_psnr_db": 40.69,
+  "median_rgb_psnr_db": 42.067,
+  "largest_successive_frame_changes": [
+    {
+      "cut_into_frame": 144,
+      "mean_abs_difference": 37.176
+    },
+    {
+      "cut_into_frame": 116,
+      "mean_abs_difference": 35.678
+    },
+    {
+      "cut_into_frame": 71,
+      "mean_abs_difference": 23.15
+    },
+    {
+      "cut_into_frame": 72,
+      "mean_abs_difference": 22.517
+    },
+    {
+      "cut_into_frame": 70,
+      "mean_abs_difference": 22.048
+    }
+  ]
+}

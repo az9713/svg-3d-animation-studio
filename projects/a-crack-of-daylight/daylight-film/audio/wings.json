@@ -1,0 +1,11 @@
+{
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "Close-up small beetle taking flight, delicate rising fluttering insect wing buzz, high intimate papery motor sound, no other sounds.",
+    "duration_seconds": 2.1,
+    "prompt_influence": 0.8
+  },
+  "request_id": null,
+  "sha256": "9c18dffc1e17157da5ab3803d73d2351db6c40331ee579756e771c8d68dd8e56"
+}

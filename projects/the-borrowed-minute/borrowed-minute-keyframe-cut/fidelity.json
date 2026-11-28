@@ -1,0 +1,26 @@
+[
+  {
+    "original": "01-the-brake.png",
+    "original_sha256": "10fa6dc52dd0fc27194ee0c238105ea00a60a05da63b32bcf919167d70e0f4b2",
+    "one_based_frame": 131,
+    "seconds": 5.416666666666667,
+    "grayscale_ssim": 0.9910476913644602,
+    "rgb_psnr_db": 36.76484260095416
+  },
+  {
+    "original": "02-the-double-take.png",
+    "original_sha256": "beeab4febc3e96171b8a470632e7df0d63b6930cf6140fbd6b19d234d2025017",
+    "one_based_frame": 199,
+    "seconds": 8.25,
+    "grayscale_ssim": 0.9919366590820753,
+    "rgb_psnr_db": 37.075284995667104
+  },
+  {
+    "original": "03-the-answer.png",
+    "original_sha256": "ff42b348c789498b24fc7d888b2a4cc875ebae0d92db90ec5435df535e601597",
+    "one_based_frame": 351,
+    "seconds": 14.583333333333334,
+    "grayscale_ssim": 0.9902227397316024,
+    "rgb_psnr_db": 36.37821479921267
+  }
+]

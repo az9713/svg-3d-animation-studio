@@ -1,0 +1,13 @@
+{
+  "sample_times": 719,
+  "interval_frames": 0.5,
+  "checked_groups": [
+    "hatchling and shell",
+    "adult and chick",
+    "wing and egg",
+    "egg and shelf",
+    "moving carriage and fixed shelf",
+    "opened shell halves"
+  ],
+  "overlaps": {}
+}

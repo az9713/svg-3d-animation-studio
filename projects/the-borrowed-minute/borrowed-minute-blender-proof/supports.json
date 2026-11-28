@@ -1,0 +1,83 @@
+{
+  "toe_surface_sample_distances": {
+    "1.0": [
+      [
+        "Gripping toe",
+        1.2
+      ],
+      [
+        "Gripping toe.001",
+        0.12
+      ],
+      [
+        "Gripping toe.002",
+        0.01
+      ],
+      [
+        "Gripping toe.003",
+        0.17
+      ],
+      [
+        "Gripping toe.004",
+        0.06
+      ],
+      [
+        "Gripping toe.005",
+        0.01
+      ]
+    ],
+    "29.0": [
+      [
+        "Gripping toe",
+        2.67
+      ],
+      [
+        "Gripping toe.001",
+        1.21
+      ],
+      [
+        "Gripping toe.002",
+        0.05
+      ],
+      [
+        "Gripping toe.003",
+        3.62
+      ],
+      [
+        "Gripping toe.004",
+        2.58
+      ],
+      [
+        "Gripping toe.005",
+        1.41
+      ]
+    ],
+    "48.0": [
+      [
+        "Gripping toe",
+        2.67
+      ],
+      [
+        "Gripping toe.001",
+        1.21
+      ],
+      [
+        "Gripping toe.002",
+        0.05
+      ],
+      [
+        "Gripping toe.003",
+        3.62
+      ],
+      [
+        "Gripping toe.004",
+        2.58
+      ],
+      [
+        "Gripping toe.005",
+        1.41
+      ]
+    ]
+  },
+  "wooden_wing_shell_intersection_frames": []
+}

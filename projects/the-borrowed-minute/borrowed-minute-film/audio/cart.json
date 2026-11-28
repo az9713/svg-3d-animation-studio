@@ -1,0 +1,9 @@
+{
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "An antique brass clockwork carriage rolls gently on two little wheels, tiny short clicking gears turning, dry close-up miniature mechanism.",
+    "duration_seconds": 2.0
+  },
+  "sha256": "ce3a7aad29f8b9b7a88f60e49a755e5541f85878dcd819fc817097dbce890f57"
+}

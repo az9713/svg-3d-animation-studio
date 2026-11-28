@@ -1,0 +1,13 @@
+{
+  "endpoint": "text-to-speech/EXAVITQu4vr4xnSDxMaL",
+  "request": {
+    "text": "Mama?",
+    "model_id": "eleven_multilingual_v2",
+    "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.7,
+      "style": 0.6
+    }
+  },
+  "sha256": "7f185c0875dc74a7f249e76288dd4ebb097a4cb61e9a8e1e4cca1f053214ad99"
+}

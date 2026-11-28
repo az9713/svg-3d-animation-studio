@@ -1,0 +1,10 @@
+{
+  "endpoint": "music",
+  "request": {
+    "model_id": "music_v2",
+    "music_length_ms": 15000,
+    "force_instrumental": true,
+    "prompt": "Intimate stop-motion cuckoo-clock miniature. Spare soft pizzicato viola, celesta, warm solo cello. Playful expectant opening, big rests in the middle, tender sustained resolution. Instrumental, no singing, no bird calls, no percussion; leave room for dialogue."
+  },
+  "sha256": "7a21486ec4c84d9eeb714d4d0925ed87a5242513452e936249f4c34c6a9939a7"
+}

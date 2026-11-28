@@ -1,0 +1,11 @@
+{
+  "picture.mp4": {
+    "delivery_sha256": "e6165f5819184223cd9afe4cbbbc414b4f5417e9761c390456cdb90667af0bc3",
+    "rebuild_sha256": "e6165f5819184223cd9afe4cbbbc414b4f5417e9761c390456cdb90667af0bc3"
+  },
+  "The-Borrowed-Minute.mp4": {
+    "delivery_sha256": "033f0f416fd19f490cc0070059e49064afbab2666c6e8f7a7a1fe3c735ae56a7",
+    "rebuild_sha256": "033f0f416fd19f490cc0070059e49064afbab2666c6e8f7a7a1fe3c735ae56a7"
+  },
+  "method": "Rebuilt by extracting the two delivered archives into an empty temporary directory and running python animate.py."
+}

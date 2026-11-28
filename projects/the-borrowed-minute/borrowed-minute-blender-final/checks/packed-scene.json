@@ -1,0 +1,24 @@
+{
+  "isolated_archive_opened": true,
+  "images_external": [],
+  "packed_sound_sha256": "d77bc20b8ca0193c20470e55c70e261cd0b65334168ac27605f65e4fc71ad17d",
+  "strands_by_object": {
+    "Chick breast soft down 1": 8200,
+    "Chick breast soft down 2": 6560,
+    "Folded chick pinion soft down 1": 1450,
+    "Folded chick pinion soft down 2": 1160,
+    "Folded chick pinion.001 soft down 1": 1450,
+    "Folded chick pinion.001 soft down 2": 1160
+  },
+  "shot_camera_by_frame": {
+    "1": "Performance camera",
+    "116": "Brake pedal detail",
+    "130": "Brake pedal detail",
+    "143": "Brake pedal detail",
+    "144": "Performance camera",
+    "252": "Performance camera",
+    "360": "Performance camera"
+  },
+  "master_contains_performance_and_stereo": true,
+  "end_frame": 360
+}

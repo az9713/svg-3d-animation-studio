@@ -1,0 +1,106 @@
+[
+  {
+    "source": "score",
+    "start": 0,
+    "duration": 15.0,
+    "source_offset": 0
+  },
+  {
+    "source": "forest",
+    "start": 0,
+    "duration": 15.0,
+    "source_offset": 0
+  },
+  {
+    "source": "wings",
+    "start": 0.975,
+    "duration": 0.65,
+    "source_offset": 0
+  },
+  {
+    "source": "glass",
+    "start": 1.625,
+    "duration": 0.75,
+    "source_offset": 0
+  },
+  {
+    "source": "Synthesized friction squeak",
+    "start": 1.81,
+    "duration": 0.65
+  },
+  {
+    "source": "steps",
+    "start": 4.1,
+    "duration": 1.3,
+    "source_offset": 0.4
+  },
+  {
+    "source": "steps",
+    "start": 7.3,
+    "duration": 1.7,
+    "source_offset": 0
+  },
+  {
+    "source": "Synthesized release pop",
+    "start": 8.38,
+    "duration": 0.11
+  },
+  {
+    "source": "Synthesized friction squeak",
+    "start": 9.31,
+    "duration": 0.12
+  },
+  {
+    "source": "Synthesized friction squeak",
+    "start": 9.59,
+    "duration": 0.14
+  },
+  {
+    "source": "wings",
+    "start": 11.225,
+    "duration": 0.65,
+    "source_offset": 0
+  },
+  {
+    "source": "glass",
+    "start": 11.875,
+    "duration": 0.75,
+    "source_offset": 0
+  },
+  {
+    "source": "steps",
+    "start": 13.53,
+    "duration": 0.165,
+    "source_offset": 0.19
+  },
+  {
+    "source": "steps",
+    "start": 13.75,
+    "duration": 0.165,
+    "source_offset": 0.69
+  },
+  {
+    "source": "steps",
+    "start": 13.97,
+    "duration": 0.165,
+    "source_offset": 0.19
+  },
+  {
+    "source": "steps",
+    "start": 14.19,
+    "duration": 0.165,
+    "source_offset": 0.69
+  },
+  {
+    "source": "steps",
+    "start": 14.41,
+    "duration": 0.165,
+    "source_offset": 0.19
+  },
+  {
+    "source": "steps",
+    "start": 14.63,
+    "duration": 0.165,
+    "source_offset": 0.69
+  }
+]

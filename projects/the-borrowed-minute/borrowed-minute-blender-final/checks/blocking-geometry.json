@@ -1,0 +1,48 @@
+{
+  "sample_count": 90,
+  "step": 4.0,
+  "overlaps": {
+    "Hollow cracked shell / Matching upper eggshell": [
+      [
+        81.0,
+        89.0
+      ]
+    ]
+  },
+  "checked_pairs": [
+    "chick and shell",
+    "wood and chick",
+    "wood and shell",
+    "upper and lower shell"
+  ],
+  "toe_vertices": 288,
+  "rim_crossings": 288,
+  "least_clearance": 60.41175842285156,
+  "wing_gap_layout_units": {
+    "277.0": 0.6729554533958435
+  },
+  "clock_outward_normal": [
+    0.0,
+    -1.0,
+    -4.371138828673793e-08
+  ],
+  "exterior_numerals": {
+    "XII": [
+      0.4567164182662964,
+      0.8087995052337646
+    ],
+    "III": [
+      0.7447761297225952,
+      0.4999995231628418
+    ],
+    "VI": [
+      0.4567164182662964,
+      0.19119951128959656
+    ],
+    "IX": [
+      0.16865672171115875,
+      0.4999995231628418
+    ]
+  },
+  "geometry_scope": "Rigid control meshes. Surface down and lip blend shapes excluded. Intentional shared shell seam before opening excluded."
+}

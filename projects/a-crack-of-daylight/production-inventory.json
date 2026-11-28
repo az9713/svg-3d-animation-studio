@@ -1,0 +1,3816 @@
+{
+  "render_archive": "a-crack-of-daylight-render-archive.zip",
+  "archive_sha256": "ea372c28bf2c7d046cc4f379d6fcad5647d336a63a189e141d8bf5918a0358c7",
+  "files": [
+    {
+      "path": "daylight-film/A Crack of Daylight.blend",
+      "location": "repository",
+      "bytes": 9694153,
+      "sha256": "89b3168b719a9c65feafee66916a9e70c3f0743e5be8462476ce11351a18aa4e",
+      "original_sha256": "03cfc4fd79b96727272856a506c984e7c4cf21cb7ec06944318e1ed73cef5a0b"
+    },
+    {
+      "path": "daylight-film/A-Crack-of-Daylight.mp4",
+      "location": "repository",
+      "bytes": 7614872,
+      "sha256": "e810878f5f82830de6daed6b191c160f6e07b820b14e106abd201bcb9f6ff22d"
+    },
+    {
+      "path": "daylight-film/audio/cues.json",
+      "location": "repository",
+      "bytes": 1852,
+      "sha256": "c9b751293880651b12c3cb89d024382fc6b46f7bd15972e15574b3d40e8bbc10"
+    },
+    {
+      "path": "daylight-film/audio/forest.json",
+      "location": "repository",
+      "bytes": 397,
+      "sha256": "a29b345d6078704a3a1f93b6aa8300f676e11d54f3eb524b31b53120033fb766"
+    },
+    {
+      "path": "daylight-film/audio/forest.mp3",
+      "location": "repository",
+      "bytes": 241205,
+      "sha256": "03e7c0b5484c279dbd274572fdd9838a4752100afe612df21e088f013d34b592"
+    },
+    {
+      "path": "daylight-film/audio/glass.json",
+      "location": "repository",
+      "bytes": 491,
+      "sha256": "193d95bfdb957bce51519148f70e5f360b1106f73b350cd33204d9368dd6e31d"
+    },
+    {
+      "path": "daylight-film/audio/glass.mp3",
+      "location": "repository",
+      "bytes": 13835,
+      "sha256": "10258f995cf9a92a0392bbe4c73c91376881848bdda7407c3e96cc96ad79bbae"
+    },
+    {
+      "path": "daylight-film/audio/mix.flac",
+      "location": "repository",
+      "bytes": 1361659,
+      "sha256": "44fa7b88fc345e183c33737334a19f50ebbed43a52077666f43c9f33e1a72421"
+    },
+    {
+      "path": "daylight-film/audio/mix.wav",
+      "location": "repository",
+      "bytes": 2880044,
+      "sha256": "907583f06a859c7a311ed38ab34af5fa72d39890a532b2639136a9bc8b0680ca"
+    },
+    {
+      "path": "daylight-film/audio/score.json",
+      "location": "repository",
+      "bytes": 538,
+      "sha256": "5ac42144496aa378394e1e38a7f0188cdcd1f986b19713986cb9d21af757ffa9"
+    },
+    {
+      "path": "daylight-film/audio/score.mp3",
+      "location": "repository",
+      "bytes": 360620,
+      "sha256": "213ad98a740e2601c489f1f65facd1f57e2f35be3a15fd73346dd7ffeb54cb6c"
+    },
+    {
+      "path": "daylight-film/audio/steps.json",
+      "location": "repository",
+      "bytes": 419,
+      "sha256": "b35d6481acf205e0dbb894e1118895a1a6b624a12afd43eaa6f9524c99c37dd7"
+    },
+    {
+      "path": "daylight-film/audio/steps.mp3",
+      "location": "repository",
+      "bytes": 33061,
+      "sha256": "4c96acc0bd143c45e43ddb76a8b989a69a3380cae7868a7a936962cb249fb5f2"
+    },
+    {
+      "path": "daylight-film/audio/wings.json",
+      "location": "repository",
+      "bytes": 416,
+      "sha256": "c0f120039f2d778f4ee8edccf520583bf377c1c695e3781226b6a8463c1d4757"
+    },
+    {
+      "path": "daylight-film/audio/wings.mp3",
+      "location": "repository",
+      "bytes": 34315,
+      "sha256": "9c18dffc1e17157da5ab3803d73d2351db6c40331ee579756e771c8d68dd8e56"
+    },
+    {
+      "path": "daylight-film/audio_build.py",
+      "location": "repository",
+      "bytes": 4394,
+      "sha256": "1c19117b8a35f517eb96fd6190fbb8e612f00b107d683185839bb7cc271724fe"
+    },
+    {
+      "path": "daylight-film/audit.log",
+      "location": "render archive",
+      "bytes": 463,
+      "sha256": "6712fca48846d1a59ffb7bdb8c43fa137cf6f62e7f1d7d5c3fabda25dd4cee6a",
+      "original_sha256": "33d33869aa5d9b531b70ccdc3c3c10b411d152b5a0c25de9311ae55339c18420"
+    },
+    {
+      "path": "daylight-film/beetle.py",
+      "location": "repository",
+      "bytes": 3780,
+      "sha256": "6453360af4be9fe2cfa2692bad5853f36bd8fc19d5a3fd9dd62280650d50504b"
+    },
+    {
+      "path": "daylight-film/blocking-024.jpg",
+      "location": "repository",
+      "bytes": 168248,
+      "sha256": "95975ac301d66b4cf4e8126f0a0663c30e341f59bdd4689f6d4186342d029eb6",
+      "original_sha256": "93b06276cafdef0834d5bb6275eaad7c75be0a3701bf12c62f2846b58cbaca99"
+    },
+    {
+      "path": "daylight-film/blocking-040.jpg",
+      "location": "repository",
+      "bytes": 147974,
+      "sha256": "30bceef551f945100176fc9568de9a94387f3a561d0439f6200020dfe8c2a04e",
+      "original_sha256": "3eeb69ef2d3746415162668f935e371866951556984ec0cdcb1d3650a02d97b1"
+    },
+    {
+      "path": "daylight-film/blocking-100.jpg",
+      "location": "repository",
+      "bytes": 166439,
+      "sha256": "e441e4f4e2ba03b5af82b45a635a9f74d899c569e1336686f49f0a601526b621",
+      "original_sha256": "6dcae3244086e3352b28efc6d27ccd9e5d9381c6b6b1ae3443b4ce85499aac70"
+    },
+    {
+      "path": "daylight-film/blocking-196.jpg",
+      "location": "repository",
+      "bytes": 147289,
+      "sha256": "59b942e90f6253a5f3a68d1c69f51a3630ddcac888b66e3380aed881bf5b524c",
+      "original_sha256": "029750a5404ea0db411996955c2eb6d576c956305e299a559723dffddba79bda"
+    },
+    {
+      "path": "daylight-film/blocking-249.jpg",
+      "location": "repository",
+      "bytes": 169668,
+      "sha256": "bd3ef208960c4afef6bc74f5ba24ccc1597203d6b13a21b780e222f5fb88395d",
+      "original_sha256": "7bc0002ee86fccc697a86045e06d4f0c30b504e10dc44af1a6af26afe5cf0fdb"
+    },
+    {
+      "path": "daylight-film/blocking-286.jpg",
+      "location": "repository",
+      "bytes": 151654,
+      "sha256": "4715e7125616df10ae4efb9a2a7cdd3485ba4a68ccf282b87f7fe1cc49ecb9c8",
+      "original_sha256": "79831c90c745fdaf3bf3bc397675aa6010f63aeb1f10dead2aec01a0214b869f"
+    },
+    {
+      "path": "daylight-film/blocking-320.jpg",
+      "location": "repository",
+      "bytes": 169919,
+      "sha256": "927ec6dc32235e7be04d37ae3553bcd1f9d1d5d233d23338164cca56d7f587cf",
+      "original_sha256": "13ee578b1168eb0cb984157cd34bd1d2b88b33dcdcebf126d2342fcc0dbee77d"
+    },
+    {
+      "path": "daylight-film/build.log",
+      "location": "render archive",
+      "bytes": 672,
+      "sha256": "13ffe47a48e5ee73eb49cdedc4dd608b44bc2ea5d5b998b7a759993abbef46c2",
+      "original_sha256": "07a9d1a0d22930cd1bbe25fd4d8d201fa66ec1d4144afb106400e41ab84d16eb"
+    },
+    {
+      "path": "daylight-film/build.py",
+      "location": "repository",
+      "bytes": 5282,
+      "sha256": "0fb49becfafa2a6d78e7ce183d5ca8242159eaf1bc3090af087be01e6ccde3fa"
+    },
+    {
+      "path": "daylight-film/check_meshes.py",
+      "location": "repository",
+      "bytes": 2708,
+      "sha256": "5eb5cc94de9b13e07667e7fb22e8866b8b67720ded3be951ac15972946e1bb7c"
+    },
+    {
+      "path": "daylight-film/check_packed.py",
+      "location": "repository",
+      "bytes": 1684,
+      "sha256": "1586d2521520c27318a13421972f750374a9aaa359bec98eaec0c74a5de66560"
+    },
+    {
+      "path": "daylight-film/check_pose.py",
+      "location": "repository",
+      "bytes": 2235,
+      "sha256": "188b545e99f41cb64056ccfe6da73cbd119c5b843a25f56b2c1e8d26f8df1ddf"
+    },
+    {
+      "path": "daylight-film/common.py",
+      "location": "repository",
+      "bytes": 3861,
+      "sha256": "33fdb154ab891d21e04644209f96d0269f8a1e59ffd19c7f25e24f40cf9a130c"
+    },
+    {
+      "path": "daylight-film/Daylight-Blender.zip",
+      "location": "repository",
+      "bytes": 9568946,
+      "sha256": "2f1bd259daf6a6e608eb7968fb294378c5abc34a2adcf7dbe36a877692e2586f",
+      "original_sha256": "9ae41ff2f573aa2f35d6375ddf405d65abeb97828665423866b345b9ceebf929"
+    },
+    {
+      "path": "daylight-film/Daylight-build-materials.zip",
+      "location": "repository",
+      "bytes": 9224223,
+      "sha256": "63db135cb2eecfb1c4c1a31771b597194c0fcdf3ccee79117ef12ea547ab6831"
+    },
+    {
+      "path": "daylight-film/Daylight-production-receipts.zip",
+      "location": "repository",
+      "bytes": 8044,
+      "sha256": "a098ba7ba8f87766f9d031e4b0f28518c6018138be2ff591be230b561f7a0bbf"
+    },
+    {
+      "path": "daylight-film/delivery-digests.json",
+      "location": "repository",
+      "bytes": 396,
+      "sha256": "ff97f999177978e8e5b6a4307c3ad6d1a49f8bc2444238a19652391e2edf1736"
+    },
+    {
+      "path": "daylight-film/detail-check.jpg",
+      "location": "repository",
+      "bytes": 58009,
+      "sha256": "32e6ab8d413de4cfc25805cd312f9a63401f7a14b9592fd8a9a6ebad71ab22f3"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0001.jpg",
+      "location": "render archive",
+      "bytes": 282087,
+      "sha256": "bda9107684bacae06525120faa533f250f483164b0b91be5b01947d00947b22a",
+      "original_sha256": "af166c979065b3a4b9babab7e7d44037b7d99d26659ab3e3c245977956766a51"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0002.jpg",
+      "location": "render archive",
+      "bytes": 282170,
+      "sha256": "227f16e52781c40ac241d3b811b968f29d64c2aa620182685872d03f8b40f07a",
+      "original_sha256": "f427dfe9387c89d974076ae1af0acc6e926b5c0a414a2ae69e459e9e0240ce1f"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0003.jpg",
+      "location": "render archive",
+      "bytes": 282030,
+      "sha256": "7c23b3cedb7305afd2f91e2e6e03c662ac8f020647e01db5a85350c462315094",
+      "original_sha256": "0a4bb12ffdf5d4bbb0ea2db3b9689e6e29b1298a1ce22d1bd96b1ac96de7003f"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0004.jpg",
+      "location": "render archive",
+      "bytes": 282133,
+      "sha256": "047458fe657658b4605d251a520d17b02386e97835a1d51ab3e6903f7bd4bfb2",
+      "original_sha256": "2ca3f96213ab7ebba3da723d67f610fe01712bc531675be32ab414cd27949d5c"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0005.jpg",
+      "location": "render archive",
+      "bytes": 282022,
+      "sha256": "bbf774484822923c29b07ed42493700870653a7419d9952aaff9f6f00b5754d5",
+      "original_sha256": "c2f1489bdae40e94926898814bddae5823b5e20a92ea6bde0ce5527b1ef76e4d"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0006.jpg",
+      "location": "render archive",
+      "bytes": 282077,
+      "sha256": "ff5c2d437d72269446d514826ffb21b4ca8e0c9e87af0752c4d7d1b339287964",
+      "original_sha256": "297597415b75b8fca43905a2482774487cb8256fd15ff83456f9f907b6736ecd"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0007.jpg",
+      "location": "render archive",
+      "bytes": 282230,
+      "sha256": "44fcd483d2a62bb0b59e2bdac331615d652a1f26a7cb95ce5b88bcbcc446d25e",
+      "original_sha256": "4ea0b396c7406c0cf07badfd64e379c495a75f21e3d6dbd20c569c0672ed0ccc"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0008.jpg",
+      "location": "render archive",
+      "bytes": 282251,
+      "sha256": "b7b19b9a45c80fb3e70f9f97a8c68463c1797c4f8ab9e3e1416b04719d743b8a",
+      "original_sha256": "f259eac72bb3816b990cf7c6ba32768812bc312e3432557e91f521f7fdda92ec"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0009.jpg",
+      "location": "render archive",
+      "bytes": 282251,
+      "sha256": "b033ddcd58bc1d6d64f8dd43afec742dde5f028c2c4c78d7ddc78c2f242f5e2c",
+      "original_sha256": "3858033b0bca1b413f4aac1b280b41cac5377085ee33c702fb41fbc289d840d3"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0010.jpg",
+      "location": "render archive",
+      "bytes": 282046,
+      "sha256": "d31601892fcefd650e92b70522ec2b697d1f380282b7a631f44ab2af3d09791a",
+      "original_sha256": "338fb0c63f6b749d222796c46e0a9226cedd0a84c53580aac38ab73855952738"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0011.jpg",
+      "location": "render archive",
+      "bytes": 282026,
+      "sha256": "383ddd773274ecfb60af681390bf7deedd3e95f5b5a033fa6e28eed2618ed9d2",
+      "original_sha256": "ea46f364dee9d980d951c16365b95a20a7c595f181503ce9427e6c2981bbad6d"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0012.jpg",
+      "location": "render archive",
+      "bytes": 282096,
+      "sha256": "db5ae659c674f3ebef8c59885cb407e7644e273311ba64100cd14c18d624db3e",
+      "original_sha256": "d3ab675e69297217386224f8882273043c919c6b50c1d63bbe94cecd9c4d34a3"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0013.jpg",
+      "location": "render archive",
+      "bytes": 281948,
+      "sha256": "598296c40cd145056d422561e6a50ba5d81a875d451cce722820f443c13f8f2e",
+      "original_sha256": "5a13395805060fa76d3115c79adf500f1e856675fda1dc1e6849625c7a9f43ae"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0014.jpg",
+      "location": "render archive",
+      "bytes": 282189,
+      "sha256": "cabf5433ba79ea692ccb47a728fb56ca3ed008682ad37599599662a96f5ba733",
+      "original_sha256": "a4c286d66189a51bdb518c0611595e7dfd90fd85a9f8ca196928fef6144271e6"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0015.jpg",
+      "location": "render archive",
+      "bytes": 282111,
+      "sha256": "3ee99660d4fd9f3e802bc5436a030beaaed04ad5bbb94343ef5c81b876d67a64",
+      "original_sha256": "5a0ef560e6f4233f69466e7f875bd56b120785762b3767cdbfd03332c724535a"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0016.jpg",
+      "location": "render archive",
+      "bytes": 282008,
+      "sha256": "40cfc00a8c43d083c66729abce9b52695393abd8702bb42b79ae3c43aaa80c94",
+      "original_sha256": "c6a8481951f6ca10d29a54cf68a2e9ecc48c0bf161cfe63b41fb0668c552497c"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0017.jpg",
+      "location": "render archive",
+      "bytes": 282063,
+      "sha256": "087604c875818ed8d67e3efbf1ad739c24b676a8246a26d0691e11463228391e",
+      "original_sha256": "060edccab7e5552bb251cbe2c9465301a6f94f8b06649585aa4e18e895ea4e1a"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0018.jpg",
+      "location": "render archive",
+      "bytes": 282093,
+      "sha256": "d8282a8240787498958f6417aee066b8af555c826a8fc0ef8441df03716bbeed",
+      "original_sha256": "56f168ed6314b19c6503e4ea534efcb8df14c4c9f9462c1b3d1442d74dae817d"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0019.jpg",
+      "location": "render archive",
+      "bytes": 282078,
+      "sha256": "ab929f4da341f1fd44966f3384e2732c1f8d58cbedc09bca3d8777e4e280905d",
+      "original_sha256": "848e920617ced8cb7742e45c39901ec03f71b38fd2fcce20837833c75ae03fe3"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0020.jpg",
+      "location": "render archive",
+      "bytes": 281931,
+      "sha256": "a0ea82194802e25567b189143a7f0fe07439fe169fabb8ce731feba935c5a968",
+      "original_sha256": "c05e6c0a0395112c64ec6efda3017c00fe0408966626c9949f05544b3cbb964b"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0021.jpg",
+      "location": "render archive",
+      "bytes": 282133,
+      "sha256": "2af6419987bf050788c4e05940eb6164554cbdffb24fb91e6e348af02ff5e528",
+      "original_sha256": "42b875f804bf499b7fda45858bfc381800a99b7ba5c4e6ec60ed2d6fbb1507b3"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0022.jpg",
+      "location": "render archive",
+      "bytes": 281955,
+      "sha256": "13f711e0318b4022e225b12243b9899464541a6a95c1a6f5f003c1614f089f9e",
+      "original_sha256": "371ac0ba9326edfefbdc03b09144d4c0e4f08f0a4125d853e81f178169a50dd7"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0023.jpg",
+      "location": "render archive",
+      "bytes": 281992,
+      "sha256": "599c6cae7236280260c2fb25f22eb44eeacbe91e5ee6cd3e933278a0125c887e",
+      "original_sha256": "fbf364e1614c3b0fc0f2be7a9356321acca47ebc0faae438924277b42eec9422"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0024.jpg",
+      "location": "render archive",
+      "bytes": 281501,
+      "sha256": "e467281ab9dd42e2c8c2cc8496de93dbcc08e5d22cf096e1fd6868c14b209d28",
+      "original_sha256": "bfba986358f83c9ae24ed9fb5b873e0aa6e2c3a3109f3e2174179f866ff0b9c9"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0025.jpg",
+      "location": "render archive",
+      "bytes": 281071,
+      "sha256": "2a1d68ee5790a7a5ff8efc31b3d12528374dcb4ce0597fcda247801d8c5d86dd",
+      "original_sha256": "2bf00bc21318774e59ffe58a687765a3543a5fb5c235d69c18205156273577e4"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0026.jpg",
+      "location": "render archive",
+      "bytes": 281704,
+      "sha256": "6b1cd5b67cead41279be78827cf2b964518249777790ef2abfee76a403b47b83",
+      "original_sha256": "a87b310926fc8cacdf7dde6e4ffc22d9f33917cfa8ec356594f78a1919bdf2f0"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0027.jpg",
+      "location": "render archive",
+      "bytes": 282430,
+      "sha256": "40d89ef90c05a73bd7e16ef441f43a0e05436c499ae2288f638ccf61a3ea4b3c",
+      "original_sha256": "6f9826361ce90ec08ec208b97147a58cacba58cfa544619c0b09f85d8bcbdd6a"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0028.jpg",
+      "location": "render archive",
+      "bytes": 283160,
+      "sha256": "f9fea6020d12cb5077b0ca83cb7d2959acc49f7556dc971a1ef605854c338421",
+      "original_sha256": "931ad00ca2d6463ff05618ea31e6ebce8bbfa1ff82327aab536f1ce46694eae8"
+    },
+    {
+      "path": "daylight-film/draft-frames/frame_0029.jpg",
+      "location": "render archive",
+      "bytes": 283807,
+      "sha256": "51b4f567d6a6452ccc5e166e058265fe46070a7b61ba27ac9fbd8e6368f76d5b",
+      "original_sha256": "cf865c35b2087388619bb88c5d0cf04759629483a83939a9ecaaa55ae3b0950e"
+    },
+    {
+      "path": "daylight-film/draft-mesh-check.json",
+      "location": "repository",
+      "bytes": 6366,
+      "sha256": "06d6407785fedf60b7c34148718be4d0baaf0637e909374b53545d4281af0b83"
+    },
+    {
+      "path": "daylight-film/encode.py",
+      "location": "repository",
+      "bytes": 902,
+      "sha256": "00e703695f35f73c1e2226587eb13b61942e317e1682080a6fffea617bb156eb"
+    },
+    {
+      "path": "daylight-film/Film-contact-sheet.jpg",
+      "location": "repository",
+      "bytes": 491619,
+      "sha256": "457d493cb187fb22c98b450c11e589ebe6bfcbe6fc245082d0824d33cef4f623"
+    },
+    {
+      "path": "daylight-film/final-render.log",
+      "location": "render archive",
+      "bytes": 18447,
+      "sha256": "ac958876a6a8485cf83ecd9e59bfffd559864351e0f8f51e187ee3a1264ff5c7",
+      "original_sha256": "9d1cef2ff0bae9fea4b61ac73d23f9a73074e66285268eb910acce4f52c99f40"
+    },
+    {
+      "path": "daylight-film/finish_art.py",
+      "location": "repository",
+      "bytes": 2968,
+      "sha256": "b5f5b892dfa8ba7ceb08bb13b4d16aff051f72a2ef49ef4704e6f94f3e2d2512"
+    },
+    {
+      "path": "daylight-film/forest.png",
+      "location": "repository",
+      "bytes": 1840192,
+      "sha256": "d9dd9f95df727e57335d34bd68b3538e456fced677c42cef0e1526eb255efb31"
+    },
+    {
+      "path": "daylight-film/frames/frame_0001.jpg",
+      "location": "render archive",
+      "bytes": 296110,
+      "sha256": "043d290d5304f9704383908634361ecebace7d48c35fd7aff1cc333b96e51654",
+      "original_sha256": "f200e7344c0cd9c1a5904f6f867bb0dde1dc1537313547c2cb12bb2f57c23dae"
+    },
+    {
+      "path": "daylight-film/frames/frame_0002.jpg",
+      "location": "render archive",
+      "bytes": 296136,
+      "sha256": "fcd6d3eb695800686a6061abfde8701a76954a354d7415040c4554edd1523f22",
+      "original_sha256": "5b9515be1cb1af14164541e7f9fbc651cc971c1831a5f931c71c3fcd191712c2"
+    },
+    {
+      "path": "daylight-film/frames/frame_0003.jpg",
+      "location": "render archive",
+      "bytes": 296129,
+      "sha256": "216056e318a84d8a005821032d9b1f7e823553b7bcdd9a3ce7b5f78163539805",
+      "original_sha256": "14bb059f01a7aa9b25fc91b5913fb968d81831aabb65cc7e9ec664558b11e200"
+    },
+    {
+      "path": "daylight-film/frames/frame_0004.jpg",
+      "location": "render archive",
+      "bytes": 296032,
+      "sha256": "2a471f77b642366ccab1d18fb28b6507de332eca618966a70814370840d36527",
+      "original_sha256": "68bbcffd5fa65c38eb79630df4bb4848702f75802cbd420cc8cf55b6f22c8bbe"
+    },
+    {
+      "path": "daylight-film/frames/frame_0005.jpg",
+      "location": "render archive",
+      "bytes": 296012,
+      "sha256": "71bff9d50dd14b71846e45af43fc9754c06e7e97e903770262298b4637adb335",
+      "original_sha256": "8008ef1ae11f58e851c9155e07a9ede493834ca4b13c3cc5a76848262ee82feb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0006.jpg",
+      "location": "render archive",
+      "bytes": 295929,
+      "sha256": "e596ea020fdc2a97196c8482ad052d9a407cc46cc93334f6c3e6d15086432dc8",
+      "original_sha256": "26a9984e8ac471256bf1394e441c66761c25640209e233934caa04368e3b29dd"
+    },
+    {
+      "path": "daylight-film/frames/frame_0007.jpg",
+      "location": "render archive",
+      "bytes": 295941,
+      "sha256": "0cb29ad18eb2c043d6467164638ed19fda4b1f63e7e57d81047b274f117baa05",
+      "original_sha256": "85c725f4ff6fc9ca0f6b94143f6882256252dba2d1627e416b3717cba2fae97a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0008.jpg",
+      "location": "render archive",
+      "bytes": 296045,
+      "sha256": "4c9e90384966133a33d70e1c58cb638e2416a74591f8d5d4d461eeded1321bf0",
+      "original_sha256": "818fc0243bf6dc68b13051b438baa867a59896a3b5937d57e414bb09b473959a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0009.jpg",
+      "location": "render archive",
+      "bytes": 296074,
+      "sha256": "9f0756c29b40556b8cba81a74858437dd615fd0b98f6d4584965ebc79f2a577b",
+      "original_sha256": "029f08598dc7c2c93469805fe31a8f8ba700c9b8e785d8a975c256c317fe6dd2"
+    },
+    {
+      "path": "daylight-film/frames/frame_0010.jpg",
+      "location": "render archive",
+      "bytes": 295971,
+      "sha256": "5467349fe637bf963b2a5d364a2073adc1c7f49bd1f17d3fac2b272bb343c91a",
+      "original_sha256": "34a497ae97231a3b8ebf415ea6b600a78c955eebadc2ba8ccbb033a581d7423a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0011.jpg",
+      "location": "render archive",
+      "bytes": 295845,
+      "sha256": "0c1b3d361aaee6e140a2fee6608b5a711164ee2195cb2e4fe27e68b9e7b0cd06",
+      "original_sha256": "911e40e5c30a7ac28e08729619ed0ee6e58e2ddd9f2c41ae92f72980a76f03b9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0012.jpg",
+      "location": "render archive",
+      "bytes": 295738,
+      "sha256": "110309a31ab043c4acb87c7bf2d2ed87a301f54a9eacaa87f72191636546d053",
+      "original_sha256": "47e2be11e4bcb61b3160cd9b7696acc852bbbe975462b413771023695cfc0c6c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0013.jpg",
+      "location": "render archive",
+      "bytes": 295581,
+      "sha256": "6bad9f497ac84b0daa25f1a0012903a12a3c8ec0e3e0021e6eac1ded81ffadd1",
+      "original_sha256": "13b1536d914e9f55633f71a7463a675e2f18b7e822499d8603a3472e556ae716"
+    },
+    {
+      "path": "daylight-film/frames/frame_0014.jpg",
+      "location": "render archive",
+      "bytes": 295685,
+      "sha256": "fcec7bab0adc7faf6afa2c97f6b5a98ab0818152a414e5e4795e3adb928a63e7",
+      "original_sha256": "10d10bc6c74400773fbdf1525318ab26f23e0fadde63a50ad1b7e2b3030c950e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0015.jpg",
+      "location": "render archive",
+      "bytes": 295659,
+      "sha256": "9ff60acad5b7f18cffa82d05700a571c66921a889ee31776c01e606a4c67950a",
+      "original_sha256": "162f02d702063820d8025992134fe1b860ab154cdfb619edbc6b5d125fc713cb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0016.jpg",
+      "location": "render archive",
+      "bytes": 295788,
+      "sha256": "12f4099026bf76cc19a15ec67270e8df2ca4655f0b17b72e0a348269d2741ce0",
+      "original_sha256": "856a9cc0ac1895d691087b220f237dd75ac2d071f4bdd06e82c5c4307411f15b"
+    },
+    {
+      "path": "daylight-film/frames/frame_0017.jpg",
+      "location": "render archive",
+      "bytes": 295510,
+      "sha256": "dedd9fe931872678146f7faadc7263a11ae95a7cb4db5df92a658491d79dd71d",
+      "original_sha256": "f5f18da572c366843c0935bd215e4f5c9fa4d4a1b710e3cda4f2e6804038d509"
+    },
+    {
+      "path": "daylight-film/frames/frame_0018.jpg",
+      "location": "render archive",
+      "bytes": 295606,
+      "sha256": "578d97db525fcb30e8bbbfa485340fccf485b09e70d4f0187141c36c8977c5da",
+      "original_sha256": "904b263016f8687eef61e5e6342cf6239e792a85cc28e7f0d80fb8e086101348"
+    },
+    {
+      "path": "daylight-film/frames/frame_0019.jpg",
+      "location": "render archive",
+      "bytes": 295877,
+      "sha256": "a6a109a53438ccdd1c9ade829ff62d60cbc7473c904bfc6df2f39b1cee88414c",
+      "original_sha256": "df19be983b79ebc6f1a423f5bc1b07d6fad0a4ad0294c21935ba6a6b1276773e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0020.jpg",
+      "location": "render archive",
+      "bytes": 295866,
+      "sha256": "8983910e9d54228fcba6c51648f1e4641ff50f623685686db0c6690ed28d2f46",
+      "original_sha256": "5550efdb9a5733e08f9e33b70132a0ce57db7e4c3c49c8f2e162899585b07b28"
+    },
+    {
+      "path": "daylight-film/frames/frame_0021.jpg",
+      "location": "render archive",
+      "bytes": 295744,
+      "sha256": "0e131c487f976dabbdea604ace8b83d307310847441fc8e1992dc9ebd8b63aeb",
+      "original_sha256": "c08cb08c268b7081e94050c23a83e50440c38649495b1f61f8208d21c61de5dd"
+    },
+    {
+      "path": "daylight-film/frames/frame_0022.jpg",
+      "location": "render archive",
+      "bytes": 295735,
+      "sha256": "aa5f5b0047978d23867508ae7c3c4e449326bc12ebc027feda7f35c4f77527dd",
+      "original_sha256": "d9e5660896cf2a5ae121f806278586ea369c7e504aff6f03e2a5e4b48b2d8581"
+    },
+    {
+      "path": "daylight-film/frames/frame_0023.jpg",
+      "location": "render archive",
+      "bytes": 295275,
+      "sha256": "7fcdbc639aade7b954615c18222840c98011a1ea69b922455bcbade99ab21d57",
+      "original_sha256": "800ce90ec7328abce66e6d6a7bd638ced6f42ddde9de882aa30ee25a140fdef6"
+    },
+    {
+      "path": "daylight-film/frames/frame_0024.jpg",
+      "location": "render archive",
+      "bytes": 295005,
+      "sha256": "c3a79bf1655f6f1fd69fb2070e379c53e4e78ead10019d492e7fb6f08f6ce89d",
+      "original_sha256": "40c9a8ffbb992dec16d0b3c03d396b93e79cf35f4321d631f51a1ca36ec7e88b"
+    },
+    {
+      "path": "daylight-film/frames/frame_0025.jpg",
+      "location": "render archive",
+      "bytes": 294725,
+      "sha256": "664ccc8f978b58771e4ecd181aefbcadafaa4d73fd71556984b3c87ba7ad78d3",
+      "original_sha256": "4f06170a667df052bc662964aec64c72ccf73d6eb2cff161794f6a85774a3f3e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0026.jpg",
+      "location": "render archive",
+      "bytes": 294543,
+      "sha256": "ed182f352006a2da23cffcf5edb65e3fad7f84f24b74582597f625075e92fd2a",
+      "original_sha256": "06eab6d634d7b7e1c080d42f086ddfd68fcaae76b18d6e7f2c83ba8dbc18c810"
+    },
+    {
+      "path": "daylight-film/frames/frame_0027.jpg",
+      "location": "render archive",
+      "bytes": 295420,
+      "sha256": "c68e2808f34656972e864283029b30dbfa9d3a4816d1362d4d905398f08d4c2c",
+      "original_sha256": "4b1f160d18c17a13632d5ed8e403d3ba8b4c1482decceb163858c406cf8699fb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0028.jpg",
+      "location": "render archive",
+      "bytes": 295576,
+      "sha256": "fd9f01502a4863e06f8e797ccdbfb464fce305b631e154a53d7011ba971f8d0e",
+      "original_sha256": "867d5c4af3337965c083a0a37f74f574f2fd06742539c10deb35cffdd2d87941"
+    },
+    {
+      "path": "daylight-film/frames/frame_0029.jpg",
+      "location": "render archive",
+      "bytes": 295708,
+      "sha256": "baf119a319b6e64b3746c5472f81a20e57d2cf1566ea182690824d760987b635",
+      "original_sha256": "106c0778da0eb2f7409e42f85d4b273fd8fd471d6d7c77c278d3ca3f41516fbb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0030.jpg",
+      "location": "render archive",
+      "bytes": 295527,
+      "sha256": "682409e33fd22c5f98ae0009e4aec13af7d25721c64ef6c09e80f56283651d62",
+      "original_sha256": "12bf86b4e97006fb37a317c1493fb3f68eadfdd4c426b3be11efbb3966972b37"
+    },
+    {
+      "path": "daylight-film/frames/frame_0031.jpg",
+      "location": "render archive",
+      "bytes": 297083,
+      "sha256": "b14ab81c88681256831518cfa57b169a9cf462e532cdb9d89ca7d40130307b42",
+      "original_sha256": "9f9ebbf0241a75992aff44ab5c7e3d504467d4ad16014f4de88c23d7bc0fde49"
+    },
+    {
+      "path": "daylight-film/frames/frame_0032.jpg",
+      "location": "render archive",
+      "bytes": 297170,
+      "sha256": "e1eb160a7963fbba3bfd87edfd92f4ecea8de45b7bd847b09d381c0c9bc3ad3a",
+      "original_sha256": "abb461c7629148dacbcf2872bdf20831a5d285b818d07b947282e420349b4a36"
+    },
+    {
+      "path": "daylight-film/frames/frame_0033.jpg",
+      "location": "render archive",
+      "bytes": 297021,
+      "sha256": "766766d99de1d6b61a056851278e310ff3f7e3303b03235d3db8a74157fcbcad",
+      "original_sha256": "b29c1ea35f5a97b391d0b43971fdf45147d5ddc51be0f5480a97df979074ea9d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0034.jpg",
+      "location": "render archive",
+      "bytes": 296713,
+      "sha256": "830c6c512705c23ade01179204822155edb56dd27c106d59a7c233b5a5837f66",
+      "original_sha256": "450a867f695063f1ac89cde81868e0b37c874a27defe1e9c12d5f54f111b532e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0035.jpg",
+      "location": "render archive",
+      "bytes": 296620,
+      "sha256": "23bcf764e4d95555ec508ea7d875f2f2968c6f1848b9796cb0359f3d154d3050",
+      "original_sha256": "fd51776b72fa69554dfe5018662d68c8677e663c2cb71ba63b66f672a51e24f6"
+    },
+    {
+      "path": "daylight-film/frames/frame_0036.jpg",
+      "location": "render archive",
+      "bytes": 298294,
+      "sha256": "04a4bfebab65ec6ce82393f0d4fd4bf5776d5794cb305918a7a4320ffca3ada9",
+      "original_sha256": "a67d41d9c3cf70ee27da997fd3fb09676996bf9c2fc4c48ebf49fcdad6be2f4d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0037.jpg",
+      "location": "render archive",
+      "bytes": 299147,
+      "sha256": "2b45a4c7242e28b37cb075fd77e80d1fc0db11d628052cb547e256b3297366d1",
+      "original_sha256": "f2944bcaef0f7adcb4f194a8bbcd69bab153b44bf3211e2bfd508255426869b9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0038.jpg",
+      "location": "render archive",
+      "bytes": 302129,
+      "sha256": "4fd8446ebcdd4736d91859d286b14dd1b4fd67932f5e264fdc00fe5a203cac8d",
+      "original_sha256": "e9cf1e6e23c6159b388572b9b045d0955b65a355a0ae276e7c1022ac353b12a2"
+    },
+    {
+      "path": "daylight-film/frames/frame_0039.jpg",
+      "location": "render archive",
+      "bytes": 302505,
+      "sha256": "4770a9137164228d339489dc711f46eea76d670d52dd2fc0e43041b9c36352ba",
+      "original_sha256": "19f455264e60301353eac0ef6c51ebdcc865731d06e8cbaa77a5e281a21e42a8"
+    },
+    {
+      "path": "daylight-film/frames/frame_0040.jpg",
+      "location": "render archive",
+      "bytes": 301575,
+      "sha256": "d33321e5cfcfafefc80e785fde7c56e5285d66e1f55f6d5165be18be962fe61d",
+      "original_sha256": "9b26cd58f3619b5c1a7a66998b03fb1299bd68a0f4dba5ccfc93c3d0625102e6"
+    },
+    {
+      "path": "daylight-film/frames/frame_0041.jpg",
+      "location": "render archive",
+      "bytes": 302433,
+      "sha256": "efba0d8478b6cdc123f784f3a340d3664e25d44adacf2a730a1d7d46302cd5f4",
+      "original_sha256": "c1ec0e8a253582a2417e815007b008db1879f18bb8f4365dfcf5ab4a26d83ffe"
+    },
+    {
+      "path": "daylight-film/frames/frame_0042.jpg",
+      "location": "render archive",
+      "bytes": 301449,
+      "sha256": "f2a56c00bb12501c734db1a16bbb523aac80c3bad8e5506cf7eaaf2e147c928f",
+      "original_sha256": "7e7cbba276c9c508819b48c485def1d6ecf046c8c3c307eb9e036d40ae7b9fb0"
+    },
+    {
+      "path": "daylight-film/frames/frame_0043.jpg",
+      "location": "render archive",
+      "bytes": 301494,
+      "sha256": "f57543ab75d057f2e35f3bdde06e8c0f8eb0270ff3612b3d728bb90f71a92c9e",
+      "original_sha256": "ceea9c6bcd18e9c0c4156c3133390fbbab91f88cabf1ce7907ccabbd8af80d07"
+    },
+    {
+      "path": "daylight-film/frames/frame_0044.jpg",
+      "location": "render archive",
+      "bytes": 302351,
+      "sha256": "6b78bfacf7d308f3b285731eb35870ebfc759dd1371ba0745c8484fe805c9f1b",
+      "original_sha256": "9c807a2e4c46332e0d9b52690834435ee0ecaf3351d891828a1f4047c15c8e79"
+    },
+    {
+      "path": "daylight-film/frames/frame_0045.jpg",
+      "location": "render archive",
+      "bytes": 301559,
+      "sha256": "a9ff6d6195ede5ade1bee2de80b01a3e9592ccfdcf52c6f3b0b5f3b6522d9e54",
+      "original_sha256": "81887355f9bb52fd9397771eba7963e2c9add86a822f8aaf029440421b7ff729"
+    },
+    {
+      "path": "daylight-film/frames/frame_0046.jpg",
+      "location": "render archive",
+      "bytes": 302448,
+      "sha256": "38682c7a3e5457df753fdbb6bca11418794da0410b5533bf04049d193f982ebb",
+      "original_sha256": "e5358cd6c64e0a895941ef5ad2eda99746560018401021926e52a91c766d3041"
+    },
+    {
+      "path": "daylight-film/frames/frame_0047.jpg",
+      "location": "render archive",
+      "bytes": 300762,
+      "sha256": "0c6c29c83f4eb9f7318fc93470f60000e3e7954bbee49d5edf608df510a25bd4",
+      "original_sha256": "313737c31546a05ee02abc6630cf3cae10c6011cbd3b5cfb62a1e19cf2bed87f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0048.jpg",
+      "location": "render archive",
+      "bytes": 300880,
+      "sha256": "b1bef5c2d06da63f9acf75c78e224afb4b63949bd92c4c2d9343bc7dea78a5d9",
+      "original_sha256": "bc673ee3081880401b66fe8cbb2a5ff11d4871e348f1c818e35f2dcedd8046af"
+    },
+    {
+      "path": "daylight-film/frames/frame_0049.jpg",
+      "location": "render archive",
+      "bytes": 299950,
+      "sha256": "6cb889e4ddd51d622e19ef80b95caf327896571f3f7c4011a4494c1200a16c8f",
+      "original_sha256": "5f65aaba9fc9a39bfef810a99a3a40c24c670b24e70bac475abab124729a9d14"
+    },
+    {
+      "path": "daylight-film/frames/frame_0050.jpg",
+      "location": "render archive",
+      "bytes": 299505,
+      "sha256": "5b5f2d7bc00f5bde4a073b4baa97faed75a423e4911f9d1a4841036a206fb133",
+      "original_sha256": "bd25a01f30f3de3eb0edd749cc4adb32ef6c422495588af03bdff2bd7cb2fd64"
+    },
+    {
+      "path": "daylight-film/frames/frame_0051.jpg",
+      "location": "render archive",
+      "bytes": 299213,
+      "sha256": "9207c6da6710b9b3bf48fff86d44f16db11790a94fe418859a8e7e6409057dc5",
+      "original_sha256": "1c2cf2e9be2c8f314e69a80e192f2395af742a1405886e093b5a020ed77b3e65"
+    },
+    {
+      "path": "daylight-film/frames/frame_0052.jpg",
+      "location": "render archive",
+      "bytes": 300325,
+      "sha256": "9f4d5f580d31b8fcc89907e4bd806de391a52f65276bdb056a0a4ad20726895b",
+      "original_sha256": "2fdf0b5d2870cca79605cc303054dc5fddb0c3c57832b6986d7799de875dc8bb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0053.jpg",
+      "location": "render archive",
+      "bytes": 300326,
+      "sha256": "e4dd2a12975b64ad70f8179836a70f8c8097c48a2e554eb79f9d64d093369e00",
+      "original_sha256": "912db4956900145ba0397a18433ff22aa49d7d26919553c1d4b3c3a25b286e9e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0054.jpg",
+      "location": "render archive",
+      "bytes": 299848,
+      "sha256": "3e9296ce339aa3112e0cfee5733422d112eed79cf094bcc38bd09fa3e86b5d10",
+      "original_sha256": "0264ed0cafa5a6ed2023bf065897d7c1a0d844a477734097519d1645c56f372b"
+    },
+    {
+      "path": "daylight-film/frames/frame_0055.jpg",
+      "location": "render archive",
+      "bytes": 298456,
+      "sha256": "5a8b6ffe2374adb5a99415b238437fa3026f531a2e8ae85e78998bb8d515ba2c",
+      "original_sha256": "60823936f16fbce74ccf3fdc5c76b16cb59b81fa50622f0e7a6f9c1eadb6c6d2"
+    },
+    {
+      "path": "daylight-film/frames/frame_0056.jpg",
+      "location": "render archive",
+      "bytes": 297991,
+      "sha256": "f9fa84a210da394c939d57fde75af85005ea1a85641e83f1bb263868806c3145",
+      "original_sha256": "4572bdb795e65f5a667eac23805d9f72ab4b2f5b5469614f4fc26963aa35aba1"
+    },
+    {
+      "path": "daylight-film/frames/frame_0057.jpg",
+      "location": "render archive",
+      "bytes": 297702,
+      "sha256": "8746eec4c075e4eda010bad875920cae81eb7a76552ad180a66a8f60c3c0c9c5",
+      "original_sha256": "de9d5f8e8cf011614b80050a92ac15b16fd126aff5e568228632caf745b0d449"
+    },
+    {
+      "path": "daylight-film/frames/frame_0058.jpg",
+      "location": "render archive",
+      "bytes": 296293,
+      "sha256": "698b8d804b56fbcb0ed947992764e1bc3fd99025a9e25567b282843e17b285c0",
+      "original_sha256": "2dd65678d844bb93ea7cf7e11d5d7394e3b64bd0a6b969e2313dcccbd1786486"
+    },
+    {
+      "path": "daylight-film/frames/frame_0059.jpg",
+      "location": "render archive",
+      "bytes": 295697,
+      "sha256": "00322081df7d7727171ce1efe6bc2d62350421c18834ab6711061ac67f214b02",
+      "original_sha256": "42cb89745811e48bdf6be7377b6a4a1faad6406c990e6e8602e63fd40b090c0a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0060.jpg",
+      "location": "render archive",
+      "bytes": 295291,
+      "sha256": "4a96814cafd41d2ed7834c265453633debc4b44d47ca37d9d0f66d61ff53febf",
+      "original_sha256": "6f693832772b066b51eb67278448416206294a6bd9f6f8d42e86ff7ba465e366"
+    },
+    {
+      "path": "daylight-film/frames/frame_0061.jpg",
+      "location": "render archive",
+      "bytes": 295208,
+      "sha256": "1a7b0e49ce83083893f34d15c44e55ea10a3f3d145fb11cdac9a87240f056f05",
+      "original_sha256": "6c92a4f0566367cea221721e74590ae5ff6628bec6ce88b66da4aa8c798fdf5d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0062.jpg",
+      "location": "render archive",
+      "bytes": 295956,
+      "sha256": "f8a69f937ea68546af2af6e07a87c42951c0092c7c801cbc913319f03e5fb73d",
+      "original_sha256": "bfad963a5ca192d31733b1270cd5cb63c1c31e3bb9eda6eeefff3426722bcc48"
+    },
+    {
+      "path": "daylight-film/frames/frame_0063.jpg",
+      "location": "render archive",
+      "bytes": 295798,
+      "sha256": "c1fe390a221cc4326f8d72e60e6939df4e8972cefa9364a451fbcb9bd453e1e6",
+      "original_sha256": "119dda1dedf75f618a9fbaab3a38bf3419e1eaee328299f1914a5589c4e84e2e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0064.jpg",
+      "location": "render archive",
+      "bytes": 296185,
+      "sha256": "1ed40ff59fecce639317a0e9f603f89e3243f9aeb474b967bf115b50d489e62a",
+      "original_sha256": "3984acb01f31f3d2548d4381f01e806abb4bad71f52feb115bc8eb1ed40e7081"
+    },
+    {
+      "path": "daylight-film/frames/frame_0065.jpg",
+      "location": "render archive",
+      "bytes": 296082,
+      "sha256": "639a5bccbb4b9acc5e264a1975f542f837141c1163d6b250b3014dc5bea23037",
+      "original_sha256": "7b7b4a27ff933257ab354ecfae98d14c40d1b9644783e9491f950189c3f46e3e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0066.jpg",
+      "location": "render archive",
+      "bytes": 296176,
+      "sha256": "0835b58390967046a78511645de94664f57794ebb4f49fd0494cf750c27a89a5",
+      "original_sha256": "96500d37462a0c5fd6e9ad4b85571e0f5aa35f94f04cccdf02e4495bd6ecac3c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0067.jpg",
+      "location": "render archive",
+      "bytes": 296229,
+      "sha256": "01dad5bd0517671d35b0b9e9594c1a1ea5cd43e9b5c6e75db8aaf705aee2e0a8",
+      "original_sha256": "54d7f7a85378fb427007dd3475a577723e978ab3e82f85950a7b2186e717d017"
+    },
+    {
+      "path": "daylight-film/frames/frame_0068.jpg",
+      "location": "render archive",
+      "bytes": 296065,
+      "sha256": "c2434260c809c888d3a482af87f5104cd2df98896a83dcf31fabcf09d265c93b",
+      "original_sha256": "3de598fc8c95b4467ef8e3ecff118c5a615692146ce6f7862114119441ee6342"
+    },
+    {
+      "path": "daylight-film/frames/frame_0069.jpg",
+      "location": "render archive",
+      "bytes": 296123,
+      "sha256": "16a2241206bdf5bb1eb50e9da6c50ac1991b0f3c4dfbd27ef92800e137e9db2c",
+      "original_sha256": "88b6b7530487eacafe3294ee0d0aad627ba9f11446d2a5160687a4b38776aa60"
+    },
+    {
+      "path": "daylight-film/frames/frame_0070.jpg",
+      "location": "render archive",
+      "bytes": 296121,
+      "sha256": "a38c41e7627d63278848a0c4f79d6dadfd10a892c3ea074fb7be7e5a044cf871",
+      "original_sha256": "047e1b3a0439a5e4c04a07015403e65a0b444bc85d8b870c025e69a3ad1b3f6f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0071.jpg",
+      "location": "render archive",
+      "bytes": 295902,
+      "sha256": "f4fa8775c3594d3b0f888a7b0489204ac0379627ed7b583cbef9a39ca6f80885",
+      "original_sha256": "4fe75cb8bfce1fcc45dc8edf5f0b1946d4ebd4fc8e8fabf6c99c3b0e730cb3ce"
+    },
+    {
+      "path": "daylight-film/frames/frame_0072.jpg",
+      "location": "render archive",
+      "bytes": 295406,
+      "sha256": "ac5b6198505385081c919397148c46567f926d0fdb1ace95c3b5346fd492f647",
+      "original_sha256": "0c177cd100ffafa8b6d58df9cecfdcf9bd78004c34adb7883d6dfaab886dd3f2"
+    },
+    {
+      "path": "daylight-film/frames/frame_0073.jpg",
+      "location": "render archive",
+      "bytes": 295072,
+      "sha256": "409d6aae34a506272bef025e9d34d9087249650b087299269951a3c0171a6556",
+      "original_sha256": "4d4b863e81ea37df08effffed740bdc5885e77bec85e47c52e71078d757e5e2a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0074.jpg",
+      "location": "render archive",
+      "bytes": 294465,
+      "sha256": "b1571ccda4988d53466e66406212ae54a2f20a95cab744d800edc06bf70a3918",
+      "original_sha256": "a7fce72ff029eecced779bb85caa920533944300c0180bf14c907326b90e2bea"
+    },
+    {
+      "path": "daylight-film/frames/frame_0075.jpg",
+      "location": "render archive",
+      "bytes": 293393,
+      "sha256": "876dfab6bda1ba88e2de54e47c745b74c00510507b02b2952dfb9288f037f46c",
+      "original_sha256": "3cb3fa4a21bd22a83293df4b5c7da8853a539a5a04b2bd228f9e8202dcc6d63f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0076.jpg",
+      "location": "render archive",
+      "bytes": 291709,
+      "sha256": "a0764d449ec5eb28d6f7dd48a96763ff76b31b0e4551c0382c06171425c0a2a1",
+      "original_sha256": "6a612c5b933950609fad96237141df000d4934c8c6d46f43421276feb81ef868"
+    },
+    {
+      "path": "daylight-film/frames/frame_0077.jpg",
+      "location": "render archive",
+      "bytes": 290249,
+      "sha256": "5a5cd9336bb2bda520afab98190c324adaff1c7e4a15f8072023e66cae979382",
+      "original_sha256": "99b837b4dde55eee1e5f8b653afccd099f32815fb12d9366647d8de5572f2aa0"
+    },
+    {
+      "path": "daylight-film/frames/frame_0078.jpg",
+      "location": "render archive",
+      "bytes": 288409,
+      "sha256": "fb793ced705b818af955e2f94e9e89e59e563d1327ab5dda6476273e530154d5",
+      "original_sha256": "5655485160183d94fcad215c9bc3022ec3b7c8caf8f1c5dd2337b008b1f25bff"
+    },
+    {
+      "path": "daylight-film/frames/frame_0079.jpg",
+      "location": "render archive",
+      "bytes": 285937,
+      "sha256": "1f28bedec6506971bca30c4ef1ef55be2e5981afcb9d85ffa5b96342d7dde543",
+      "original_sha256": "11d5ced2d56320926820885dee3d7e13c2301f085b00c0ae8e90fcfa78eb1358"
+    },
+    {
+      "path": "daylight-film/frames/frame_0080.jpg",
+      "location": "render archive",
+      "bytes": 282978,
+      "sha256": "a66f4ad23dbe2b3407dbc03ef3fda2f786b8a00f562d275a4a72137b6dddadbf",
+      "original_sha256": "4a4f9b07d9a902b96a286967946a125b21811ffb49c097c36109b365f35f8439"
+    },
+    {
+      "path": "daylight-film/frames/frame_0081.jpg",
+      "location": "render archive",
+      "bytes": 280215,
+      "sha256": "e357144fdd991c6a055ff93a7d563fa0ff5ec2db30d3b2998ba66cd23f241297",
+      "original_sha256": "7edc04ecb86534b468c3cb6c0539262bfcf6eee7087451886def0d408740751f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0082.jpg",
+      "location": "render archive",
+      "bytes": 275651,
+      "sha256": "fbc0f90f9326c1c684f1ecfe5b84b628ebeaacadd8d57d1de09dd149eee41d9f",
+      "original_sha256": "aa5f02191bee53e34112f20b628b561e51dfa87f83f6af04bab2bb5ccf4ae02c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0083.jpg",
+      "location": "render archive",
+      "bytes": 271487,
+      "sha256": "133d250e9d44d6b5b033598d4438cdb5fdade9b86edc31af202f07e297bc40b7",
+      "original_sha256": "2fa8f578fb5af9ea6e2d27aa1e1f0cfa3565dc4380fadfcf416b4279f359056f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0084.jpg",
+      "location": "render archive",
+      "bytes": 265640,
+      "sha256": "549be89c56d1eb322820269426728f85e0eca7b6e8c59c7edab34940f47045b3",
+      "original_sha256": "fa3711cb275ff23fc43978b2b2e6ff44950f5d5ed4935bf51d02c1f58dde7445"
+    },
+    {
+      "path": "daylight-film/frames/frame_0085.jpg",
+      "location": "render archive",
+      "bytes": 259879,
+      "sha256": "9a8c522ac7d85d9df3b22c0740ac79532c17cd3e21449e70f3f84ebca0ba485d",
+      "original_sha256": "62109134d5bba40af879ac3d0ae96ecc9b8aac71b101508e79032d02995f5bf3"
+    },
+    {
+      "path": "daylight-film/frames/frame_0086.jpg",
+      "location": "render archive",
+      "bytes": 253571,
+      "sha256": "b3ac9ad2b5136b2083d9a67a8a9c8df42443aa7d3e0b915aa7d6b0f83893e0a3",
+      "original_sha256": "11a2e24ad288b9a0f122e02ff662900fd1739f674767d37c34679a1f1ed4d34d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0087.jpg",
+      "location": "render archive",
+      "bytes": 249130,
+      "sha256": "0be6eb585980d898b2885bae13f07a0ca2ae74fdabaa32a2aafe5d61af0b098a",
+      "original_sha256": "b9dbaba56d7c0d720942f073f6c1965cf4100b33bc8c70760fac1d6cad2027f9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0088.jpg",
+      "location": "render archive",
+      "bytes": 242333,
+      "sha256": "3e58b5b4e088ecc9b5b3c7474d1b8f84739a80203160fb83ecb6f82f6fd36566",
+      "original_sha256": "23b7dc14fc0a44bb53a1f38cde163bb01204655bd05741450a967b513f1e993d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0089.jpg",
+      "location": "render archive",
+      "bytes": 235250,
+      "sha256": "d6ab8933274746283a8a28c81e39f3dfee3340fcd948dd499c6efb6fbfa98a84",
+      "original_sha256": "b975a1d6220275bb57761c6025ec4b7ed54b94879f145be6d790f828f5d5caeb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0090.jpg",
+      "location": "render archive",
+      "bytes": 228555,
+      "sha256": "828674fe6123fe09bdd30bc894e8ab992821349d01e8eb283ba0f47a10ce0d53",
+      "original_sha256": "f72a13bfd92334b8a7ead2239e412734f9aa3f90fa7a85840437567f25397941"
+    },
+    {
+      "path": "daylight-film/frames/frame_0091.jpg",
+      "location": "render archive",
+      "bytes": 222485,
+      "sha256": "6accb5fed9f1ea6d601d0064750c2fb50dc9b3a744d65d1d274f8adb792d3d35",
+      "original_sha256": "2108785f39615e7f0b214a1ec7e80c5fa659eddf56c67491d0af3bf54beb697b"
+    },
+    {
+      "path": "daylight-film/frames/frame_0092.jpg",
+      "location": "render archive",
+      "bytes": 215340,
+      "sha256": "466deda26bbc1efa1763517dcdbd677c3010297219fc7ab5f4f278b1b2fb996f",
+      "original_sha256": "dc8022334d054c757509202749433ae6b7140326fd760c833d182cf28a30b3fb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0093.jpg",
+      "location": "render archive",
+      "bytes": 208862,
+      "sha256": "ab73079199d6979932660c5b6fd0bb95b15140e2808942e154850bdf8a55f6be",
+      "original_sha256": "39a16fd6ec4e06b8dc4b141c6f87d081ed6e5431014945f2c4557971b5e03ea3"
+    },
+    {
+      "path": "daylight-film/frames/frame_0094.jpg",
+      "location": "render archive",
+      "bytes": 201199,
+      "sha256": "84ff8e53f04ea4b037fa693273e164a468934016dd5d14af2b11e2b39c17fd81",
+      "original_sha256": "9934745cdf14529124531c1fda089e253f162fd63ca799a742e44642dc2b37bf"
+    },
+    {
+      "path": "daylight-film/frames/frame_0095.jpg",
+      "location": "render archive",
+      "bytes": 196497,
+      "sha256": "3d2c6dbcbe9554817489fb75c0197cfa770eafbc18662e3d7aa642f001904b5e",
+      "original_sha256": "a2833ff97cbd0ced5d193072eb5c59d0e9cf26fb5484c51a7faac2226152eba9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0096.jpg",
+      "location": "render archive",
+      "bytes": 192133,
+      "sha256": "e21205fc3bb0e6b49028fe8ecd9efcc6d6725785d84b67795f5c381a56bfe316",
+      "original_sha256": "1c164e7b618c283aafb0702655fcd4f73b59d29349e2f661468871159608951d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0097.jpg",
+      "location": "render archive",
+      "bytes": 191145,
+      "sha256": "8921a3b27b26779b38a157631191d9ac9b45ecdc3162a7f547ebdf8f38f7c974",
+      "original_sha256": "17443509c59171194df0e5f8c8764a56ce6a7eef06cf8153a69cb94d6b4ef572"
+    },
+    {
+      "path": "daylight-film/frames/frame_0098.jpg",
+      "location": "render archive",
+      "bytes": 191652,
+      "sha256": "a12f97b535e2cca7d7988cbeaf449c10d4fba280af73aabd06967eb2d7dce67e",
+      "original_sha256": "2663a168978fd1d03d8d50c0ef7e7d5850f8e19dcd61726a39d03577ec697fa0"
+    },
+    {
+      "path": "daylight-film/frames/frame_0099.jpg",
+      "location": "render archive",
+      "bytes": 189432,
+      "sha256": "ed8350d8280cb9102ddf7d7e0f6ab63ba38c9a7dbc805a283ea2539b1a554ff7",
+      "original_sha256": "712cbdee7a14a4a6b7dc4cf77592cb54ffd62b7d97887e933f5ea703ef85d19a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0100.jpg",
+      "location": "render archive",
+      "bytes": 191415,
+      "sha256": "a27bbc73bedb8699186c1945426b964f5dd9f844f7a581aa336c42445d62f486",
+      "original_sha256": "814b0ea19bffab98c28d00d4cb056c25b51473f25b374ca52219c6ed67e835b7"
+    },
+    {
+      "path": "daylight-film/frames/frame_0101.jpg",
+      "location": "render archive",
+      "bytes": 191481,
+      "sha256": "cf0372e80a0322e68cc2d903689c6e2cb37688408c80adb93f603ef0f7feb806",
+      "original_sha256": "bd9326fed700dc562648d97434768eac2925bc2652ba9743dffa8d0535841bdb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0102.jpg",
+      "location": "render archive",
+      "bytes": 191247,
+      "sha256": "1bb8520662ea147c9aa961760422e2309a328b905287635695ae8321022a1bdf",
+      "original_sha256": "d6af56ac704d284d659d5de6ec7054686c6d3d9ca5b7f8d55f72bec427b636be"
+    },
+    {
+      "path": "daylight-film/frames/frame_0103.jpg",
+      "location": "render archive",
+      "bytes": 191430,
+      "sha256": "d9caadb29a358b902b994cee02f9a3c06170ebca5e1a3331994cae81f456aec0",
+      "original_sha256": "0809b5da6cd207c02f9a9110681239b036de00519062814da04d9def88d4ce35"
+    },
+    {
+      "path": "daylight-film/frames/frame_0104.jpg",
+      "location": "render archive",
+      "bytes": 191282,
+      "sha256": "4767e9f9fdd4d4b374c0f70e6691ae139eb3c211302f70b79624cc6d742d48bd",
+      "original_sha256": "115c92482002d9de9e8eff10092227b24b490e50f9ae3ca646a2049d890f1833"
+    },
+    {
+      "path": "daylight-film/frames/frame_0105.jpg",
+      "location": "render archive",
+      "bytes": 190997,
+      "sha256": "3a7c0f2676b70b2da0e7472b68c5d088b4ec2c7f240ee69a22a14bbfde25f3e6",
+      "original_sha256": "aa92e21797a7920c418ca0bce9e8cb8715348c60ed466b9c59cf21b2b7166d72"
+    },
+    {
+      "path": "daylight-film/frames/frame_0106.jpg",
+      "location": "render archive",
+      "bytes": 192290,
+      "sha256": "86710f4f35f22c616eab2b160e5fb6386630cbbc15781b50755981225434c120",
+      "original_sha256": "571d4aded0d662a0604ea56fa8f5149b949bd9a9c650aa37ff4c09751fda8337"
+    },
+    {
+      "path": "daylight-film/frames/frame_0107.jpg",
+      "location": "render archive",
+      "bytes": 192392,
+      "sha256": "0fba75633ff4c05327c37a69afb5bbb2f28eb10b938c9c322b86689e7ae57248",
+      "original_sha256": "e393339635753b63619bc4a726bac49b7b4cc334956a72036379d67b27cad7c8"
+    },
+    {
+      "path": "daylight-film/frames/frame_0108.jpg",
+      "location": "render archive",
+      "bytes": 193672,
+      "sha256": "cb170a203f507e721ff779707227e9eb18f14b4ab6267d510bdd148b6099661f",
+      "original_sha256": "9ea8ddfe479ebebccb92d999c93a31a3bb95184ab2ab9281e3629311e3edee7d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0109.jpg",
+      "location": "render archive",
+      "bytes": 192920,
+      "sha256": "479945f5c8142fa6b694dd9524de96a3f5d86dd86ed580a7d2c13192cf12a773",
+      "original_sha256": "b55934de3f917fbd7e207835d584ddf903db4f8cd575a015e605da5abf2e1f88"
+    },
+    {
+      "path": "daylight-film/frames/frame_0110.jpg",
+      "location": "render archive",
+      "bytes": 193889,
+      "sha256": "418e62afa498728c7164761b3afb501e41440af8a66fccecf7c1b5a089b08d19",
+      "original_sha256": "4d1ff6e8cac476ad9a59006e790285a9fd91439afe7217fce61cf578419cee12"
+    },
+    {
+      "path": "daylight-film/frames/frame_0111.jpg",
+      "location": "render archive",
+      "bytes": 193358,
+      "sha256": "67f865a42f12f702c4dec39f83f6f6378161b5f98c956fd860f13415dfc92454",
+      "original_sha256": "c02f8b14c7e840c75f5c3f55850c09f28dd6e10d7c4c6849908e0264b70a20e2"
+    },
+    {
+      "path": "daylight-film/frames/frame_0112.jpg",
+      "location": "render archive",
+      "bytes": 195192,
+      "sha256": "e7112efaf665e7102ae195cff20e4ebcd432636adbd27fea2fb84d880271eaad",
+      "original_sha256": "fcc84e357a42053f4ac37b4bf87b303767d06d55d0fa5daed75ff5ce39d95392"
+    },
+    {
+      "path": "daylight-film/frames/frame_0113.jpg",
+      "location": "render archive",
+      "bytes": 196949,
+      "sha256": "d2d26dce4021a30e917020f752b2bc52f1a91e510a4786586e17485cb5c67f11",
+      "original_sha256": "ab14ad9443534d67fd60cc60ad7d1d723d4721a0f9641126ce69f977d2c25185"
+    },
+    {
+      "path": "daylight-film/frames/frame_0114.jpg",
+      "location": "render archive",
+      "bytes": 200933,
+      "sha256": "a76130b5a8d607138c03fb683d19c166e6fb2529c43ee8f603af4b82355b91ca",
+      "original_sha256": "8572664a562659c981c4c4643e3e854c6739fbe5970d40b5474b9881c931c21c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0115.jpg",
+      "location": "render archive",
+      "bytes": 204281,
+      "sha256": "8c486c89438c6e12661897cbd302d799f61b067dbbcd88c947a37409d51e44b6",
+      "original_sha256": "cff20cadb1041406647775621e4acb24ba6f13c4bd72a5e3c296285e7df63908"
+    },
+    {
+      "path": "daylight-film/frames/frame_0116.jpg",
+      "location": "render archive",
+      "bytes": 208808,
+      "sha256": "78a7d37e9453b576a5eb8019f8ee21d7130a2a376138def6d16236623ec9b3ff",
+      "original_sha256": "a8cd1f64398aa9cb85d6fe069510b4ffdbf4d8f9f40b1cfb8d540a95e8d1666c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0117.jpg",
+      "location": "render archive",
+      "bytes": 212308,
+      "sha256": "0596c2e347fb1f0bbc2c88ecf5bca05c1cbb2a7d053749b02a95a91f827c39ab",
+      "original_sha256": "7874199ff458ffbe95713909fa918b75430784991ed5bf9bc0d57d679b9d2260"
+    },
+    {
+      "path": "daylight-film/frames/frame_0118.jpg",
+      "location": "render archive",
+      "bytes": 216751,
+      "sha256": "c76ef7325fc5ed700142bcd5cc8a9c53d44cf4e6bbb934dd1ea8c774a3d5d497",
+      "original_sha256": "70fcdb0af7c85506ab848e567a4baf7291850a4942a2ffef8961fe781a164f45"
+    },
+    {
+      "path": "daylight-film/frames/frame_0119.jpg",
+      "location": "render archive",
+      "bytes": 221344,
+      "sha256": "a3b26a02e58c84d92b6baeee7187ceb69a01543b8377f27aa18b336a001d52cf",
+      "original_sha256": "a4b5491a89628439926de02088e3628ac99eeebe20bb72e6cfb8f4b3a58d9fab"
+    },
+    {
+      "path": "daylight-film/frames/frame_0120.jpg",
+      "location": "render archive",
+      "bytes": 224765,
+      "sha256": "032721b3aeb1ba06500c5e57ea9a5e709a6e3fe613d806d077033099468b746f",
+      "original_sha256": "624ea4a22035333dc8c7ba96e221d15f84fb1a26e2560e61f34f0c762ec21669"
+    },
+    {
+      "path": "daylight-film/frames/frame_0121.jpg",
+      "location": "render archive",
+      "bytes": 228950,
+      "sha256": "c058f3cce39537991db41d2d02c7612196bc6bee7f23985e4d7e8f443a617bcf",
+      "original_sha256": "7fba3ac9d056fa6263b2a963003c5598694ec396a3a318f7725c5bf43fb17e15"
+    },
+    {
+      "path": "daylight-film/frames/frame_0122.jpg",
+      "location": "render archive",
+      "bytes": 231949,
+      "sha256": "719c01be58d57942645d97648a184eb3d1687bf75e5d46131a959688dd9f4229",
+      "original_sha256": "a19ce33123449bb9ffc70e31b189ec3ba0344a7f9d5454119b989d6f77717431"
+    },
+    {
+      "path": "daylight-film/frames/frame_0123.jpg",
+      "location": "render archive",
+      "bytes": 235305,
+      "sha256": "f15ffc62dfed88074a5a6404c16891172093e49f93e00e6ff25076fabe6f8d81",
+      "original_sha256": "0afd537886c97a47d0e17c6213d3d54780824920c93bc725ffc9c3f85628362e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0124.jpg",
+      "location": "render archive",
+      "bytes": 238599,
+      "sha256": "4b7fad5e40a49f55a91f7dfd83542ddd8fe5a07de8c61076491f4d7ec8cc59b2",
+      "original_sha256": "4352f757a8c9c5928581ecf7351aec80b756f2efc662e6004077e1e1c0a210bb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0125.jpg",
+      "location": "render archive",
+      "bytes": 241826,
+      "sha256": "71f52b6258aca45588728538aafbc382a49e9ed01e64860f40e99e2d0e358ffa",
+      "original_sha256": "dbda21c6349c3b42a6da44435fc6d46022aa3b4dceec51bf36e1eb4062e3ea97"
+    },
+    {
+      "path": "daylight-film/frames/frame_0126.jpg",
+      "location": "render archive",
+      "bytes": 245483,
+      "sha256": "e45017dd2ca2e29f8bbec2b1c4c38d545bb379c2df9f4047cf039ae73c656cb1",
+      "original_sha256": "aac3f833f98aab9e720e1d70c5850846c041e4ae8dc371e4facc14fe67e3ca07"
+    },
+    {
+      "path": "daylight-film/frames/frame_0127.jpg",
+      "location": "render archive",
+      "bytes": 249820,
+      "sha256": "7c8f3da3c170e881ab0c246cbac081cb18bbef5f06943912f72f6adaa65ab34e",
+      "original_sha256": "f5044907eba17576f381572955d77b9abcd7665cb2f481d8600651d0d87db7d0"
+    },
+    {
+      "path": "daylight-film/frames/frame_0128.jpg",
+      "location": "render archive",
+      "bytes": 253187,
+      "sha256": "6488ded6d4b36a364bdfa6c53e00e2cb53448e088771149cb84469e82fbab3d9",
+      "original_sha256": "03647b4e97443f0144456ed8c8f8baa79a4e57e0e3b3c0fce79350dafccd46ee"
+    },
+    {
+      "path": "daylight-film/frames/frame_0129.jpg",
+      "location": "render archive",
+      "bytes": 256308,
+      "sha256": "5566ae2fd068211bc308df5c24da7f8a8e6aeed40d942119dec46e1fefc03a46",
+      "original_sha256": "5f56c9d0bd08f49befaea82fb5722216a5a0651547c12e0293ca46f67ad9da32"
+    },
+    {
+      "path": "daylight-film/frames/frame_0130.jpg",
+      "location": "render archive",
+      "bytes": 260670,
+      "sha256": "41ee44a8b973fe5a022ead44f21f7a6651cab5a906505c7a29627c8fa3f47676",
+      "original_sha256": "727c69f647879fcc7d609f763ea446a159aff155157f4f91ba3fdc0ae0da1176"
+    },
+    {
+      "path": "daylight-film/frames/frame_0131.jpg",
+      "location": "render archive",
+      "bytes": 263068,
+      "sha256": "50d4c4f284fa7e0829f6dbb1af6795a0dde95f76a7b884198bb84b3b73ff86a9",
+      "original_sha256": "4cc907ef594edb927b87eacb50d494f59f062cfb3bc07420349a0c297d77ac94"
+    },
+    {
+      "path": "daylight-film/frames/frame_0132.jpg",
+      "location": "render archive",
+      "bytes": 267306,
+      "sha256": "75769821104a27b75eebec10321d64e4eea880ddda63774bf3dd4a4244ef1488",
+      "original_sha256": "fb4ca780b09270cb777a36fbc17518f7a1c243962b545ccfda69fb14a833e4dd"
+    },
+    {
+      "path": "daylight-film/frames/frame_0133.jpg",
+      "location": "render archive",
+      "bytes": 270254,
+      "sha256": "da6f548e6c56bd6cfb73687cb6c28806951f20bbcab4626528479205d8879fb8",
+      "original_sha256": "47c0f0458c7ec9ca4f830aa37beec96e755c12edf5c3990aff61650c6cd2d497"
+    },
+    {
+      "path": "daylight-film/frames/frame_0134.jpg",
+      "location": "render archive",
+      "bytes": 272413,
+      "sha256": "9899d008d2c8bcd0240197e689212b9a10778ba30b5e0e3f2c7ae6bc2b692078",
+      "original_sha256": "030f5d02d643f85b5313a6ac539f52f29f83e1567e5f278e8eae8bde67048584"
+    },
+    {
+      "path": "daylight-film/frames/frame_0135.jpg",
+      "location": "render archive",
+      "bytes": 275745,
+      "sha256": "d41a7321ba6db7c63b8378a6594faf509cb1b25def2afd602964455832e27d29",
+      "original_sha256": "a5fb3f99c8f004c9c6173178eacf90df6e6d1233b6e065b21ad9c3116c41e42c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0136.jpg",
+      "location": "render archive",
+      "bytes": 277983,
+      "sha256": "b897b28d9f41e82fd5b5123c7c25e2bb2dbdba0d07ba0e7f57fb4daf8d361863",
+      "original_sha256": "123b9ad2baa82f028b339372aec66d766c78675e504a5729067cf3f68fd8d4ed"
+    },
+    {
+      "path": "daylight-film/frames/frame_0137.jpg",
+      "location": "render archive",
+      "bytes": 280125,
+      "sha256": "6196ca0e3d149bdbd283cc864087a1e301fe0ca023dfe38f88bac2ed336db40f",
+      "original_sha256": "c8fdeeb0e5725b2867a57435a66bde088b3bbf9c884107872bd9df2d233782e2"
+    },
+    {
+      "path": "daylight-film/frames/frame_0138.jpg",
+      "location": "render archive",
+      "bytes": 280945,
+      "sha256": "11f24268a4545372ad0896268c71b3a9fa6cecf33b15cfd8bec145b52eefa704",
+      "original_sha256": "ace8fa558ce4b740ee9e4338832cc0426d0eb0fff1b8cf62b7760461ab4098f2"
+    },
+    {
+      "path": "daylight-film/frames/frame_0139.jpg",
+      "location": "render archive",
+      "bytes": 282991,
+      "sha256": "3d7452c66924e17d82419203434c8487bff83fefd23b231da71a450e5cca99aa",
+      "original_sha256": "cc73246c6301e7cfe045cbb30458ab7d5b11ae12dcb1308a585000d2ca7cdd03"
+    },
+    {
+      "path": "daylight-film/frames/frame_0140.jpg",
+      "location": "render archive",
+      "bytes": 286290,
+      "sha256": "4bbe99d1928259f7a8675a1ffb27ec88364291a1fd38f024790f383106fd35aa",
+      "original_sha256": "4822cd6ea7b6f18b9fa3cff8ffff8200c0f55ddb410a9edc34dc2ad32d20565d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0141.jpg",
+      "location": "render archive",
+      "bytes": 287801,
+      "sha256": "aa3693725bda079089e5910948aa65c9678619dd5f846bde348e963a8baa100b",
+      "original_sha256": "aac7b4118566453c14266dafa83b7ca9df87ea30066b6864bf58e99fc970cae5"
+    },
+    {
+      "path": "daylight-film/frames/frame_0142.jpg",
+      "location": "render archive",
+      "bytes": 290283,
+      "sha256": "a61011918f1c2f61d5f557c5288e77a0b96b7a68a33f01f41d8f4994487c1c09",
+      "original_sha256": "6845bd773ac24a67b702dee3a76909d8220f8d2833d83f1c1fa972e8371cc9d4"
+    },
+    {
+      "path": "daylight-film/frames/frame_0143.jpg",
+      "location": "render archive",
+      "bytes": 292388,
+      "sha256": "523c10545c6408468522d90f76f8eee47537c6f1577fc8bd94cef3331218d67b",
+      "original_sha256": "db1e5da49081edbfc9679c05a38ba4d2b94b6ad7fbadd89c772dd4efda1923c8"
+    },
+    {
+      "path": "daylight-film/frames/frame_0144.jpg",
+      "location": "render archive",
+      "bytes": 292436,
+      "sha256": "45f5c7a0dc58eb52e8a8e36b6412e98b5eb752a4f8e3563e844f23c8b1fea954",
+      "original_sha256": "9dcfbd2175c594d656181ceaede7b52f35571adde52644c2fe42da1a361399cd"
+    },
+    {
+      "path": "daylight-film/frames/frame_0145.jpg",
+      "location": "render archive",
+      "bytes": 294486,
+      "sha256": "564bfd54f1497f5cee86095ae58cb617daf727b68a58d9807ad0ca7814cc5d78",
+      "original_sha256": "c05cefe11c48297690aa798cd7ac62fe6004ac2545d8b60773b4811ecdac22f9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0146.jpg",
+      "location": "render archive",
+      "bytes": 296231,
+      "sha256": "dd2e03c9f1bfe29d87100da10d32cedb83391ef30d58d2f4a0cf1816ef527eda",
+      "original_sha256": "aa0a6948f3c2ff8fad83f32e437662ab479c9e590091abd97f67f971d94f6585"
+    },
+    {
+      "path": "daylight-film/frames/frame_0147.jpg",
+      "location": "render archive",
+      "bytes": 296868,
+      "sha256": "a31e625a0708f756d10f4065e0bcb3bb8a6865b14dbeee78d7593e0c21b30c07",
+      "original_sha256": "091ee13aa1add95e1153aedd5d5cf6ebdebe571c2f54249916f8fa72d510d819"
+    },
+    {
+      "path": "daylight-film/frames/frame_0148.jpg",
+      "location": "render archive",
+      "bytes": 296939,
+      "sha256": "10997b7a294308631cb5df850e08753b882c55963a1348cbc55034f96724dd2a",
+      "original_sha256": "738aed3c4961a953a2b742c4c4bc9d983ffd294ae95152b9e49c2cbe7eee4da5"
+    },
+    {
+      "path": "daylight-film/frames/frame_0149.jpg",
+      "location": "render archive",
+      "bytes": 298251,
+      "sha256": "42eb7c0262f72dea2f6f04e7a9e10b3b57c7ba2d404c0eeb389d6a30f00a8cc4",
+      "original_sha256": "7ef0e42d335dafe30f4e03dbd0c5bacd1ff5d575fe8e7af3b527ef15640d1848"
+    },
+    {
+      "path": "daylight-film/frames/frame_0150.jpg",
+      "location": "render archive",
+      "bytes": 299248,
+      "sha256": "ff72350146f96753f67cc32b80e32d6398a561f43a30102fc7d23e619af42c94",
+      "original_sha256": "69202b037a42690b23af4fcfbbf237a0287a963f464770a65324237682877a34"
+    },
+    {
+      "path": "daylight-film/frames/frame_0151.jpg",
+      "location": "render archive",
+      "bytes": 300952,
+      "sha256": "af5a65fc4fadfa3beec6ec2f27dd0efdbbb044510fa21dce0f974c0b825b9063",
+      "original_sha256": "bce3fae26daad25497f995f1bc43274a39fabf341f8fc43c4d74aae0c9cccd78"
+    },
+    {
+      "path": "daylight-film/frames/frame_0152.jpg",
+      "location": "render archive",
+      "bytes": 301204,
+      "sha256": "527fb5ac9b732e20657fa716668512e7bced5f1cea6ffc47573e5190f592ba84",
+      "original_sha256": "223721b861b3a9c8db3024e9b6c974a86c913ffd97dfe71fcf9beac20bfbd026"
+    },
+    {
+      "path": "daylight-film/frames/frame_0153.jpg",
+      "location": "render archive",
+      "bytes": 301196,
+      "sha256": "cc211c443f8f36fc1536b764f92ce292d5649c6b84b5b71991a36f16a6c55d11",
+      "original_sha256": "21a7b02727e4a93bfe597284df0dbd006c2ef3288b4a85ace506299363a96164"
+    },
+    {
+      "path": "daylight-film/frames/frame_0154.jpg",
+      "location": "render archive",
+      "bytes": 301604,
+      "sha256": "da102eec10a8a5bc891a0b58a186366a745f536b940c52c6700ece7541f9afc1",
+      "original_sha256": "77c2596754ed8331c1177fc14da59da3fa1314f1a61169e1cdcb42b2073a1503"
+    },
+    {
+      "path": "daylight-film/frames/frame_0155.jpg",
+      "location": "render archive",
+      "bytes": 301887,
+      "sha256": "a97bd378e0fbb543490ced18c409fbbc328969e686d587f3a11db92363dbd8c9",
+      "original_sha256": "e41f0c64981dc8444fd93692db86c85b67e7d139bf4bb868e45dbd9436563f43"
+    },
+    {
+      "path": "daylight-film/frames/frame_0156.jpg",
+      "location": "render archive",
+      "bytes": 302416,
+      "sha256": "d9478a80336eb844f7165674bbb2a73a2b3b3874e38af8bceafa72fb79fac89e",
+      "original_sha256": "3398747dae0bfca43e5c5aa327021485cb27e0a4c71cd9b7ce55f7337cf1c38b"
+    },
+    {
+      "path": "daylight-film/frames/frame_0157.jpg",
+      "location": "render archive",
+      "bytes": 302250,
+      "sha256": "3b0427a2305761bc76c3d8960d2e9ffdfa0c35292e482758f3e03e41eff53e04",
+      "original_sha256": "c008ad819e98e3763724f86fb99708fd2677252ed1051c1fef20eb400d3ded87"
+    },
+    {
+      "path": "daylight-film/frames/frame_0158.jpg",
+      "location": "render archive",
+      "bytes": 302476,
+      "sha256": "fed36a1d7a7431abdaac44e8c118c6b711345932befd7e88a924127a169c4982",
+      "original_sha256": "3454a6d48f3ea666ee8d882d37cb2585e722fb0fa37fbcec68ea091e68ce33b5"
+    },
+    {
+      "path": "daylight-film/frames/frame_0159.jpg",
+      "location": "render archive",
+      "bytes": 303037,
+      "sha256": "a2f1e976913998125945769edec8a3744e1868bc8acb0d00ae5628b2cee04d73",
+      "original_sha256": "cf4d448d4eead3d8dabe5ea25f93a2ba4394d92d1ec0ecc4a46fb2b0bad00b63"
+    },
+    {
+      "path": "daylight-film/frames/frame_0160.jpg",
+      "location": "render archive",
+      "bytes": 302853,
+      "sha256": "81adb489e48d4f753201e255c705a6b4cf1ae1db37c8ca414cb93972c6cbeb60",
+      "original_sha256": "10b7f36a416142d5e8a2bf367b9bfd950e3b05389566b177edbe4cdfe0814be1"
+    },
+    {
+      "path": "daylight-film/frames/frame_0161.jpg",
+      "location": "render archive",
+      "bytes": 302976,
+      "sha256": "df6960f4e63a47e7565b915fb67e30435dd6b324658355f3772fda3c27485131",
+      "original_sha256": "6f7783340e433abc78c84dbcdc5be7bc38da3e983f0bf097c4f14ab3fec862dc"
+    },
+    {
+      "path": "daylight-film/frames/frame_0162.jpg",
+      "location": "render archive",
+      "bytes": 303327,
+      "sha256": "3de2e08fb3600b9658c6775ccdc0ddd2a10f809cfba0b04b611751a314ae60f0",
+      "original_sha256": "9301753cc03ea536363176518ea438a76f4174226a14ce218c936a864ab62fb1"
+    },
+    {
+      "path": "daylight-film/frames/frame_0163.jpg",
+      "location": "render archive",
+      "bytes": 303384,
+      "sha256": "aa2256e2f6b923691a5d9b710b9f47682bb1b0fd2e1c38c3cafa1cdc17b73aeb",
+      "original_sha256": "11cb425c4e1928b857f6a8b33f739c29376985f0d479f9d87f68ed908be1f0be"
+    },
+    {
+      "path": "daylight-film/frames/frame_0164.jpg",
+      "location": "render archive",
+      "bytes": 303624,
+      "sha256": "7a93677b4184def8d47ec290c6d61ba6a7420f293eea31e673cf77a6c09050d1",
+      "original_sha256": "4524935be686b3200896ee6c7fb6aaf0c60c3b8ac958f5e56357815557fd3a41"
+    },
+    {
+      "path": "daylight-film/frames/frame_0165.jpg",
+      "location": "render archive",
+      "bytes": 303455,
+      "sha256": "1f106a3977f64bdd8231dd2673412b254388e8f7ee3b2b86a18bcc490d987377",
+      "original_sha256": "ba019633a5691522f03bd232fb78218b821f37fe7935e1589249c5ca6d87e75b"
+    },
+    {
+      "path": "daylight-film/frames/frame_0166.jpg",
+      "location": "render archive",
+      "bytes": 303342,
+      "sha256": "6849641544c5874eea999745c989d5638232843c02dfc767e1b28bdcc75b1456",
+      "original_sha256": "69e626d0606abf1d8589c9e18962e992313a3564ebde9faf72aa566abe3f9f82"
+    },
+    {
+      "path": "daylight-film/frames/frame_0167.jpg",
+      "location": "render archive",
+      "bytes": 303519,
+      "sha256": "299066469648ac02dc4f487f0b6818e6547e2ee4fd6471503a65522745e9b9d7",
+      "original_sha256": "90d4cf9e8d89c5fdc855f1b503a77afa17d778eb27a701cf13c73d0c178c71d1"
+    },
+    {
+      "path": "daylight-film/frames/frame_0168.jpg",
+      "location": "render archive",
+      "bytes": 303486,
+      "sha256": "574da8c58f5c6b69d3372e33afa5ff19a8af568382a4a60d47834d72eecd916c",
+      "original_sha256": "70acf98f8189e84f53d7c810185d3f5de66b0c7471a02d5893d7bf06ffd055af"
+    },
+    {
+      "path": "daylight-film/frames/frame_0169.jpg",
+      "location": "render archive",
+      "bytes": 303383,
+      "sha256": "2f6c8b02c0198b789a49db61042db595b21ec51845f8c85e24e383ac714a1e9a",
+      "original_sha256": "c6e9f6c572a1a369a2c59520e870dbbb44e5f3018a42422032dff46b4da7a432"
+    },
+    {
+      "path": "daylight-film/frames/frame_0170.jpg",
+      "location": "render archive",
+      "bytes": 303356,
+      "sha256": "eaba48b276d60b32a3724f8cde48094e5320446ec3358f83be4647d7c9e88012",
+      "original_sha256": "48a5c4fbc2dbbc388e3168e2cabfd178cd38a4c3bae26ecc904a6f78353b5616"
+    },
+    {
+      "path": "daylight-film/frames/frame_0171.jpg",
+      "location": "render archive",
+      "bytes": 303531,
+      "sha256": "79d264abc608c4d2de3269d33f3d99a5c6d978704af6164f779e63606a77cc21",
+      "original_sha256": "9b9359bba51b94b6f40e5f6fa67c66613a15e133d3416eb2316620f6b18c2a88"
+    },
+    {
+      "path": "daylight-film/frames/frame_0172.jpg",
+      "location": "render archive",
+      "bytes": 303659,
+      "sha256": "f02be319fa6460bf486db72d02b340ad412383b5548906e56103473bdb37fdb3",
+      "original_sha256": "60af7b1977652599b5e5ed0b0e3f09ebf0f469c53910d870fdfc28cc59a07de0"
+    },
+    {
+      "path": "daylight-film/frames/frame_0173.jpg",
+      "location": "render archive",
+      "bytes": 303978,
+      "sha256": "c753290e4b6ba4bd657107b81aa75f3cc0f1f43ef91011a8b598907e6f42e062",
+      "original_sha256": "173f207cc3efa4601ffe0788353bb8da9f2a995702b58e94fa4cd27641505f80"
+    },
+    {
+      "path": "daylight-film/frames/frame_0174.jpg",
+      "location": "render archive",
+      "bytes": 304064,
+      "sha256": "80bfc8aaa5a078d0f1f4b6cdc83e79676f253216923d16a8df8b82c009a7700a",
+      "original_sha256": "badf9e7e84f2d78f6dba330a6f579d4e85ba2ed3b88a740819811e0a6d6d6804"
+    },
+    {
+      "path": "daylight-film/frames/frame_0175.jpg",
+      "location": "render archive",
+      "bytes": 304354,
+      "sha256": "5bf2af610ba41f39108347727557c7e85cdff896f115452ffc8b0a28719a2eca",
+      "original_sha256": "9db1f73c967d7144da63c37014b864bbcddf37f1530e9dbb305f52aa31aeee01"
+    },
+    {
+      "path": "daylight-film/frames/frame_0176.jpg",
+      "location": "render archive",
+      "bytes": 304349,
+      "sha256": "3fa1ba972f97155d689f8204355a838e9d1d850e757987617223b358c1d6f87d",
+      "original_sha256": "be8c748a0e4c1d8e7042c8d9a5108f91dc2895df122e9c031fa9a3f9c32b6519"
+    },
+    {
+      "path": "daylight-film/frames/frame_0177.jpg",
+      "location": "render archive",
+      "bytes": 304470,
+      "sha256": "c9b4c6c4b7825beebebc9bf1f3b1327bba82da6c465a9dfe66d78e2a810154a8",
+      "original_sha256": "ec54e04c1070899f63affa172d6412b480053f5d6c16af06e8d1aa5e1e27b5fd"
+    },
+    {
+      "path": "daylight-film/frames/frame_0178.jpg",
+      "location": "render archive",
+      "bytes": 304719,
+      "sha256": "0ac550efc7be589b872ecd5bace02ef42afed633f5ae64b9327ed90e2fc9f607",
+      "original_sha256": "be61873f531d08f7ed6a3671c844060e7e4835d03babee0d91db83e3edab6b06"
+    },
+    {
+      "path": "daylight-film/frames/frame_0179.jpg",
+      "location": "render archive",
+      "bytes": 304743,
+      "sha256": "d4c21f41888f6f8b8580013e25607b1918644a2af5034324d2d1c43ba5fba1fa",
+      "original_sha256": "e41295fae7ef4e2c0c6f3b7fec7c011a00ce223bcbacb371ebc9576c6e70667a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0180.jpg",
+      "location": "render archive",
+      "bytes": 304685,
+      "sha256": "258474554428ad17df4f0128c8b14a4a75abe70eac9186608111eef68b4a0181",
+      "original_sha256": "4fb511537378ddcc78c30a5a6180087a877ac7315ef04493d97a414fab34278a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0181.jpg",
+      "location": "render archive",
+      "bytes": 304441,
+      "sha256": "ad0c3c5fd3d79c61b12dc6cd0ff96a8ffccd43160e14bbcf0f6b8c89e59c3162",
+      "original_sha256": "7a5acf57714bc7efb7f9ada2e4bbfa3c44b3b752283d02855bbde10cc6dcc004"
+    },
+    {
+      "path": "daylight-film/frames/frame_0182.jpg",
+      "location": "render archive",
+      "bytes": 303845,
+      "sha256": "dd75d33d3da0e0b0b8f44252b45463e84127cce9faa1ac189c97de28d72524f6",
+      "original_sha256": "975214fec7bbc1715d14ca5f3f768c53f1ad858a8445621bc0a8c042fc1a59a4"
+    },
+    {
+      "path": "daylight-film/frames/frame_0183.jpg",
+      "location": "render archive",
+      "bytes": 303794,
+      "sha256": "cdf3671d45a7082b3f20fa18b7c6e3b94b4d915e0572b0abf0a431d54f1d66a0",
+      "original_sha256": "a3c8df611e71a05caecfb72ed1d85c5c5149dc3c344c98f4c0bad68dc326aa32"
+    },
+    {
+      "path": "daylight-film/frames/frame_0184.jpg",
+      "location": "render archive",
+      "bytes": 304037,
+      "sha256": "502c84ca978643be1834721ed4d721e55f1d6600b1f762ac3758934f1fc02516",
+      "original_sha256": "87f57540e9b0abe8ca8e521c28f534d19e1fd643a9fac24ce1fccb10c01fafc5"
+    },
+    {
+      "path": "daylight-film/frames/frame_0185.jpg",
+      "location": "render archive",
+      "bytes": 303960,
+      "sha256": "48c8a6565af03aefeda5f29c9a09636c4b7e3599e056f604592c618286aafcd1",
+      "original_sha256": "346cfdfca1a87d6f6123ecd1d468ed17cacfd7663c8b7d49e69abc82f7cc1804"
+    },
+    {
+      "path": "daylight-film/frames/frame_0186.jpg",
+      "location": "render archive",
+      "bytes": 303460,
+      "sha256": "3873aea74c9d0b0c8015abc744d2743de49ae584195e2fb41d83798e8a9e53ba",
+      "original_sha256": "0254748e62a0260114e8ebec9c7d855b2ea675eb8f438dd348579a82a2fd491a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0187.jpg",
+      "location": "render archive",
+      "bytes": 303113,
+      "sha256": "8407685cb4be9f56eafb7c6f71295e393aa68f9e061f085a2d0f1d1f6cd29284",
+      "original_sha256": "33cbb100151c0b3d6e7c9df2cc277db663615f8063679aa08cd1f061e2fcc1d7"
+    },
+    {
+      "path": "daylight-film/frames/frame_0188.jpg",
+      "location": "render archive",
+      "bytes": 302972,
+      "sha256": "6c5d0b844e3c936f5a735f0d953439eb62aaeedd8c07f48d06bc221b559e612e",
+      "original_sha256": "67250f657daa452ee1000611c4966f0ff9b93c57596bfc8092d6bf44120c23f9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0189.jpg",
+      "location": "render archive",
+      "bytes": 302822,
+      "sha256": "d866cd83a1370f5ad64404c058df4d70a609aae725faac713e148835b9d5aa88",
+      "original_sha256": "94601944724319115ac3de6785a10527d7a2a83a319cec8aecb494457ff5c19b"
+    },
+    {
+      "path": "daylight-film/frames/frame_0190.jpg",
+      "location": "render archive",
+      "bytes": 302418,
+      "sha256": "70f80a0ab1a330ab94fa67bcbbbcc7f52b04918ca056949570653ff336aa38f4",
+      "original_sha256": "e66c2a171a940c04e01e6a3d07851572d4a072a0d2d0f4f4a801b94269f2bc8a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0191.jpg",
+      "location": "render archive",
+      "bytes": 302186,
+      "sha256": "88773035825aabf4bd6404db398fd75a576235e8dbdc3c3cd1da44a5e45c5a4c",
+      "original_sha256": "543d1f49bd9d5cc6149fffcbe062699e595aa195f8b3b3cda8b03009ac0d8c5b"
+    },
+    {
+      "path": "daylight-film/frames/frame_0192.jpg",
+      "location": "render archive",
+      "bytes": 302178,
+      "sha256": "2152c53892194295ca585691db4823f673289cbe9d94246486252859cdecc307",
+      "original_sha256": "b163751c372e8e03a40edd7c4bce163d6002403697c25915ae4ea4916cedcc40"
+    },
+    {
+      "path": "daylight-film/frames/frame_0193.jpg",
+      "location": "render archive",
+      "bytes": 302025,
+      "sha256": "faddedfe107d9f0eef4f3519bf82988952bfd8560fea08c672aee0311d512487",
+      "original_sha256": "f4c1f3368ffc8eb7259042dd1372ac4bfa7e6dcbbe4235033d8d84c64b11e3bf"
+    },
+    {
+      "path": "daylight-film/frames/frame_0194.jpg",
+      "location": "render archive",
+      "bytes": 301957,
+      "sha256": "af9553fb45f48dbf8e93d0ed6c773cde24b2ce2b711db1a728b2388b01f54910",
+      "original_sha256": "eaebaab723838b85eb71e031e1db2a663b4881d8a0044a8885483688c3dc0983"
+    },
+    {
+      "path": "daylight-film/frames/frame_0195.jpg",
+      "location": "render archive",
+      "bytes": 301561,
+      "sha256": "02fa0b0819fe3fe2b266ba4c20eaa168c04c3f32e92b51301536f46634b1a2ff",
+      "original_sha256": "bae18e48c90a9989b38ecf3d8ea7a29f3decdc698902477f2668ec51715efe33"
+    },
+    {
+      "path": "daylight-film/frames/frame_0196.jpg",
+      "location": "render archive",
+      "bytes": 301724,
+      "sha256": "674e7dc46d0d14767ea6a5b031144a6f9ea44bea1af0a1c20dd9698ee375f45a",
+      "original_sha256": "c635c75fa2bdb81ecd60b7be85ecb9f6492d1e2fab66ab6af7e075a49d6fda82"
+    },
+    {
+      "path": "daylight-film/frames/frame_0197.jpg",
+      "location": "render archive",
+      "bytes": 301683,
+      "sha256": "0d6b995ebce558ac726d3a0f2f976c475e05ba2bee68e0ed9838278f34d1abf6",
+      "original_sha256": "bd2fe1806c7085e901033eefc7f8ec21bc13163ddf28d389b68941ee5e2d3c4e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0198.jpg",
+      "location": "render archive",
+      "bytes": 301571,
+      "sha256": "9ca16d5bf9207787a9c5039ecc36f67434aafb5a965ec7fd7fe13276e0857541",
+      "original_sha256": "27a60532515b148e057256d374c26ba88624049442d8c336ead0df014f5746ce"
+    },
+    {
+      "path": "daylight-film/frames/frame_0199.jpg",
+      "location": "render archive",
+      "bytes": 301396,
+      "sha256": "dd0f3f7a134f4b02468bc54ce7173065d88e75b7a49f07b591e156ec21784750",
+      "original_sha256": "b26025fe5f125a06210db551df4f3574642eec3fad96fa0d90e84aec8dfb2dd9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0200.jpg",
+      "location": "render archive",
+      "bytes": 301579,
+      "sha256": "6fee0b102a5790ea01cbd2d3a0ce1cfaabfdd92788acf709550c5b59861c0a40",
+      "original_sha256": "5719210316fe1966fe67676ed1b1471784356453d9e539b19a8db9c4c9e320b5"
+    },
+    {
+      "path": "daylight-film/frames/frame_0201.jpg",
+      "location": "render archive",
+      "bytes": 301599,
+      "sha256": "8942ba381f6a9bee99c260d28c2d5852425418a41e70c57d4fc914a2ca063ba4",
+      "original_sha256": "93dec7346c5d7a1fdbf72235deb0410cd1e80610ca2ff6180b1c822a4d4b0740"
+    },
+    {
+      "path": "daylight-film/frames/frame_0202.jpg",
+      "location": "render archive",
+      "bytes": 301739,
+      "sha256": "0d4569952fd8e326d0bd80622179e98a2b2dd8d93222957c57ddae499d3a2485",
+      "original_sha256": "8ed9d40de319f2d4777646c7955f4c0956824c70e99879633a0e39b0c9f3b3b2"
+    },
+    {
+      "path": "daylight-film/frames/frame_0203.jpg",
+      "location": "render archive",
+      "bytes": 301306,
+      "sha256": "93d16d4f382f10f99ab4003163d51be95a0d4dbc35af8dfa93bae3974a9d869b",
+      "original_sha256": "97343725583d0ec930e3d6e59d48cdc09e8a957de9a1a97aea7127298869f98e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0204.jpg",
+      "location": "render archive",
+      "bytes": 301162,
+      "sha256": "ce2a0e87794370e951e12d9afb9847c1c008f9512c175bd2678e67d720d04c86",
+      "original_sha256": "f06c3feb8861bb3719bd31c59bb2ad9edd63627521938be0eb05c0d752a1a132"
+    },
+    {
+      "path": "daylight-film/frames/frame_0205.jpg",
+      "location": "render archive",
+      "bytes": 301584,
+      "sha256": "3aa4e57e6a540e72d3e23664ddbc2897d6fc3b4f4943d7a55d2617ed7a12c120",
+      "original_sha256": "2879c587efb91f5513bf6ff9f19c010a91857a90a04960ba797ebbc95d97bcda"
+    },
+    {
+      "path": "daylight-film/frames/frame_0206.jpg",
+      "location": "render archive",
+      "bytes": 301502,
+      "sha256": "d7410a8f2f744ad18ced14a716fb2176907c303218f53ece377a09ac0f6693c3",
+      "original_sha256": "322c74b0c813d052cfb8bb2685ad7bd825ea28f0fcd3e4dd41de53c0a0406083"
+    },
+    {
+      "path": "daylight-film/frames/frame_0207.jpg",
+      "location": "render archive",
+      "bytes": 301231,
+      "sha256": "867c1330b5c028f989db0a7d8924f59ef9ed7c49f9a5a886a0854e9278c1ba02",
+      "original_sha256": "1e9d6ebf52721f232048deff6d3227bc98d80b170b2c4d27e0aa60d93bfda7e4"
+    },
+    {
+      "path": "daylight-film/frames/frame_0208.jpg",
+      "location": "render archive",
+      "bytes": 301626,
+      "sha256": "2d0bfbfc6d503775f08d05f1cf3c7e1425bbd5375371ed2fe9654ad63aa96c17",
+      "original_sha256": "3b67b3058ef508f98312b21ea565362fdec761b984d4e9d00cbe5d515b7a298f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0209.jpg",
+      "location": "render archive",
+      "bytes": 301695,
+      "sha256": "d1e2e6aef0769128e32e65fb1d16604fc82a09c1705a0431bdfee622e29671fc",
+      "original_sha256": "ee3084367b5d072f9ddddd60b54e3e72d84dfc7a8389d27d92804bc0239b7f99"
+    },
+    {
+      "path": "daylight-film/frames/frame_0210.jpg",
+      "location": "render archive",
+      "bytes": 301331,
+      "sha256": "f985fc2d3e992d17b213ec265e5ea6504e8edd4d72625c2a4f4747f344faddba",
+      "original_sha256": "7302945ab3fc49bbe2b73f9630a3740a989d9f4ac79379e03ac33fa7ac65ed4f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0211.jpg",
+      "location": "render archive",
+      "bytes": 300945,
+      "sha256": "db755b7477e03887e7a34cc9daec2629a4006f32bc7191c0b95ebe6d3b6dbd50",
+      "original_sha256": "7aa520620c7af37a85c9870a42cfb916c86adab5ec76c80656f72764c6700c3a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0212.jpg",
+      "location": "render archive",
+      "bytes": 301091,
+      "sha256": "bb6c0d26b684987494be73c27eda04dd0b5f884e72ac2bfcea4470d8c110f652",
+      "original_sha256": "581ee66a459de0f875f196d39d1c3bb0f29b8b5aecbdf82cea44fc24d0857cb9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0213.jpg",
+      "location": "render archive",
+      "bytes": 301664,
+      "sha256": "733ce9e6722b4de41ed65d7d7af125471582a49864f813f9dfe27fe6caa1fe43",
+      "original_sha256": "2602e52bf4f6c2024eebbfa6b9365259ad07f12466f910bd8e5f50bfdd8882ad"
+    },
+    {
+      "path": "daylight-film/frames/frame_0214.jpg",
+      "location": "render archive",
+      "bytes": 301375,
+      "sha256": "9f72fdfea08d57f303bf4fac41a1dc022a22a8f22115c4d635fd7e702bfa6c1e",
+      "original_sha256": "5a2a439af807fad035e03c2d36fa46d3dfbbb462bd32aa5763f3bb8911df954c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0215.jpg",
+      "location": "render archive",
+      "bytes": 301565,
+      "sha256": "d8999a752d471e8adc3223c65f00a8c3df47686c2b1b6f20c6d3330142066e91",
+      "original_sha256": "1fe3a63448a2255969ee286724ea478fecaf6a27d0117046a87b22be3b3b87da"
+    },
+    {
+      "path": "daylight-film/frames/frame_0216.jpg",
+      "location": "render archive",
+      "bytes": 301899,
+      "sha256": "e1a67813aba3aa25614125a81a6e558caf54f8801832746e4e2f426dd93c4578",
+      "original_sha256": "56ad8222e5c2f98c5ee73eeb5eacb5c53110ee1960ab7f3af25b71277ebec865"
+    },
+    {
+      "path": "daylight-film/frames/frame_0217.jpg",
+      "location": "render archive",
+      "bytes": 302383,
+      "sha256": "bce70e5249d46905d668094825dae58d1d49c8a07f704db37c12a1dbebd64e31",
+      "original_sha256": "278c184b472902a7ee9f4d8e95c9a79745cca9391790ebffd47091b92f8b2b3b"
+    },
+    {
+      "path": "daylight-film/frames/frame_0218.jpg",
+      "location": "render archive",
+      "bytes": 302183,
+      "sha256": "b551e9c3a348ddae8a87f29727ad80ea667dc310a91828987019177f865d148b",
+      "original_sha256": "90360f80749b5e973b3f2b36bcf98f38449ee4583fcc1f73dae1d2d44b60625a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0219.jpg",
+      "location": "render archive",
+      "bytes": 301965,
+      "sha256": "0b683667c8cf889049a9441b7358209b756e21d60bb4fe2b2bcc8c1123ed4504",
+      "original_sha256": "e49c0c012c557a249d9d0f3595c5c6f35ae7b76a7e7196fdea1af234e68ad5d8"
+    },
+    {
+      "path": "daylight-film/frames/frame_0220.jpg",
+      "location": "render archive",
+      "bytes": 302204,
+      "sha256": "ed30b248728fecc6caafa0092227f56d5d5cdabda4e4e3c5a96e861a61dd79f8",
+      "original_sha256": "c1ed1fba133c75d125fa9b28c1e971f21b4f7e2e0f1737e2a839e0ab3aee5e6f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0221.jpg",
+      "location": "render archive",
+      "bytes": 302397,
+      "sha256": "042c60a9a48c6c32392cdd773f19335f7a2835bd22b985b22ff3f73db8d05350",
+      "original_sha256": "9f8058c94235d5134ec180dffd4e99871b9437757477b2d3847aee2bed366abe"
+    },
+    {
+      "path": "daylight-film/frames/frame_0222.jpg",
+      "location": "render archive",
+      "bytes": 302393,
+      "sha256": "9a4728f927f5ef6e00bdcea931eebf1d51fd3ca2d7ef27adeef2e830c4800163",
+      "original_sha256": "d1787676e29db0f4ba360dc4fd6671378e540fb28f27b262715fa6ea031f8036"
+    },
+    {
+      "path": "daylight-film/frames/frame_0223.jpg",
+      "location": "render archive",
+      "bytes": 302458,
+      "sha256": "a3232913d5c7d0104dadd9497acef177a5abdb5fa2b58bf1cef7e1117be97f0f",
+      "original_sha256": "48e6695805ad891831520f28ff56a4c8eff99720277f9d5636c063a69a6d40b6"
+    },
+    {
+      "path": "daylight-film/frames/frame_0224.jpg",
+      "location": "render archive",
+      "bytes": 302513,
+      "sha256": "5554363ab023303aca6b5deb4367b7999941b284afd72f8463f4b6a3e2b61706",
+      "original_sha256": "9cdf8d37b3a656f7762f4beca68000e08ad0f7c948f0e15366cd95ac5050bcdb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0225.jpg",
+      "location": "render archive",
+      "bytes": 302497,
+      "sha256": "bbec7da0d1e4ce49d05d59384997044cfd63da36bd2003649fd4848ecd47db60",
+      "original_sha256": "f74e9cef0079810bab4bdaf0c8fd78b7b31cb103fcd7b214e2ec6307ae8cbab9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0226.jpg",
+      "location": "render archive",
+      "bytes": 302388,
+      "sha256": "f4828c30195d8730bdc7f0a8043ba7249bd376f4e1beecd65cc741e74d5ac832",
+      "original_sha256": "f68a8d2a27ec39467aea48df45adce0172b83532c190c97048aa8c521dd077f0"
+    },
+    {
+      "path": "daylight-film/frames/frame_0227.jpg",
+      "location": "render archive",
+      "bytes": 302491,
+      "sha256": "a9f8ec9c09a4840f850530d1f6a3580c75ccb46b891893c5eabb2880221ef745",
+      "original_sha256": "0bc717092d8adbf23826cb27c635f82ebae985d800bc76be769a89259658b4e6"
+    },
+    {
+      "path": "daylight-film/frames/frame_0228.jpg",
+      "location": "render archive",
+      "bytes": 302549,
+      "sha256": "7ac580d6137acedb7934a3e68b45c1e2b97f685f33838af3ed8b4bb368e8a9c5",
+      "original_sha256": "67ca7c60071311f4bf72ea0a6fc8ffa14e2c45b9acea726e56d23a901ef8b67a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0229.jpg",
+      "location": "render archive",
+      "bytes": 302480,
+      "sha256": "d0eb7cde8cff482f3078229eef673ab84cc5056674dcd7de77d07f82b1843de9",
+      "original_sha256": "2004807341315b5213aebc1f11a117150045f5792e94e7f6733c4243b86d441c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0230.jpg",
+      "location": "render archive",
+      "bytes": 302413,
+      "sha256": "7e3ba1e00d816d098684b6c716831a962c68a04d7ab2d9e16c4c80aa1180b9f1",
+      "original_sha256": "b4e2971068a8cb32cdcf95df3178152be94d6c3150f2b8b88cc922e88e9fe5b4"
+    },
+    {
+      "path": "daylight-film/frames/frame_0231.jpg",
+      "location": "render archive",
+      "bytes": 302519,
+      "sha256": "f83d4dbb896e08125b1eb8aa878f0a3d8dfe01a862787ced90b879d7a8e3b804",
+      "original_sha256": "fe32c57f71b6463dad3968e1f7abfa22957f5619adac0c730b328c96b45cacf5"
+    },
+    {
+      "path": "daylight-film/frames/frame_0232.jpg",
+      "location": "render archive",
+      "bytes": 302417,
+      "sha256": "2b37c8d07df785f7e9b5135f40d6550d811970345e3daa3fde3faa51717287bc",
+      "original_sha256": "11bff761662af6d0c08b4732f33f1c9a015f8344ab00f6ec4611d5d2a5f6e960"
+    },
+    {
+      "path": "daylight-film/frames/frame_0233.jpg",
+      "location": "render archive",
+      "bytes": 302495,
+      "sha256": "c86f13861a07b2aa3d8fe196e9ccc9a955546c40a12671c991ac912931b57b36",
+      "original_sha256": "8b9cf337945bc2b129505c3e21c4afacec692aa0227033bc3a2df348f165cf17"
+    },
+    {
+      "path": "daylight-film/frames/frame_0234.jpg",
+      "location": "render archive",
+      "bytes": 302442,
+      "sha256": "69c450c29ce5c49118cab3d4b79d90031f2efa2e01bbfe0cf006e3264fa6ee84",
+      "original_sha256": "e4d86a7a264601472d9e7036ace4cb8cfef3d24f3b622ec816f3a1a0aad7fcf0"
+    },
+    {
+      "path": "daylight-film/frames/frame_0235.jpg",
+      "location": "render archive",
+      "bytes": 302477,
+      "sha256": "3bc34399efa7ef491cae80f8f6a51a872dc8c2c7ab7b44ec3d1ce4c2ddf88eb3",
+      "original_sha256": "eaa31da8bfd283ed8436d3d74fd7311443d58c9ab46644d81a4faf98811713ae"
+    },
+    {
+      "path": "daylight-film/frames/frame_0236.jpg",
+      "location": "render archive",
+      "bytes": 302479,
+      "sha256": "8076ee6b62cd689e7ebab108565e7fab446a66b9f8305fc6dff7be9b692e3468",
+      "original_sha256": "f22fff49a9e02dbbe9125b7eae0aec8556a2827dacf0e4aa9c4faa638f5fc64f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0237.jpg",
+      "location": "render archive",
+      "bytes": 302338,
+      "sha256": "cf978b021bcd57d05092a06ec7e3bf93e4632cfc512b893233af3bc4db9befd9",
+      "original_sha256": "56debb7f1bca24d9c24c840317e35c4fb560e2f10110864d5977a62dffad9661"
+    },
+    {
+      "path": "daylight-film/frames/frame_0238.jpg",
+      "location": "render archive",
+      "bytes": 302147,
+      "sha256": "d38cda6f7b7a00dc2daee32c9064ea78db0da6bca0c53adb9aac6644db4294e9",
+      "original_sha256": "5635ae4acc0105b4991d956f36fa116a7b725666c5b6de95bedb4da8492bbe2d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0239.jpg",
+      "location": "render archive",
+      "bytes": 302174,
+      "sha256": "c700cc3ab015f0d97a7e6c4091956bbe3eecbbc960be38af0fe9784f69c70eab",
+      "original_sha256": "6c544ae1d83fe17d47b5a3a175dd21d4dd640bd4e0381ae9d1e97e0531dc6d07"
+    },
+    {
+      "path": "daylight-film/frames/frame_0240.jpg",
+      "location": "render archive",
+      "bytes": 302239,
+      "sha256": "dcbce2b471415a7193081df9ca1b51b491cbe64130824bd89a4e171a9a7d01c4",
+      "original_sha256": "45612e0e33a46f7c3e5fa2a6f66a3f70a8286450b7f5c28e238cfccad74eeae3"
+    },
+    {
+      "path": "daylight-film/frames/frame_0241.jpg",
+      "location": "render archive",
+      "bytes": 302609,
+      "sha256": "f3276832be7edbab01e7cd4dcd7812cf18b951b5b115c751d29405213ffd0c1b",
+      "original_sha256": "bdb87734b61e948025c72c5d5e9bb1ae0354318d934315b17f9e1adff6ffa551"
+    },
+    {
+      "path": "daylight-film/frames/frame_0242.jpg",
+      "location": "render archive",
+      "bytes": 302518,
+      "sha256": "1df074e682f61362628d4d7eb9db948d00801fd10592a286239aa77adefd00ec",
+      "original_sha256": "f2b07492b857747cafb3839469c8ed3fb2b7700918a2a5ab3ff2033ae9714cc9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0243.jpg",
+      "location": "render archive",
+      "bytes": 302966,
+      "sha256": "8f2b91c019b9df5f05b7a9d071e79432357d39a4ae7fdeac528bd9ae5db46aad",
+      "original_sha256": "b7513a15f441d893a69c174ee99e958acdc6da03ebc4da2b85e9e3ccfb205952"
+    },
+    {
+      "path": "daylight-film/frames/frame_0244.jpg",
+      "location": "render archive",
+      "bytes": 304069,
+      "sha256": "a32939b292804e0ecbf4ef64bb3afb5f48aa4b0099f256ed5bbb7e7beddade99",
+      "original_sha256": "d0a679409198b3d34f34481b1394e109aad62d8a0e234894f9d3d61b1f1ac766"
+    },
+    {
+      "path": "daylight-film/frames/frame_0245.jpg",
+      "location": "render archive",
+      "bytes": 305031,
+      "sha256": "6cd35c245448593f1be6f68ea82b367e62d9c4f0210101eb2172cd7a8b5cb145",
+      "original_sha256": "8589e4835a28958bca0d30c8f6735d92e7407729b0261aa5704841460fb9d5d9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0246.jpg",
+      "location": "render archive",
+      "bytes": 305805,
+      "sha256": "3bef15ffc89b2479c0b03154b66dfcf50b04415da094d6106f41522239abb9f2",
+      "original_sha256": "024433d565c1a09e7539e0eaf91d010fc2f5d118b766013cdc93916a01efe94e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0247.jpg",
+      "location": "render archive",
+      "bytes": 305827,
+      "sha256": "f02ff4087223869c8c421da9f9a3759dc51a0ec77fc568ee0be2c5ecb39acbec",
+      "original_sha256": "46b10b6b52f369ace9150adece01187e88fc603dfc2df440ffd14771c8ca7350"
+    },
+    {
+      "path": "daylight-film/frames/frame_0248.jpg",
+      "location": "render archive",
+      "bytes": 305728,
+      "sha256": "442a16d604039cc6df85650d4ffcc824f4e4c43e7e0da671e411378c6546a487",
+      "original_sha256": "c54d0d0bb84dfd254949004f51edd837668cfbd968b90d824f06ef2ca9061fe0"
+    },
+    {
+      "path": "daylight-film/frames/frame_0249.jpg",
+      "location": "render archive",
+      "bytes": 305752,
+      "sha256": "98f368f2e544d11f7b0b54bb6c966fa3e8c5e7f70a28b12ef1f13f03c9704724",
+      "original_sha256": "d044fa02de1f05c76e748131baa1362d565bfc3278d8a03f1162e44c16792ff5"
+    },
+    {
+      "path": "daylight-film/frames/frame_0250.jpg",
+      "location": "render archive",
+      "bytes": 305264,
+      "sha256": "9c0c4f8b57fba6d64af52d22cc4e10df53ae3bf10feed4c2a6be8c666911cfb1",
+      "original_sha256": "1c91e19c40e3c5447570563d359235571ceca44e62c8a42a0382b9af9e74aa76"
+    },
+    {
+      "path": "daylight-film/frames/frame_0251.jpg",
+      "location": "render archive",
+      "bytes": 304482,
+      "sha256": "6497cf9eee51af7431e450f4b152897c444aa89b13fc067266fd3e1da3fff85e",
+      "original_sha256": "a9369b8fd8d39cc94491a5af468995b7ed5d2784344ee9417873e745f3fb9472"
+    },
+    {
+      "path": "daylight-film/frames/frame_0252.jpg",
+      "location": "render archive",
+      "bytes": 304403,
+      "sha256": "4cf483e6e52e89a28255685a3e2f4710cc8abcfcb5021ff0e74a537543d8810e",
+      "original_sha256": "e8cec11086ce8bd5733e2fc6b186ee3f4604794aaa8b94c4c2db32090904976c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0253.jpg",
+      "location": "render archive",
+      "bytes": 303874,
+      "sha256": "8d8a2f0ae159bf953fbed76f57806f476c539ceb7422305f993feaf9a79c4ee0",
+      "original_sha256": "ca0a90b860a5acbde9ced3151e9c7114fb838a3d2ca7cb83e29b7f9fad8489b8"
+    },
+    {
+      "path": "daylight-film/frames/frame_0254.jpg",
+      "location": "render archive",
+      "bytes": 303351,
+      "sha256": "fbd2733c463e3f52cf3887cab49ab435402c48d742ed6c6d75d51246db16fa3b",
+      "original_sha256": "89f8288ca2150a425497c557521f99d07a66a8b46330c06da8bbbf6789413f66"
+    },
+    {
+      "path": "daylight-film/frames/frame_0255.jpg",
+      "location": "render archive",
+      "bytes": 303172,
+      "sha256": "d29b145d94eaee4e24a60b1787adcd59e13abae5651b101c3f5a27a0095e0282",
+      "original_sha256": "d0ed39acd0f2a26c8b493067651fad297400a841a06ceae8f15b2315449d85e7"
+    },
+    {
+      "path": "daylight-film/frames/frame_0256.jpg",
+      "location": "render archive",
+      "bytes": 303262,
+      "sha256": "b98980c0a50a316ab67efb523de201174e130339345221b302f4c3ff50709349",
+      "original_sha256": "0af9b6d6a10e58d92ba2d2d027ace78f2ed26d597b0791baea0346b35d4d82aa"
+    },
+    {
+      "path": "daylight-film/frames/frame_0257.jpg",
+      "location": "render archive",
+      "bytes": 303361,
+      "sha256": "c4360994be0983b696dcb8960afab688cf44a53f147559734b39f1f7cf824245",
+      "original_sha256": "d2551c196e5969a069c3c2d8ee49c98c5fdd06df051dc70b42042364e9598b32"
+    },
+    {
+      "path": "daylight-film/frames/frame_0258.jpg",
+      "location": "render archive",
+      "bytes": 303429,
+      "sha256": "377cde7d7eca6a29171f115c28d7d6c364a93ea9630c7e01f03168eb669eaeca",
+      "original_sha256": "40bff51398cc71d01d0ce1e13a8d289dcc75ec3bad77ff77bfb7b7158e0dcabd"
+    },
+    {
+      "path": "daylight-film/frames/frame_0259.jpg",
+      "location": "render archive",
+      "bytes": 303417,
+      "sha256": "8fcc1ad2072084bcc315795de3ce3735cbcddbbc1e51e6beeeaccca74abb8196",
+      "original_sha256": "a6e1d03874b6a2723aae2b52de6ff2c9adb69e673c914bada89c2a993561267d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0260.jpg",
+      "location": "render archive",
+      "bytes": 303034,
+      "sha256": "41ec1c9020c10dfec789036fa1294ad12958258927b68f91aadf05a6408b51bc",
+      "original_sha256": "65216c46b7d6123d69fabe06f30e3daf406d24a9baca21c290b0dc83b953f0b4"
+    },
+    {
+      "path": "daylight-film/frames/frame_0261.jpg",
+      "location": "render archive",
+      "bytes": 303030,
+      "sha256": "939ab260db8e010b276470769a788482fd67d7bbccbb8e641c3c07283f2b7e6e",
+      "original_sha256": "770d02ed03d83d5505af9e048ff230a15ad08abbfd1d758c8363003cb8df6985"
+    },
+    {
+      "path": "daylight-film/frames/frame_0262.jpg",
+      "location": "render archive",
+      "bytes": 303300,
+      "sha256": "91afa209e68bb433089d29a763c6fa31c608168371a01ab30112c4cec8fd132e",
+      "original_sha256": "6d8f23bd0bf47f66a86219b135a97484959887e2064761de3b06ab56e90b777f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0263.jpg",
+      "location": "render archive",
+      "bytes": 303857,
+      "sha256": "33289ffd3287bb6afddec5e7699b46695b7bb3fb4a8d33b3964d7dcd6933bb4e",
+      "original_sha256": "4053e98cec0efad7a54bbc15406aaa58b128e305e9e378f4f0e2b33e1bc64f60"
+    },
+    {
+      "path": "daylight-film/frames/frame_0264.jpg",
+      "location": "render archive",
+      "bytes": 303718,
+      "sha256": "cb499759c20ec91ba1cb18aa6eba26053f10b08aede0eb5e535b46a1de29ac7c",
+      "original_sha256": "3d677cd52ffd009cc82708963d9a296b604962746c89fd6208bd3692462594cb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0265.jpg",
+      "location": "render archive",
+      "bytes": 303631,
+      "sha256": "628323d8bf2084b7ca91d9ee5cb1b574d5bd3070e0ec15fcc1fe265022cd51e3",
+      "original_sha256": "75a646ec361590bf3fb768b8dc49d0d2934a4c68a9fda99313fc7fca70fd1da9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0266.jpg",
+      "location": "render archive",
+      "bytes": 303963,
+      "sha256": "c8854bf4878d547f9283c4d311dbdf382fee1199a84b589a8469b45a6e8fa16f",
+      "original_sha256": "841e4aab26d811b5b4ebf08b31161a4f8131d5a8955d2d17375edfd2391aeb49"
+    },
+    {
+      "path": "daylight-film/frames/frame_0267.jpg",
+      "location": "render archive",
+      "bytes": 304187,
+      "sha256": "13bf9e9a4576f2e8d9b58ca7b159e11e49ff096f040f4f7e8ed000cf47775765",
+      "original_sha256": "5ab38a4d9375f32408e4fac4a01bd9e86432364062754d802700872d3e11dabf"
+    },
+    {
+      "path": "daylight-film/frames/frame_0268.jpg",
+      "location": "render archive",
+      "bytes": 304128,
+      "sha256": "ca136a4b653f179b43a70b6dd23f6ffc30791ba5502d5aab07a61b01ee32edc5",
+      "original_sha256": "df08a56c3d9dc230f5b47eb797ec471f00f2c92dea81abd2423e1a859487432d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0269.jpg",
+      "location": "render archive",
+      "bytes": 304375,
+      "sha256": "bdff9506e526db053e18dc4b78a8ce489708d72d34f8b4b4f3954b5ed904eb1d",
+      "original_sha256": "05c403d861f1fde163df2c24739015b333ab3a3f2caa33372ce7fd245de14749"
+    },
+    {
+      "path": "daylight-film/frames/frame_0270.jpg",
+      "location": "render archive",
+      "bytes": 304364,
+      "sha256": "b9cc51eb824ec179735b62c46a2a257c3af83edba75c4ec23c750a2f62e06820",
+      "original_sha256": "a54400aef1886c474a8edf9d167589e892c6cd7c29b42a8cb6c65a7694ddf9af"
+    },
+    {
+      "path": "daylight-film/frames/frame_0271.jpg",
+      "location": "render archive",
+      "bytes": 304695,
+      "sha256": "e6d806bc9aa3b0abee8bd29f9aaa4e9546b2cc35d10203eec4fd05ab4079f469",
+      "original_sha256": "fd41607fbdf85fdc5d3b1d83a29c2116fc2caf5c6d3390dfff7b0b79c5e3d081"
+    },
+    {
+      "path": "daylight-film/frames/frame_0272.jpg",
+      "location": "render archive",
+      "bytes": 305667,
+      "sha256": "6e9c38237a475e91aa34b80a07227b6740b1614f26892f76e541bac83975b80f",
+      "original_sha256": "27be027016e0b8c21023e5fd790deef83479b8fcb200e1855ecde26bd3a31dd3"
+    },
+    {
+      "path": "daylight-film/frames/frame_0273.jpg",
+      "location": "render archive",
+      "bytes": 306824,
+      "sha256": "469c4f2d7fc9345e5448cb61cdda8f3bc6bea17d8b87babe0ad5741e2930962f",
+      "original_sha256": "7935ca5a39ffa0cab4d4d8c676ea75e84851f90c87b652e1f518987fa6f891a4"
+    },
+    {
+      "path": "daylight-film/frames/frame_0274.jpg",
+      "location": "render archive",
+      "bytes": 308494,
+      "sha256": "dc96eb825724d0e06e32390e849dff8dd3794b9f3942a269f669a156a090b664",
+      "original_sha256": "d980210400b86ef061d8e2e48c154604cd67139c9ff9394edb57589acf6d32d4"
+    },
+    {
+      "path": "daylight-film/frames/frame_0275.jpg",
+      "location": "render archive",
+      "bytes": 309249,
+      "sha256": "7a58507da848ea23f5d6c76d373c287046efbab7029cc37ab385beb7bfd2fc99",
+      "original_sha256": "a568fc337cca27fcd85a49cb29e137d8efee5a759acfa957382e43197a722281"
+    },
+    {
+      "path": "daylight-film/frames/frame_0276.jpg",
+      "location": "render archive",
+      "bytes": 310299,
+      "sha256": "edb774de70b26df8cf1b6a3c608a6079b1172b9fd4a51a51e5c7e84298d7c7f6",
+      "original_sha256": "735a4fdbfa152464ed869de467494de51bfa2ec277e628bf77c0486f527de7c0"
+    },
+    {
+      "path": "daylight-film/frames/frame_0277.jpg",
+      "location": "render archive",
+      "bytes": 311304,
+      "sha256": "bf85cf88a285ab926481cb366bbe856c0a083e493e3d69f19ba61cc557d92292",
+      "original_sha256": "15e32c31620905b4bbbef30abbc0b19e169530087ea6a85df026ea7a9b01594c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0278.jpg",
+      "location": "render archive",
+      "bytes": 312080,
+      "sha256": "6160e9a899e18b010a2313d85de1735926f035a81e4440967ed3254a6c4a07d0",
+      "original_sha256": "7aa2ebd16fbe76622302128901a57b32286bf64cc3468d52cfd870b14cb773b9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0279.jpg",
+      "location": "render archive",
+      "bytes": 312606,
+      "sha256": "4844e6280c19478a880ce3666c4fcab0fd2eeec4f8ac1a520e03049c5342fa97",
+      "original_sha256": "b93824c28816c28d60d4ff2b60f38e8538027435fc0a87f9ee32eb730d74ca6c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0280.jpg",
+      "location": "render archive",
+      "bytes": 311765,
+      "sha256": "43517fd4ce8b1001f3920f4edbe2510ae472fa3e2164731125ec1b6a80b2c572",
+      "original_sha256": "3ea1109d22dfb569dc060ffb30f0e967d94d69098b376d4732c0dbceefdaf937"
+    },
+    {
+      "path": "daylight-film/frames/frame_0281.jpg",
+      "location": "render archive",
+      "bytes": 311718,
+      "sha256": "f08487f71f53687dc9ff1860e5b6a90392d45ef3bef6c700e331b9bbe9aa1b16",
+      "original_sha256": "e863251757a536b195e09950ffad13c022882807e2f9f130e6c5d70c93d6631d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0282.jpg",
+      "location": "render archive",
+      "bytes": 311580,
+      "sha256": "773b72c9a9373776770358b654be27b63ef1d4f015747101c84e548f41ea99e7",
+      "original_sha256": "2cff7c4e30d809a9a1eacd2512426b90533b7bfd6536b66e8200e14e8453eb6d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0283.jpg",
+      "location": "render archive",
+      "bytes": 311471,
+      "sha256": "65481daa188f15f4c824ea130193ca096e97179b5d279aa5484b79fef47df6a1",
+      "original_sha256": "2f60cfab8a581e227256be413a028f02232e7fcb3743ab91cd59cce95869067f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0284.jpg",
+      "location": "render archive",
+      "bytes": 313042,
+      "sha256": "75f26f4c50e8e67bd33fce1d9b7f106759e1ea8eec91477dcaa0e8927e73d0cc",
+      "original_sha256": "d681ef342e3c4eab0a1dad309fb28b5598fe09adf152ade62a9c07caa8bee340"
+    },
+    {
+      "path": "daylight-film/frames/frame_0285.jpg",
+      "location": "render archive",
+      "bytes": 312127,
+      "sha256": "90c0f77a7ed2661e56b8101d02889a394166a9de31946576d428111b879b2d6b",
+      "original_sha256": "80219d11fa08617d83cfbf0f0c57a4818c99f92838a3d9c8aee90ec9f2ae558a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0286.jpg",
+      "location": "render archive",
+      "bytes": 313258,
+      "sha256": "2420274b62906c77031f9605ad1060f118571a1b43a9ecf5fc02c9888250d9ba",
+      "original_sha256": "24c899aa14b4d8c3c647bd8051fccaf700e87aac66c1338bd35811a232a2f67c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0287.jpg",
+      "location": "render archive",
+      "bytes": 312660,
+      "sha256": "4391afc7324360217c0266a93f1d0898d53d8d1e8f19b50eb0cfe9833eef08b2",
+      "original_sha256": "6c56f302ee7f36a0dedbc34c498e871b976674c4c4e1cda64228d962125f866d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0288.jpg",
+      "location": "render archive",
+      "bytes": 311731,
+      "sha256": "d6d5ba67d434ac2f736739ba586f3006317966488afb68f275328bc73df46a96",
+      "original_sha256": "4f0674091dc4de60a1793f85be1bb760d1cb15480de5331a8e9e48d0ce6e9bcb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0289.jpg",
+      "location": "render archive",
+      "bytes": 312085,
+      "sha256": "0cde3c8ffabaeb91157f95785e0f9a1c3ce77c8a784917a4694c48ccb3cc79c2",
+      "original_sha256": "89823f70f496b33a7434c1e7b8425093eb0377f242fcfa2963e45651e10dfaef"
+    },
+    {
+      "path": "daylight-film/frames/frame_0290.jpg",
+      "location": "render archive",
+      "bytes": 311206,
+      "sha256": "8add9b08dbc3dc1a3ff9689cb5e3ef880b8c352227199c65ca1532e643b320e7",
+      "original_sha256": "e5c48ce93e40e35b924b154e1fe3b2a2ec5c25fe5a9e9b980efb2c5794d68cc6"
+    },
+    {
+      "path": "daylight-film/frames/frame_0291.jpg",
+      "location": "render archive",
+      "bytes": 310696,
+      "sha256": "a048e780a87da363c35750dc4575f06526fc12293e64014c5beb404455565bd8",
+      "original_sha256": "5c1519011bc716747b8197a1178440a4d2e06b4e5b08005a4818b9beeccf9fa6"
+    },
+    {
+      "path": "daylight-film/frames/frame_0292.jpg",
+      "location": "render archive",
+      "bytes": 308285,
+      "sha256": "36a131bbae7b5479c97e2995c4faa995437c49d1b52692c0b0275e1ae41e3eaa",
+      "original_sha256": "3c22b6b62ce3a65bfb894b3fcc5d62fd6ecb2e36cbc8af8206be8d5274158551"
+    },
+    {
+      "path": "daylight-film/frames/frame_0293.jpg",
+      "location": "render archive",
+      "bytes": 306892,
+      "sha256": "de62ef53cbc39d73bd79333017999025b9c1d1d64d637d5320e97a543e30d391",
+      "original_sha256": "713861a0d3576c708a2542cf2e5382d9cc3ff11565cedef73977ed929091743f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0294.jpg",
+      "location": "render archive",
+      "bytes": 304692,
+      "sha256": "ac311eaeb4c1a984d51402a6051adcd7153dc3d83b9860cbad62b75ea51fb64a",
+      "original_sha256": "9c7f6ef90da8970f1fe09591a6dc917f90b2b166c47907c9fb4c320dd2fe02b3"
+    },
+    {
+      "path": "daylight-film/frames/frame_0295.jpg",
+      "location": "render archive",
+      "bytes": 302291,
+      "sha256": "05696efad767495d9d7eea3db101a690f372b090e691f1864444f6bd57228bd1",
+      "original_sha256": "02ec1226531778ba73ddd53d9b00cb6d7a3b12b08ca583953d1014bb65183efd"
+    },
+    {
+      "path": "daylight-film/frames/frame_0296.jpg",
+      "location": "render archive",
+      "bytes": 302262,
+      "sha256": "30bf88e2fb7e781c39a7c4a2841be86e001800607354e0ed0f01d17872819053",
+      "original_sha256": "8766662b383f41c92fe9fdd26fdca1190d96c604a6c8e9f03459de6d908052dc"
+    },
+    {
+      "path": "daylight-film/frames/frame_0297.jpg",
+      "location": "render archive",
+      "bytes": 302060,
+      "sha256": "b7536e9bf8ab33b53958d386ff2c44bd21604346f186e834acea49e169cc65ed",
+      "original_sha256": "049b645829bac62db584dc02004e1039f80452ff91be89b0eb0670f3df733b6e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0298.jpg",
+      "location": "render archive",
+      "bytes": 301862,
+      "sha256": "f4d39b2a97a2d6d07f290ff1bc6fb58613ef72fe2b3e573a4f4ba89049f23da6",
+      "original_sha256": "673a0d027b18d1f6bc4cf49bf0b1a56e1c5a855986fa04a52d57390468ae7d75"
+    },
+    {
+      "path": "daylight-film/frames/frame_0299.jpg",
+      "location": "render archive",
+      "bytes": 301940,
+      "sha256": "b1c6ae9351adc13714e265e43ca7f2c21381df1978676e120aad739b5e6eb708",
+      "original_sha256": "47520a4d995b0f2156972c7997a7c6bcbc15e7b7e2f36d8a80e0c85805feda2c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0300.jpg",
+      "location": "render archive",
+      "bytes": 302002,
+      "sha256": "355d134857512320bc8a4b9c88818cc43201990219b364a57cc6aa92ea9c0ca4",
+      "original_sha256": "1fa890519b0d2e3b40d0629667b8d2d3f4494fa96736201e709f2d92b09d58ef"
+    },
+    {
+      "path": "daylight-film/frames/frame_0301.jpg",
+      "location": "render archive",
+      "bytes": 302079,
+      "sha256": "213738ccc6886cb30701da74870779e39ffcdc490eaf7987ab006a82fbe03ecf",
+      "original_sha256": "0e9243a820eb20e902a932cb84a4a512853c65de221753e9f5622a6a4576094d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0302.jpg",
+      "location": "render archive",
+      "bytes": 302269,
+      "sha256": "625062b66b6c3774dcc2e0c5a47271e9d519a09db9f269e2ee2b84926a5a04b0",
+      "original_sha256": "53f167f5ada2c45d3bc68aa9324c8a9afec3c6d137e1a753f26d6775f4003589"
+    },
+    {
+      "path": "daylight-film/frames/frame_0303.jpg",
+      "location": "render archive",
+      "bytes": 302421,
+      "sha256": "c6eaeeb06f321112175e191f2318e15cb91db7dd674acd69b5b2b4e0d38c403b",
+      "original_sha256": "93496d632bf109f205cff11e7ef34501c7425aaf65517d82f4b2d8c3e02b9865"
+    },
+    {
+      "path": "daylight-film/frames/frame_0304.jpg",
+      "location": "render archive",
+      "bytes": 302302,
+      "sha256": "e72e3c00633af62c2e45eb2f6c202850d5819e108187c5757c46fd8aba912eec",
+      "original_sha256": "77228ae0799a5b2cbd370aeaade24970e31379828e5620f31bcda4fe7272e56f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0305.jpg",
+      "location": "render archive",
+      "bytes": 302446,
+      "sha256": "5968a1607063cbab06f0fee583fd0de8be7f84424292ae3cd5741e31ed09989d",
+      "original_sha256": "af1f8d126b5277f24e001038581c6409e88c87faece591c41bdef5d956587c5d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0306.jpg",
+      "location": "render archive",
+      "bytes": 302153,
+      "sha256": "79e8dd98bc391bb39c459e641ab589a451f7c861e4b70465f64d776043d1b81e",
+      "original_sha256": "7969cf9ac195ea2c2ac4b4b511b867c65cc1c676d9aee62fd9e5fec18f72112c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0307.jpg",
+      "location": "render archive",
+      "bytes": 301484,
+      "sha256": "a9d4b854f93050ef36c84d83f4f690172f24f470ab3957789dd3293e20be83e4",
+      "original_sha256": "086e77a56982e855fdee5e6cba9f739709ad7ec4d3d5afd98f5ea904d5f5c2f2"
+    },
+    {
+      "path": "daylight-film/frames/frame_0308.jpg",
+      "location": "render archive",
+      "bytes": 300607,
+      "sha256": "f72c6baff967427e13046c9b459291089bd0db009159cc05d609dc217b00e0df",
+      "original_sha256": "6360d7b7b6bac5226ceb389f589a5e115ee62ae652166b72c4bfb615346da6fc"
+    },
+    {
+      "path": "daylight-film/frames/frame_0309.jpg",
+      "location": "render archive",
+      "bytes": 300648,
+      "sha256": "9afcc01a870cd363610b73c56ab2a4bfaebccfceb42703a4464a0d3e1ba7a6fa",
+      "original_sha256": "3b49555131eefe694910b61338ec740185fc6b8ab66e76a3f44682a563e00857"
+    },
+    {
+      "path": "daylight-film/frames/frame_0310.jpg",
+      "location": "render archive",
+      "bytes": 301189,
+      "sha256": "e665d883c29217d00ceb317085a0d4affdad5c00cfa4a2b5e1e362488a4d8876",
+      "original_sha256": "0b64d5f8b60ccd27e8bac293f27535493aecdb6314253be465099f2b083b27b8"
+    },
+    {
+      "path": "daylight-film/frames/frame_0311.jpg",
+      "location": "render archive",
+      "bytes": 301246,
+      "sha256": "946253d2eba6baffab4265ce3b583ef897b414d6490a445fb9cd4530e0f5aeb2",
+      "original_sha256": "563ebf321258b80a679a1a8df943929566d102ab3be110a4d10933602970ffcc"
+    },
+    {
+      "path": "daylight-film/frames/frame_0312.jpg",
+      "location": "render archive",
+      "bytes": 301878,
+      "sha256": "c2cee16f90d724506f3845b2972bbc0d8629aaae985c897420af612c94460361",
+      "original_sha256": "faddd0e8e439d0a5b89ee88f3ed17b7e75fdbe7d9de7f08f4a3d47bb43f9495e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0313.jpg",
+      "location": "render archive",
+      "bytes": 302256,
+      "sha256": "49a406e137e567b21f09b34fc01f94ff18a08fe77d59549136e0ff28e0db470e",
+      "original_sha256": "2cda9cfde2a03afa6bc1f52fa503c45f2f22ff5eeda12e5715d305a4e5f93c15"
+    },
+    {
+      "path": "daylight-film/frames/frame_0314.jpg",
+      "location": "render archive",
+      "bytes": 302821,
+      "sha256": "7908b812092caa6d3d6588050cf0ceed69882a7aaf5fa7453dab1c15a1d018cf",
+      "original_sha256": "1874855c8f04396a2fa3afeb5e4f572e36937a72fe6c85b1e1208ace29916391"
+    },
+    {
+      "path": "daylight-film/frames/frame_0315.jpg",
+      "location": "render archive",
+      "bytes": 303088,
+      "sha256": "8199cbad903c6e2c98e49f06fd20c84e6e3d5f66b16998292dc6156d695749c3",
+      "original_sha256": "3eba11857e9b92e744f69300626f71e0f0720858744e304668bb1ea03e338a38"
+    },
+    {
+      "path": "daylight-film/frames/frame_0316.jpg",
+      "location": "render archive",
+      "bytes": 304689,
+      "sha256": "a8837326293935c1a58bc55d48e0fa57e7fdc04bccca02fcaed02e414d2bd247",
+      "original_sha256": "0fc6392f9e9eb7c615d8de88073b0e82ac19536919538d942b377c9b1a5bdee6"
+    },
+    {
+      "path": "daylight-film/frames/frame_0317.jpg",
+      "location": "render archive",
+      "bytes": 305168,
+      "sha256": "66a38dc7b9ab458ab7a725a82779d745ee531518215aa918163c971a28e17994",
+      "original_sha256": "1e3b31476b18fc38273579e70da1c778149638a2af7be24d43fa868af572e4ea"
+    },
+    {
+      "path": "daylight-film/frames/frame_0318.jpg",
+      "location": "render archive",
+      "bytes": 303810,
+      "sha256": "47e7ae608ea492a9bae7c8f6e131001d712db2d6a8047c97bd1c6124de6e1a32",
+      "original_sha256": "5b942a882cebc114bb58c72b85bce1b311ac7aaa01021ea72c43b2f947906f2e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0319.jpg",
+      "location": "render archive",
+      "bytes": 302686,
+      "sha256": "1ef24c24934bda749268075bbb46ff4c27fcc6aaf2bf6f451b6ee5b4be75e1eb",
+      "original_sha256": "7466f16fd86014b473c9fba2859d843245534a5f747e9eb1e380fa5a31c0a8eb"
+    },
+    {
+      "path": "daylight-film/frames/frame_0320.jpg",
+      "location": "render archive",
+      "bytes": 302014,
+      "sha256": "da520fd0fcd3ea5aeb2134dc938e9a158afe6e9e945309be2fe6f664770597b4",
+      "original_sha256": "79bf545ce97004592b8063e92451563482922e8d841fefcbab4744269c38f1c0"
+    },
+    {
+      "path": "daylight-film/frames/frame_0321.jpg",
+      "location": "render archive",
+      "bytes": 301867,
+      "sha256": "cb1e55c46a1831419800b26902139de52b0209f846013ca6dd08f814384a78fc",
+      "original_sha256": "2ae2b2e24721e060bbea339f7f1ebb911b9be84e122d17a8d8c9383b6c5f2984"
+    },
+    {
+      "path": "daylight-film/frames/frame_0322.jpg",
+      "location": "render archive",
+      "bytes": 301603,
+      "sha256": "1fd79361a405d9f05ccf26ef377d0d7b9a05084b3ca2790b65130c0a629e2a9a",
+      "original_sha256": "3ae77517d03bd2e1c59ced9b2d9012358e39fe1121cb7acc54edfaed4fa1f6dd"
+    },
+    {
+      "path": "daylight-film/frames/frame_0323.jpg",
+      "location": "render archive",
+      "bytes": 301047,
+      "sha256": "d5fb9e8c1dd98cad20fcb177c8463e41c4828ac9ec183b40df0dbe514de5a3a5",
+      "original_sha256": "0276d0f97cfde8f74a39dba2109f0660340ed1073e14185dc71d5fbdaf8896ea"
+    },
+    {
+      "path": "daylight-film/frames/frame_0324.jpg",
+      "location": "render archive",
+      "bytes": 301130,
+      "sha256": "dbda3a3fdff2d7383e4357dfd9b4f86710512adbd728424f16ae6ad642d29360",
+      "original_sha256": "5b639146ce937a08e18228add660723fee7a7f336c2cdeb16536a4bc495f3624"
+    },
+    {
+      "path": "daylight-film/frames/frame_0325.jpg",
+      "location": "render archive",
+      "bytes": 301620,
+      "sha256": "54f3fcf1c704b4271960e38c3328361d48862d8b2d3715d3797ceab216b1dcc1",
+      "original_sha256": "3b192531fa03ce1210015e7c2c3dcbb80bc9e38e2989f3422a7ceaf4dd9c44ad"
+    },
+    {
+      "path": "daylight-film/frames/frame_0326.jpg",
+      "location": "render archive",
+      "bytes": 301550,
+      "sha256": "8e80e8d49589d978020c6f21a504f90bf98187bfce3b8d77f28fb6cbcc9574e5",
+      "original_sha256": "e303bcfeb51266822db40e23252dd814969b0d5a4e0c16fd794a52dace3ec44a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0327.jpg",
+      "location": "render archive",
+      "bytes": 301470,
+      "sha256": "1fba59e54b475e5bbe2b12d5823459490ee84ca5db00e318f2a6c3b172ac494c",
+      "original_sha256": "10ace4e6800f92863d04d18236c306f2b60155f470bc4bf5d291fe2c39bd8341"
+    },
+    {
+      "path": "daylight-film/frames/frame_0328.jpg",
+      "location": "render archive",
+      "bytes": 301707,
+      "sha256": "db1b2ef1ce0d12675b2380735a17039f489e435ce62c309c2385da17ef1d1c8d",
+      "original_sha256": "e9c53b93749b27a42d75f3bf078d93d392cc120baa417b8b9b3593a446462e13"
+    },
+    {
+      "path": "daylight-film/frames/frame_0329.jpg",
+      "location": "render archive",
+      "bytes": 301786,
+      "sha256": "c914db5c45ce62f707ffaf9c3d7b2654ee158ab72f73778ef2c4c47eeb19f2a4",
+      "original_sha256": "95379f51fe02ff7f8705c2d1c4544dda9fa0ceb38b7a79fae2dd920f36eed7c8"
+    },
+    {
+      "path": "daylight-film/frames/frame_0330.jpg",
+      "location": "render archive",
+      "bytes": 301545,
+      "sha256": "dd567a14fc575cff22652800e6c72ce0979f338663a33dcddb0e5ac26335b672",
+      "original_sha256": "8c2afc8551f0948f29787be67a98fe2881f8b0c6c4c9eda6360acc88c8cd6430"
+    },
+    {
+      "path": "daylight-film/frames/frame_0331.jpg",
+      "location": "render archive",
+      "bytes": 300799,
+      "sha256": "14f58dbd0bfcc39d40d541cacf63dfeea7bc749571991dd2b5f70f845db38bf0",
+      "original_sha256": "30b21a72462dbdec31744bd5dde638c9276f2aa4595f13031a4c6dbf42d9a115"
+    },
+    {
+      "path": "daylight-film/frames/frame_0332.jpg",
+      "location": "render archive",
+      "bytes": 301027,
+      "sha256": "b23cceb4b67545b5f6c199c63d3b378d9697b49969c77c33811d5a5c18da121b",
+      "original_sha256": "62a44ef4ab1a0b4171c5c24c6c43442eb3b7d893b9f5db7b95ad4094ec5cbfee"
+    },
+    {
+      "path": "daylight-film/frames/frame_0333.jpg",
+      "location": "render archive",
+      "bytes": 301791,
+      "sha256": "79557a607a6901954078ccf0a20d5e440d0a0de11fcf12a1c004b73e60d7eca9",
+      "original_sha256": "164519418adc91065f23ff5ada493d61ad593370e35935fbbdf299ba28b3f954"
+    },
+    {
+      "path": "daylight-film/frames/frame_0334.jpg",
+      "location": "render archive",
+      "bytes": 301480,
+      "sha256": "12c2c73bafcd0428133670652208258a8bc0e8e20f248ad276b7f508532fac74",
+      "original_sha256": "d337dd0e58d2b8c38b0566449f827bbdb4b59bd56f645f6eaa957897e73b6a29"
+    },
+    {
+      "path": "daylight-film/frames/frame_0335.jpg",
+      "location": "render archive",
+      "bytes": 301603,
+      "sha256": "15d2f6fb67b89b14f2760bab241705a7374b1054e3c261b25367607b3ea83dc5",
+      "original_sha256": "17356f75b52721ad6a8885075b8682253f3170363c5016e4334e255392465fea"
+    },
+    {
+      "path": "daylight-film/frames/frame_0336.jpg",
+      "location": "render archive",
+      "bytes": 301760,
+      "sha256": "b118b537a705ee9c575735aef17c6c3b65a72e4634c09d34ca0bb5a44bfdfc25",
+      "original_sha256": "ba88317ed4949f66baa3626834afd4f3e166675721c6d1b6a44c6aa9192f9a12"
+    },
+    {
+      "path": "daylight-film/frames/frame_0337.jpg",
+      "location": "render archive",
+      "bytes": 302102,
+      "sha256": "c68306a707c35c3c7ccf15c2a9617eb5a4d19e02728597e8fc491e4ad155af67",
+      "original_sha256": "f511a50674dac0f593b4d70c180b8bc31bd744e382abea9834c4d076f4d11a82"
+    },
+    {
+      "path": "daylight-film/frames/frame_0338.jpg",
+      "location": "render archive",
+      "bytes": 302681,
+      "sha256": "e2685b57337f8941b2f21f23fe3dfb564527b836a1c253fa1e8a2b46fc4ccc43",
+      "original_sha256": "1a19eb40cf8724daa6f8f15227f6c1c2b616a2110d4373c0b9f2554d55fe3b9e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0339.jpg",
+      "location": "render archive",
+      "bytes": 302467,
+      "sha256": "44a7a786a28c059358deda872b264894e4bbaf2ab8f8b42965bbe529a9a6c65f",
+      "original_sha256": "eecfaaa7d683d9580e15a85e3ffbe71d041d09ebf19cce7d757be410b3f11e5d"
+    },
+    {
+      "path": "daylight-film/frames/frame_0340.jpg",
+      "location": "render archive",
+      "bytes": 303224,
+      "sha256": "86e4e1f51c35bfbaab043431750e1a0e0fd367fe1b085f787e5e6925709ad647",
+      "original_sha256": "c2f95674ff64d15b596e988791d0ec5f379d492450d92925ffc1033044c33c00"
+    },
+    {
+      "path": "daylight-film/frames/frame_0341.jpg",
+      "location": "render archive",
+      "bytes": 303223,
+      "sha256": "488935821d7e2c523bc2aa8766d5c224300a9754bba8a9c56bc0dad4f6b11195",
+      "original_sha256": "6e69ef1e996e3bf78a7898a16af95bcdfcef728da66dd94850b920ab88ce535b"
+    },
+    {
+      "path": "daylight-film/frames/frame_0342.jpg",
+      "location": "render archive",
+      "bytes": 302647,
+      "sha256": "feeb5eb757d2066297116887fb7ba3790cf8a0774b73bc35d60cdc5a36b208a2",
+      "original_sha256": "c1dede60d0c76f4987847bc20836be057d9542b16f7c7ac1787b304beb7d9c53"
+    },
+    {
+      "path": "daylight-film/frames/frame_0343.jpg",
+      "location": "render archive",
+      "bytes": 303010,
+      "sha256": "e5313de9964dcd7cc519b8336b36c511cb8662572b036b13f57c872d6f1fd6ca",
+      "original_sha256": "4371602b2357063f803dd05ac277a5af7f33d0fdef31b96fc7bc0f164bbf702e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0344.jpg",
+      "location": "render archive",
+      "bytes": 303404,
+      "sha256": "efb8f13d85943b84ff758fde69ad71d3081732bdd40f9bfde6f3999fe5f8ef17",
+      "original_sha256": "ce3962d2cd3dd55b9a7ac6746f0aa1b3177388931d33fce66808894e49c0be5c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0345.jpg",
+      "location": "render archive",
+      "bytes": 303984,
+      "sha256": "e2ae175ef0a335d34d688bccd501a12e708fc4c96a011d3cc79b08e97fda1ea3",
+      "original_sha256": "c10a9cb1d15706058d87e2ac1346099d2c48f845d8e33b05c304e0f7490a44e9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0346.jpg",
+      "location": "render archive",
+      "bytes": 304173,
+      "sha256": "82ae9fda0405d1a85d3af4ac461debdd59ffe8620301df77a65f8a1ab5c61c43",
+      "original_sha256": "4f924570d1ada0b2d526a07e68404ce62bf5f0223fa67ec1456a5408cbd86259"
+    },
+    {
+      "path": "daylight-film/frames/frame_0347.jpg",
+      "location": "render archive",
+      "bytes": 304154,
+      "sha256": "76197025a74e29e39bb594e4054d4a40e9132081ee0524b7af6467bee08a1d1c",
+      "original_sha256": "9670075d6ec7c3de0ee6d0547ea58ab33f59a5af34cf8680717ad1ec63e01a33"
+    },
+    {
+      "path": "daylight-film/frames/frame_0348.jpg",
+      "location": "render archive",
+      "bytes": 304654,
+      "sha256": "6dca94a5e6558e51e96dd7d43de19a2bd061f21b9f538b0e15255e2aa90d8f14",
+      "original_sha256": "ec877564c0bd20a1d24033416f7926938e192b8b14aa14526907951d366a9da9"
+    },
+    {
+      "path": "daylight-film/frames/frame_0349.jpg",
+      "location": "render archive",
+      "bytes": 304967,
+      "sha256": "42414973c34ae9cc6ed3a8fe225b2f654b1be7c51b005310cc2803f6b04f30cd",
+      "original_sha256": "da0200f3515f12dcfd4c8ee2a7faa511c1845273e32d62e8fdd0ff5ae89aab6a"
+    },
+    {
+      "path": "daylight-film/frames/frame_0350.jpg",
+      "location": "render archive",
+      "bytes": 305041,
+      "sha256": "82b2f9f18264abe3a259e26cfb25775a4e763d79c44bb1f0e0d5503e7819794e",
+      "original_sha256": "973f8ed5e49ab2066ae47198e397885e5a45cdce50d3ae85726cf75b464a799f"
+    },
+    {
+      "path": "daylight-film/frames/frame_0351.jpg",
+      "location": "render archive",
+      "bytes": 305173,
+      "sha256": "c2378e41198b88df671420d0872d1990a81cf0a579d3214d2977b96f7bc1b144",
+      "original_sha256": "b8e6d9141a2ed8391cbf196de9265c3072b6cdb06aea09d1c026ee4b126a1840"
+    },
+    {
+      "path": "daylight-film/frames/frame_0352.jpg",
+      "location": "render archive",
+      "bytes": 305258,
+      "sha256": "003eab1845a3f428f93daddbbb0a0bb5369e562eb4b3e517b0abc04c52c65c91",
+      "original_sha256": "367bfdda3470bf682fdf8c79f80b109f4db94331a1f9bd770c3ca3f12216058e"
+    },
+    {
+      "path": "daylight-film/frames/frame_0353.jpg",
+      "location": "render archive",
+      "bytes": 305263,
+      "sha256": "3e9606e06790515998f1b5f8580e16f4838b1c754a693a9960e105920fbf5a38",
+      "original_sha256": "4f43624e188a5bf8dee3cf6fbbe81ec5107b768c1ae3d99a4858cdb8351cb3f7"
+    },
+    {
+      "path": "daylight-film/frames/frame_0354.jpg",
+      "location": "render archive",
+      "bytes": 305225,
+      "sha256": "02b2984c55073f2913c1e9042a209ee58944a172e043193ddef289dc2a2db913",
+      "original_sha256": "2b007a1ca98974c4bfece0c4746f32939fe5c3ef48bd559184879ed7ff01c9d0"
+    },
+    {
+      "path": "daylight-film/frames/frame_0355.jpg",
+      "location": "render archive",
+      "bytes": 305313,
+      "sha256": "c3b4e131db7e28129dc2fefcbe758726b5aedeab0899f992bf131ef6c6bad1ed",
+      "original_sha256": "e2c06ea45fd7afb4463a9835aca6a3119a19c881623b473d1a31db5ae565feb7"
+    },
+    {
+      "path": "daylight-film/frames/frame_0356.jpg",
+      "location": "render archive",
+      "bytes": 305295,
+      "sha256": "74a94cb1fbb23ceebfd053868cb88ec7937c0ddeca1385da8faae97a2906c1f0",
+      "original_sha256": "4297f4a6264d47d15b3c075353c67a0eccb186bcf5e44203af8fbbf2b7589083"
+    },
+    {
+      "path": "daylight-film/frames/frame_0357.jpg",
+      "location": "render archive",
+      "bytes": 305336,
+      "sha256": "44d364e0aee0f15297c09e704c7d290ce989bc6918b9a2ad37ca65ab86c6571b",
+      "original_sha256": "4c3fee7af2d3aa93f76fc7b713bddcd4867942079607e3dc1eb4f59b0de5760c"
+    },
+    {
+      "path": "daylight-film/frames/frame_0358.jpg",
+      "location": "render archive",
+      "bytes": 305320,
+      "sha256": "f6cbf20780c52258ca941e693e643201c00a01e5162ce648b8c0097a87e6585b",
+      "original_sha256": "b848ce4605a9d704766080c71fa466b1351a32bae12117f1ada3876b2661a033"
+    },
+    {
+      "path": "daylight-film/frames/frame_0359.jpg",
+      "location": "render archive",
+      "bytes": 305230,
+      "sha256": "afb2eb7d3c480a90e33fd81b3b362ead0560dfe8faf1dcec40d1491413d110d3",
+      "original_sha256": "afa9907094562f8e7a81b8fc6b436f791ee994156d6f0cf1beda235e84b530fe"
+    },
+    {
+      "path": "daylight-film/frames/frame_0360.jpg",
+      "location": "render archive",
+      "bytes": 305298,
+      "sha256": "3d29968c096baebb90bca7531d2bc3a2e24957984b44e17f78df090ab20b5074",
+      "original_sha256": "6be92c3fa6bed29b8810ed8db1cfa945408e44e45bcc081def7837270393a6be"
+    },
+    {
+      "path": "daylight-film/geometry-check.json",
+      "location": "repository",
+      "bytes": 386,
+      "sha256": "919a367fff01ccff1f3bc7ffdf4c28cd6d96b5bd70de5e512e6bff082e0d11d5"
+    },
+    {
+      "path": "daylight-film/ground.png",
+      "location": "repository",
+      "bytes": 4092660,
+      "sha256": "4451ca62b07b61a4e56a3e68a6b4dc19281278fe7bc74f6e9298ab436e654acd"
+    },
+    {
+      "path": "daylight-film/isolated-build.json",
+      "location": "repository",
+      "bytes": 239,
+      "sha256": "01a7cb67dac547acdfec7c97d58e18929352b4d95575fea1ee9e6274a5ab9d42"
+    },
+    {
+      "path": "daylight-film/isolated-build.log",
+      "location": "render archive",
+      "bytes": 908,
+      "sha256": "c56da0b3e53ecc235bccc35da43c74ee4dbdb7b994ef97d2bb4b81a2f3540280",
+      "original_sha256": "a6337c91fc8af49892b102309607d266165adb350866fa34d699f7e681a190f3"
+    },
+    {
+      "path": "daylight-film/leaf-outline.json",
+      "location": "repository",
+      "bytes": 4613,
+      "sha256": "e0f72928a309392110232639b06db404233ee1f335840780013f8e43cdbd6a42"
+    },
+    {
+      "path": "daylight-film/leaf-surface.jpg",
+      "location": "repository",
+      "bytes": 185349,
+      "sha256": "aff9022ae6e2633ea3dbbda1f4a06fd859c839f8fc340989d59c8c59029091d6"
+    },
+    {
+      "path": "daylight-film/leaf-test.png",
+      "location": "repository",
+      "bytes": 46378,
+      "sha256": "b43e1fe269065d7e9607b8c1047ef131259a5b4e4a26cfdbbb434ff6a8731689"
+    },
+    {
+      "path": "daylight-film/leaf.png",
+      "location": "repository",
+      "bytes": 75618,
+      "sha256": "e6a00d5fee3c43fd6e445236a9e8658eec89828e5f40cf8a1d7653cdca05e20d"
+    },
+    {
+      "path": "daylight-film/leaf.svg",
+      "location": "repository",
+      "bytes": 1608,
+      "sha256": "70b94cb13aa7fa4911148a8e3e18fef87308421a0510f626007f1deceae5cecd"
+    },
+    {
+      "path": "daylight-film/make_maps.py",
+      "location": "repository",
+      "bytes": 1184,
+      "sha256": "a319b616685f65d2b16f632805ec831c8abab10577f9761bf5e3f7c3cdb1a1fb"
+    },
+    {
+      "path": "daylight-film/mesh-check.json",
+      "location": "repository",
+      "bytes": 743,
+      "sha256": "3dab7fa9241cff51e868f146be2d0dbb892c67859d930d4a177a0ec8d4a5c76e"
+    },
+    {
+      "path": "daylight-film/mesh-check.log",
+      "location": "render archive",
+      "bytes": 670,
+      "sha256": "6dcc5d7841edc3822dac169a26518f6f9bb9591f1eb087e5fc7719108f514de7",
+      "original_sha256": "9d09b6030fb609525228847a1523af8dcc29526ab619678fd1d784d922f03def"
+    },
+    {
+      "path": "daylight-film/motion.py",
+      "location": "repository",
+      "bytes": 3639,
+      "sha256": "e72394029341536a917d4832581d0907d3ea0ce73bd08eb7c91780eff958a658"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0071.jpg",
+      "location": "render archive",
+      "bytes": 295902,
+      "sha256": "f4fa8775c3594d3b0f888a7b0489204ac0379627ed7b583cbef9a39ca6f80885",
+      "original_sha256": "4fe75cb8bfce1fcc45dc8edf5f0b1946d4ebd4fc8e8fabf6c99c3b0e730cb3ce"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0072.jpg",
+      "location": "render archive",
+      "bytes": 295406,
+      "sha256": "ac5b6198505385081c919397148c46567f926d0fdb1ace95c3b5346fd492f647",
+      "original_sha256": "0c177cd100ffafa8b6d58df9cecfdcf9bd78004c34adb7883d6dfaab886dd3f2"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0073.jpg",
+      "location": "render archive",
+      "bytes": 295072,
+      "sha256": "409d6aae34a506272bef025e9d34d9087249650b087299269951a3c0171a6556",
+      "original_sha256": "4d4b863e81ea37df08effffed740bdc5885e77bec85e47c52e71078d757e5e2a"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0074.jpg",
+      "location": "render archive",
+      "bytes": 294465,
+      "sha256": "b1571ccda4988d53466e66406212ae54a2f20a95cab744d800edc06bf70a3918",
+      "original_sha256": "a7fce72ff029eecced779bb85caa920533944300c0180bf14c907326b90e2bea"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0075.jpg",
+      "location": "render archive",
+      "bytes": 293393,
+      "sha256": "876dfab6bda1ba88e2de54e47c745b74c00510507b02b2952dfb9288f037f46c",
+      "original_sha256": "3cb3fa4a21bd22a83293df4b5c7da8853a539a5a04b2bd228f9e8202dcc6d63f"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0076.jpg",
+      "location": "render archive",
+      "bytes": 291709,
+      "sha256": "a0764d449ec5eb28d6f7dd48a96763ff76b31b0e4551c0382c06171425c0a2a1",
+      "original_sha256": "6a612c5b933950609fad96237141df000d4934c8c6d46f43421276feb81ef868"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0077.jpg",
+      "location": "render archive",
+      "bytes": 290249,
+      "sha256": "5a5cd9336bb2bda520afab98190c324adaff1c7e4a15f8072023e66cae979382",
+      "original_sha256": "99b837b4dde55eee1e5f8b653afccd099f32815fb12d9366647d8de5572f2aa0"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0078.jpg",
+      "location": "render archive",
+      "bytes": 288409,
+      "sha256": "fb793ced705b818af955e2f94e9e89e59e563d1327ab5dda6476273e530154d5",
+      "original_sha256": "5655485160183d94fcad215c9bc3022ec3b7c8caf8f1c5dd2337b008b1f25bff"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0079.jpg",
+      "location": "render archive",
+      "bytes": 285937,
+      "sha256": "1f28bedec6506971bca30c4ef1ef55be2e5981afcb9d85ffa5b96342d7dde543",
+      "original_sha256": "11d5ced2d56320926820885dee3d7e13c2301f085b00c0ae8e90fcfa78eb1358"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0080.jpg",
+      "location": "render archive",
+      "bytes": 282978,
+      "sha256": "a66f4ad23dbe2b3407dbc03ef3fda2f786b8a00f562d275a4a72137b6dddadbf",
+      "original_sha256": "4a4f9b07d9a902b96a286967946a125b21811ffb49c097c36109b365f35f8439"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0081.jpg",
+      "location": "render archive",
+      "bytes": 280215,
+      "sha256": "e357144fdd991c6a055ff93a7d563fa0ff5ec2db30d3b2998ba66cd23f241297",
+      "original_sha256": "7edc04ecb86534b468c3cb6c0539262bfcf6eee7087451886def0d408740751f"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0082.jpg",
+      "location": "render archive",
+      "bytes": 275651,
+      "sha256": "fbc0f90f9326c1c684f1ecfe5b84b628ebeaacadd8d57d1de09dd149eee41d9f",
+      "original_sha256": "aa5f02191bee53e34112f20b628b561e51dfa87f83f6af04bab2bb5ccf4ae02c"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0083.jpg",
+      "location": "render archive",
+      "bytes": 271487,
+      "sha256": "133d250e9d44d6b5b033598d4438cdb5fdade9b86edc31af202f07e297bc40b7",
+      "original_sha256": "2fa8f578fb5af9ea6e2d27aa1e1f0cfa3565dc4380fadfcf416b4279f359056f"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0084.jpg",
+      "location": "render archive",
+      "bytes": 265640,
+      "sha256": "549be89c56d1eb322820269426728f85e0eca7b6e8c59c7edab34940f47045b3",
+      "original_sha256": "fa3711cb275ff23fc43978b2b2e6ff44950f5d5ed4935bf51d02c1f58dde7445"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0085.jpg",
+      "location": "render archive",
+      "bytes": 259879,
+      "sha256": "9a8c522ac7d85d9df3b22c0740ac79532c17cd3e21449e70f3f84ebca0ba485d",
+      "original_sha256": "62109134d5bba40af879ac3d0ae96ecc9b8aac71b101508e79032d02995f5bf3"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0086.jpg",
+      "location": "render archive",
+      "bytes": 253571,
+      "sha256": "b3ac9ad2b5136b2083d9a67a8a9c8df42443aa7d3e0b915aa7d6b0f83893e0a3",
+      "original_sha256": "11a2e24ad288b9a0f122e02ff662900fd1739f674767d37c34679a1f1ed4d34d"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0087.jpg",
+      "location": "render archive",
+      "bytes": 249130,
+      "sha256": "0be6eb585980d898b2885bae13f07a0ca2ae74fdabaa32a2aafe5d61af0b098a",
+      "original_sha256": "b9dbaba56d7c0d720942f073f6c1965cf4100b33bc8c70760fac1d6cad2027f9"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0088.jpg",
+      "location": "render archive",
+      "bytes": 242333,
+      "sha256": "3e58b5b4e088ecc9b5b3c7474d1b8f84739a80203160fb83ecb6f82f6fd36566",
+      "original_sha256": "23b7dc14fc0a44bb53a1f38cde163bb01204655bd05741450a967b513f1e993d"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0089.jpg",
+      "location": "render archive",
+      "bytes": 235250,
+      "sha256": "d6ab8933274746283a8a28c81e39f3dfee3340fcd948dd499c6efb6fbfa98a84",
+      "original_sha256": "b975a1d6220275bb57761c6025ec4b7ed54b94879f145be6d790f828f5d5caeb"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0090.jpg",
+      "location": "render archive",
+      "bytes": 228555,
+      "sha256": "828674fe6123fe09bdd30bc894e8ab992821349d01e8eb283ba0f47a10ce0d53",
+      "original_sha256": "f72a13bfd92334b8a7ead2239e412734f9aa3f90fa7a85840437567f25397941"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0091.jpg",
+      "location": "render archive",
+      "bytes": 222485,
+      "sha256": "6accb5fed9f1ea6d601d0064750c2fb50dc9b3a744d65d1d274f8adb792d3d35",
+      "original_sha256": "2108785f39615e7f0b214a1ec7e80c5fa659eddf56c67491d0af3bf54beb697b"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0092.jpg",
+      "location": "render archive",
+      "bytes": 215340,
+      "sha256": "466deda26bbc1efa1763517dcdbd677c3010297219fc7ab5f4f278b1b2fb996f",
+      "original_sha256": "dc8022334d054c757509202749433ae6b7140326fd760c833d182cf28a30b3fb"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0093.jpg",
+      "location": "render archive",
+      "bytes": 208862,
+      "sha256": "ab73079199d6979932660c5b6fd0bb95b15140e2808942e154850bdf8a55f6be",
+      "original_sha256": "39a16fd6ec4e06b8dc4b141c6f87d081ed6e5431014945f2c4557971b5e03ea3"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0094.jpg",
+      "location": "render archive",
+      "bytes": 201199,
+      "sha256": "84ff8e53f04ea4b037fa693273e164a468934016dd5d14af2b11e2b39c17fd81",
+      "original_sha256": "9934745cdf14529124531c1fda089e253f162fd63ca799a742e44642dc2b37bf"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0095.jpg",
+      "location": "render archive",
+      "bytes": 196497,
+      "sha256": "3d2c6dbcbe9554817489fb75c0197cfa770eafbc18662e3d7aa642f001904b5e",
+      "original_sha256": "a2833ff97cbd0ced5d193072eb5c59d0e9cf26fb5484c51a7faac2226152eba9"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0096.jpg",
+      "location": "render archive",
+      "bytes": 192133,
+      "sha256": "e21205fc3bb0e6b49028fe8ecd9efcc6d6725785d84b67795f5c381a56bfe316",
+      "original_sha256": "1c164e7b618c283aafb0702655fcd4f73b59d29349e2f661468871159608951d"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0097.jpg",
+      "location": "render archive",
+      "bytes": 191145,
+      "sha256": "8921a3b27b26779b38a157631191d9ac9b45ecdc3162a7f547ebdf8f38f7c974",
+      "original_sha256": "17443509c59171194df0e5f8c8764a56ce6a7eef06cf8153a69cb94d6b4ef572"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0098.jpg",
+      "location": "render archive",
+      "bytes": 191652,
+      "sha256": "a12f97b535e2cca7d7988cbeaf449c10d4fba280af73aabd06967eb2d7dce67e",
+      "original_sha256": "2663a168978fd1d03d8d50c0ef7e7d5850f8e19dcd61726a39d03577ec697fa0"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0099.jpg",
+      "location": "render archive",
+      "bytes": 189432,
+      "sha256": "ed8350d8280cb9102ddf7d7e0f6ab63ba38c9a7dbc805a283ea2539b1a554ff7",
+      "original_sha256": "712cbdee7a14a4a6b7dc4cf77592cb54ffd62b7d97887e933f5ea703ef85d19a"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0100.jpg",
+      "location": "render archive",
+      "bytes": 191415,
+      "sha256": "a27bbc73bedb8699186c1945426b964f5dd9f844f7a581aa336c42445d62f486",
+      "original_sha256": "814b0ea19bffab98c28d00d4cb056c25b51473f25b374ca52219c6ed67e835b7"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0101.jpg",
+      "location": "render archive",
+      "bytes": 191481,
+      "sha256": "cf0372e80a0322e68cc2d903689c6e2cb37688408c80adb93f603ef0f7feb806",
+      "original_sha256": "bd9326fed700dc562648d97434768eac2925bc2652ba9743dffa8d0535841bdb"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0102.jpg",
+      "location": "render archive",
+      "bytes": 191247,
+      "sha256": "1bb8520662ea147c9aa961760422e2309a328b905287635695ae8321022a1bdf",
+      "original_sha256": "d6af56ac704d284d659d5de6ec7054686c6d3d9ca5b7f8d55f72bec427b636be"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0103.jpg",
+      "location": "render archive",
+      "bytes": 191430,
+      "sha256": "d9caadb29a358b902b994cee02f9a3c06170ebca5e1a3331994cae81f456aec0",
+      "original_sha256": "0809b5da6cd207c02f9a9110681239b036de00519062814da04d9def88d4ce35"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0104.jpg",
+      "location": "render archive",
+      "bytes": 191282,
+      "sha256": "4767e9f9fdd4d4b374c0f70e6691ae139eb3c211302f70b79624cc6d742d48bd",
+      "original_sha256": "115c92482002d9de9e8eff10092227b24b490e50f9ae3ca646a2049d890f1833"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0105.jpg",
+      "location": "render archive",
+      "bytes": 190997,
+      "sha256": "3a7c0f2676b70b2da0e7472b68c5d088b4ec2c7f240ee69a22a14bbfde25f3e6",
+      "original_sha256": "aa92e21797a7920c418ca0bce9e8cb8715348c60ed466b9c59cf21b2b7166d72"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0106.jpg",
+      "location": "render archive",
+      "bytes": 192290,
+      "sha256": "86710f4f35f22c616eab2b160e5fb6386630cbbc15781b50755981225434c120",
+      "original_sha256": "571d4aded0d662a0604ea56fa8f5149b949bd9a9c650aa37ff4c09751fda8337"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0107.jpg",
+      "location": "render archive",
+      "bytes": 192392,
+      "sha256": "0fba75633ff4c05327c37a69afb5bbb2f28eb10b938c9c322b86689e7ae57248",
+      "original_sha256": "e393339635753b63619bc4a726bac49b7b4cc334956a72036379d67b27cad7c8"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0108.jpg",
+      "location": "render archive",
+      "bytes": 193672,
+      "sha256": "cb170a203f507e721ff779707227e9eb18f14b4ab6267d510bdd148b6099661f",
+      "original_sha256": "9ea8ddfe479ebebccb92d999c93a31a3bb95184ab2ab9281e3629311e3edee7d"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0109.jpg",
+      "location": "render archive",
+      "bytes": 192920,
+      "sha256": "479945f5c8142fa6b694dd9524de96a3f5d86dd86ed580a7d2c13192cf12a773",
+      "original_sha256": "b55934de3f917fbd7e207835d584ddf903db4f8cd575a015e605da5abf2e1f88"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0110.jpg",
+      "location": "render archive",
+      "bytes": 193889,
+      "sha256": "418e62afa498728c7164761b3afb501e41440af8a66fccecf7c1b5a089b08d19",
+      "original_sha256": "4d1ff6e8cac476ad9a59006e790285a9fd91439afe7217fce61cf578419cee12"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0111.jpg",
+      "location": "render archive",
+      "bytes": 193358,
+      "sha256": "67f865a42f12f702c4dec39f83f6f6378161b5f98c956fd860f13415dfc92454",
+      "original_sha256": "c02f8b14c7e840c75f5c3f55850c09f28dd6e10d7c4c6849908e0264b70a20e2"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0112.jpg",
+      "location": "render archive",
+      "bytes": 195192,
+      "sha256": "e7112efaf665e7102ae195cff20e4ebcd432636adbd27fea2fb84d880271eaad",
+      "original_sha256": "fcc84e357a42053f4ac37b4bf87b303767d06d55d0fa5daed75ff5ce39d95392"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0113.jpg",
+      "location": "render archive",
+      "bytes": 196949,
+      "sha256": "d2d26dce4021a30e917020f752b2bc52f1a91e510a4786586e17485cb5c67f11",
+      "original_sha256": "ab14ad9443534d67fd60cc60ad7d1d723d4721a0f9641126ce69f977d2c25185"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0114.jpg",
+      "location": "render archive",
+      "bytes": 200933,
+      "sha256": "a76130b5a8d607138c03fb683d19c166e6fb2529c43ee8f603af4b82355b91ca",
+      "original_sha256": "8572664a562659c981c4c4643e3e854c6739fbe5970d40b5474b9881c931c21c"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0115.jpg",
+      "location": "render archive",
+      "bytes": 204281,
+      "sha256": "8c486c89438c6e12661897cbd302d799f61b067dbbcd88c947a37409d51e44b6",
+      "original_sha256": "cff20cadb1041406647775621e4acb24ba6f13c4bd72a5e3c296285e7df63908"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0116.jpg",
+      "location": "render archive",
+      "bytes": 208808,
+      "sha256": "78a7d37e9453b576a5eb8019f8ee21d7130a2a376138def6d16236623ec9b3ff",
+      "original_sha256": "a8cd1f64398aa9cb85d6fe069510b4ffdbf4d8f9f40b1cfb8d540a95e8d1666c"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0117.jpg",
+      "location": "render archive",
+      "bytes": 212308,
+      "sha256": "0596c2e347fb1f0bbc2c88ecf5bca05c1cbb2a7d053749b02a95a91f827c39ab",
+      "original_sha256": "7874199ff458ffbe95713909fa918b75430784991ed5bf9bc0d57d679b9d2260"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0118.jpg",
+      "location": "render archive",
+      "bytes": 216751,
+      "sha256": "c76ef7325fc5ed700142bcd5cc8a9c53d44cf4e6bbb934dd1ea8c774a3d5d497",
+      "original_sha256": "70fcdb0af7c85506ab848e567a4baf7291850a4942a2ffef8961fe781a164f45"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0119.jpg",
+      "location": "render archive",
+      "bytes": 221344,
+      "sha256": "a3b26a02e58c84d92b6baeee7187ceb69a01543b8377f27aa18b336a001d52cf",
+      "original_sha256": "a4b5491a89628439926de02088e3628ac99eeebe20bb72e6cfb8f4b3a58d9fab"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0120.jpg",
+      "location": "render archive",
+      "bytes": 224765,
+      "sha256": "032721b3aeb1ba06500c5e57ea9a5e709a6e3fe613d806d077033099468b746f",
+      "original_sha256": "624ea4a22035333dc8c7ba96e221d15f84fb1a26e2560e61f34f0c762ec21669"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0121.jpg",
+      "location": "render archive",
+      "bytes": 228950,
+      "sha256": "c058f3cce39537991db41d2d02c7612196bc6bee7f23985e4d7e8f443a617bcf",
+      "original_sha256": "7fba3ac9d056fa6263b2a963003c5598694ec396a3a318f7725c5bf43fb17e15"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0122.jpg",
+      "location": "render archive",
+      "bytes": 231949,
+      "sha256": "719c01be58d57942645d97648a184eb3d1687bf75e5d46131a959688dd9f4229",
+      "original_sha256": "a19ce33123449bb9ffc70e31b189ec3ba0344a7f9d5454119b989d6f77717431"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0123.jpg",
+      "location": "render archive",
+      "bytes": 235305,
+      "sha256": "f15ffc62dfed88074a5a6404c16891172093e49f93e00e6ff25076fabe6f8d81",
+      "original_sha256": "0afd537886c97a47d0e17c6213d3d54780824920c93bc725ffc9c3f85628362e"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0124.jpg",
+      "location": "render archive",
+      "bytes": 238599,
+      "sha256": "4b7fad5e40a49f55a91f7dfd83542ddd8fe5a07de8c61076491f4d7ec8cc59b2",
+      "original_sha256": "4352f757a8c9c5928581ecf7351aec80b756f2efc662e6004077e1e1c0a210bb"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0125.jpg",
+      "location": "render archive",
+      "bytes": 241826,
+      "sha256": "71f52b6258aca45588728538aafbc382a49e9ed01e64860f40e99e2d0e358ffa",
+      "original_sha256": "dbda21c6349c3b42a6da44435fc6d46022aa3b4dceec51bf36e1eb4062e3ea97"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0126.jpg",
+      "location": "render archive",
+      "bytes": 245483,
+      "sha256": "e45017dd2ca2e29f8bbec2b1c4c38d545bb379c2df9f4047cf039ae73c656cb1",
+      "original_sha256": "aac3f833f98aab9e720e1d70c5850846c041e4ae8dc371e4facc14fe67e3ca07"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0127.jpg",
+      "location": "render archive",
+      "bytes": 249820,
+      "sha256": "7c8f3da3c170e881ab0c246cbac081cb18bbef5f06943912f72f6adaa65ab34e",
+      "original_sha256": "f5044907eba17576f381572955d77b9abcd7665cb2f481d8600651d0d87db7d0"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0128.jpg",
+      "location": "render archive",
+      "bytes": 253187,
+      "sha256": "6488ded6d4b36a364bdfa6c53e00e2cb53448e088771149cb84469e82fbab3d9",
+      "original_sha256": "03647b4e97443f0144456ed8c8f8baa79a4e57e0e3b3c0fce79350dafccd46ee"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0129.jpg",
+      "location": "render archive",
+      "bytes": 256308,
+      "sha256": "5566ae2fd068211bc308df5c24da7f8a8e6aeed40d942119dec46e1fefc03a46",
+      "original_sha256": "5f56c9d0bd08f49befaea82fb5722216a5a0651547c12e0293ca46f67ad9da32"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0130.jpg",
+      "location": "render archive",
+      "bytes": 260670,
+      "sha256": "41ee44a8b973fe5a022ead44f21f7a6651cab5a906505c7a29627c8fa3f47676",
+      "original_sha256": "727c69f647879fcc7d609f763ea446a159aff155157f4f91ba3fdc0ae0da1176"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0131.jpg",
+      "location": "render archive",
+      "bytes": 263068,
+      "sha256": "50d4c4f284fa7e0829f6dbb1af6795a0dde95f76a7b884198bb84b3b73ff86a9",
+      "original_sha256": "4cc907ef594edb927b87eacb50d494f59f062cfb3bc07420349a0c297d77ac94"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0132.jpg",
+      "location": "render archive",
+      "bytes": 267306,
+      "sha256": "75769821104a27b75eebec10321d64e4eea880ddda63774bf3dd4a4244ef1488",
+      "original_sha256": "fb4ca780b09270cb777a36fbc17518f7a1c243962b545ccfda69fb14a833e4dd"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0133.jpg",
+      "location": "render archive",
+      "bytes": 270254,
+      "sha256": "da6f548e6c56bd6cfb73687cb6c28806951f20bbcab4626528479205d8879fb8",
+      "original_sha256": "47c0f0458c7ec9ca4f830aa37beec96e755c12edf5c3990aff61650c6cd2d497"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0134.jpg",
+      "location": "render archive",
+      "bytes": 272413,
+      "sha256": "9899d008d2c8bcd0240197e689212b9a10778ba30b5e0e3f2c7ae6bc2b692078",
+      "original_sha256": "030f5d02d643f85b5313a6ac539f52f29f83e1567e5f278e8eae8bde67048584"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0135.jpg",
+      "location": "render archive",
+      "bytes": 275745,
+      "sha256": "d41a7321ba6db7c63b8378a6594faf509cb1b25def2afd602964455832e27d29",
+      "original_sha256": "a5fb3f99c8f004c9c6173178eacf90df6e6d1233b6e065b21ad9c3116c41e42c"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0136.jpg",
+      "location": "render archive",
+      "bytes": 277983,
+      "sha256": "b897b28d9f41e82fd5b5123c7c25e2bb2dbdba0d07ba0e7f57fb4daf8d361863",
+      "original_sha256": "123b9ad2baa82f028b339372aec66d766c78675e504a5729067cf3f68fd8d4ed"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0137.jpg",
+      "location": "render archive",
+      "bytes": 280125,
+      "sha256": "6196ca0e3d149bdbd283cc864087a1e301fe0ca023dfe38f88bac2ed336db40f",
+      "original_sha256": "c8fdeeb0e5725b2867a57435a66bde088b3bbf9c884107872bd9df2d233782e2"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0138.jpg",
+      "location": "render archive",
+      "bytes": 280945,
+      "sha256": "11f24268a4545372ad0896268c71b3a9fa6cecf33b15cfd8bec145b52eefa704",
+      "original_sha256": "ace8fa558ce4b740ee9e4338832cc0426d0eb0fff1b8cf62b7760461ab4098f2"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0139.jpg",
+      "location": "render archive",
+      "bytes": 282991,
+      "sha256": "3d7452c66924e17d82419203434c8487bff83fefd23b231da71a450e5cca99aa",
+      "original_sha256": "cc73246c6301e7cfe045cbb30458ab7d5b11ae12dcb1308a585000d2ca7cdd03"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0140.jpg",
+      "location": "render archive",
+      "bytes": 286290,
+      "sha256": "4bbe99d1928259f7a8675a1ffb27ec88364291a1fd38f024790f383106fd35aa",
+      "original_sha256": "4822cd6ea7b6f18b9fa3cff8ffff8200c0f55ddb410a9edc34dc2ad32d20565d"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0141.jpg",
+      "location": "render archive",
+      "bytes": 287801,
+      "sha256": "aa3693725bda079089e5910948aa65c9678619dd5f846bde348e963a8baa100b",
+      "original_sha256": "aac7b4118566453c14266dafa83b7ca9df87ea30066b6864bf58e99fc970cae5"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0142.jpg",
+      "location": "render archive",
+      "bytes": 290283,
+      "sha256": "a61011918f1c2f61d5f557c5288e77a0b96b7a68a33f01f41d8f4994487c1c09",
+      "original_sha256": "6845bd773ac24a67b702dee3a76909d8220f8d2833d83f1c1fa972e8371cc9d4"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0143.jpg",
+      "location": "render archive",
+      "bytes": 292388,
+      "sha256": "523c10545c6408468522d90f76f8eee47537c6f1577fc8bd94cef3331218d67b",
+      "original_sha256": "db1e5da49081edbfc9679c05a38ba4d2b94b6ad7fbadd89c772dd4efda1923c8"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0144.jpg",
+      "location": "render archive",
+      "bytes": 292436,
+      "sha256": "45f5c7a0dc58eb52e8a8e36b6412e98b5eb752a4f8e3563e844f23c8b1fea954",
+      "original_sha256": "9dcfbd2175c594d656181ceaede7b52f35571adde52644c2fe42da1a361399cd"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0145.jpg",
+      "location": "render archive",
+      "bytes": 294486,
+      "sha256": "564bfd54f1497f5cee86095ae58cb617daf727b68a58d9807ad0ca7814cc5d78",
+      "original_sha256": "c05cefe11c48297690aa798cd7ac62fe6004ac2545d8b60773b4811ecdac22f9"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0146.jpg",
+      "location": "render archive",
+      "bytes": 296231,
+      "sha256": "dd2e03c9f1bfe29d87100da10d32cedb83391ef30d58d2f4a0cf1816ef527eda",
+      "original_sha256": "aa0a6948f3c2ff8fad83f32e437662ab479c9e590091abd97f67f971d94f6585"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0147.jpg",
+      "location": "render archive",
+      "bytes": 296868,
+      "sha256": "a31e625a0708f756d10f4065e0bcb3bb8a6865b14dbeee78d7593e0c21b30c07",
+      "original_sha256": "091ee13aa1add95e1153aedd5d5cf6ebdebe571c2f54249916f8fa72d510d819"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0148.jpg",
+      "location": "render archive",
+      "bytes": 296939,
+      "sha256": "10997b7a294308631cb5df850e08753b882c55963a1348cbc55034f96724dd2a",
+      "original_sha256": "738aed3c4961a953a2b742c4c4bc9d983ffd294ae95152b9e49c2cbe7eee4da5"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0149.jpg",
+      "location": "render archive",
+      "bytes": 298251,
+      "sha256": "42eb7c0262f72dea2f6f04e7a9e10b3b57c7ba2d404c0eeb389d6a30f00a8cc4",
+      "original_sha256": "7ef0e42d335dafe30f4e03dbd0c5bacd1ff5d575fe8e7af3b527ef15640d1848"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0150.jpg",
+      "location": "render archive",
+      "bytes": 299248,
+      "sha256": "ff72350146f96753f67cc32b80e32d6398a561f43a30102fc7d23e619af42c94",
+      "original_sha256": "69202b037a42690b23af4fcfbbf237a0287a963f464770a65324237682877a34"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0151.jpg",
+      "location": "render archive",
+      "bytes": 300952,
+      "sha256": "af5a65fc4fadfa3beec6ec2f27dd0efdbbb044510fa21dce0f974c0b825b9063",
+      "original_sha256": "bce3fae26daad25497f995f1bc43274a39fabf341f8fc43c4d74aae0c9cccd78"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0152.jpg",
+      "location": "render archive",
+      "bytes": 301204,
+      "sha256": "527fb5ac9b732e20657fa716668512e7bced5f1cea6ffc47573e5190f592ba84",
+      "original_sha256": "223721b861b3a9c8db3024e9b6c974a86c913ffd97dfe71fcf9beac20bfbd026"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0153.jpg",
+      "location": "render archive",
+      "bytes": 301196,
+      "sha256": "cc211c443f8f36fc1536b764f92ce292d5649c6b84b5b71991a36f16a6c55d11",
+      "original_sha256": "21a7b02727e4a93bfe597284df0dbd006c2ef3288b4a85ace506299363a96164"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0154.jpg",
+      "location": "render archive",
+      "bytes": 301604,
+      "sha256": "da102eec10a8a5bc891a0b58a186366a745f536b940c52c6700ece7541f9afc1",
+      "original_sha256": "77c2596754ed8331c1177fc14da59da3fa1314f1a61169e1cdcb42b2073a1503"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0155.jpg",
+      "location": "render archive",
+      "bytes": 301887,
+      "sha256": "a97bd378e0fbb543490ced18c409fbbc328969e686d587f3a11db92363dbd8c9",
+      "original_sha256": "e41f0c64981dc8444fd93692db86c85b67e7d139bf4bb868e45dbd9436563f43"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0156.jpg",
+      "location": "render archive",
+      "bytes": 302416,
+      "sha256": "d9478a80336eb844f7165674bbb2a73a2b3b3874e38af8bceafa72fb79fac89e",
+      "original_sha256": "3398747dae0bfca43e5c5aa327021485cb27e0a4c71cd9b7ce55f7337cf1c38b"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0157.jpg",
+      "location": "render archive",
+      "bytes": 302250,
+      "sha256": "3b0427a2305761bc76c3d8960d2e9ffdfa0c35292e482758f3e03e41eff53e04",
+      "original_sha256": "c008ad819e98e3763724f86fb99708fd2677252ed1051c1fef20eb400d3ded87"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0158.jpg",
+      "location": "render archive",
+      "bytes": 302476,
+      "sha256": "fed36a1d7a7431abdaac44e8c118c6b711345932befd7e88a924127a169c4982",
+      "original_sha256": "3454a6d48f3ea666ee8d882d37cb2585e722fb0fa37fbcec68ea091e68ce33b5"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0159.jpg",
+      "location": "render archive",
+      "bytes": 303037,
+      "sha256": "a2f1e976913998125945769edec8a3744e1868bc8acb0d00ae5628b2cee04d73",
+      "original_sha256": "cf4d448d4eead3d8dabe5ea25f93a2ba4394d92d1ec0ecc4a46fb2b0bad00b63"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0160.jpg",
+      "location": "render archive",
+      "bytes": 302853,
+      "sha256": "81adb489e48d4f753201e255c705a6b4cf1ae1db37c8ca414cb93972c6cbeb60",
+      "original_sha256": "10b7f36a416142d5e8a2bf367b9bfd950e3b05389566b177edbe4cdfe0814be1"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0161.jpg",
+      "location": "render archive",
+      "bytes": 302976,
+      "sha256": "df6960f4e63a47e7565b915fb67e30435dd6b324658355f3772fda3c27485131",
+      "original_sha256": "6f7783340e433abc78c84dbcdc5be7bc38da3e983f0bf097c4f14ab3fec862dc"
+    },
+    {
+      "path": "daylight-film/night-pickups/frame_0162.jpg",
+      "location": "render archive",
+      "bytes": 303327,
+      "sha256": "3de2e08fb3600b9658c6775ccdc0ddd2a10f809cfba0b04b611751a314ae60f0",
+      "original_sha256": "9301753cc03ea536363176518ea438a76f4174226a14ce218c936a864ab62fb1"
+    },
+    {
+      "path": "daylight-film/night.log",
+      "location": "render archive",
+      "bytes": 7919,
+      "sha256": "7f0dffded48c7cd637e468d189e5acfe80bd81c1f9b016d72c613072b20ae114",
+      "original_sha256": "9ba9fffbc537ff2bd5276521c0dd0409a92fea3e2a0bd76bc220e3a6bac5baca"
+    },
+    {
+      "path": "daylight-film/packed-check.json",
+      "location": "repository",
+      "bytes": 718,
+      "sha256": "c2f18a37b4f7c0bb2d6ebe8caf690d49e2e26a685a005239338afe3f7a74a4de"
+    },
+    {
+      "path": "daylight-film/packed-check.log",
+      "location": "render archive",
+      "bytes": 478,
+      "sha256": "5302f98aa67b0020532cedb7d6260b08f90c081168207556b618faa03f23e07c",
+      "original_sha256": "3bb8fa95ed64773efca9cfb5dbf23c33c8b249e10a2438dbfdd2341e3a663371"
+    },
+    {
+      "path": "daylight-film/playback-check.json",
+      "location": "repository",
+      "bytes": 1000,
+      "sha256": "fe2fa053321a110af921ae4d055ba9c5d6b275073f4821ec318da508a528b29f"
+    },
+    {
+      "path": "daylight-film/README.md",
+      "location": "repository",
+      "bytes": 4184,
+      "sha256": "b34eb4cdcb080932f07166724ff0e073fa23a48f89a87ff2979bb510b4d67a6b"
+    },
+    {
+      "path": "daylight-film/refine.py",
+      "location": "repository",
+      "bytes": 5020,
+      "sha256": "4c08a6ebb2a3dfdf847db3830606b4ec397417253c12cbb0b93be1ea67b34a45"
+    },
+    {
+      "path": "daylight-film/render.log",
+      "location": "render archive",
+      "bytes": 9402,
+      "sha256": "1d057ce8f33c41a02e4d4eb53ca55569912d0c05cb47d5cf98f9944d41543ae7",
+      "original_sha256": "1f30db7f2ec47cd2baac9bf220f9cc2dd980096fe568a3f0b4699c5417d09eab"
+    },
+    {
+      "path": "daylight-film/render_film.py",
+      "location": "repository",
+      "bytes": 1362,
+      "sha256": "939e615a60b881de9170ad66c42c1d2d663bb33f1b9a200c00dc1f88d6b233f9"
+    },
+    {
+      "path": "daylight-film/set_design.py",
+      "location": "repository",
+      "bytes": 6023,
+      "sha256": "9ce68a50a5e5b2bf4c9d26bf1e8ba7947d666152fc58013eb0b7a3d43da67c51"
+    },
+    {
+      "path": "daylight-film/shell-lacquer.jpg",
+      "location": "repository",
+      "bytes": 50077,
+      "sha256": "e88f2650fb91c8b8ff164b2855760f870c7091a5a45a7de73392d1fe9685728e"
+    },
+    {
+      "path": "daylight-film/thorax-lacquer.jpg",
+      "location": "repository",
+      "bytes": 34285,
+      "sha256": "a3f40572d976683ce3f4afb01aad6bcdee304e2c5d13a9382899c8f211dcd166"
+    },
+    {
+      "path": "daylight-film/verify_film.py",
+      "location": "repository",
+      "bytes": 4678,
+      "sha256": "cd2d283f49f796732423ae81012754968512e393d9756d0c94b3524ec1f71956"
+    },
+    {
+      "path": "daylight-film/woodland.jpg",
+      "location": "repository",
+      "bytes": 92739,
+      "sha256": "3f6412a276e4e46e05c6b70492e97a75bb8e435da088395ade66474d522185ee"
+    },
+    {
+      "path": "daylight-keyframes/01-the-gap.png",
+      "location": "repository",
+      "bytes": 2799846,
+      "sha256": "0b443340d66ac3020bbdb9b8e16b21d1279dbb4b5f5587e3409856bc7c888f4c"
+    },
+    {
+      "path": "daylight-keyframes/02-the-second-bonk.png",
+      "location": "repository",
+      "bytes": 2820652,
+      "sha256": "571731213c97c3285429d8072ce006e85096349657855d95911113aeca13cd0e"
+    },
+    {
+      "path": "daylight-keyframes/keyframe-pair.jpg",
+      "location": "repository",
+      "bytes": 772628,
+      "sha256": "c4f9d1fce6c31474e07df7dd159bb9e725bb0fcda2faa96b18b240357dbe1eae"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "endpoint": "music",
+  "request": {
+    "model_id": "music_v2",
+    "prompt": "15 second original chamber score for a jewel beetle in a forest, tender pizzicato cello walking bass, bassoon answering a celesta, impish silent movie comedy, small and intimate, middle section hushed and luminous, comic space at end. Instrumental, no vocals, no percussion.",
+    "music_length_ms": 15000,
+    "force_instrumental": true
+  },
+  "request_id": null,
+  "sha256": "213ad98a740e2601c489f1f65facd1f57e2f35be3a15fd73346dd7ffeb54cb6c"
+}

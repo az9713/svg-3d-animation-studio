@@ -27,3 +27,5 @@ _site/
 !projects/tooth/downloads/*.zip
 !projects/*/downloads/*-source.zip
 projects/*/frames/
+!projects/a-crack-of-daylight/**/*.zip
+!projects/the-borrowed-minute/**/*.zip

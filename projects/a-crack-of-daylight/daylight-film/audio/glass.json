@@ -1,0 +1,11 @@
+{
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "One single clear pitched hollow BONK on a small thick glass jar, close dry foley, a firm round plunk with a tiny bright glass ring, immediate onset followed by decay. No breaking, no rattling or room sounds.",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.8
+  },
+  "request_id": null,
+  "sha256": "10258f995cf9a92a0392bbe4c73c91376881848bdda7407c3e96cc96ad79bbae"
+}
