@@ -1,0 +1,40 @@
+{
+  "film_sha256": "542846d6797b9b47feb2b5e19920f9d2756e25473dad1e95cb49aa12cea565ae",
+  "bytes": 1440182,
+  "frames": 288,
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration_seconds": 12,
+  "video": "h264",
+  "audio": "aac",
+  "channels": 2,
+  "rate": 48000,
+  "decoded_rms": [
+    0.054698407649993896,
+    0.05926083028316498
+  ],
+  "decoded_peak": 0.8617413640022278,
+  "aac_to_source_pcm_correlation": 0.999729,
+  "browser": {
+    "ended": true,
+    "time": 12,
+    "muted": false,
+    "peak": 0.6544719934463501,
+    "presented": 288,
+    "quality": 288,
+    "dropped": 0
+  },
+  "source_comparison_frames": [
+    39,
+    162,
+    204
+  ],
+  "source_to_decoded_jpeg_psnr_db": [
+    45.64,
+    45.6,
+    45.93
+  ],
+  "maximum_interframe_change_8bit": 3.707,
+  "two_second_excerpt_sha256": "83543d53b1822c365f673f4222ffaaa7a6f242e5aa086e5c9c85ccab74b750c0"
+}

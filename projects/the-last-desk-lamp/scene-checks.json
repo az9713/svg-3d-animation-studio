@@ -1,0 +1,13 @@
+{
+  "max_hinge_separation": 0.00019189752181249378,
+  "max_moth_root_displacement": 0.0,
+  "max_abs_foot_to_page_gap": 2.7045607559061935e-08,
+  "min_shade_to_wing_vertical_clearance": 0.15838372707366943,
+  "head_translation_per_half_frame": 0.02302845379327372,
+  "samples": 575,
+  "frames": 288,
+  "material_edit": "Bell shade with visible ivory lining",
+  "static_camera": true,
+  "blender": "5.3.0",
+  "scope": "Fixed supports, selected contacts and screen continuity. The dynamic model is authored and does not solve general whole-scene collisions."
+}
