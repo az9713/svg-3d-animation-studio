@@ -1,0 +1,40 @@
+{
+  "review": "Actual local Blender samples, two-second proof images, final decoded contact sheet and decoded extraction frame inspected.",
+  "sampled_frames": [
+    1,
+    24,
+    48,
+    64,
+    96,
+    120,
+    139,
+    157,
+    181,
+    188,
+    196,
+    204,
+    212,
+    216,
+    220,
+    240,
+    278,
+    295,
+    322,
+    350,
+    365,
+    384
+  ],
+  "visible_story_checks": {
+    "sword_draw_and_ground_placement": "visible in the repaired actual samples and final decoded sheet",
+    "red_lance_and_pennant": "visible before extraction; one rigid prop throughout",
+    "two_grips_and_boot_tooth_contact": "visually inspected and numerically constrained",
+    "smoke_ring": "visible at frame 278; source pivot repaired",
+    "distinct_blue_dragon_and_shield": "lapis body, curled horn, shield occluded by teeth",
+    "helmet_removal_and_cuffs": "visible final gesture"
+  },
+  "limitations": [
+    "Layered manuscript illustration rather than volumetric sculpt or rigid-body simulation.",
+    "Sleeve rolling is a brief stylized cuff gesture.",
+    "Stereo is decoded and played through a measured unmuted browser pipeline; subjective listening remains a human screening judgment."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "decoded_frames": 48,
+  "unique_frames": 48,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "playback": {
+    "ended": true,
+    "muted": false,
+    "duration": 2,
+    "audioDecodedBytes": 47606
+  }
+}

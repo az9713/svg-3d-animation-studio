@@ -1,0 +1,11 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "Small umbrella opens with one dry mechanical click followed by taut soft fabric unfurling. Close-up isolated foley. No rain or ambience.",
+    "duration_seconds": 1.2
+  },
+  "sha256": "954bb9c7fe519c769efba0bfc0d636ecf7977ff4cdc0008d29a73d416af94bb6",
+  "bytes": 20105
+}

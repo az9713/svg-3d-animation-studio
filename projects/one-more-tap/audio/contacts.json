@@ -1,0 +1,142 @@
+[
+  {
+    "frame": 8,
+    "time": 0.2916666666666667,
+    "source": "shoe",
+    "side": 1,
+    "contact_z": 0.0
+  },
+  {
+    "frame": 15,
+    "time": 0.5833333333333334,
+    "source": "shoe",
+    "side": -1,
+    "contact_z": 0.0
+  },
+  {
+    "frame": 24,
+    "time": 0.9583333333333334,
+    "source": "shoe",
+    "side": -1,
+    "contact_z": 0.0
+  },
+  {
+    "frame": 33,
+    "time": 1.3333333333333333,
+    "source": "hammer",
+    "contact_z": -0.18,
+    "offscreen": true
+  },
+  {
+    "frame": 52,
+    "time": 2.125,
+    "source": "shoe",
+    "side": 1,
+    "contact_z": 0.0
+  },
+  {
+    "frame": 60,
+    "time": 2.4583333333333335,
+    "source": "shoe",
+    "side": -1,
+    "contact_z": 0.0
+  },
+  {
+    "frame": 76,
+    "time": 3.125,
+    "source": "shoe",
+    "side": 1,
+    "contact_z": 0.0
+  },
+  {
+    "frame": 86,
+    "time": 3.5416666666666665,
+    "source": "hammer",
+    "contact_z": -0.18,
+    "offscreen": true
+  },
+  {
+    "frame": 108,
+    "time": 4.458333333333333,
+    "source": "hammer",
+    "contact_z": -0.18,
+    "offscreen": true
+  },
+  {
+    "frame": 119,
+    "time": 4.916666666666667,
+    "source": "hammer",
+    "contact_z": -0.18,
+    "offscreen": true
+  },
+  {
+    "frame": 142,
+    "time": 5.875,
+    "source": "hammer",
+    "contact_z": -0.18,
+    "offscreen": false
+  },
+  {
+    "frame": 154,
+    "time": 6.375,
+    "source": "hammer",
+    "contact_z": -0.18,
+    "offscreen": false
+  },
+  {
+    "frame": 166,
+    "time": 6.875,
+    "source": "hammer",
+    "contact_z": -0.18,
+    "offscreen": false
+  },
+  {
+    "frame": 199,
+    "time": 8.25,
+    "source": "shoe",
+    "side": 1,
+    "contact_z": 0.0
+  },
+  {
+    "frame": 207,
+    "time": 8.583333333333334,
+    "source": "shoe",
+    "side": -1,
+    "contact_z": 0.0
+  },
+  {
+    "frame": 215,
+    "time": 8.916666666666666,
+    "source": "hammer",
+    "contact_z": -0.18,
+    "offscreen": true
+  },
+  {
+    "frame": 223,
+    "time": 9.25,
+    "source": "shoe",
+    "side": 1,
+    "contact_z": 0.0
+  },
+  {
+    "frame": 231,
+    "time": 9.583333333333334,
+    "source": "shoe",
+    "side": -1,
+    "contact_z": 0.0
+  },
+  {
+    "frame": 239,
+    "time": 9.916666666666666,
+    "source": "hammer",
+    "contact_z": -0.18,
+    "offscreen": true
+  },
+  {
+    "frame": 247,
+    "time": 10.25,
+    "source": "hammer",
+    "contact_z": -0.18,
+    "offscreen": true
+  }
+]

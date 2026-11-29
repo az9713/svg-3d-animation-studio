@@ -1,0 +1,166 @@
+{
+  "frames_checked": 384,
+  "eye_world_m": [
+    -1.3996062278747559,
+    -1.4484713077545166,
+    1.6241358518600464
+  ],
+  "all_384_direct_center_paths_blocked": true,
+  "all_217_post_reveal_paths_inside_and_clear": true,
+  "maximum_optical_residual_degrees": 0.03830833920128959,
+  "optical_samples": [
+    {
+      "frame": 1,
+      "direct_center_blocked_by_parapet": true,
+      "reflected_ray_clears_parapet": true,
+      "mirror_hit_local_m": [
+        -1.167819619178772,
+        1.8067748546600342,
+        7.82310962677002e-08
+      ],
+      "inside_active_mirror": false,
+      "reflection_angle_error_degrees": 0.0098911704778757,
+      "reflected_ray_height_m": 3.6566500663757324
+    },
+    {
+      "frame": 96,
+      "direct_center_blocked_by_parapet": true,
+      "reflected_ray_clears_parapet": true,
+      "mirror_hit_local_m": [
+        -1.2364845275878906,
+        1.869170904159546,
+        -1.341104507446289e-07
+      ],
+      "inside_active_mirror": false,
+      "reflection_angle_error_degrees": 0.026169577454781556,
+      "reflected_ray_height_m": 3.7190418243408203
+    },
+    {
+      "frame": 121,
+      "direct_center_blocked_by_parapet": true,
+      "reflected_ray_clears_parapet": true,
+      "mirror_hit_local_m": [
+        -0.7307304739952087,
+        1.230495572090149,
+        2.682209014892578e-07
+      ],
+      "inside_active_mirror": true,
+      "reflection_angle_error_degrees": 0.0,
+      "reflected_ray_height_m": 3.0666797161102295
+    },
+    {
+      "frame": 144,
+      "direct_center_blocked_by_parapet": true,
+      "reflected_ray_clears_parapet": true,
+      "mirror_hit_local_m": [
+        5.3256750106811523e-05,
+        0.03443849831819534,
+        2.3096799850463867e-07
+      ],
+      "inside_active_mirror": true,
+      "reflection_angle_error_degrees": 0.0,
+      "reflected_ray_height_m": 1.8811322450637817
+    },
+    {
+      "frame": 168,
+      "direct_center_blocked_by_parapet": true,
+      "reflected_ray_clears_parapet": true,
+      "mirror_hit_local_m": [
+        0.06743596494197845,
+        -0.06173265725374222,
+        -1.564621925354004e-07
+      ],
+      "inside_active_mirror": true,
+      "reflection_angle_error_degrees": 0.0,
+      "reflected_ray_height_m": 1.7947324514389038
+    },
+    {
+      "frame": 175,
+      "direct_center_blocked_by_parapet": true,
+      "reflected_ray_clears_parapet": true,
+      "mirror_hit_local_m": [
+        0.07002109289169312,
+        -0.060864925384521484,
+        -3.725290298461914e-08
+      ],
+      "inside_active_mirror": true,
+      "reflection_angle_error_degrees": 0.0,
+      "reflected_ray_height_m": 1.7955093383789062
+    },
+    {
+      "frame": 192,
+      "direct_center_blocked_by_parapet": true,
+      "reflected_ray_clears_parapet": true,
+      "mirror_hit_local_m": [
+        0.06615696847438812,
+        -0.04634678736329079,
+        2.9802322387695312e-08
+      ],
+      "inside_active_mirror": true,
+      "reflection_angle_error_degrees": 0.0,
+      "reflected_ray_height_m": 1.808506965637207
+    },
+    {
+      "frame": 264,
+      "direct_center_blocked_by_parapet": true,
+      "reflected_ray_clears_parapet": true,
+      "mirror_hit_local_m": [
+        -0.06543973088264465,
+        0.08797228336334229,
+        3.725290298461914e-08
+      ],
+      "inside_active_mirror": true,
+      "reflection_angle_error_degrees": 0.0,
+      "reflected_ray_height_m": 1.9287588596343994
+    },
+    {
+      "frame": 325,
+      "direct_center_blocked_by_parapet": true,
+      "reflected_ray_clears_parapet": true,
+      "mirror_hit_local_m": [
+        -0.08421790599822998,
+        0.04651704430580139,
+        -4.470348358154297e-08
+      ],
+      "inside_active_mirror": true,
+      "reflection_angle_error_degrees": 0.01850468559863808,
+      "reflected_ray_height_m": 1.8916451930999756
+    },
+    {
+      "frame": 368,
+      "direct_center_blocked_by_parapet": true,
+      "reflected_ray_clears_parapet": true,
+      "mirror_hit_local_m": [
+        0.021588563919067383,
+        -0.02668161690235138,
+        8.195638656616211e-08
+      ],
+      "inside_active_mirror": true,
+      "reflection_angle_error_degrees": 0.0,
+      "reflected_ray_height_m": 1.8261126279830933
+    },
+    {
+      "frame": 384,
+      "direct_center_blocked_by_parapet": true,
+      "reflected_ray_clears_parapet": true,
+      "mirror_hit_local_m": [
+        0.05996382236480713,
+        -0.03902684152126312,
+        -1.4156103134155273e-07
+      ],
+      "inside_active_mirror": true,
+      "reflection_angle_error_degrees": 0.009656563876833684,
+      "reflected_ray_height_m": 1.8150602579116821
+    }
+  ],
+  "cleaner_pivot_grip_max_error_m": 1.1920928955078125e-07,
+  "wheel_floor_contact_z_range_m": [
+    -7.450580596923828e-09,
+    0.0
+  ],
+  "mirror_support_floor_contact_z_range_m": [
+    0.0,
+    0.0
+  ],
+  "scope": "True mirror normal and single ray center, opaque parapet BVH, exact hand endpoint, rendered tyre meshes, support meshes. Not a full collision or biomechanics simulation."
+}

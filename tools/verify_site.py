@@ -3,6 +3,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 import hashlib,json,re,zipfile
+from build_site import SCREENING_FILES, SCREENING_PROJECTS
 
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'_site'
@@ -36,6 +37,15 @@ def main():
             if parts.fragment and target.suffix=='.html':
                 assert parts.fragment in pages[target].ids,('missing anchor',str(path.relative_to(SITE)),link)
             count+=1
+    for slug in sorted(SCREENING_PROJECTS):
+        root = ROOT / "projects" / slug
+        published = SITE / "projects" / slug
+        receipt = json.loads((root / "screening/independent-playback.json").read_bytes())
+        assert digest(published / "film.mp4") == receipt["sha256"], slug
+        assert receipt["frames"] == 384 and receipt["browser"]["ended"], slug
+        expected_files = SCREENING_FILES | {"README.html"}
+        actual_files = {p.relative_to(published).as_posix() for p in published.rglob("*") if p.is_file()}
+        assert actual_files == expected_files, (slug, actual_files ^ expected_files)
     baseline=json.loads((ROOT/'publication/migration-baseline.json').read_text())
     preserved=0
     for old,sha in baseline['butterfly_files'].items():
@@ -85,6 +95,7 @@ def main():
             assert not re.search(r'https://chatgpt\.com/(?:space|c)/|library-file:[A-Za-z0-9_]{12,}',text),('private account reference',path.relative_to(ROOT))
     assert all((ROOT/p/'README.md').is_file() for p in ['projects/butterfly','projects/tooth'])
     report={'passed':True,'html_documents':len(pages),'local_links_and_assets':count,
+            'screening_projects_verified':sorted(SCREENING_PROJECTS),
             'butterfly_files_preserved':preserved,'concepts':30,
             'front_1':[c['id'] for c in concepts if c['pareto_front']==1],
             'accepted_tooth_movie_unchanged':True,'source_zip_inventory_verified':True,

@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "Exactly one isolated small carpenter hammer strike on a wooden board, a single dry firm TOK with immediate onset, quiet short resonance, no other knocks, no music.",
+    "duration_seconds": 0.7,
+    "prompt_influence": 0.9
+  },
+  "request_id": null,
+  "sha256": "10d212b9e9279848203b54ac3237788f23a1baa72440376deda787343499ba8a"
+}

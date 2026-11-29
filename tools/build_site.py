@@ -7,6 +7,13 @@ import markdown
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'_site'
 SKIP={'.git','.reliability-work','__pycache__','dist','frames'}
+SCREENING_PROJECTS = {
+    "lantern-shoal", "ocean-downstairs", "open-wide", "one-more-tap", "chance-of-fingers",
+}
+SCREENING_FILES = {
+    "index.html", "README.md", "film.mp4", "proof.mp4",
+    "screening/poster.jpg", "screening/decoded-storyboard.jpg",
+}
 
 def write_utf8(path,text):
     path.write_bytes(text.encode('utf8'))
@@ -63,6 +70,14 @@ def main():
     (OUT/'.studio-build').write_text('Animation studio static build')
     for folder in ['projects','docs','assets','publication','production']:
         for source in (ROOT/folder).rglob('*'):
+            relative = source.relative_to(ROOT/folder)
+            if folder == "production" and relative.parts[0] == "five-film-screening":
+                if relative.as_posix() != "five-film-screening/Screening-notes.md":
+                    continue
+            if folder == "projects" and relative.parts[0] in SCREENING_PROJECTS:
+                # The project pages link to GitHub for source and bulk render downloads.
+                if "/".join(relative.parts[1:]) not in SCREENING_FILES:
+                    continue
             if source.is_file() and not any(p in SKIP for p in source.parts) and source.suffix not in {'.pyc','.log'}:
                 destination=OUT/source.relative_to(ROOT)
                 destination.parent.mkdir(parents=True,exist_ok=True)

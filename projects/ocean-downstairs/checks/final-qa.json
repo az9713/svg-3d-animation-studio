@@ -1,0 +1,35 @@
+{
+  "title": "An Ocean Downstairs",
+  "sha256": "08c2061743999d636a2d2a1372a821f365048dbc5f478109137473e9233a456f",
+  "dimensions": [
+    1280,
+    720
+  ],
+  "fps": "24/1",
+  "decoded_frames": 384,
+  "duration_seconds": 16.0,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "sample_rate": 48000,
+  "decoded_audio_frames": 768000,
+  "audio_peak": 0.6540523767471313,
+  "audio_rms_per_channel": [
+    0.08298397809267044,
+    0.08416932076215744
+  ],
+  "stereo_difference_rms": 0.05918460339307785,
+  "unique_decoded_frame_fingerprints": 384,
+  "browser_unmuted_playback": {
+    "ended": true,
+    "seconds": 16,
+    "muted": false,
+    "volume": 1,
+    "audioDecodedBytes": 390318,
+    "droppedFrames": 0
+  },
+  "proof_decoded_frames": 48,
+  "film_bytes": 2098870,
+  "master_bytes": 3383189,
+  "qa_scope": "Actual encoded MP4 decoded completely; browser ran unmuted to end. This is programmatic playback verification, not a claim of human listening."
+}

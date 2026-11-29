@@ -1,0 +1,64 @@
+{
+  "file": "film.mp4",
+  "sha256": "904467bc58a9478e18cc788b17b00f8f6ff43bd5fef8284c790ad0735d2c94ba",
+  "bytes": 1180507,
+  "decoded_frames": 384,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "fps": "24/1",
+  "duration": 16.0,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "audio_sample_rate": "48000",
+  "strict_ffmpeg_full_decode": "passed",
+  "unique_decoded_frame_fingerprints": 383,
+  "largest_mean_frame_change": 5.942901234567901,
+  "keyframe_psnr_db": {
+    "64": 34.74865957604871,
+    "181": 34.79219392421237,
+    "365": 34.54909004143635
+  },
+  "audio_rms_per_channel": [
+    0.0599026158452034,
+    0.066665880382061
+  ],
+  "audio_peak": 0.6011843681335449,
+  "stereo_difference_rms": 0.03793987259268761,
+  "browser_stereo_playback": {
+    "ended": true,
+    "seconds": 16,
+    "muted": false,
+    "volume": 1,
+    "decodedAudioBytes": 312784,
+    "stereoPeakRMS": [
+      0.2156320471440507,
+      0.2447530551142212
+    ],
+    "audibleSamples": [
+      179,
+      177
+    ],
+    "samples": 204,
+    "dropped": 0
+  },
+  "proof": {
+    "file": "proof.mp4",
+    "sha256": "af8a6fb69a6e12840c6c9d22035b697196d32aad1fdd14735b059d1aeff5ea07",
+    "bytes": 351538,
+    "decoded_frames": 48,
+    "dimensions": [
+      1280,
+      720
+    ],
+    "fps": "24/1",
+    "duration": 2.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "audio_sample_rate": "48000",
+    "strict_ffmpeg_full_decode": "passed"
+  }
+}

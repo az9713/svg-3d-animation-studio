@@ -1,0 +1,247 @@
+[
+  {
+    "file": "01-the-inconvenience.png",
+    "bytes": 768285,
+    "sha256": "5b784e6f9d2453aba20940aee32441dfec40f184f53361b42206eed4061eb47d"
+  },
+  {
+    "file": "02-the-heave.png",
+    "bytes": 763068,
+    "sha256": "394eae3c175e7e9bb4daed18f45dd10dd4ac7421eeaaf6560b4313630278917f"
+  },
+  {
+    "file": "03-the-next-patient.png",
+    "bytes": 766608,
+    "sha256": "21fa449bd70a33d37b556978252649aae8f723b669dc44b53c147bb9a8f559ad"
+  },
+  {
+    "file": "art/01-the-inconvenience.svg",
+    "bytes": 71231,
+    "sha256": "fe45b2cf52e8eb41ea632deb46847091ed89efd78146732f890172ee0183b526"
+  },
+  {
+    "file": "art/02-the-heave.svg",
+    "bytes": 71238,
+    "sha256": "f15a4ac039691f4e300909b330d089655562df562672e8d7fc3bd4071e5ad1b0"
+  },
+  {
+    "file": "art/03-the-next-patient.svg",
+    "bytes": 81053,
+    "sha256": "3ce04ef4b83368426e18bc2f7b129b8a903623bebc9fdcb8df60eac00325f2a2"
+  },
+  {
+    "file": "art/master.json",
+    "bytes": 469201,
+    "sha256": "6661304326dec81b3b1fe2f8efaf665f18ec5aafbe9ebd938ac060683cccd8dd"
+  },
+  {
+    "file": "audio/armor.json",
+    "bytes": 493,
+    "sha256": "13bad86fbf4e1ab2fb64e05b20ee41779531da0704c4cff1e94093c22d62d1b2"
+  },
+  {
+    "file": "audio/armor.mp3",
+    "bytes": 26792,
+    "sha256": "41cae1ef50588401b6eab1018927c4183d602ecea264d8d67870b7b205ca22fd"
+  },
+  {
+    "file": "audio/cues.json",
+    "bytes": 1012,
+    "sha256": "c7a9dc0611e925ef77ef94651d60200e043203ddf599029c79b5a21ed0dab2cc"
+  },
+  {
+    "file": "audio/heave.json",
+    "bytes": 527,
+    "sha256": "6e0b898b0d15ab822cb8e4b18783f9ae4ba3be0c07bf23ade7026e442767dc0e"
+  },
+  {
+    "file": "audio/heave.mp3",
+    "bytes": 48944,
+    "sha256": "473d1307166418d83191b02f98a4a66f645ce2c8d1fab650662e82859d4c2c68"
+  },
+  {
+    "file": "audio/mix-measurements.json",
+    "bytes": 236,
+    "sha256": "3ecdd8dbd254509c8e1914ede831de69b6109347c2469e6eb62935f190fdcdeb"
+  },
+  {
+    "file": "audio/put-down.json",
+    "bytes": 452,
+    "sha256": "eda9bc2bbcdd6272270afa3b17a3e4a336e3ae9af3acf9ecb2c136fdb71ea121"
+  },
+  {
+    "file": "audio/put-down.mp3",
+    "bytes": 13835,
+    "sha256": "865433e3f457634dd29d91cd519bb6a49086fe7315fd6cb9555484fa1950def7"
+  },
+  {
+    "file": "audio/score.json",
+    "bytes": 720,
+    "sha256": "e345a255e5b7060af142b633d2697d99d339411d610585aaff8afa029ce92364"
+  },
+  {
+    "file": "audio/score.mp3",
+    "bytes": 384812,
+    "sha256": "d837d6c50458ba0e4e3e05f7ca722628674c93675d8606bf6e729fc456dd9d10"
+  },
+  {
+    "file": "audio/sigh.json",
+    "bytes": 476,
+    "sha256": "27c4df7f25d9e818fd35621fee191a8a659bdf6cec2a54bf16f80e584fbb90eb"
+  },
+  {
+    "file": "audio/sigh.mp3",
+    "bytes": 29300,
+    "sha256": "39ecc9768df7e538dde7fa92bc6bfcbe1eef48130edcea8688e5c8b77ebf5297"
+  },
+  {
+    "file": "audio/steel.json",
+    "bytes": 435,
+    "sha256": "db31d52b70c8833b33c0bb9a12d436070422cc966eea6c923a056ea5130c3015"
+  },
+  {
+    "file": "audio/steel.mp3",
+    "bytes": 23030,
+    "sha256": "00f949d9549f65303b77ff17b2c5c3ec89571dbf649c5e02fec8591255785ee9"
+  },
+  {
+    "file": "audio/steps.json",
+    "bytes": 450,
+    "sha256": "e912912ffe550f37e8008fefb8842d780a4d56b372d2f4918252aada11630b1b"
+  },
+  {
+    "file": "audio/steps.mp3",
+    "bytes": 33061,
+    "sha256": "1f5d1049cf2afa050dc33bf45e42f6ea1b646766720a581112503b8f8efe0320"
+  },
+  {
+    "file": "audio_build.py",
+    "bytes": 4408,
+    "sha256": "4e88b4ae80b8bb8728d2d380956d91418801d84f29a95fb84c8496697a93bd6f"
+  },
+  {
+    "file": "author.py",
+    "bytes": 18496,
+    "sha256": "4a2986bbea84f3b1a9fc6b74fa99bcac4b9685d3af961ffa4776e36cfc2f3078"
+  },
+  {
+    "file": "build.py",
+    "bytes": 5497,
+    "sha256": "87ea8f8d37c27fb7baf4e10c60dc30c1efb00d595143a27d40545d720250f51f"
+  },
+  {
+    "file": "check_editable.py",
+    "bytes": 2557,
+    "sha256": "d6cc8d45f35c73bd53c1f3b90d3851ef904f13ff9fdc11986249026c6aaf835a"
+  },
+  {
+    "file": "contact-sheet.jpg",
+    "bytes": 445495,
+    "sha256": "438e8cf076ee48fbdf090b4b9066b10f4a02ea2d7d284fe844b105945ae5bb87"
+  },
+  {
+    "file": "finish.py",
+    "bytes": 1895,
+    "sha256": "839d046ebd2a0b59e14204e9e405afa4b78570176e7f25432273ebbd038a7775"
+  },
+  {
+    "file": "motion.py",
+    "bytes": 7644,
+    "sha256": "759465f7eb6528cb5891fbd3cac6e48378f6e1e96ad7ac91469db9c903d58835"
+  },
+  {
+    "file": "Open Wide, Your Majesty.blend",
+    "bytes": 3597253,
+    "sha256": "3f3527893de2e1ebbc709fe40798e6b6f22f3f85103df4ca04fbd5510a7af580"
+  },
+  {
+    "file": "pack_scene.py",
+    "bytes": 2072,
+    "sha256": "78d0331be898bec4f7d8996cea0947acdd2e2c9e6212db7ec93bc5fe21674862"
+  },
+  {
+    "file": "package.py",
+    "bytes": 1793,
+    "sha256": "902042fcf9c269a8167d75f0db3f2562b7b3f74c88875efde988a71275187d7c"
+  },
+  {
+    "file": "physical_tests.py",
+    "bytes": 2270,
+    "sha256": "5089c8834bc8a534d18e17b59c39d3b3d4b1118b33d9c654255dc92628479e25"
+  },
+  {
+    "file": "portable_check.py",
+    "bytes": 1073,
+    "sha256": "45a7784b122bfae80be554d5647b2c93912beb0e76674d6fcd728d6f8aa1ce92"
+  },
+  {
+    "file": "proof.mp4",
+    "bytes": 351538,
+    "sha256": "af8a6fb69a6e12840c6c9d22035b697196d32aad1fdd14735b059d1aeff5ea07"
+  },
+  {
+    "file": "qa/editability.json",
+    "bytes": 1123,
+    "sha256": "4266bd762870334c137913fcf702561567189b778fc43c2554d1bb43e1bcf73a"
+  },
+  {
+    "file": "qa/master-verification.json",
+    "bytes": 395,
+    "sha256": "f7e02de3ce8e11cc6a0239261adc0fb81786a6cf461b845a8d14a7e3f30eabd3"
+  },
+  {
+    "file": "qa/packed-scene.json",
+    "bytes": 290,
+    "sha256": "4a6bc2f03843d229ba35d22480883f68c811853a518c61e3c98a2d8d8b364097"
+  },
+  {
+    "file": "qa/physical-tests.json",
+    "bytes": 1288,
+    "sha256": "c7a72e6c1a75381cdb27f07496d88a3c3eac8a033efc5b5582de731761fb1872"
+  },
+  {
+    "file": "qa/portable-scene.json",
+    "bytes": 415,
+    "sha256": "f26c9bca28eae9e02d0b5640d9349347f2099774249b1fb639d246ea7d52e535"
+  },
+  {
+    "file": "qa/proof-contact-sheet.jpg",
+    "bytes": 199617,
+    "sha256": "95e669b33ca46eab3c842977c65d5cc7329fed53c125d421ab8a20876bdb9612"
+  },
+  {
+    "file": "qa/svg-validation.json",
+    "bytes": 1653,
+    "sha256": "ecaf85c3ea32d00aedc164f2c560315f8ed262bd80f7ebf71ae9e152700ff44a"
+  },
+  {
+    "file": "qa/video-verification.json",
+    "bytes": 1539,
+    "sha256": "d964d724883cf639672305df74183c945afd465935980d9ac5054bdb5ff0f752"
+  },
+  {
+    "file": "qa/visual-review.json",
+    "bytes": 1235,
+    "sha256": "0f1b4ccb4cfd1502e08d476d2b77a2f5cb300be240defb242866ff253aaee582"
+  },
+  {
+    "file": "qa_video.py",
+    "bytes": 5284,
+    "sha256": "874dab017028b6d7545b82959b9e5ebfde5a2191242b1a8f7e7aeb4a5214ec8f"
+  },
+  {
+    "file": "README.md",
+    "bytes": 10347,
+    "sha256": "e1e0180d459a7806d00453e4ea2c061f3a9900762b8a45cad8c0fdc5a09fc0ac"
+  },
+  {
+    "file": "render.py",
+    "bytes": 696,
+    "sha256": "66daf8b1f8a45978d5ffe5f52a378afe86ec03bbbecfea1f1098c1796ecbabe4"
+  },
+  {
+    "file": "validate_svg.py",
+    "bytes": 1959,
+    "sha256": "78327c026f9d6dfe9a980f8bb68443d351ee031cb08941db287ca53acc56bb0e"
+  }
+]

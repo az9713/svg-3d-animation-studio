@@ -1,0 +1,23 @@
+{
+  "proof_median_seconds": 14.92,
+  "resumed_render_last_10_median_seconds": 6.5649999999999995,
+  "last_10_frame_times_seconds": [
+    6.42,
+    6.46,
+    6.42,
+    7.89,
+    6.77,
+    6.97,
+    6.13,
+    7.04,
+    6.67,
+    6.38
+  ],
+  "backend_selection": "compute_device_type=OPTIX; only devices of type OPTIX enabled; runtime cycles.device=GPU",
+  "earlier_snapshot_native_frames": 170,
+  "final_native_frames": 384,
+  "final_shot_samples": 48,
+  "final_shot_denoiser": "OPTIX",
+  "final_shot_median_frame_seconds": 3.27,
+  "appearance_check": "Full-resolution controlled comparison and actual encoded output inspected"
+}

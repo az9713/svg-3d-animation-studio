@@ -1,0 +1,17 @@
+{
+  "blender": "5.3.0",
+  "objects": 619,
+  "meshes": 482,
+  "curves": 81,
+  "cameras": 4,
+  "actions": 36,
+  "scenes": [
+    {
+      "name": "Scene",
+      "start": 1,
+      "end": 384,
+      "fps": 24
+    }
+  ],
+  "unpacked_files": []
+}

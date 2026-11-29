@@ -1,0 +1,65 @@
+[
+  {
+    "source": "score",
+    "start": 0,
+    "duration": 16.0,
+    "gain": 0.3,
+    "pan": 0
+  },
+  {
+    "source": "steel",
+    "start": 0.35,
+    "duration": 1.36,
+    "gain": 0.35,
+    "pan": -0.3
+  },
+  {
+    "source": "put-down",
+    "start": 3.45,
+    "duration": 0.8,
+    "gain": 0.3,
+    "pan": -0.5
+  },
+  {
+    "source": "steps",
+    "start": 0.1,
+    "duration": 1.5,
+    "gain": 0.2,
+    "pan": 0.5
+  },
+  {
+    "source": "heave",
+    "start": 6.05,
+    "duration": 3.0,
+    "gain": 0.5,
+    "pan": 0.1
+  },
+  {
+    "source": "put-down",
+    "start": 11.4,
+    "duration": 0.6,
+    "gain": 0.2,
+    "pan": -0.4
+  },
+  {
+    "source": "sigh",
+    "start": 10.7,
+    "duration": 1.76,
+    "gain": 0.6,
+    "pan": 0.35
+  },
+  {
+    "source": "steps",
+    "start": 12.1,
+    "duration": 2.0,
+    "gain": 0.3,
+    "pan": 0.6
+  },
+  {
+    "source": "armor",
+    "start": 13.7,
+    "duration": 1.6,
+    "gain": 0.45,
+    "pan": -0.25
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "reviewer": "Production self-review",
+  "scope": "The SVG ocean banner adapts the red, ivory and bronze wave emblem in the supplied museum painting. The wheelchair inlay is exported from the actual saved Blender Bezier handles. Character sculpts are documented separately as a miniature adaptation.",
+  "rubric": "svg-3d-design 0.1.2 / svg-fidelity-rubric.md, ordinary illustration",
+  "criteria": [
+    {"criterion":"Composition, silhouette and proportions","grade":2,"observation":"Vertical banner, thin border and three broad wave bands preserve the original motif. The upper curl is abstracted as a separate sun disc."},
+    {"criterion":"Identity, anatomy and contact","grade":2,"observation":"Ocean wave identity is clear; grouped wave paths remain continuous and separately editable. The inlay is attached to the persistent chair assembly."},
+    {"criterion":"Color regions and palette","grade":2,"observation":"Vermilion field, warm ivory waves and bronze edging retain the painting's warm/cool hierarchy."},
+    {"criterion":"Volume, layering and edge character","grade":2,"observation":"Economical flat banner surfaces receive scene illumination; smooth vector contours and separate bronze 3D inlay curves remain legible at film size."},
+    {"criterion":"Selective detail and visual rhythm","grade":2,"observation":"Three repeated wave bands carry the defining rhythm. Painted distress and architectural ornament are simplified in the miniature treatment."}
+  ],
+  "practical_validation": "Bundled SVG budget helper passed all three actual PNG exports. Unique IDs and viewBoxes passed. A saved group-translation edit changed 19124 pixels and retained all wave elements.",
+  "limitation": "This is an adapted emblem and sculpted miniature production, without a claim of pixel-exact reconstruction or independent visual review."
+}

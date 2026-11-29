@@ -1,0 +1,45 @@
+{
+  "videos": [
+    {
+      "movie": "lantern-shoal/film.mp4",
+      "duration": 16,
+      "width": 1280,
+      "height": 720,
+      "controls": true,
+      "poster": "screening/lantern-shoal/poster.jpg"
+    },
+    {
+      "movie": "ocean-downstairs/film.mp4",
+      "duration": 16,
+      "width": 1280,
+      "height": 720,
+      "controls": true,
+      "poster": "screening/ocean-downstairs/poster.jpg"
+    },
+    {
+      "movie": "open-wide/film.mp4",
+      "duration": 16,
+      "width": 1280,
+      "height": 720,
+      "controls": true,
+      "poster": "screening/open-wide/poster.jpg"
+    },
+    {
+      "movie": "one-more-tap/film.mp4",
+      "duration": 16,
+      "width": 1280,
+      "height": 720,
+      "controls": true,
+      "poster": "screening/one-more-tap/poster.jpg"
+    },
+    {
+      "movie": "chance-of-fingers/film.mp4",
+      "duration": 16,
+      "width": 1280,
+      "height": 720,
+      "controls": true,
+      "poster": "screening/chance-of-fingers/poster.jpg"
+    }
+  ],
+  "verified_download_links": 30
+}

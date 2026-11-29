@@ -1,0 +1,55 @@
+{
+  "tag": "five-film-screening",
+  "public_files_compared_to_project_secret_values": true,
+  "render_archives_verified_member_by_member": true,
+  "film_bytes_match_original_delivery": true,
+  "native_verification": "five-film-native-check.json",
+  "screening_verification": "five-film-screening-playback.json",
+  "projects": [
+    {
+      "project": "lantern-shoal",
+      "film_sha256": "4e0fe208c0f79dba1360c0e93fc881ebd9b53b1905667bfe3ce87487206a60ce",
+      "tracked_production_paths": 150,
+      "archive_paths": 446,
+      "release_file": "lantern-shoal-render-archive.zip",
+      "release_sha256": "d2ab0bcad0ccd5970f635f5627326b1a42187fef1a88831f42f8d55737436bd5",
+      "release_bytes": 616704214
+    },
+    {
+      "project": "ocean-downstairs",
+      "film_sha256": "08c2061743999d636a2d2a1372a821f365048dbc5f478109137473e9233a456f",
+      "tracked_production_paths": 115,
+      "archive_paths": 474,
+      "release_file": "ocean-downstairs-render-archive.zip",
+      "release_sha256": "a1557c1571203e0480ee74d8b9b08cceab674394dba3824cf336511ece3e48c0",
+      "release_bytes": 474671325
+    },
+    {
+      "project": "open-wide",
+      "film_sha256": "904467bc58a9478e18cc788b17b00f8f6ff43bd5fef8284c790ad0735d2c94ba",
+      "tracked_production_paths": 73,
+      "archive_paths": 393,
+      "release_file": "open-wide-render-archive.zip",
+      "release_sha256": "8ce4eba89ab34d594a648cdd3baf77a3e75f989fa4d5d5ba7b247e9bcf000d68",
+      "release_bytes": 296244042
+    },
+    {
+      "project": "one-more-tap",
+      "film_sha256": "6ff91c213d730cc702c04ece0459a1d3d3a69ef348d4af5b6fd59bc5121091a6",
+      "tracked_production_paths": 74,
+      "archive_paths": 528,
+      "release_file": "one-more-tap-render-archive.zip",
+      "release_sha256": "a95501e0a22b4ae0bc09316c9f3d9948a3446d71e2a6f5b1843b443e5a67b0be",
+      "release_bytes": 75919581
+    },
+    {
+      "project": "chance-of-fingers",
+      "film_sha256": "a45cb81e03592693fd97f8315c3e4fb45e5c221fad9f42ba7a0368efe3ecc625",
+      "tracked_production_paths": 95,
+      "archive_paths": 1179,
+      "release_file": "chance-of-fingers-render-archive.zip",
+      "release_sha256": "ad88aba2f84a62598f68429c33143a7c20a9fd2c91400c310784cf7ca956abaa",
+      "release_bytes": 1262916517
+    }
+  ]
+}

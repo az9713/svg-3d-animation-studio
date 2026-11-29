@@ -1,0 +1,32 @@
+[
+  {
+    "svg": "01-the-inconvenience.svg",
+    "png": "01-the-inconvenience.png",
+    "svg_bytes": 71231,
+    "png_bytes": 96233,
+    "unique_ids": 31,
+    "embedded_rasters": 0,
+    "validator": "Installed SVG & 3D Design check_svg_budget.py",
+    "helper_output": "{\n  \"svg_bytes\": 71231,\n  \"png_bytes\": 96233,\n  \"svg_to_png_ratio\": 0.7402,\n  \"png_width\": 1280,\n  \"png_height\": 720,\n  \"expected_width\": 1280,\n  \"expected_height\": 720,\n  \"dimensions_match\": true,\n  \"within_budget\": true,\n  \"passed\": true\n}"
+  },
+  {
+    "svg": "02-the-heave.svg",
+    "png": "02-the-heave.png",
+    "svg_bytes": 71238,
+    "png_bytes": 95980,
+    "unique_ids": 31,
+    "embedded_rasters": 0,
+    "validator": "Installed SVG & 3D Design check_svg_budget.py",
+    "helper_output": "{\n  \"svg_bytes\": 71238,\n  \"png_bytes\": 95980,\n  \"svg_to_png_ratio\": 0.7422,\n  \"png_width\": 1280,\n  \"png_height\": 720,\n  \"expected_width\": 1280,\n  \"expected_height\": 720,\n  \"dimensions_match\": true,\n  \"within_budget\": true,\n  \"passed\": true\n}"
+  },
+  {
+    "svg": "03-the-next-patient.svg",
+    "png": "03-the-next-patient.png",
+    "svg_bytes": 81053,
+    "png_bytes": 97860,
+    "unique_ids": 40,
+    "embedded_rasters": 0,
+    "validator": "Installed SVG & 3D Design check_svg_budget.py",
+    "helper_output": "{\n  \"svg_bytes\": 81053,\n  \"png_bytes\": 97860,\n  \"svg_to_png_ratio\": 0.8283,\n  \"png_width\": 1280,\n  \"png_height\": 720,\n  \"expected_width\": 1280,\n  \"expected_height\": 720,\n  \"dimensions_match\": true,\n  \"within_budget\": true,\n  \"passed\": true\n}"
+  }
+]

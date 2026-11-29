@@ -1,0 +1,29 @@
+{
+  "frames_audited": 384,
+  "render_size": [
+    1280,
+    720
+  ],
+  "fps": 24,
+  "assembly_anchor_matrix_max_error": 3.5762786865234375e-07,
+  "plinth_min_table_clearance_scene_units": 0.030000011920928937,
+  "plinth_min_table_clearance_mm": 0.7500002980232234,
+  "snow_max_outer_penetration_scene_units": -0.06499947510665205,
+  "snow_mean_path_length_after_globe_stop_frames_240_264": 0.30598836673642693,
+  "snow_upward_steps_after_300": 21,
+  "snow_on_low_stage_at_end_count": 26,
+  "snow_total": 185,
+  "glass_nonmanifold_edges": 0,
+  "glass_signed_volume": 5.508213537653205,
+  "svg_letter_curve_count": 14,
+  "packed_sounds": [
+    {
+      "name": "mix.wav",
+      "packed": true
+    }
+  ],
+  "external_images": [],
+  "passed": true,
+  "felt_pad_min_table_clearance_mm": 2.682209010451686e-07,
+  "packed_audio_matches_master": true
+}

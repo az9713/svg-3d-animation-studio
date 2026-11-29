@@ -1,0 +1,23 @@
+{
+  "blender": "5.3.0",
+  "objects": 1368,
+  "meshes": 666,
+  "curves": 664,
+  "cameras": 1,
+  "actions": 37,
+  "scenes": [
+    {
+      "name": "Master \u2022 picture and stereo",
+      "start": 1,
+      "end": 384,
+      "fps": 24
+    },
+    {
+      "name": "Open Wide \u2022 editable manuscript stage",
+      "start": 1,
+      "end": 384,
+      "fps": 24
+    }
+  ],
+  "unpacked_files": []
+}

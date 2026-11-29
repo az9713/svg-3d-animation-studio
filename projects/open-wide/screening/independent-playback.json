@@ -1,0 +1,22 @@
+{
+  "title": "Open Wide, Your Majesty",
+  "sha256": "904467bc58a9478e18cc788b17b00f8f6ff43bd5fef8284c790ad0735d2c94ba",
+  "duration": "16.000000",
+  "frames": 384,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "frame_rate": "24/1",
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "decoded_frame_fingerprints": 383,
+  "browser": {
+    "ended": true,
+    "seconds": 16,
+    "muted": false,
+    "dropped": 0,
+    "audioBytes": 312784
+  },
+  "receipt_sha256": "358f59f68bd37b4dcfb11b8eb6568b1d391fdadbd9bfaf3667d11af67f02a2c8"
+}

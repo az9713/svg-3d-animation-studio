@@ -1,0 +1,22 @@
+{
+  "decoded_frames": 48,
+  "duration_seconds": 2.0,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "stereo_channels": 2,
+  "effect_attacks": {
+    "tap": {
+      "trimmed_peak_ms": 1.7083333333333333,
+      "first_10ms_peak": 1.0,
+      "peak": 1.0
+    },
+    "hammer": {
+      "trimmed_peak_ms": 0.7708333333333334,
+      "first_10ms_peak": 1.0,
+      "peak": 1.0
+    }
+  },
+  "decode_errors": 0
+}

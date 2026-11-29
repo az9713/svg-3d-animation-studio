@@ -1,0 +1,30 @@
+{
+  "packed_images": [
+    {
+      "name": "reference.png",
+      "packed": true,
+      "source": "FILE"
+    },
+    {
+      "name": "wave-emblem.png",
+      "packed": true,
+      "source": "FILE"
+    }
+  ],
+  "packed_fonts": [
+    {
+      "name": "Georgia Regular",
+      "packed": true
+    }
+  ],
+  "mesh_objects": 482,
+  "curve_objects": 80,
+  "animation_frames": 384,
+  "external_files_required_for_render": [],
+  "svg_elements": [
+    "wave-one",
+    "wave-two",
+    "wave-three"
+  ],
+  "reopen": "Saved file reopened with --factory-startup, no add-ons required"
+}

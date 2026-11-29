@@ -1,0 +1,37 @@
+{
+  "frame": 300,
+  "device": "OptiX GPU",
+  "samples": 12,
+  "threads": 4,
+  "denoising_use_gpu": false,
+  "runs": [
+    {
+      "label": "oidn-first",
+      "denoiser": "OPENIMAGEDENOISE",
+      "seconds": 20.448341131210327
+    },
+    {
+      "label": "optix",
+      "denoiser": "OPTIX",
+      "seconds": 1.538316011428833
+    },
+    {
+      "label": "oidn-repeat",
+      "denoiser": "OPENIMAGEDENOISE",
+      "seconds": 16.721168279647827
+    },
+    {
+      "label": "optix-48",
+      "denoiser": "OPTIX",
+      "samples": 48,
+      "seconds": 4.2675511837005615
+    }
+  ],
+  "scope": "Normal Ocean render stopped. Other films continued on the shared GPU; timings are sequential controls, not a claim of exclusive machine access.",
+  "appearance_comparison": {
+    "mean_absolute_channel_difference_8bit": 1.0976674623842593,
+    "rms_channel_difference_8bit": 2.4718624162717577,
+    "review": "Compared actual full-resolution image, bronze edges, faces, curls, mirror ray and contact shadows. 48-sample OptiX retains the intended clean miniature look."
+  },
+  "decision": "Preserve frames 1-288 with OIDN; use 48-sample OptiX throughout final camera shot 289-384. Completed final-shot OIDN keyframes preserved in benchmark directory; final delivery re-renders those frames consistently."
+}

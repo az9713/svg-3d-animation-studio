@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialogue,Georgia,25,&H00FFFFFF,&H000000FF,&H00302419,&H80000000,0,0,0,0,100,100,0,0,1,1.6,0.7,2,60,60,28,1
+Style: Title,Georgia,30,&H00E2F1FF,&H000000FF,&H00302419,&H80000000,0,0,0,0,100,100,1,0,1,1,0.7,8,60,60,25,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.90,Title,,0,0,0,,{\fad(120,160)}AN OCEAN DOWNSTAIRS
+Dialogue: 0,0:00:00.95,0:00:02.10,Dialogue,,0,0,0,,Come see the ray!
+Dialogue: 0,0:00:05.25,0:00:06.65,Dialogue,,0,0,0,,Back a bit. Stop!
+Dialogue: 0,0:00:08.15,0:00:10.00,Dialogue,,0,0,0,,You can fly with it down here!

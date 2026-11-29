@@ -1,0 +1,16 @@
+{
+  "sample_findings": [
+    "Initial high reveal camera placed reflected ray against upper border",
+    "Cleaner default arms did not grip trunnion",
+    "Direct central eye-ray line narrowly cleared initial parapet",
+    "Girl final expression faced away from camera"
+  ],
+  "repairs": [
+    "Lower reveal and final cameras into same specular cone as seated eye",
+    "Pose both persistent arm rigs to actual moving panel and trunnion coordinates",
+    "Raise fixed opaque parapet 0.40 m",
+    "Turn head towards returning followers for readable grin",
+    "Returning stair contacts derived from real tread heights",
+    "Use separate editable wave curve elements on wheelchair back"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "file": "film-master.mp4",
+  "sha256": "02549580bd7ed8704c475c881ebf84c5c5f0584747e42810719eb270f5759c2f",
+  "bytes": 1952573,
+  "decoded_frames": 384,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "fps": "24/1",
+  "duration": 16.0,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "audio_sample_rate": "48000",
+  "strict_ffmpeg_full_decode": "passed"
+}

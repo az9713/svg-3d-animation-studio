@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "duration_seconds": 2,
+    "text": "Small wooden kite reel spinning and ratcheting under tension, taut cord with a brief crisp paper kite snap in wind, intimate foley, no music.",
+    "prompt_influence": 0.8
+  },
+  "request_id": null,
+  "sha256": "81cb4bd1f2dad78e82886c060115594470f0e553c1ed297cab3304b024b0b429"
+}

@@ -1,0 +1,16 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "text-to-speech/EXAVITQu4vr4xnSDxMaL",
+  "request": {
+    "text": "Dad\u2019s on the pier!",
+    "model_id": "eleven_multilingual_v2",
+    "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.7,
+      "style": 0.65,
+      "speed": 1.12
+    }
+  },
+  "request_id": null,
+  "sha256": "a35ea46712da0f1fc434d8d8ca10caf15c881d4d1c6c74eee26367cdc2a7da48"
+}

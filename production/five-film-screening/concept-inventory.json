@@ -1,0 +1,38 @@
+[
+  {
+    "project": "lantern-shoal",
+    "file": "concept/reference.png",
+    "sha256": "9e57b4ed19bcb287bd02305deb62ee78b3f73eacc8bdea9976775645842b6442",
+    "source_stage": "references"
+  },
+  {
+    "project": "lantern-shoal",
+    "file": "concept/style-study.svg",
+    "sha256": "ee5fc2e629de1dbe2027f4084f79d8984527f240cdc56eb1a82fa9e8b2eff6c1",
+    "source_stage": "vector"
+  },
+  {
+    "project": "lantern-shoal",
+    "file": "concept/style-study.png",
+    "sha256": "98ef1582bb6f8f3c000a9bb71e7cf921e431bb6e7511794e66056184b78ca6a9",
+    "source_stage": "previews"
+  },
+  {
+    "project": "ocean-downstairs",
+    "file": "concept/reference.png",
+    "sha256": "8d0c3e77fe59d52840f9e56aaa038af8debd5d275c303d54f8ef5caa4c50af82",
+    "source_stage": "references"
+  },
+  {
+    "project": "ocean-downstairs",
+    "file": "concept/style-study.svg",
+    "sha256": "5b021f85b04a86aa7be52fadc6823a9c1cd63995248d628c4c7736deb9d8f8e6",
+    "source_stage": "vector"
+  },
+  {
+    "project": "ocean-downstairs",
+    "file": "concept/style-study.png",
+    "sha256": "08d9554bcc595074c827fdb338b06b1c1c774379b86744752cdf3b685e8ba533",
+    "source_stage": "previews"
+  }
+]

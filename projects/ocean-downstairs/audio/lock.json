@@ -1,0 +1,13 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "duration_seconds": 0.7,
+    "prompt_influence": 0.8,
+    "text": "One single small positive brass locking latch click, clear soft metallic tick and very short resonance, isolated silence."
+  },
+  "request_id": null,
+  "bytes": 12163,
+  "sha256": "64a4bb0369fc9636f7599fd2fdaf7f2fe533278b1ec9544626c90a97118f921e"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "asset": "dont-placard.svg",
+    "exit": 0,
+    "helper_output": "{\n  \"svg_bytes\": 1899,\n  \"png_bytes\": 9608,\n  \"svg_to_png_ratio\": 0.1976,\n  \"png_width\": 720,\n  \"png_height\": 260,\n  \"expected_width\": 720,\n  \"expected_height\": 260,\n  \"dimensions_match\": true,\n  \"within_budget\": true,\n  \"passed\": true\n}\n",
+    "helper_error": ""
+  },
+  {
+    "asset": "station-name.svg",
+    "exit": 0,
+    "helper_output": "{\n  \"svg_bytes\": 2208,\n  \"png_bytes\": 7058,\n  \"svg_to_png_ratio\": 0.3128,\n  \"png_width\": 720,\n  \"png_height\": 160,\n  \"expected_width\": 720,\n  \"expected_height\": 160,\n  \"dimensions_match\": true,\n  \"within_budget\": true,\n  \"passed\": true\n}\n",
+    "helper_error": ""
+  }
+]

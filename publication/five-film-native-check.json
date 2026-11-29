@@ -1,0 +1,85 @@
+{
+  "blender": "5.3.0",
+  "scenes": [
+    {
+      "project": "chance-of-fingers",
+      "file": "scene.blend",
+      "objects": 531,
+      "meshes": 493,
+      "curves": 14,
+      "cameras": 1,
+      "actions": 202,
+      "sampled_world_transform_sha256": "ed1fcdc34b76c2dc22380779a7dd5c9abaaa479e76fe16fed8bf550554448a50",
+      "external_or_packed_datablocks_checked": 1,
+      "frames_evaluated": [
+        1,
+        192,
+        384
+      ]
+    },
+    {
+      "project": "lantern-shoal",
+      "file": "lantern-shoal.blend",
+      "objects": 318,
+      "meshes": 167,
+      "curves": 25,
+      "cameras": 1,
+      "actions": 136,
+      "sampled_world_transform_sha256": "75f6c8259931805bb0f936cd59500273df49861afaf2743c94be50e92832d014",
+      "external_or_packed_datablocks_checked": 17,
+      "frames_evaluated": [
+        1,
+        192,
+        384
+      ]
+    },
+    {
+      "project": "ocean-downstairs",
+      "file": "An Ocean Downstairs.blend",
+      "objects": 619,
+      "meshes": 482,
+      "curves": 81,
+      "cameras": 4,
+      "actions": 36,
+      "sampled_world_transform_sha256": "2bc34eb99afdf7bf82b4d01dfebc9d39ea72365873457620a7aeda8a328b74ed",
+      "external_or_packed_datablocks_checked": 3,
+      "frames_evaluated": [
+        1,
+        192,
+        384
+      ]
+    },
+    {
+      "project": "one-more-tap",
+      "file": "One More Tap.blend",
+      "objects": 197,
+      "meshes": 175,
+      "curves": 2,
+      "cameras": 5,
+      "actions": 51,
+      "sampled_world_transform_sha256": "1e10d99121ac688a92aada78ebb32ad7a790c2a2de10c279ac53850e8ee491d5",
+      "external_or_packed_datablocks_checked": 0,
+      "frames_evaluated": [
+        1,
+        192,
+        384
+      ]
+    },
+    {
+      "project": "open-wide",
+      "file": "Open Wide, Your Majesty.blend",
+      "objects": 1368,
+      "meshes": 666,
+      "curves": 664,
+      "cameras": 1,
+      "actions": 37,
+      "sampled_world_transform_sha256": "d74eb4a15b8c5459b49f5857560f53993e2c9ab6e2f65d74b05bb83e9dc10ec1",
+      "external_or_packed_datablocks_checked": 2,
+      "frames_evaluated": [
+        1,
+        192,
+        384
+      ]
+    }
+  ]
+}

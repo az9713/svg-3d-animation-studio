@@ -1,0 +1,22 @@
+[
+  {
+    "name": "dont-placard",
+    "svg_bytes": 1899,
+    "png_bytes": 10722,
+    "ids_unique": true,
+    "dimensions": [
+      720,
+      260
+    ]
+  },
+  {
+    "name": "station-name",
+    "svg_bytes": 2208,
+    "png_bytes": 7563,
+    "ids_unique": true,
+    "dimensions": [
+      720,
+      160
+    ]
+  }
+]

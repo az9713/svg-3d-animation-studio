@@ -1,0 +1,20 @@
+{
+  "duration": 16,
+  "currentTime": 16,
+  "paused": true,
+  "ended": true,
+  "readyState": 4,
+  "videoWidth": 1280,
+  "videoHeight": 720,
+  "audioContext": "running",
+  "stereoPlaybackMaxRms": [
+    0.16152166697086198,
+    0.26610093697235637
+  ],
+  "videoPlaybackQuality": {
+    "totalVideoFrames": 389,
+    "droppedVideoFrames": 0
+  },
+  "error": null,
+  "passed": true
+}

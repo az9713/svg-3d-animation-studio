@@ -1,0 +1,15 @@
+{
+  "frames": [
+    180,
+    181,
+    182
+  ],
+  "elapsed_seconds": 48.15666365623474,
+  "resolution": [
+    1280,
+    720
+  ],
+  "samples": 12,
+  "threads": 4,
+  "device": "OptiX GPU"
+}

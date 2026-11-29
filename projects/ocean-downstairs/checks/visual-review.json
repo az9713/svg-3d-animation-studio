@@ -1,0 +1,30 @@
+{
+  "reviewed_native_frames": [
+    1,
+    88,
+    121,
+    126,
+    150,
+    168,
+    175,
+    368,
+    315,
+    345
+  ],
+  "opening": "Children above opaque parapet, girl left at empty foot of stairs",
+  "reveal": "Seated camera shows dark continuous manta silhouette, both wings and shortened natural tail, framed beside red sleeve",
+  "payoff": "Girl looks back and grins; followers spread behind; blue pennant hangs from staff beneath guide chin",
+  "second_angle": "Rear bronze panel, trunnion, braces and floor feet inspected",
+  "known_limits": [
+    "Stylized sculpted miniature adaptation, not painterly reconstruction",
+    "Stair locomotion is simplified; no full body collision or biomechanics simulation",
+    "Physical optical checks measure ray center; complete silhouette judged visually",
+    "Programmatic playback verification is distinguished from human listening"
+  ],
+  "bank_direction": "Ray and girl screen-space slopes match at both turn peaks; native images inspected",
+  "reviewer": "Production self-review",
+  "denoiser_comparison": "Full-resolution same-frame OIDN and 48-sample OptiX images inspected; faces, curls, bronze, mirror silhouette and contact shadows retain intended look",
+  "finished_mp4_contact_sheet_inspected": true,
+  "finished_mp4_final_grin_inspected": true,
+  "outcome": "Tour leaves girl below; reflection reveal is readable after encoding; both final banks and the tucked pennant remain visible; girl leads and turns back to grin."
+}

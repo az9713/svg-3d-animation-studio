@@ -1,0 +1,22 @@
+{
+  "title": "Lantern Shoal",
+  "sha256": "4e0fe208c0f79dba1360c0e93fc881ebd9b53b1905667bfe3ce87487206a60ce",
+  "duration": "16.000000",
+  "frames": 384,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "frame_rate": "24/1",
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "decoded_frame_fingerprints": 384,
+  "browser": {
+    "ended": true,
+    "seconds": 16,
+    "muted": false,
+    "dropped": 1,
+    "audioBytes": 329556
+  },
+  "receipt_sha256": "ba9034dcf23372c57ebc66cc06cbe555ea6ddb16fe787df72462feaf2cfef256"
+}

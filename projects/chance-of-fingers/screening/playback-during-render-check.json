@@ -1,0 +1,22 @@
+{
+  "title": "A Chance of Fingers",
+  "sha256": "a45cb81e03592693fd97f8315c3e4fb45e5c221fad9f42ba7a0368efe3ecc625",
+  "duration": "16.000000",
+  "frames": 384,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "frame_rate": "24/1",
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "decoded_frame_fingerprints": 384,
+  "browser": {
+    "ended": true,
+    "seconds": 16,
+    "muted": false,
+    "dropped": 2,
+    "audioBytes": 333129
+  },
+  "receipt_sha256": "1b5b471a18c738a9b29413232c2e6436a23eca203a1733a67982fac2da701b76"
+}

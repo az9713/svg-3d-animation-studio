@@ -1,0 +1,27 @@
+{
+  "before": [
+    {
+      "frame": 315,
+      "ray_left_minus_right_height": -0.08090466260910034,
+      "girl_left_minus_right_height": 0.08663886785507202
+    },
+    {
+      "frame": 345,
+      "ray_left_minus_right_height": 0.04017758369445801,
+      "girl_left_minus_right_height": -0.040894001722335815
+    }
+  ],
+  "after": [
+    {
+      "frame": 315,
+      "ray_left_minus_right_height": 0.04493093490600586,
+      "girl_left_minus_right_height": 0.08663886785507202
+    },
+    {
+      "frame": 345,
+      "ray_left_minus_right_height": -0.07696080207824707,
+      "girl_left_minus_right_height": -0.040894001722335815
+    }
+  ],
+  "principle": "A mirror reverses the apparent handedness of the bank; match projected screen heights, not raw Euler signs."
+}

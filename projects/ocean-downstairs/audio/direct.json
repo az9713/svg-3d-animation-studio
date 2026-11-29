@@ -1,0 +1,16 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "text-to-speech/EXAVITQu4vr4xnSDxMaL",
+  "request": {
+    "model_id": "eleven_multilingual_v2",
+    "text": "Back a bit. Stop!",
+    "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.7,
+      "style": 0.28
+    }
+  },
+  "request_id": null,
+  "bytes": 21776,
+  "sha256": "eceb4a0277824a02f81d496a6e4b02149d5bed600ff1b9f538c7eb316850b905"
+}

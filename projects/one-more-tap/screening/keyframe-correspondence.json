@@ -1,0 +1,32 @@
+[
+  {
+    "artist_keyframe": "keyframe-1.jpg",
+    "keyframe_pixels": [
+      1280,
+      720
+    ],
+    "nearest_film_frame": 108,
+    "timestamp_s": 4.4583,
+    "rgb_mean_abs_error_after_reducing_both_to_160x90": 0.746
+  },
+  {
+    "artist_keyframe": "keyframe-2.jpg",
+    "keyframe_pixels": [
+      1280,
+      720
+    ],
+    "nearest_film_frame": 154,
+    "timestamp_s": 6.375,
+    "rgb_mean_abs_error_after_reducing_both_to_160x90": 0.453
+  },
+  {
+    "artist_keyframe": "keyframe-3.jpg",
+    "keyframe_pixels": [
+      1280,
+      720
+    ],
+    "nearest_film_frame": 307,
+    "timestamp_s": 12.75,
+    "rgb_mean_abs_error_after_reducing_both_to_160x90": 0.742
+  }
+]

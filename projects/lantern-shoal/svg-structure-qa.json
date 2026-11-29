@@ -1,0 +1,104 @@
+{
+  "boat.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 1000 400",
+    "embedded_raster": false
+  },
+  "bollard.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 400 400",
+    "embedded_raster": false
+  },
+  "boy-arm.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 350 350",
+    "embedded_raster": false
+  },
+  "boy-body.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 400 400",
+    "embedded_raster": false
+  },
+  "boy-head.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 400 400",
+    "embedded_raster": false
+  },
+  "boy-leg.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 350 350",
+    "embedded_raster": false
+  },
+  "dad-arm.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 350 350",
+    "embedded_raster": false
+  },
+  "dad-body.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 400 400",
+    "embedded_raster": false
+  },
+  "dad-head.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 400 400",
+    "embedded_raster": false
+  },
+  "dad-leg.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 350 350",
+    "embedded_raster": false
+  },
+  "drawing.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 400 400",
+    "embedded_raster": false
+  },
+  "fish-emblem.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 400 400",
+    "embedded_raster": false
+  },
+  "fog.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 1280 400",
+    "embedded_raster": false
+  },
+  "lamp.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 400 400",
+    "embedded_raster": false
+  },
+  "pier.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 1280 350",
+    "embedded_raster": false
+  },
+  "rock.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 400 400",
+    "embedded_raster": false
+  },
+  "subtitle-bg.svg": {
+    "unique_ids": true,
+    "unresolved_references": [],
+    "viewbox": "0 0 1280 115",
+    "embedded_raster": false
+  }
+}

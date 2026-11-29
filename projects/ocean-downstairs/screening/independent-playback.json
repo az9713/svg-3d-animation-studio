@@ -1,0 +1,22 @@
+{
+  "title": "An Ocean Downstairs",
+  "sha256": "08c2061743999d636a2d2a1372a821f365048dbc5f478109137473e9233a456f",
+  "duration": "16.000000",
+  "frames": 384,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "frame_rate": "24/1",
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "decoded_frame_fingerprints": 384,
+  "browser": {
+    "ended": true,
+    "seconds": 16,
+    "muted": false,
+    "dropped": 0,
+    "audioBytes": 390318
+  },
+  "receipt_sha256": "86d8c0629fd9c3f6d657553c3bece071d00c2f1d9485973d02f540dabb0165c5"
+}

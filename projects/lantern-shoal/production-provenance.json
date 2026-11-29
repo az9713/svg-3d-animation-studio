@@ -1,0 +1,10 @@
+{
+  "film": "Lantern Shoal",
+  "story": "story.json",
+  "reference": "Packed image reference-design-master.png, originally film-atlas/references/lantern-shoal.png",
+  "plugin": "SVG & 3D Design 0.1.2 installed local skill and validation scripts",
+  "renderer": "Local Blender 5.3 Cycles, three fixed CPU render threads",
+  "animation": "Same reusable SVG component masters and baked object transform rigs throughout; carp UV master shared",
+  "audio": "ElevenLabs original authorized local API generations, audio/*.json provenance",
+  "publication": "None in this child task"
+}

@@ -1,0 +1,30 @@
+{
+  "scene": "One More Tap.blend",
+  "contents": [
+    "One More Tap.blend",
+    "README.md",
+    "svg/theatre.svg",
+    "scripts/audio.py",
+    "scripts/build.py",
+    "scripts/check_svg_budget.py",
+    "scripts/deliver.py",
+    "scripts/eevee_test.py",
+    "scripts/proof.py",
+    "scripts/rebuild_verify.py",
+    "scripts/render.py",
+    "scripts/scene_qa.py",
+    "scripts/vector_export.py"
+  ],
+  "archive_sha256": "f7b3795978bd7832d13f87e87b74be0a0cfe669aaabfe518be2355dec0dc8484",
+  "public_archive_sha256": "f7b3795978bd7832d13f87e87b74be0a0cfe669aaabfe518be2355dec0dc8484",
+  "public_archive_bytes": 776577,
+  "production_archive_sha256": "1e669d8ab9f34103bbfea9fa62ac9c961c56aa410df53af1759f484ba2369dfe",
+  "historical_space_parts": [
+    {
+      "name": "Editable-source.zip",
+      "bytes": 781131,
+      "sha256": "1e669d8ab9f34103bbfea9fa62ac9c961c56aa410df53af1759f484ba2369dfe"
+    }
+  ],
+  "public_archive": "Editable-source.zip"
+}

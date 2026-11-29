@@ -1,0 +1,61 @@
+{
+  "scope": "Local build of the public screening pages in Microsoft Edge. Each film was played to its ended event, unmuted. Viewports were checked for horizontal overflow.",
+  "html_documents": 89,
+  "local_links_and_assets": 1522,
+  "checked_viewport_widths": [
+    390,
+    1440
+  ],
+  "film_playback": {
+    "lantern-shoal": {
+      "duration": 16,
+      "muted": false,
+      "audioBytes": 329556,
+      "videoBytes": 1867648,
+      "frames": 384,
+      "error": null,
+      "ended": true,
+      "sha256": "4e0fe208c0f79dba1360c0e93fc881ebd9b53b1905667bfe3ce87487206a60ce"
+    },
+    "ocean-downstairs": {
+      "duration": 16,
+      "muted": false,
+      "audioBytes": 390318,
+      "videoBytes": 1695680,
+      "frames": 384,
+      "error": null,
+      "ended": true,
+      "sha256": "08c2061743999d636a2d2a1372a821f365048dbc5f478109137473e9233a456f"
+    },
+    "open-wide": {
+      "duration": 16,
+      "muted": false,
+      "audioBytes": 312784,
+      "videoBytes": 854955,
+      "frames": 384,
+      "error": null,
+      "ended": true,
+      "sha256": "904467bc58a9478e18cc788b17b00f8f6ff43bd5fef8284c790ad0735d2c94ba"
+    },
+    "one-more-tap": {
+      "duration": 16,
+      "muted": false,
+      "audioBytes": 388572,
+      "videoBytes": 1574834,
+      "frames": 384,
+      "error": null,
+      "ended": true,
+      "sha256": "6ff91c213d730cc702c04ece0459a1d3d3a69ef348d4af5b6fd59bc5121091a6"
+    },
+    "chance-of-fingers": {
+      "duration": 16,
+      "muted": false,
+      "audioBytes": 320809,
+      "videoBytes": 2525180,
+      "frames": 384,
+      "error": null,
+      "ended": true,
+      "sha256": "a45cb81e03592693fd97f8315c3e4fb45e5c221fad9f42ba7a0368efe3ecc625"
+    }
+  }
+}

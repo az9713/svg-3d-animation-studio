@@ -1,0 +1,175 @@
+{
+  "scope": "Historical production bytes at delivery. Public source editions are privacy-cleaned; their current digests are in the per-project artifact-inventory.json files. Public film MP4 hashes remain identical.",
+  "films": [
+    {
+      "project": "lantern-shoal",
+      "title": "Lantern Shoal",
+      "production_attachments": [
+        {
+          "artifact": "film.mp4",
+          "production_sha256": "4e0fe208c0f79dba1360c0e93fc881ebd9b53b1905667bfe3ce87487206a60ce"
+        },
+        {
+          "artifact": "proof.mp4",
+          "production_sha256": "7f48d198bd3af91c97993f3e04f174ff2c23887f35ccc8721795546ef45db569"
+        },
+        {
+          "artifact": "decoded-storyboard.jpg",
+          "production_sha256": "51df53a89f7cbe1ca4df04112820fc74a4c12c281c763b85c1cfa17a70f910ca"
+        },
+        {
+          "artifact": "receipts.zip",
+          "production_sha256": "ba9034dcf23372c57ebc66cc06cbe555ea6ddb16fe787df72462feaf2cfef256"
+        },
+        {
+          "artifact": "README.md",
+          "production_sha256": "80c5bf12a6ba92a74a119dee93b3e9050033ba16e4aa22285311d844cb528714"
+        },
+        {
+          "artifact": "independent-playback.json",
+          "production_sha256": "de117f0d0001876b3837a885eb5207c4064bc48429d76a19180c792c52752a80"
+        },
+        {
+          "artifact": "Editable-source.zip",
+          "production_sha256": "c7b5ee5c3c0368ee1d1993e00675d6a913c70b8a7166a3033a5db55e6243597f"
+        }
+      ]
+    },
+    {
+      "project": "ocean-downstairs",
+      "title": "An Ocean Downstairs",
+      "production_attachments": [
+        {
+          "artifact": "film.mp4",
+          "production_sha256": "08c2061743999d636a2d2a1372a821f365048dbc5f478109137473e9233a456f"
+        },
+        {
+          "artifact": "proof.mp4",
+          "production_sha256": "c1530500d0a5f17960719d7cdf6c097ce17f7e3b2f3dba653e1beb3a0ad1fd66"
+        },
+        {
+          "artifact": "decoded-storyboard.jpg",
+          "production_sha256": "48fcf4b8cc329abf9fcafcb1edf15e90f649bb34a02ca97a6a520bf3f2a00229"
+        },
+        {
+          "artifact": "receipts.zip",
+          "production_sha256": "86d8c0629fd9c3f6d657553c3bece071d00c2f1d9485973d02f540dabb0165c5"
+        },
+        {
+          "artifact": "README.md",
+          "production_sha256": "7f9dc036565866655229b282bf598d8dfdd3c3ea5b49f47406758fd3549b3a86"
+        },
+        {
+          "artifact": "independent-playback.json",
+          "production_sha256": "c87bdd2c269c8c43a421975f004b2f7d229f422c8d6ed958a357cef56db084a4"
+        },
+        {
+          "artifact": "Editable-source.zip",
+          "production_sha256": "fb383fc511e5e09fb0666f25822b9146dae9ae6163935af11655688652af4bd1"
+        }
+      ]
+    },
+    {
+      "project": "open-wide",
+      "title": "Open Wide, Your Majesty",
+      "production_attachments": [
+        {
+          "artifact": "film.mp4",
+          "production_sha256": "904467bc58a9478e18cc788b17b00f8f6ff43bd5fef8284c790ad0735d2c94ba"
+        },
+        {
+          "artifact": "proof.mp4",
+          "production_sha256": "af8a6fb69a6e12840c6c9d22035b697196d32aad1fdd14735b059d1aeff5ea07"
+        },
+        {
+          "artifact": "decoded-storyboard.jpg",
+          "production_sha256": "a3d93432298bc92a677cb65c9cae7761a5f8c1f8d587f6f6e31aafe7ecf0f1d7"
+        },
+        {
+          "artifact": "receipts.zip",
+          "production_sha256": "358f59f68bd37b4dcfb11b8eb6568b1d391fdadbd9bfaf3667d11af67f02a2c8"
+        },
+        {
+          "artifact": "README.md",
+          "production_sha256": "e1e0180d459a7806d00453e4ea2c061f3a9900762b8a45cad8c0fdc5a09fc0ac"
+        },
+        {
+          "artifact": "independent-playback.json",
+          "production_sha256": "bea1637e9dec64675a1f4d44c0f4fca6bf1803c59ebabc2f4f06dfdf5660e607"
+        },
+        {
+          "artifact": "Editable-source.zip",
+          "production_sha256": "22f42dd6a26bf7bc12b73436e82092f317a4dd0abdb902611de2fecc33acce68"
+        }
+      ]
+    },
+    {
+      "project": "one-more-tap",
+      "title": "One More Tap",
+      "production_attachments": [
+        {
+          "artifact": "film.mp4",
+          "production_sha256": "6ff91c213d730cc702c04ece0459a1d3d3a69ef348d4af5b6fd59bc5121091a6"
+        },
+        {
+          "artifact": "proof.mp4",
+          "production_sha256": "651368c682d0490d1ffa2e21fad64591a4b0b5f4a946bd03cfbddb22d19bef19"
+        },
+        {
+          "artifact": "decoded-storyboard.jpg",
+          "production_sha256": "541f08b02c094e5ffa4f753117c3dbc1652a7dc1e0c8600b9e8348399b2574de"
+        },
+        {
+          "artifact": "receipts.zip",
+          "production_sha256": "d8655802c35a9f68216d54dbce5f1c2c4d5bdb587d58c16c713bb4a45c1ecadf"
+        },
+        {
+          "artifact": "README.md",
+          "production_sha256": "3630073fac7fa376088faa4ea109d8d6b9e0297b1f9e3f9819d62beea8cefd14"
+        },
+        {
+          "artifact": "independent-playback.json",
+          "production_sha256": "ac32bcf0ff0a59f26062fbb4a3af2e77a4e7f3bff01b85cef77bbe6c12e4888f"
+        },
+        {
+          "artifact": "Editable-source.zip",
+          "production_sha256": "1e669d8ab9f34103bbfea9fa62ac9c961c56aa410df53af1759f484ba2369dfe"
+        }
+      ]
+    },
+    {
+      "project": "chance-of-fingers",
+      "title": "A Chance of Fingers",
+      "production_attachments": [
+        {
+          "artifact": "film.mp4",
+          "production_sha256": "a45cb81e03592693fd97f8315c3e4fb45e5c221fad9f42ba7a0368efe3ecc625"
+        },
+        {
+          "artifact": "proof.mp4",
+          "production_sha256": "2ad40aa7f811c74b004b188f2417c185362697990e14e8d05927c994c2060c99"
+        },
+        {
+          "artifact": "decoded-storyboard.jpg",
+          "production_sha256": "f6492a457a808941abceface5cfc69f74064c2296442c45aa8ea06298d9e48b4"
+        },
+        {
+          "artifact": "receipts.zip",
+          "production_sha256": "1b5b471a18c738a9b29413232c2e6436a23eca203a1733a67982fac2da701b76"
+        },
+        {
+          "artifact": "README.md",
+          "production_sha256": "7cc7e9d8210b4986be73be34c1242d3af66d5fe95809e695b4e5724b25f3c52c"
+        },
+        {
+          "artifact": "independent-playback.json",
+          "production_sha256": "e70debb33de2b54153afc38d855cda6166dded2d0fc0d2f604787b6ba6aa1064"
+        },
+        {
+          "artifact": "Editable-source.zip",
+          "production_sha256": "6298c642ebebd0efde96de718b50c1ce06471507e34777c7ed9763df53956933"
+        }
+      ]
+    }
+  ]
+}

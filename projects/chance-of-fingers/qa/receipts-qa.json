@@ -1,0 +1,10 @@
+{
+  "bytes": 8489194,
+  "MiB": 8.095926284790039,
+  "under_10_MiB": true,
+  "crc_passed": true,
+  "project_credentials_excluded": true,
+  "entries": 54,
+  "sha256": "1b5b471a18c738a9b29413232c2e6436a23eca203a1733a67982fac2da701b76",
+  "wav_note": "Stereo mix is packed inside scene.blend. Cached MP3 stems plus scripts/audio.py recreate audio/mix.wav offline."
+}

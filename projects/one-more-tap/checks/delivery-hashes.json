@@ -1,0 +1,22 @@
+{
+  "film.mp4": {
+    "bytes": 1976238,
+    "sha256": "6ff91c213d730cc702c04ece0459a1d3d3a69ef348d4af5b6fd59bc5121091a6"
+  },
+  "master.mp4": {
+    "bytes": 4694778,
+    "sha256": "2d24ee981c6e03d9b86d68414ee1416ed82c91e615902f795627120cfa4be79d"
+  },
+  "One More Tap.blend": {
+    "bytes": 834743,
+    "sha256": "1ca8a2de1a3bb82a70f93e0a65d8db5317040352bd333e0e5df3ede39342f1b6"
+  },
+  "receipts.zip": {
+    "bytes": 4887966,
+    "sha256": "d8655802c35a9f68216d54dbce5f1c2c4d5bdb587d58c16c713bb4a45c1ecadf"
+  },
+  "proof.mp4": {
+    "bytes": 267240,
+    "sha256": "651368c682d0490d1ffa2e21fad64591a4b0b5f4a946bd03cfbddb22d19bef19"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "duration_seconds": 1.5,
+    "prompt_influence": 0.8,
+    "text": "Soft short cloth wiping a polished glass mirror, two delicate squeaks and a low quiet bronze hinge creak, isolated close foley. No talking or music."
+  },
+  "request_id": null,
+  "bytes": 24702,
+  "sha256": "7b46e78514f0a778e3cc05272deae9c908e55e781ecec1c5f4feedeaae0483ba"
+}

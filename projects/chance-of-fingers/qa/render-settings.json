@@ -1,0 +1,14 @@
+{
+  "engine": "CYCLES",
+  "device": "GPU",
+  "samples": 8,
+  "denoiser": "OPENIMAGEDENOISE",
+  "gpu_denoise": true,
+  "threads": 2,
+  "max_bounces": 8,
+  "transmission_bounces": 6,
+  "resolution": [
+    1280,
+    720
+  ]
+}

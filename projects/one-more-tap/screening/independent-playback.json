@@ -1,0 +1,22 @@
+{
+  "title": "One More Tap",
+  "sha256": "6ff91c213d730cc702c04ece0459a1d3d3a69ef348d4af5b6fd59bc5121091a6",
+  "duration": "16.000000",
+  "frames": 384,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "frame_rate": "24/1",
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "decoded_frame_fingerprints": 384,
+  "browser": {
+    "ended": true,
+    "seconds": 16,
+    "muted": false,
+    "dropped": 0,
+    "audioBytes": 388572
+  },
+  "receipt_sha256": "d8655802c35a9f68216d54dbce5f1c2c4d5bdb587d58c16c713bb4a45c1ecadf"
+}

@@ -1,0 +1,87 @@
+{
+  "index_min_glass_gap_scene_units": 0.003999697118934886,
+  "thumb_min_glass_gap_scene_units": 0.005839465486499051,
+  "skin_vertices_repaired": 699,
+  "glass_wall_mm": 1.875,
+  "globe_diameter_mm": 132,
+  "world_gravity_vector": [
+    0,
+    0,
+    -0.48
+  ],
+  "snow_outside_count": 0,
+  "plinth_samples": [
+    {
+      "frame": 1,
+      "plinth_min_z": 0.3,
+      "tabletop_z": 0.27,
+      "clearance": 0.03,
+      "globe_tilt_y_rad": 0.0
+    },
+    {
+      "frame": 154,
+      "plinth_min_z": 0.731343,
+      "tabletop_z": 0.27,
+      "clearance": 0.461343,
+      "globe_tilt_y_rad": 0.0
+    },
+    {
+      "frame": 165,
+      "plinth_min_z": 0.455062,
+      "tabletop_z": 0.27,
+      "clearance": 0.185062,
+      "globe_tilt_y_rad": -0.17
+    },
+    {
+      "frame": 181,
+      "plinth_min_z": 0.413365,
+      "tabletop_z": 0.27,
+      "clearance": 0.143365,
+      "globe_tilt_y_rad": 0.2
+    },
+    {
+      "frame": 197,
+      "plinth_min_z": 0.530407,
+      "tabletop_z": 0.27,
+      "clearance": 0.260407,
+      "globe_tilt_y_rad": -0.12
+    },
+    {
+      "frame": 212,
+      "plinth_min_z": 0.728787,
+      "tabletop_z": 0.27,
+      "clearance": 0.458787,
+      "globe_tilt_y_rad": 0.0
+    },
+    {
+      "frame": 231,
+      "plinth_min_z": 0.3,
+      "tabletop_z": 0.27,
+      "clearance": 0.03,
+      "globe_tilt_y_rad": 0.0
+    },
+    {
+      "frame": 250,
+      "plinth_min_z": 0.3,
+      "tabletop_z": 0.27,
+      "clearance": 0.03,
+      "globe_tilt_y_rad": 0.0
+    },
+    {
+      "frame": 290,
+      "plinth_min_z": 0.3,
+      "tabletop_z": 0.27,
+      "clearance": 0.03,
+      "globe_tilt_y_rad": 0.0
+    },
+    {
+      "frame": 374,
+      "plinth_min_z": 0.3,
+      "tabletop_z": 0.27,
+      "clearance": 0.03,
+      "globe_tilt_y_rad": 0.0
+    }
+  ],
+  "glass_nonmanifold_edges": 0,
+  "glass_volume_scene_units": 5.508213537653205
+}

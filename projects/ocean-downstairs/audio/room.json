@@ -1,0 +1,13 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "duration_seconds": 16,
+    "prompt_influence": 0.8,
+    "text": "Quiet spacious stone museum interior, very soft distant aquarium water hum, airy room tone, subtle reverberation, no voices or music."
+  },
+  "request_id": null,
+  "bytes": 257087,
+  "sha256": "c82f8d57476eedc8909561a8d361d5d8bb565b8fdb73e5753328b9862e68e6ee"
+}

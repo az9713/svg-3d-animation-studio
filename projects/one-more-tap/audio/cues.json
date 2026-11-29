@@ -1,0 +1,163 @@
+[
+  {
+    "source": "score",
+    "start": 0,
+    "duration": 16.0,
+    "gain": 0.16,
+    "pan": 0
+  },
+  {
+    "source": "tap",
+    "start": 0.2916666666666667,
+    "duration": 0.19,
+    "gain": 0.66,
+    "pan": -0.25
+  },
+  {
+    "source": "tap",
+    "start": 0.5833333333333334,
+    "duration": 0.19,
+    "gain": 0.66,
+    "pan": -0.25
+  },
+  {
+    "source": "tap",
+    "start": 0.9583333333333334,
+    "duration": 0.19,
+    "gain": 0.66,
+    "pan": -0.25
+  },
+  {
+    "source": "hammer",
+    "start": 1.3333333333333333,
+    "duration": 0.19,
+    "gain": 0.38,
+    "pan": 0.25
+  },
+  {
+    "source": "tap",
+    "start": 2.125,
+    "duration": 0.19,
+    "gain": 0.5,
+    "pan": -0.25
+  },
+  {
+    "source": "tap",
+    "start": 2.4583333333333335,
+    "duration": 0.19,
+    "gain": 0.5,
+    "pan": -0.25
+  },
+  {
+    "source": "tap",
+    "start": 3.125,
+    "duration": 0.19,
+    "gain": 0.92,
+    "pan": -0.25
+  },
+  {
+    "source": "hammer",
+    "start": 3.5416666666666665,
+    "duration": 0.19,
+    "gain": 0.38,
+    "pan": 0.25
+  },
+  {
+    "source": "hammer",
+    "start": 4.458333333333333,
+    "duration": 0.19,
+    "gain": 0.38,
+    "pan": 0.25
+  },
+  {
+    "source": "hammer",
+    "start": 4.916666666666667,
+    "duration": 0.19,
+    "gain": 0.38,
+    "pan": 0.25
+  },
+  {
+    "source": "hammer",
+    "start": 5.875,
+    "duration": 0.19,
+    "gain": 0.66,
+    "pan": 0.25
+  },
+  {
+    "source": "hammer",
+    "start": 6.375,
+    "duration": 0.19,
+    "gain": 0.66,
+    "pan": 0.25
+  },
+  {
+    "source": "hammer",
+    "start": 6.875,
+    "duration": 0.19,
+    "gain": 0.66,
+    "pan": 0.25
+  },
+  {
+    "source": "tap",
+    "start": 8.25,
+    "duration": 0.19,
+    "gain": 0.66,
+    "pan": -0.25
+  },
+  {
+    "source": "tap",
+    "start": 8.583333333333334,
+    "duration": 0.19,
+    "gain": 0.66,
+    "pan": -0.25
+  },
+  {
+    "source": "hammer",
+    "start": 8.916666666666666,
+    "duration": 0.19,
+    "gain": 0.38,
+    "pan": 0.25
+  },
+  {
+    "source": "tap",
+    "start": 9.25,
+    "duration": 0.19,
+    "gain": 0.66,
+    "pan": -0.25
+  },
+  {
+    "source": "tap",
+    "start": 9.583333333333334,
+    "duration": 0.19,
+    "gain": 0.66,
+    "pan": -0.25
+  },
+  {
+    "source": "hammer",
+    "start": 9.916666666666666,
+    "duration": 0.19,
+    "gain": 0.38,
+    "pan": 0.25
+  },
+  {
+    "source": "hammer",
+    "start": 10.25,
+    "duration": 0.19,
+    "gain": 0.38,
+    "pan": 0.25
+  },
+  {
+    "source": "applause",
+    "start": 10.5,
+    "duration": 5.0,
+    "gain": 0.42,
+    "pan": 0
+  },
+  {
+    "source": "squeak",
+    "start": 15.35,
+    "duration": 0.493,
+    "gain": 0.72,
+    "pan": 0
+  }
+]

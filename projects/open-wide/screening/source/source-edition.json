@@ -1,0 +1,35 @@
+{
+  "scene": "Open Wide, Your Majesty.blend",
+  "contents": [
+    "Open Wide, Your Majesty.blend",
+    "README.md",
+    "art/01-the-inconvenience.svg",
+    "art/02-the-heave.svg",
+    "art/03-the-next-patient.svg",
+    "audio_build.py",
+    "author.py",
+    "build.py",
+    "check_editable.py",
+    "finish.py",
+    "motion.py",
+    "pack_scene.py",
+    "package.py",
+    "physical_tests.py",
+    "portable_check.py",
+    "qa_video.py",
+    "render.py",
+    "validate_svg.py"
+  ],
+  "archive_sha256": "ea89f99d5a91328f81f38ee85247e61183d78d768421467e51b11f13fb30ab3f",
+  "public_archive_sha256": "ea89f99d5a91328f81f38ee85247e61183d78d768421467e51b11f13fb30ab3f",
+  "public_archive_bytes": 3708669,
+  "production_archive_sha256": "22f42dd6a26bf7bc12b73436e82092f317a4dd0abdb902611de2fecc33acce68",
+  "historical_space_parts": [
+    {
+      "name": "Editable-source.zip",
+      "bytes": 3650018,
+      "sha256": "22f42dd6a26bf7bc12b73436e82092f317a4dd0abdb902611de2fecc33acce68"
+    }
+  ],
+  "public_archive": "Editable-source.zip"
+}

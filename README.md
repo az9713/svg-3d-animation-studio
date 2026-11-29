@@ -1,6 +1,6 @@
 # Animation Studio
 
-Fourteen peer animation projects document how the studio moved from a scored concept board to script and keyframe reviews. All use SVG as an editable source layer. The original Butterfly derives its wing geometry from SVG contours. Tooth derives mechanism pin events and soundtrack notes from an SVG score. Blender, compositing and audio tools produce the finished animations, with generated image plates also used in the original Tooth film.
+Nineteen peer animation projects document how the studio moved from a scored concept board to script and keyframe reviews. All use SVG as an editable source layer. The original Butterfly derives its wing geometry from SVG contours. Tooth derives mechanism pin events and soundtrack notes from an SVG score. Blender, compositing and audio tools produce the finished animations, with generated image plates also used in the original Tooth film.
 
 | Project | Film | Sources and development |
 | --- | --- | --- |
@@ -8,10 +8,17 @@ Fourteen peer animation projects document how the studio moved from a scored con
 | [The Tooth That Didn’t Sing](projects/tooth/) | Accepted sixteen-second film with sound | SVG pin score, Blender layers, character plates, ElevenLabs audio, scripted edit, prior cuts and acceptance evidence. |
 | [A Crack of Daylight](projects/a-crack-of-daylight/) | [Watch the 15-second film](https://az9713.github.io/svg-3d-animation-studio/projects/a-crack-of-daylight/) | Script, approved artwork, editable Blender scenes, sound, production history and verification. |
 | [The Borrowed Minute](projects/the-borrowed-minute/) | [Watch the 15-second film](https://az9713.github.io/svg-3d-animation-studio/projects/the-borrowed-minute/) | Script, approved artwork, editable Blender scenes, sound, production history and verification. |
+| [Lantern Shoal](projects/lantern-shoal/) | [Watch the 16-second film](https://az9713.github.io/svg-3d-animation-studio/projects/lantern-shoal/) | [Production notes](projects/lantern-shoal/README.md) · [Render archive](https://github.com/az9713/svg-3d-animation-studio/releases/download/five-film-screening/lantern-shoal-render-archive.zip) |
+| [An Ocean Downstairs](projects/ocean-downstairs/) | [Watch the 16-second film](https://az9713.github.io/svg-3d-animation-studio/projects/ocean-downstairs/) | [Production notes](projects/ocean-downstairs/README.md) · [Render archive](https://github.com/az9713/svg-3d-animation-studio/releases/download/five-film-screening/ocean-downstairs-render-archive.zip) |
+| [Open Wide, Your Majesty](projects/open-wide/) | [Watch the 16-second film](https://az9713.github.io/svg-3d-animation-studio/projects/open-wide/) | [Production notes](projects/open-wide/README.md) · [Render archive](https://github.com/az9713/svg-3d-animation-studio/releases/download/five-film-screening/open-wide-render-archive.zip) |
+| [One More Tap](projects/one-more-tap/) | [Watch the 16-second film](https://az9713.github.io/svg-3d-animation-studio/projects/one-more-tap/) | [Production notes](projects/one-more-tap/README.md) · [Render archive](https://github.com/az9713/svg-3d-animation-studio/releases/download/five-film-screening/one-more-tap-render-archive.zip) |
+| [A Chance of Fingers](projects/chance-of-fingers/) | [Watch the 16-second film](https://az9713.github.io/svg-3d-animation-studio/projects/chance-of-fingers/) | [Production notes](projects/chance-of-fingers/README.md) · [Render archive](https://github.com/az9713/svg-3d-animation-studio/releases/download/five-film-screening/chance-of-fingers-render-archive.zip) |
 
 [Open the public studio](https://az9713.github.io/svg-3d-animation-studio/) · [Watch Tooth](https://az9713.github.io/svg-3d-animation-studio/projects/tooth/) · [Watch Papilio](https://az9713.github.io/svg-3d-animation-studio/projects/butterfly/)
 
 The beetle and cuckoo projects used script and keyframe review to choose the shots. The Getty AAT scores below document the earlier anthology.
+
+[Five-film screening notes](production/five-film-screening/Screening-notes.md) record why the studio changed the first renders, from glare obscuring a reflected ray to a floorboard masking the stagehand’s face.
 
 ## Shared documents
 

@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "duration_seconds": 1.5,
+    "text": "Small child running briskly in rubber boots down a wooden gangplank, six quick hollow drumming footsteps, close dry foley.",
+    "prompt_influence": 0.8
+  },
+  "request_id": null,
+  "sha256": "88e235796ea3f1dc057b4a2e0159147e4ab92eeb68828808a007f9a054d289f1"
+}

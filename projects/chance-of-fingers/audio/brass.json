@@ -1,0 +1,11 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "A tiny brass ornament is hung on a small metal hook, delicate tink followed by two light brass swaying chimes. Close miniature foley, no music.",
+    "duration_seconds": 1.5
+  },
+  "sha256": "59e93e11afb53c1214a5a40af47c9cfa4766bdaf7c41121d37e927db31da63dc",
+  "bytes": 24702
+}

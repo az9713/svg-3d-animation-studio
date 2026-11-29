@@ -1,0 +1,16 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "text-to-speech/nPczCjzI2devNBz1zQrb",
+  "request": {
+    "model_id": "eleven_multilingual_v2",
+    "text": "Come see the ray!",
+    "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.7,
+      "style": 0.25
+    }
+  },
+  "request_id": null,
+  "bytes": 20523,
+  "sha256": "8ecf7bce783b28fe491e3792fd76f8c8c2446aa8b8b4ad438b1949bba972b98f"
+}

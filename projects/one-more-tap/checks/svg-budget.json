@@ -1,0 +1,12 @@
+{
+  "svg_bytes": 1743,
+  "png_bytes": 86079,
+  "svg_to_png_ratio": 0.0202,
+  "png_width": 1280,
+  "png_height": 720,
+  "expected_width": 1280,
+  "expected_height": 720,
+  "dimensions_match": true,
+  "within_budget": true,
+  "passed": true
+}

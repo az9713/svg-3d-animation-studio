@@ -1,0 +1,44 @@
+[
+  {
+    "stem": "score",
+    "start": 0,
+    "duration": 16.0,
+    "amplitude": 0.29
+  },
+  {
+    "stem": "brass",
+    "start": 0.6,
+    "duration": 1.0,
+    "amplitude": 0.33
+  },
+  {
+    "stem": "umbrella",
+    "start": 1.65,
+    "duration": 0.8,
+    "amplitude": 0.24
+  },
+  {
+    "stem": "chair",
+    "start": 2.65,
+    "duration": 1.2,
+    "amplitude": 0.34
+  },
+  {
+    "stem": "shake",
+    "start": 6.35,
+    "duration": 2.48,
+    "amplitude": 0.62
+  },
+  {
+    "stem": "brass",
+    "start": 8.6,
+    "duration": 1.48,
+    "amplitude": 0.23
+  },
+  {
+    "stem": "umbrella",
+    "start": 14.12,
+    "duration": 1.2,
+    "amplitude": 0.55
+  }
+]

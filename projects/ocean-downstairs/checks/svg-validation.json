@@ -1,0 +1,66 @@
+[
+  {
+    "svg_bytes": 539,
+    "png_bytes": 12749,
+    "svg_to_png_ratio": 0.0423,
+    "png_width": 512,
+    "png_height": 320,
+    "expected_width": 512,
+    "expected_height": 320,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "asset": "ray-insignia.svg",
+    "unique_ids": [
+      "blue-field",
+      "manta-wings",
+      "manta-tail",
+      "left-eye",
+      "right-eye"
+    ],
+    "tool": "svg-3d-design 0.1.2/scripts/check_svg_budget.py"
+  },
+  {
+    "svg_bytes": 627,
+    "png_bytes": 23783,
+    "svg_to_png_ratio": 0.0264,
+    "png_width": 512,
+    "png_height": 640,
+    "expected_width": 512,
+    "expected_height": 640,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "asset": "wave-emblem.svg",
+    "unique_ids": [
+      "vermilion-banner",
+      "bronze-border",
+      "three-ivory-waves",
+      "wave-one",
+      "wave-two",
+      "wave-three",
+      "ocean-sun"
+    ],
+    "tool": "svg-3d-design 0.1.2/scripts/check_svg_budget.py"
+  },
+  {
+    "svg_bytes": 1479,
+    "png_bytes": 9050,
+    "svg_to_png_ratio": 0.1634,
+    "png_width": 430,
+    "png_height": 200,
+    "expected_width": 430,
+    "expected_height": 200,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "asset": "wheelchair-inlay.svg",
+    "unique_ids": [
+      "bronze-wave-inlay",
+      "wave-one",
+      "wave-two",
+      "wave-three"
+    ],
+    "tool": "svg-3d-design 0.1.2/scripts/check_svg_budget.py"
+  }
+]

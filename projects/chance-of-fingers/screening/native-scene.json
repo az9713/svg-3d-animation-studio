@@ -1,0 +1,17 @@
+{
+  "blender": "5.3.0",
+  "objects": 531,
+  "meshes": 493,
+  "curves": 14,
+  "cameras": 1,
+  "actions": 202,
+  "scenes": [
+    {
+      "name": "A Chance of Fingers | handcrafted glass miniature",
+      "start": 1,
+      "end": 384,
+      "fps": 24
+    }
+  ],
+  "unpacked_files": []
+}

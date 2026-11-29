@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "body": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "One medieval knight removes his steel helmet and adjusts rolled fabric sleeves, tiny gentle chainmail and metal rattles then cloth rustles, quiet close dry foley, no voices no music.",
+    "duration_seconds": 1.6,
+    "prompt_influence": 0.65
+  },
+  "request_id": null,
+  "sha256": "41cae1ef50588401b6eab1018927c4183d602ecea264d8d67870b7b205ca22fd"
+}

@@ -1,0 +1,37 @@
+{
+  "audio_mix_sha256": "0efa7fe0ef0d30513021adcd8b8cf6054ef0b14dd213c8ef8c66ad519f6a09ac",
+  "cached_generation_masters": [
+    "applause.mp3",
+    "hammer.mp3",
+    "score.mp3",
+    "squeak.mp3",
+    "tap.mp3"
+  ],
+  "tap_schedule_frames": [
+    8,
+    15,
+    24,
+    52,
+    60,
+    76,
+    199,
+    207,
+    223,
+    231
+  ],
+  "hammer_schedule_frames": [
+    33,
+    86,
+    108,
+    119,
+    142,
+    154,
+    166,
+    215,
+    239,
+    247
+  ],
+  "accent_frame": 76,
+  "last_squeak_source": "2 mm pressure flex of planted board under Ada right shoe, peak at frame 370",
+  "no_credentials_in_provenance": true
+}

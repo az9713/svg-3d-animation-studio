@@ -1,0 +1,16 @@
+{
+  "bytes": 8619142,
+  "files": 79,
+  "sha256": "86d8c0629fd9c3f6d657553c3bece071d00c2f1d9485973d02f540dabb0165c5",
+  "archive_integrity": "passed",
+  "actual_project_secret_byte_scan": "passed",
+  "excluded": [
+    ".env",
+    "raw frames",
+    "development previews",
+    "master.mp4",
+    "duplicate reference.png",
+    "audio/mix.wav"
+  ],
+  "source_painting": "Packed inside An Ocean Downstairs.blend; extract_reference.py recovers it"
+}

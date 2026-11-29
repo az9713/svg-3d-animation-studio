@@ -1,0 +1,68 @@
+[
+  {
+    "source": "score",
+    "start": 0,
+    "duration": 16.0,
+    "speed_adjustment": 1.002
+  },
+  {
+    "source": "harbor",
+    "start": 0,
+    "duration": 16.0,
+    "speed_adjustment": 1
+  },
+  {
+    "source": "dad-pier",
+    "start": 0.12,
+    "duration": 1.0172291666666666,
+    "speed_adjustment": 1
+  },
+  {
+    "source": "hold",
+    "start": 1.7,
+    "duration": 0.4799791666666667,
+    "speed_adjustment": 1
+  },
+  {
+    "source": "clip",
+    "start": 3.9,
+    "duration": 0.32427083333333334,
+    "speed_adjustment": 1
+  },
+  {
+    "source": "reel",
+    "start": 4.12,
+    "duration": 1.5,
+    "speed_adjustment": 1.3333333333333333
+  },
+  {
+    "source": "there",
+    "start": 6.12,
+    "duration": 0.44475,
+    "speed_adjustment": 1
+  },
+  {
+    "source": "rope",
+    "start": 10.55,
+    "duration": 1.05,
+    "speed_adjustment": 1.219047619047619
+  },
+  {
+    "source": "boots",
+    "start": 11.8,
+    "duration": 1.25,
+    "speed_adjustment": 1.184
+  },
+  {
+    "source": "fish",
+    "start": 13.06,
+    "duration": 0.8724375,
+    "speed_adjustment": 1
+  },
+  {
+    "source": "everybody",
+    "start": 14.3,
+    "duration": 1.0260208333333334,
+    "speed_adjustment": 1
+  }
+]

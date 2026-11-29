@@ -1,0 +1,46 @@
+{
+  "scene": "An Ocean Downstairs.blend",
+  "contents": [
+    "An Ocean Downstairs.blend",
+    "README.md",
+    "checks/edited-inlay.svg",
+    "svg/ray-insignia.svg",
+    "svg/wave-emblem.svg",
+    "svg/wheelchair-inlay.svg",
+    "animation_benchmark.py",
+    "art.py",
+    "audio.py",
+    "bank_fix.py",
+    "build.py",
+    "denoise_benchmark.py",
+    "denoise_high.py",
+    "encode.py",
+    "extract_reference.py",
+    "final_pose.py",
+    "finish.py",
+    "inspect_hits.py",
+    "package.py",
+    "physical.py",
+    "polish.py",
+    "proof_review.py",
+    "ray_pose.py",
+    "refine.py",
+    "render.py",
+    "source_check.py",
+    "validate_svg.py",
+    "verify.py",
+    "verify_rebuild.py"
+  ],
+  "archive_sha256": "979c3b7d13a0909bac2a4e1bb468b3469d114cbeb0c0869ee148717b4cc33edf",
+  "public_archive_sha256": "979c3b7d13a0909bac2a4e1bb468b3469d114cbeb0c0869ee148717b4cc33edf",
+  "public_archive_bytes": 4281239,
+  "production_archive_sha256": "fb383fc511e5e09fb0666f25822b9146dae9ae6163935af11655688652af4bd1",
+  "historical_space_parts": [
+    {
+      "name": "Editable-source.zip",
+      "bytes": 4178689,
+      "sha256": "fb383fc511e5e09fb0666f25822b9146dae9ae6163935af11655688652af4bd1"
+    }
+  ],
+  "public_archive": "Editable-source.zip"
+}

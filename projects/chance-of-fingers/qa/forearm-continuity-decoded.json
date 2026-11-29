@@ -1,0 +1,581 @@
+{
+  "decoded_frames": 384,
+  "movie_sha256": "a45cb81e03592693fd97f8315c3e4fb45e5c221fad9f42ba7a0368efe3ecc625",
+  "frames_checked": 142,
+  "edge_roi_width_pixels": 4,
+  "edge_roi_height_pixels": 51,
+  "surface_color_test": "R > G+10, R > B+10, R > 40; separates russet coat/oatmeal cuff from blue background",
+  "minimum_edge_surface_fraction": 1.0,
+  "failures": [],
+  "samples": [
+    {
+      "frame": 122,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 123,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 124,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 125,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 126,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 127,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 128,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 129,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 130,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 131,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 132,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 133,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 134,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 135,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 136,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 137,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 138,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 139,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 140,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 141,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 142,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 143,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 144,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 145,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 146,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 147,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 148,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 149,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 150,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 151,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 152,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 153,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 154,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 155,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 156,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 157,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 158,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 159,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 160,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 161,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 162,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 163,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 164,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 165,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 166,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 167,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 168,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 169,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 170,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 171,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 172,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 173,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 174,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 175,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 176,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 177,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 178,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 179,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 180,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 181,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 182,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 183,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 184,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 185,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 186,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 187,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 188,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 189,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 190,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 191,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 192,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 193,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 194,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 195,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 196,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 197,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 198,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 199,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 200,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 201,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 202,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 203,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 204,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 205,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 206,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 207,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 208,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 209,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 210,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 211,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 212,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 213,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 214,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 215,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 216,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 217,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 218,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 219,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 220,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 221,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 222,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 223,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 224,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 225,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 226,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 227,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 228,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 229,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 230,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 231,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 232,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 233,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 234,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 235,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 236,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 237,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 238,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 239,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 279,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 280,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 281,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 282,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 283,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 284,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 285,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 286,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 287,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 288,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 289,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 290,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 291,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 292,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 293,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 294,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 295,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 296,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 297,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 298,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 299,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 300,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 301,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    },
+    {
+      "frame": 302,
+      "russet_or_oatmeal_surface_fraction_at_frame_right": 1.0
+    }
+  ],
+  "passed": true
+}

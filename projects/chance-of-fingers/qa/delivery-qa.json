@@ -1,0 +1,25 @@
+{
+  "actual_decoded_video_frames": 384,
+  "unique_decoded_frames": 384,
+  "fps": "24/1",
+  "resolution": [
+    1280,
+    720
+  ],
+  "video_duration": 16.0,
+  "audio_duration": 16.0,
+  "audio_channels": 2,
+  "audio_sample_rate": "48000",
+  "decoded_audio_samples_per_channel": 768000,
+  "channel_rms": [
+    0.0751415565609932,
+    0.08198565244674683
+  ],
+  "channel_difference_rms": 0.053452715277671814,
+  "audio_peak": 0.8729270100593567,
+  "file_bytes": 2858869,
+  "under_10_MiB": true,
+  "sha256": "a45cb81e03592693fd97f8315c3e4fb45e5c221fad9f42ba7a0368efe3ecc625",
+  "ffmpeg_strict_decode": "passed",
+  "passed": true
+}

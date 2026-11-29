@@ -1,0 +1,49 @@
+{
+  "scene": "lantern-shoal.blend",
+  "contents": [
+    "lantern-shoal.blend",
+    "README.md",
+    "checks/editable-coat-example.svg",
+    "svg/boat.svg",
+    "svg/bollard.svg",
+    "svg/boy-arm.svg",
+    "svg/boy-body.svg",
+    "svg/boy-head.svg",
+    "svg/boy-leg.svg",
+    "svg/dad-arm.svg",
+    "svg/dad-body.svg",
+    "svg/dad-head.svg",
+    "svg/dad-leg.svg",
+    "svg/drawing.svg",
+    "svg/fish-emblem.svg",
+    "svg/fog.svg",
+    "svg/lamp.svg",
+    "svg/pier.svg",
+    "svg/rock.svg",
+    "svg/subtitle-bg.svg",
+    "audio_build.py",
+    "build_scene.py",
+    "finish.py",
+    "fix_shoreline.py",
+    "fix_upperdeck.py",
+    "inspect_scene.py",
+    "make_assets.py",
+    "package_receipts.py",
+    "render_existing.py",
+    "unpack_textures.py",
+    "validate_assets.py",
+    "verify_playback.py"
+  ],
+  "archive_sha256": "0602b6a1bb3124e89e0aad077cbfc2b3bef39422db1b0cf78629108daa5d289b",
+  "public_archive_sha256": "0602b6a1bb3124e89e0aad077cbfc2b3bef39422db1b0cf78629108daa5d289b",
+  "public_archive_bytes": 5305274,
+  "production_archive_sha256": "c7b5ee5c3c0368ee1d1993e00675d6a913c70b8a7166a3033a5db55e6243597f",
+  "historical_space_parts": [
+    {
+      "name": "Editable-source.zip",
+      "bytes": 5195570,
+      "sha256": "c7b5ee5c3c0368ee1d1993e00675d6a913c70b8a7166a3033a5db55e6243597f"
+    }
+  ],
+  "public_archive": "Editable-source.zip"
+}

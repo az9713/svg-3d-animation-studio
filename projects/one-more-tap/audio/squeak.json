@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "One short comical creak of a loose wooden floorboard under a shoe, high little squeak bending down, isolated, no knock no footsteps no music.",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.9
+  },
+  "request_id": null,
+  "sha256": "5b4e6fff44f6895b3dc886cd4ecf607d0ec256acc6abbd2efd455261d2dd7e91"
+}

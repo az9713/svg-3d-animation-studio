@@ -1,0 +1,13 @@
+{
+  "sample_rate": 48000,
+  "channels": 2,
+  "samples_per_channel": 768000,
+  "duration_seconds": 16.0,
+  "peak": 0.841583251953125,
+  "rms_channels": [
+    0.07538059820719539,
+    0.08214849369399209
+  ],
+  "stereo_difference_rms": 0.05376643850057632,
+  "clipped_samples": 0
+}

@@ -1,0 +1,61 @@
+{
+  "review_type": "self-review of actual renders and decoded movie contact sheet",
+  "decoded_movie_sample_frames_reviewed": [
+    1,
+    27,
+    50,
+    88,
+    130,
+    154,
+    181,
+    201,
+    231,
+    252,
+    280,
+    290,
+    313,
+    335,
+    359,
+    384
+  ],
+  "full_size_images_reviewed": [
+    27,
+    181,
+    290,
+    384
+  ],
+  "second_angle_reviewed": true,
+  "story_beats_visible": [
+    "sun raised to support",
+    "umbrella folds",
+    "man settles in chair",
+    "continuous child hand grips glass",
+    "one driven globe shake",
+    "snow lags after globe stops",
+    "brass sun swings",
+    "returning finger freezes",
+    "DON\u2019T. placard legible",
+    "finger withdraws",
+    "umbrella opens while man looks upward"
+  ],
+  "repairs": [
+    "outward optical shell normals and welded poles",
+    "continuous fused hand contours",
+    "nonpenetrating index and thumb contact",
+    "lifted base during tilt and continuous grasp until rest",
+    "sun moved clear of umbrella silhouette",
+    "folded umbrella shaft moved off placard lettering",
+    "thin glass strip highlight",
+    "mastered and packed stereo soundtrack",
+    "connected russet winter sleeve and oatmeal cuff continuing beyond frame right"
+  ],
+  "limits": [
+    "stylized damped snow particles rather than full fluid simulation",
+    "roof and stage collisions only; no detailed branch/character collisions",
+    "self-review, no independent human listening or audiovisual review"
+  ],
+  "passed": true,
+  "movie_sha256": "a45cb81e03592693fd97f8315c3e4fb45e5c221fad9f42ba7a0368efe3ecc625",
+  "decoded_forearm_edge_frames_passed": 142,
+  "minimum_decoded_right_edge_surface_fraction": 1.0
+}

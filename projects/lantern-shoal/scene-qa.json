@@ -1,0 +1,802 @@
+{
+  "objects": 318,
+  "packed_images": 17,
+  "samples": [
+    {
+      "frame": 145,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.753133037218672,
+      "rock_clearance": 0.6908500119209293
+    },
+    {
+      "frame": 146,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7543214058325156,
+      "rock_clearance": 0.7097857817173008
+    },
+    {
+      "frame": 147,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.755923361389428,
+      "rock_clearance": 0.7287154420375828
+    },
+    {
+      "frame": 148,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.757914710290551,
+      "rock_clearance": 0.7476327641963962
+    },
+    {
+      "frame": 149,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7602725155464887,
+      "rock_clearance": 0.7665316089153293
+    },
+    {
+      "frame": 150,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7629528774298473,
+      "rock_clearance": 0.7854058369159701
+    },
+    {
+      "frame": 151,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7659215533351227,
+      "rock_clearance": 0.8042493089199069
+    },
+    {
+      "frame": 152,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7691306103883564,
+      "rock_clearance": 0.8230559154510501
+    },
+    {
+      "frame": 153,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.772531594156138,
+      "rock_clearance": 0.8418195172309878
+    },
+    {
+      "frame": 154,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.776073727526428,
+      "rock_clearance": 0.8605340047836306
+    },
+    {
+      "frame": 155,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.779696310852303,
+      "rock_clearance": 0.8791933282375338
+    },
+    {
+      "frame": 156,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.783347312688558,
+      "rock_clearance": 0.8977913632154467
+    },
+    {
+      "frame": 157,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.786967282238761,
+      "rock_clearance": 0.916322089648247
+    },
+    {
+      "frame": 158,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7904968063930777,
+      "rock_clearance": 0.9347794874668124
+    },
+    {
+      "frame": 159,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.793882155905311,
+      "rock_clearance": 0.9531575515031817
+    },
+    {
+      "frame": 160,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7970699684100135,
+      "rock_clearance": 0.9714502914905551
+    },
+    {
+      "frame": 161,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.800005967988799,
+      "rock_clearance": 0.9896517767667773
+    },
+    {
+      "frame": 162,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.8026442161965592,
+      "rock_clearance": 1.0077560617685322
+    },
+    {
+      "frame": 163,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.8049402172590416,
+      "rock_clearance": 1.025757275438309
+    },
+    {
+      "frame": 164,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.806860896353555,
+      "rock_clearance": 1.043649561619759
+    },
+    {
+      "frame": 165,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.808374392721482,
+      "rock_clearance": 1.061427093958855
+    },
+    {
+      "frame": 166,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.8094519015178583,
+      "rock_clearance": 1.0790840945303444
+    },
+    {
+      "frame": 167,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.810081402667454,
+      "rock_clearance": 1.096614822661877
+    },
+    {
+      "frame": 168,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.8102534194329243,
+      "rock_clearance": 1.114013573071361
+    },
+    {
+      "frame": 169,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.809963821079162,
+      "rock_clearance": 1.1312746861115102
+    },
+    {
+      "frame": 170,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.80921657066951,
+      "rock_clearance": 1.1483925505638126
+    },
+    {
+      "frame": 171,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.8080257989987203,
+      "rock_clearance": 1.1653615961879495
+    },
+    {
+      "frame": 172,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.806415267388094,
+      "rock_clearance": 1.1821763067603115
+    },
+    {
+      "frame": 173,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.804405812952941,
+      "rock_clearance": 1.1988312079668049
+    },
+    {
+      "frame": 174,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.802032672422633,
+      "rock_clearance": 1.2153208850979809
+    },
+    {
+      "frame": 175,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7993343849477426,
+      "rock_clearance": 1.2316399811863903
+    },
+    {
+      "frame": 176,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.796356228525069,
+      "rock_clearance": 1.247783176517487
+    },
+    {
+      "frame": 177,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.793141857090274,
+      "rock_clearance": 1.2637452258825306
+    },
+    {
+      "frame": 178,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7897450884242327,
+      "rock_clearance": 1.2795209511280063
+    },
+    {
+      "frame": 179,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.786215556187344,
+      "rock_clearance": 1.2951051964521412
+    },
+    {
+      "frame": 180,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7826147847934424,
+      "rock_clearance": 1.3104928954601291
+    },
+    {
+      "frame": 181,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7789936742474763,
+      "rock_clearance": 1.3256790711641315
+    },
+    {
+      "frame": 182,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7754109594722047,
+      "rock_clearance": 1.3406587614774708
+    },
+    {
+      "frame": 183,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7719185182704678,
+      "rock_clearance": 1.3554270937204365
+    },
+    {
+      "frame": 184,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7685703139859683,
+      "rock_clearance": 1.3699792697191242
+    },
+    {
+      "frame": 185,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.765421438452989,
+      "rock_clearance": 1.3843105509042744
+    },
+    {
+      "frame": 186,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7625123134677687,
+      "rock_clearance": 1.3984163030147556
+    },
+    {
+      "frame": 187,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.759894605133424,
+      "rock_clearance": 1.4122918768882755
+    },
+    {
+      "frame": 188,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7576014088685494,
+      "rock_clearance": 1.425932817077637
+    },
+    {
+      "frame": 189,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.755670139030688,
+      "rock_clearance": 1.4393346830368046
+    },
+    {
+      "frame": 190,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7541301235801257,
+      "rock_clearance": 1.452493093824387
+    },
+    {
+      "frame": 191,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.753005031729704,
+      "rock_clearance": 1.4654037579059604
+    },
+    {
+      "frame": 192,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.75231124860677,
+      "rock_clearance": 1.4780625029563907
+    },
+    {
+      "frame": 193,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.752058227274323,
+      "rock_clearance": 1.4904652162551884
+    },
+    {
+      "frame": 194,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.752250250549532,
+      "rock_clearance": 1.5026078446865085
+    },
+    {
+      "frame": 195,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.752888774822532,
+      "rock_clearance": 1.5144864543437961
+    },
+    {
+      "frame": 196,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7539636010146555,
+      "rock_clearance": 1.5260971411228184
+    },
+    {
+      "frame": 197,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7554575942754465,
+      "rock_clearance": 1.5374361797332767
+    },
+    {
+      "frame": 198,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7573503301257256,
+      "rock_clearance": 1.5484998746871952
+    },
+    {
+      "frame": 199,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.759612415709553,
+      "rock_clearance": 1.5592845901012424
+    },
+    {
+      "frame": 200,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7622131466429045,
+      "rock_clearance": 1.5697868689060215
+    },
+    {
+      "frame": 201,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7651078118317938,
+      "rock_clearance": 1.5800032540321354
+    },
+    {
+      "frame": 202,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.768258594467454,
+      "rock_clearance": 1.589930437421799
+    },
+    {
+      "frame": 203,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.771614471514914,
+      "rock_clearance": 1.5995652004241947
+    },
+    {
+      "frame": 204,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7751229828260464,
+      "rock_clearance": 1.6089043839931492
+    },
+    {
+      "frame": 205,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7787289372600705,
+      "rock_clearance": 1.6179449780941013
+    },
+    {
+      "frame": 206,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.782377532065574,
+      "rock_clearance": 1.6266840322971348
+    },
+    {
+      "frame": 207,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7860115273890096,
+      "rock_clearance": 1.6351186855793003
+    },
+    {
+      "frame": 208,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.789570567882163,
+      "rock_clearance": 1.6432462259292606
+    },
+    {
+      "frame": 209,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7930003674620356,
+      "rock_clearance": 1.6510639711380009
+    },
+    {
+      "frame": 210,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.796245381462697,
+      "rock_clearance": 1.6585694476127628
+    },
+    {
+      "frame": 211,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7992535585804843,
+      "rock_clearance": 1.6657600923538212
+    },
+    {
+      "frame": 212,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.8019757956708116,
+      "rock_clearance": 1.6726336999893192
+    },
+    {
+      "frame": 213,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.8043661432239912,
+      "rock_clearance": 1.6791880055427555
+    },
+    {
+      "frame": 214,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.8063892733645255,
+      "rock_clearance": 1.6854208036422733
+    },
+    {
+      "frame": 215,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.808012964030245,
+      "rock_clearance": 1.691330127334595
+    },
+    {
+      "frame": 216,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.809209873541658,
+      "rock_clearance": 1.6969140096664432
+    },
+    {
+      "frame": 217,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.8099583142420608,
+      "rock_clearance": 1.7021707221031193
+    },
+    {
+      "frame": 218,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.8102526685581357,
+      "rock_clearance": 1.7070984169006351
+    },
+    {
+      "frame": 219,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.8100833425142153,
+      "rock_clearance": 1.7116956635475162
+    },
+    {
+      "frame": 220,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.8094577846028033,
+      "rock_clearance": 1.7159607931137089
+    },
+    {
+      "frame": 221,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.808384096292841,
+      "rock_clearance": 1.7198925539016727
+    },
+    {
+      "frame": 222,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.806882190036826,
+      "rock_clearance": 1.723489575004578
+    },
+    {
+      "frame": 223,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.804976121424014,
+      "rock_clearance": 1.7267507835388187
+    },
+    {
+      "frame": 224,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.802696819541216,
+      "rock_clearance": 1.7296749874114994
+    },
+    {
+      "frame": 225,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.800081319942705,
+      "rock_clearance": 1.7322613521575931
+    },
+    {
+      "frame": 226,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7971712475654034,
+      "rock_clearance": 1.7345089837074283
+    },
+    {
+      "frame": 227,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.794014500756673,
+      "rock_clearance": 1.7364171668052677
+    },
+    {
+      "frame": 228,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7906593340068055,
+      "rock_clearance": 1.7379853054046634
+    },
+    {
+      "frame": 229,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7871636420734793,
+      "rock_clearance": 1.7392128034591678
+    },
+    {
+      "frame": 230,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7835745483894216,
+      "rock_clearance": 1.740099362945557
+    },
+    {
+      "frame": 231,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.779954798796518,
+      "rock_clearance": 1.7406445666313175
+    },
+    {
+      "frame": 232,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7763553182189993,
+      "rock_clearance": 1.7408484145164493
+    },
+    {
+      "frame": 233,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7728317753920217,
+      "rock_clearance": 1.7407106681823734
+    },
+    {
+      "frame": 234,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.76944206804316,
+      "rock_clearance": 1.740231506443024
+    },
+    {
+      "frame": 235,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.766233656196063,
+      "rock_clearance": 1.739410988903046
+    },
+    {
+      "frame": 236,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.763257560631662,
+      "rock_clearance": 1.738249473190308
+    },
+    {
+      "frame": 237,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.760558586225207,
+      "rock_clearance": 1.7367472573280338
+    },
+    {
+      "frame": 238,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.758177487736229,
+      "rock_clearance": 1.7349048181533817
+    },
+    {
+      "frame": 239,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7561475590654894,
+      "rock_clearance": 1.732722870922089
+    },
+    {
+      "frame": 240,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7545006129647502,
+      "rock_clearance": 1.7302020116806034
+    },
+    {
+      "frame": 241,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7532630075559505,
+      "rock_clearance": 1.7273430748939518
+    },
+    {
+      "frame": 242,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7524521757429223,
+      "rock_clearance": 1.7241470142364506
+    },
+    {
+      "frame": 243,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.752080658031458,
+      "rock_clearance": 1.7206149025917057
+    },
+    {
+      "frame": 244,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7521575443116997,
+      "rock_clearance": 1.716747872447968
+    },
+    {
+      "frame": 245,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.752678169122623,
+      "rock_clearance": 1.7125471158981327
+    },
+    {
+      "frame": 246,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7536375840789242,
+      "rock_clearance": 1.7080140634536747
+    },
+    {
+      "frame": 247,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7550204049684917,
+      "rock_clearance": 1.7031501456260685
+    },
+    {
+      "frame": 248,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7568108696890787,
+      "rock_clearance": 1.6979570313453678
+    },
+    {
+      "frame": 249,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7589789025723634,
+      "rock_clearance": 1.6924363299369816
+    },
+    {
+      "frame": 250,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7614898770464995,
+      "rock_clearance": 1.686589829540253
+    },
+    {
+      "frame": 251,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.764311882045974,
+      "rock_clearance": 1.6804194971084598
+    },
+    {
+      "frame": 252,
+      "hand_error_xz": 0.0,
+      "bridle_error_xz": 0.0,
+      "taut_cord_length": 3.7673990969444633,
+      "rock_clearance": 1.6739272995948795
+    }
+  ],
+  "max_hand_error": 0.0,
+  "max_bridle_error": 0.0,
+  "min_rock_clearance": 0.6908500119209293,
+  "cord_length_range": [
+    3.752058227274323,
+    3.8102534194329243
+  ],
+  "stationary_objects": [
+    {
+      "name": "BLACK ROCK / fixed seabed",
+      "animation": false
+    },
+    {
+      "name": "hero stone pier",
+      "animation": false
+    },
+    {
+      "name": "shaped painted shoreline.002",
+      "animation": false
+    }
+  ],
+  "mooring_loop": {
+    "initial_radius": 0.98,
+    "bollard_head_half_width": 0.784,
+    "final_radius": 0.63,
+    "bollard_neck_half_width": 0.5225,
+    "head_clearance": 0.196,
+    "neck_clearance": 0.1075
+  },
+  "gangplank": {
+    "slope": 0.6439024390243904,
+    "foot_root_follows_same_slope": true
+  },
+  "upper_deck": {
+    "passenger_boot_root_z": 0.75,
+    "roof_surface_z": 0.73,
+    "clearance": 0.02,
+    "railing": true
+  },
+  "limits": "Illustrative cut-paper staging. Kinematic taut lines and measured projected silhouette clearance; no CFD, cloth dynamics, fabric stretch or displacement-water simulation."
+}

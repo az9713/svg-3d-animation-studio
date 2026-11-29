@@ -1,0 +1,13 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "duration_seconds": 2.5,
+    "prompt_influence": 0.8,
+    "text": "Several children hurrying up stone stairs in a big museum. Quick overlapping light shoe taps, dry clear transient footsteps with a gentle stone room echo. No talking, no music."
+  },
+  "request_id": null,
+  "bytes": 40585,
+  "sha256": "d9838b077dc5ed632ec71c91e90171146c6ce5f3814541b37529fb7fe142c82b"
+}
