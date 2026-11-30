@@ -1,0 +1,821 @@
+{
+  "native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+  "scope": "767 integer/half-frame bone lengths/scales and JO modeled wrist attachments; ten actual hammer head strike surfaces; 19-frame every-fourth evaluated body vertex containment in individual convex props. Boolean hand bores disabled for performance. No continuous collision proof, no edge-only crossing proof, no self collision/dynamic stability certificate.",
+  "maximum_segment_length_errors": {
+    "JO/upperarm-1": {
+      "error_m": 1.5527499830358948e-07,
+      "frame": 307.0,
+      "actual_m": 0.35778833061946547,
+      "rest_m": 0.35778817534446716
+    },
+    "JO/forearm-1": {
+      "error_m": 1.98092314163123e-07,
+      "frame": 33.0,
+      "actual_m": 0.35778834363445894,
+      "rest_m": 0.3577881455421448
+    },
+    "JO/thigh-1": {
+      "error_m": 1.5438848366411406e-07,
+      "frame": 286.5,
+      "actual_m": 0.5400001758461558,
+      "rest_m": 0.5400000214576721
+    },
+    "JO/shin-1": {
+      "error_m": 2.5259182057091323e-07,
+      "frame": 265.5,
+      "actual_m": 0.5400001548402031,
+      "rest_m": 0.5399999022483826
+    },
+    "JO/upperarm1": {
+      "error_m": 2.0902306119285896e-07,
+      "frame": 333.0,
+      "actual_m": 0.3500002328649191,
+      "rest_m": 0.3500000238418579
+    },
+    "JO/forearm1": {
+      "error_m": 2.975442155439545e-07,
+      "frame": 301.5,
+      "actual_m": 0.3500001723744615,
+      "rest_m": 0.34999987483024597
+    },
+    "JO/thigh1": {
+      "error_m": 1.4212036558713947e-07,
+      "frame": 268.0,
+      "actual_m": 0.5399998197326618,
+      "rest_m": 0.5399999618530273
+    },
+    "JO/shin1": {
+      "error_m": 2.1603427946548237e-07,
+      "frame": 270.5,
+      "actual_m": 0.5399998650280374,
+      "rest_m": 0.5400000810623169
+    },
+    "JO/body": {
+      "error_m": 1.8046094785173494e-07,
+      "frame": 313.5,
+      "actual_m": 0.6600001470823468,
+      "rest_m": 0.6599999666213989
+    },
+    "ADA/upperarm-1": {
+      "error_m": 2.3418055655755055e-07,
+      "frame": 339.0,
+      "actual_m": 0.3399998290003669,
+      "rest_m": 0.34000006318092346
+    },
+    "ADA/forearm-1": {
+      "error_m": 2.3564428608402466e-07,
+      "frame": 330.0,
+      "actual_m": 0.34000017961592,
+      "rest_m": 0.3399999439716339
+    },
+    "ADA/thigh-1": {
+      "error_m": 0.0009906263984105212,
+      "frame": 151.5,
+      "actual_m": 0.5349997906052211,
+      "rest_m": 0.5359904170036316
+    },
+    "ADA/shin-1": {
+      "error_m": 0.0009973238328999656,
+      "frame": 244.5,
+      "actual_m": 0.5349929143567973,
+      "rest_m": 0.5359902381896973
+    },
+    "ADA/upperarm1": {
+      "error_m": 0.2812996583144627,
+      "frame": 254.0,
+      "actual_m": 0.6212997214953861,
+      "rest_m": 0.34000006318092346
+    },
+    "ADA/forearm1": {
+      "error_m": 0.3909126907024656,
+      "frame": 254.0,
+      "actual_m": 0.7309126346740995,
+      "rest_m": 0.3399999439716339
+    },
+    "ADA/thigh1": {
+      "error_m": 0.0009906298255919488,
+      "frame": 151.5,
+      "actual_m": 0.5349997871780396,
+      "rest_m": 0.5359904170036316
+    },
+    "ADA/shin1": {
+      "error_m": 0.001990999205455868,
+      "frame": 370.0,
+      "actual_m": 0.5379812373951531,
+      "rest_m": 0.5359902381896973
+    },
+    "ADA/body": {
+      "error_m": 1.16735049959793e-07,
+      "frame": 336.0,
+      "actual_m": 0.659999849886349,
+      "rest_m": 0.6599999666213989
+    }
+  },
+  "maximum_pose_scale_errors": {
+    "JO/upperarm-1": 0,
+    "JO/forearm-1": 0,
+    "JO/thigh-1": 0,
+    "JO/shin-1": 0,
+    "JO/upperarm1": 0,
+    "JO/forearm1": 0,
+    "JO/thigh1": 0,
+    "JO/shin1": 0,
+    "JO/body": 5.960464477539063e-08,
+    "ADA/upperarm-1": 6.556510925292969e-07,
+    "ADA/forearm-1": 5.960464477539062e-07,
+    "ADA/thigh-1": 0.0018481612205505371,
+    "ADA/shin-1": 0.0018504858016967773,
+    "ADA/upperarm1": 0.8273518085479736,
+    "ADA/forearm1": 0.46438705921173096,
+    "ADA/thigh1": 0.0018481612205505371,
+    "ADA/shin1": 0.0037145614624023438,
+    "ADA/body": 2.384185791015625e-07
+  },
+  "strike_surfaces": [
+    {
+      "frame": 33.0,
+      "source": "hammer",
+      "head_actual_top_z": -0.18000003695487976,
+      "target_z": -0.18,
+      "error_m": -3.6954879767403526e-08
+    },
+    {
+      "frame": 86.0,
+      "source": "hammer",
+      "head_actual_top_z": -0.18000003695487976,
+      "target_z": -0.18,
+      "error_m": -3.6954879767403526e-08
+    },
+    {
+      "frame": 108.0,
+      "source": "hammer",
+      "head_actual_top_z": -0.18000003695487976,
+      "target_z": -0.18,
+      "error_m": -3.6954879767403526e-08
+    },
+    {
+      "frame": 119.0,
+      "source": "hammer",
+      "head_actual_top_z": -0.18000003695487976,
+      "target_z": -0.18,
+      "error_m": -3.6954879767403526e-08
+    },
+    {
+      "frame": 142.0,
+      "source": "hammer",
+      "head_actual_top_z": -0.18000003695487976,
+      "target_z": -0.18,
+      "error_m": -3.6954879767403526e-08
+    },
+    {
+      "frame": 154.0,
+      "source": "hammer",
+      "head_actual_top_z": -0.18000003695487976,
+      "target_z": -0.18,
+      "error_m": -3.6954879767403526e-08
+    },
+    {
+      "frame": 166.0,
+      "source": "hammer",
+      "head_actual_top_z": -0.18000003695487976,
+      "target_z": -0.18,
+      "error_m": -3.6954879767403526e-08
+    },
+    {
+      "frame": 215.0,
+      "source": "hammer",
+      "head_actual_top_z": -0.18000003695487976,
+      "target_z": -0.18,
+      "error_m": -3.6954879767403526e-08
+    },
+    {
+      "frame": 239.0,
+      "source": "hammer",
+      "head_actual_top_z": -0.18000003695487976,
+      "target_z": -0.18,
+      "error_m": -3.6954879767403526e-08
+    },
+    {
+      "frame": 247.0,
+      "source": "hammer",
+      "head_actual_top_z": -0.18000003695487976,
+      "target_z": -0.18,
+      "error_m": -3.6954879767403526e-08
+    }
+  ],
+  "joint_and_strike_failures": [
+    {
+      "frame": 249.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.01682249047311657
+    },
+    {
+      "frame": 249.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.013582642645459109
+    },
+    {
+      "frame": 250.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.03364498007924077
+    },
+    {
+      "frame": 250.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.035292809139153
+    },
+    {
+      "frame": 250.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.07819270014486562
+    },
+    {
+      "frame": 250.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.08753916348644003
+    },
+    {
+      "frame": 251.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.12274049273377219
+    },
+    {
+      "frame": 251.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.14419445826095534
+    },
+    {
+      "frame": 251.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.16425272457917695
+    },
+    {
+      "frame": 251.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.20272390177697053
+    },
+    {
+      "frame": 252.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.20576507224823948
+    },
+    {
+      "frame": 252.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.26510413112598374
+    },
+    {
+      "frame": 252.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.23503277467171602
+    },
+    {
+      "frame": 252.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.3122415207219039
+    },
+    {
+      "frame": 253.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.2643004901426659
+    },
+    {
+      "frame": 253.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.3613011300408995
+    },
+    {
+      "frame": 253.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.2727999786760945
+    },
+    {
+      "frame": 253.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.3760255937617212
+    },
+    {
+      "frame": 254.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.2812996583144627
+    },
+    {
+      "frame": 254.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.3909126907024656
+    },
+    {
+      "frame": 254.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.2766046114855264
+    },
+    {
+      "frame": 254.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.3826631260562956
+    },
+    {
+      "frame": 255.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.27190960576560386
+    },
+    {
+      "frame": 255.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.3744632486088473
+    },
+    {
+      "frame": 255.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.26562543212916623
+    },
+    {
+      "frame": 255.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.3635893500742585
+    },
+    {
+      "frame": 256.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.2593412321310462
+    },
+    {
+      "frame": 256.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.3528042025050663
+    },
+    {
+      "frame": 256.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.24987640767728525
+    },
+    {
+      "frame": 256.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.33678117466129054
+    },
+    {
+      "frame": 257.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.24041131219456813
+    },
+    {
+      "frame": 257.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.32095935310162826
+    },
+    {
+      "frame": 257.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.2289528722457823
+    },
+    {
+      "frame": 257.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.3021627897193824
+    },
+    {
+      "frame": 258.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.217494514419183
+    },
+    {
+      "frame": 258.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.28366102186403797
+    },
+    {
+      "frame": 258.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.1959203140600002
+    },
+    {
+      "frame": 258.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.24990290561233663
+    },
+    {
+      "frame": 259.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.17434612462456978
+    },
+    {
+      "frame": 259.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.21718687178935592
+    },
+    {
+      "frame": 259.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.16175250523372642
+    },
+    {
+      "frame": 259.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.19875032385368063
+    },
+    {
+      "frame": 260.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.14915885890747693
+    },
+    {
+      "frame": 260.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.18066832946890354
+    },
+    {
+      "frame": 260.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.1358249417024021
+    },
+    {
+      "frame": 260.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.16206519001079633
+    },
+    {
+      "frame": 261.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.12249110876337738
+    },
+    {
+      "frame": 261.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.1438586641467265
+    },
+    {
+      "frame": 261.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.09776490991859377
+    },
+    {
+      "frame": 261.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.11161107691706329
+    },
+    {
+      "frame": 262.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.07303863768505464
+    },
+    {
+      "frame": 262.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.0807235932036009
+    },
+    {
+      "frame": 262.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.056191225816717816
+    },
+    {
+      "frame": 262.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.060843872845896874
+    },
+    {
+      "frame": 263.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.03934390891506073
+    },
+    {
+      "frame": 263.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.04159355950675586
+    },
+    {
+      "frame": 263.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.03373642490754991
+    },
+    {
+      "frame": 263.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.035403205112467195
+    },
+    {
+      "frame": 264.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.028128879915404803
+    },
+    {
+      "frame": 264.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.02928232502684247
+    },
+    {
+      "frame": 264.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.02229636504547816
+    },
+    {
+      "frame": 264.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.023033840675528494
+    },
+    {
+      "frame": 265.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.01646384417681973
+    },
+    {
+      "frame": 265.0,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.016860509954091274
+    },
+    {
+      "frame": 265.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/upperarm1",
+      "error_m": 0.008231828656256268
+    },
+    {
+      "frame": 265.5,
+      "kind": "segment_length_change",
+      "joint": "ADA/forearm1",
+      "error_m": 0.007996215344093394
+    }
+  ],
+  "body_prop_vertex_failures": [
+    {
+      "frame": 24,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 00",
+      "sampled_inside_vertices": 154,
+      "max_depth_m": 0.030925707891583443
+    },
+    {
+      "frame": 24,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 01",
+      "sampled_inside_vertices": 147,
+      "max_depth_m": 0.03399442881345749
+    },
+    {
+      "frame": 108,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 00",
+      "sampled_inside_vertices": 154,
+      "max_depth_m": 0.030925707891583443
+    },
+    {
+      "frame": 108,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 01",
+      "sampled_inside_vertices": 147,
+      "max_depth_m": 0.03399442881345749
+    },
+    {
+      "frame": 142,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 00",
+      "sampled_inside_vertices": 154,
+      "max_depth_m": 0.030925707891583443
+    },
+    {
+      "frame": 142,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 01",
+      "sampled_inside_vertices": 147,
+      "max_depth_m": 0.03399442881345749
+    },
+    {
+      "frame": 154,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 00",
+      "sampled_inside_vertices": 154,
+      "max_depth_m": 0.030925707891583443
+    },
+    {
+      "frame": 154,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 01",
+      "sampled_inside_vertices": 147,
+      "max_depth_m": 0.03399442881345749
+    },
+    {
+      "frame": 223,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 00",
+      "sampled_inside_vertices": 154,
+      "max_depth_m": 0.030925707891583443
+    },
+    {
+      "frame": 223,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 01",
+      "sampled_inside_vertices": 147,
+      "max_depth_m": 0.03399442881345749
+    },
+    {
+      "frame": 254,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 00",
+      "sampled_inside_vertices": 154,
+      "max_depth_m": 0.030925707891583443
+    },
+    {
+      "frame": 254,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 01",
+      "sampled_inside_vertices": 147,
+      "max_depth_m": 0.03399442881345749
+    },
+    {
+      "frame": 260,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 00",
+      "sampled_inside_vertices": 154,
+      "max_depth_m": 0.030925707891583443
+    },
+    {
+      "frame": 260,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 01",
+      "sampled_inside_vertices": 147,
+      "max_depth_m": 0.03399442881345749
+    },
+    {
+      "frame": 260,
+      "mesh": "JO continuous shoulder elbow anatomy",
+      "prop": "Hatch ladder rail.001",
+      "sampled_inside_vertices": 194,
+      "max_depth_m": 0.040745869278907776
+    },
+    {
+      "frame": 260,
+      "mesh": "JO continuous sculpted glove-1",
+      "prop": "Hatch ladder rail.001",
+      "sampled_inside_vertices": 781,
+      "max_depth_m": 0.024231484159827232
+    },
+    {
+      "frame": 260,
+      "mesh": "JO continuous sculpted glove1",
+      "prop": "Hatch ladder rail",
+      "sampled_inside_vertices": 770,
+      "max_depth_m": 0.0241409782320261
+    },
+    {
+      "frame": 280,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 02",
+      "sampled_inside_vertices": 66,
+      "max_depth_m": 0.03141026943922043
+    },
+    {
+      "frame": 280,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 03",
+      "sampled_inside_vertices": 60,
+      "max_depth_m": 0.03273943066596985
+    },
+    {
+      "frame": 280,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 04",
+      "sampled_inside_vertices": 267,
+      "max_depth_m": 0.03345007821917534
+    },
+    {
+      "frame": 280,
+      "mesh": "JO continuous shoulder elbow anatomy",
+      "prop": "Hatch ladder rail.001",
+      "sampled_inside_vertices": 67,
+      "max_depth_m": 0.024806996807456017
+    },
+    {
+      "frame": 299,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 05",
+      "sampled_inside_vertices": 65,
+      "max_depth_m": 0.029626991599798203
+    },
+    {
+      "frame": 299,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 06",
+      "sampled_inside_vertices": 134,
+      "max_depth_m": 0.03178863227367401
+    },
+    {
+      "frame": 299,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 07",
+      "sampled_inside_vertices": 4,
+      "max_depth_m": 0.0037349159829318523
+    },
+    {
+      "frame": 306,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 06",
+      "sampled_inside_vertices": 68,
+      "max_depth_m": 0.033649563789367676
+    },
+    {
+      "frame": 306,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 07",
+      "sampled_inside_vertices": 144,
+      "max_depth_m": 0.03248021379113197
+    },
+    {
+      "frame": 310,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 07",
+      "sampled_inside_vertices": 148,
+      "max_depth_m": 0.034007102251052856
+    },
+    {
+      "frame": 316,
+      "mesh": "JO continuous pelvis articulated legs",
+      "prop": "R6 rung 07",
+      "sampled_inside_vertices": 68,
+      "max_depth_m": 0.03142567351460457
+    }
+  ],
+  "rejecting_controls": [
+    {
+      "control": "actual JO shin scale 1.1",
+      "observed_segment_error_m": 0.053999932454341204,
+      "rejected": true
+    },
+    {
+      "control": "actual planted sole lifted 30mm",
+      "actual_bottom_z": 0.029999999329447746,
+      "rejected": true
+    },
+    {
+      "control": "actual hand displaced 50mm",
+      "wrist_gap_m": 0.04999996684504746,
+      "rejected": true
+    }
+  ],
+  "status": "UNAPPROVED; sampled failures explicit",
+  "controls_all_rejected": true
+}

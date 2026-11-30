@@ -1,0 +1,342 @@
+{
+  "scope": "Independent full rendered-film review on five orthogonal article axes. No builder story, scores, logs, tests or history supplied. Judge the exact movie and actual images. Any unviewed or hidden source construction remains unverified.",
+  "film": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\film.mp4",
+    "sha256": "1934b4630e09781c7c9032c307e38197eb8587c8c4d2e2281ee714840408be86",
+    "fps": 24,
+    "frames": 288,
+    "duration_s": 12,
+    "size": [
+      1280,
+      720
+    ]
+  },
+  "native": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\scene.blend",
+    "sha256": "c75fb6105cfdc09e8c19caefc756d177e861eb5f3032808b1c77901183220ef5",
+    "access": "Hash bytes only; do not inspect source."
+  },
+  "whole_timeline_atlases": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\half-second-sequence.jpg",
+      "sha256": "c38892ff48e318561a3614dc374914b3f679da6bb67be2d097f7892346e954a1"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\all-frames.jpg",
+      "sha256": "664f6104b98f0d089cabed179a9de62370deaafb69686d8db40ee212dedf9e89"
+    }
+  ],
+  "full_size_keyframes": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0001.jpg",
+      "sha256": "88b3be7973fa99dff7ecbddb57e4e6cec61f96e0815cc519d0f00fca1b453882",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0025.jpg",
+      "sha256": "1b858deab69b2943dae1ab8f3074cd67fbf205ea7dec3dcec56c8f9423f07a37",
+      "frame": 25,
+      "time_s": 1.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0049.jpg",
+      "sha256": "cdeefee0fca910ffd5fc6cb1ae79aa36a9781d797dabf49b0ed44a1ee2b4f495",
+      "frame": 49,
+      "time_s": 2.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0073.jpg",
+      "sha256": "a0590f2dcaa6ffccd974165be28e565b9bfde53fb38a8c885fc93533dc31607e",
+      "frame": 73,
+      "time_s": 3.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0097.jpg",
+      "sha256": "88bca7d1ce3d95308420c39f0f19f16d7a68a9d4cf33041ae32de8c4d42eea50",
+      "frame": 97,
+      "time_s": 4.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0121.jpg",
+      "sha256": "86baecdd0f527a565d0fe3758f52c2d83d3f9d6f28d054b395075b196e7fc468",
+      "frame": 121,
+      "time_s": 5.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0130.jpg",
+      "sha256": "4a5f16cba7f614c6e1d59c1d5439839d41ca5e59c8d041ecda711f5affd07ed7",
+      "frame": 130,
+      "time_s": 5.375
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0141.jpg",
+      "sha256": "50027edbe0120cfe8fc3d0a0784ab5f1a0f6080669eb14f74598a248f5dc0924",
+      "frame": 141,
+      "time_s": 5.833333333333333
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0153.jpg",
+      "sha256": "6ffeee60537f63003b6b3cf85e7f9813a9ef6cca7f2fab7bb956ecbd1daf1deb",
+      "frame": 153,
+      "time_s": 6.333333333333333
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0164.jpg",
+      "sha256": "6af4c6a888c67016481ba1e315a8c154cc5d7f83d3ffc7edd788225e4d5e113f",
+      "frame": 164,
+      "time_s": 6.791666666666667
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0176.jpg",
+      "sha256": "5a4b10ccf2b78764a9b5e2f81057e7da0b2a9e16aaa02e8f4978784ecde06e13",
+      "frame": 176,
+      "time_s": 7.291666666666667
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0188.jpg",
+      "sha256": "c0c10b2f3dfccd54801724295847f61eb05e865d76e01feffcb757d11b3e2c16",
+      "frame": 188,
+      "time_s": 7.791666666666667
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0201.jpg",
+      "sha256": "10c17655ec7f27a4c04d000726e7dbbf441b061e93aec4a7a17b550f8b53300c",
+      "frame": 201,
+      "time_s": 8.333333333333334
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0222.jpg",
+      "sha256": "a8c6974d3b94a6fd315b0f7ba6c8e358c5723319327a595b8060c5cda458f627",
+      "frame": 222,
+      "time_s": 9.208333333333334
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0241.jpg",
+      "sha256": "db86cfab2a720b19321c132ffa0ba625e37d24c62542c3e76abe156637a88725",
+      "frame": 241,
+      "time_s": 10.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0265.jpg",
+      "sha256": "5ffce7ab73aa77733a30b1ec6ffa2815e3089a4cc66cf20b3ff241f4ebd6e455",
+      "frame": 265,
+      "time_s": 11.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\final-cycle-r6\\frames\\frame-0288.jpg",
+      "sha256": "d136a5ef78f64503edf59bc6c30cc790321e92b221f7ea899c7297db1d9f084f",
+      "frame": 288,
+      "time_s": 11.958333333333334
+    }
+  ],
+  "neutral_geometry_renders": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-front.png",
+      "sha256": "8c2421a44539d6298752f12f6be80e97816c51d31db1900f99f64c551cdd1f6b"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-macro-face.png",
+      "sha256": "80a6d4c8eac0d8ad448a92dc59bc21d09929b84dcbfb3515e0a2831bc01fd9ba"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-macro-foot--1-0.png",
+      "sha256": "0d0dc069e50b33da7f52d78b55ef4593db5b7a1fb48befb2131d1e8feb09ebb4"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-macro-foot--1-1.png",
+      "sha256": "31de13e889265a785910316900ea27537abdf1be007c311628931e0acc037009"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-macro-foot--1-2.png",
+      "sha256": "87f97a6e94ad1024a96f690ccb6f23ba104d80d400bcd5e3dc5f840e5ea16447"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-macro-foot-1-0.png",
+      "sha256": "e5fc44a080b9fcc7b94425dbb896060d8b211afb4bf7339b87f5f5546aa0f39c"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-macro-foot-1-1.png",
+      "sha256": "cd0ec4b1f5949c5910246663fc293ad17e13721cb81d36bda56124a013c3f32e"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-macro-foot-1-2.png",
+      "sha256": "2b709d9828af5df1cb43eb089ee534ae0cc3a9b8661cded5001be66c5b4b4a3c"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-macro-root-left.png",
+      "sha256": "2e1b0567ab35071d5ff684c295e958b76760e9dea177efc0c269b2701da158ff"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-macro-root-right.png",
+      "sha256": "3f8f3a31c424293c9a6dc85536d590e3e0136d31d04f6404cb8022794a18a719"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-macro-thorax-dorsal.png",
+      "sha256": "6d279112e4d6bb69b0f7b28907b62a62ad94dae33c1d18b5bf422c5cda6dd341"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-oblique.png",
+      "sha256": "c42f11b8641cc3c614ee333b7f32f5cdcad24d1fe338988939028f17c16b5058"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-rear.png",
+      "sha256": "890c310dfe1638b251c5e890d63e3147b7c95fc6843f10290c7df7a941bfb251"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-root.png",
+      "sha256": "0fee8b6961ccb4d053ff5cc0caf353607ce745f22e1b1969b37d29684d1b6832"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-six-foot-low.png",
+      "sha256": "44fd9f8f5751100b989833f191639999e4db978c0cbf28dbcc6649f3b1dccc6b"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\clay-underside.png",
+      "sha256": "9859d854695bfe49bbe2361307015252f3ad9834c05383c67ee0e5006ac8fa53"
+    }
+  ],
+  "diagnostic_color_renders": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\textured-001.png",
+      "sha256": "ada8c58a2f094c56e09b329c2e0f0924cbe988d9b8531e9b50dbb7d756819406"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\textured-055.png",
+      "sha256": "36349a14a0d3eda1c5648667f8ad7f05be0629fb95f5de53c2b8cdd7a0f51785"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\textured-100.png",
+      "sha256": "68eb77f9525c22b23d090bcc15c6092833b1d5de18af88717d94454f35963550"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\textured-130.png",
+      "sha256": "710d19d76b1bc4227e38b6afbe94b3f5380387a0299a0d25d787652b21a0470f"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\textured-141.png",
+      "sha256": "124028d72d2bad401c0005554c8cd1682b0cdfca6a1d63eec01f1f55017215ed"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\textured-164.png",
+      "sha256": "b2bc5e081ba8a29b0a355046765597f33de053624030482dd86506a073d92db3"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\textured-188.png",
+      "sha256": "a1dade5d6954a85e7947093bdfe41d01bae569c171d19fde342cef42b1d5acf0"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\textured-201.png",
+      "sha256": "89b72a6358205e59eabcf38c8a725487ea17e5b877d3737178f86cb2eef5e297"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\textured-222.png",
+      "sha256": "eda343adb152147aeed9096349421f1a65266b93e6abde0656a43bbed431e43c"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\textured-288.png",
+      "sha256": "f6f07ac8f99c7f13bc335917e69273b9b1506cbfb5d53705b2c023f160dd3ea7"
+    }
+  ],
+  "scene_inventory": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\qa\\r6\\root-inventory.json",
+    "sha256": "0e9023b2186c0bf77f845b31b131c7a45350a7019c5d0a7f0de3c5128602c2c9"
+  },
+  "construction_families": [
+    {
+      "name": "Wing membranes",
+      "views": [
+        "clay-front.png",
+        "clay-oblique.png",
+        "clay-rear.png",
+        "clay-underside.png"
+      ]
+    },
+    {
+      "name": "Wing/thorax connections",
+      "views": [
+        "clay-root.png",
+        "clay-macro-root-left.png",
+        "clay-macro-root-right.png"
+      ]
+    },
+    {
+      "name": "Thorax/mantle",
+      "views": [
+        "clay-rear.png",
+        "clay-underside.png",
+        "clay-macro-thorax-dorsal.png"
+      ]
+    },
+    {
+      "name": "Six leg/tarsal support chains",
+      "views": [
+        "clay-six-foot-low.png",
+        "clay-underside.png",
+        "clay-macro-foot--1-0.png",
+        "clay-macro-foot--1-1.png",
+        "clay-macro-foot--1-2.png",
+        "clay-macro-foot-1-0.png",
+        "clay-macro-foot-1-1.png",
+        "clay-macro-foot-1-2.png"
+      ]
+    },
+    {
+      "name": "Face/sensory organs",
+      "views": [
+        "clay-front.png",
+        "clay-root.png",
+        "clay-macro-face.png"
+      ]
+    }
+  ],
+  "construction_coverage_limit": "The five moth families have explicit neutral renders. Lamp, book, desk, architectural and set-dressing geometry appear in the full film but do not have equivalent isolated neutral multi-angle construction coverage. Reconcile the whole inventory and list unreviewed families; do not infer a complete scene construction pass.",
+  "reference_images": [
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\moth.png",
+      "sha256": "137be992a48a310acbb4ef6e1196e7ae9ba664757298a2dc8e80731c1793ff1e"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\woodland.webp",
+      "sha256": "b14740c5bd2edaa805eb1fcd709c9a09ea8d3a845cf97d9c47c6d61cb0d776b4"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\pelican.webp",
+      "sha256": "38dceaf22d882dd7e8213656cb3a4aa33971697f1a399935499b7869c752b7e8"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\museum-gallery.webp",
+      "sha256": "c4fc22dc433c20c75d5bf6fd7a22d073534ebc64096f07e2dd054ced5d95856a"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\storm-to-sunrise-v2.webp",
+      "sha256": "f26ad1300da801a8eb6725b7a7f442bd27650ae90914e63205bbedcb19c42801"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\volcano-wide-v2.webp",
+      "sha256": "d12d1f7475cc25cd761150779519bb4996e761832b6fc0a7d2ef0df3e43b85b5"
+    }
+  ],
+  "reference_authority": "Article examples are visual quality references, not exact layout, counts or dimensional specifications. Inspect RIGHT panels of woodland/pelican. Storm/sunrise and volcano are animated references; decode timing rather than treating a still as animation.",
+  "rubric": {
+    "path": "__WORKSPACE__\\article-art-direction\\rubric.json",
+    "sha256": "47af2f2828d114278190b9958bcd7486b1b10eca7953ea7f45f76bb3f5ee394e"
+  },
+  "axes": [
+    "Identity",
+    "Form",
+    "Composition",
+    "Surface and light",
+    "Choreography"
+  ],
+  "scale": {
+    "0": "broken",
+    "1": "generic",
+    "2": "developing",
+    "3": "resolved but below strongest comparable article example",
+    "4": "matches the strongest comparable example",
+    "5": "demonstrably exceeds it with located film/reference evidence"
+  },
+  "scoring_rule": "Five independent axes; no average and no caps across axes. Full target requires each at least5. Film Form concerns delivered visible form. Report detailed construction-family scores separately with minimum, stranger answers, weakest three, missing coverage and limitations; do not claim complete hidden construction.",
+  "output": "Write only final-cycle-r6/independent-review/verdict.md,json plus evidence under that directory. Include exact movie/native/packet hashes, located evidence for each axis, unaided story inference before reading references, limitations and a retained future-improvement list. Do not edit source or movies."
+}

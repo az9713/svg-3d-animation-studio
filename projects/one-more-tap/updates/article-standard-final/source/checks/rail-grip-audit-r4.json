@@ -1,0 +1,961 @@
+{
+  "contact_band_m": 0.002,
+  "penetration_tolerance_m": 0.0001,
+  "proximity": [
+    {
+      "frame": 258.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.7956154942512512
+    },
+    {
+      "frame": 258.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.17163075506687164
+    },
+    {
+      "frame": 258.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.7415632605552673
+    },
+    {
+      "frame": 258.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.12150195240974426
+    },
+    {
+      "frame": 259.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.6740608215332031
+    },
+    {
+      "frame": 259.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.08344122022390366
+    },
+    {
+      "frame": 259.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.5675545930862427
+    },
+    {
+      "frame": 259.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0639457032084465
+    },
+    {
+      "frame": 260.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.4577350616455078
+    },
+    {
+      "frame": 260.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.06520034372806549
+    },
+    {
+      "frame": 260.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.3589339852333069
+    },
+    {
+      "frame": 260.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.04698840156197548
+    },
+    {
+      "frame": 261.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.25594544410705566
+    },
+    {
+      "frame": 261.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.05716606229543686
+    },
+    {
+      "frame": 261.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.17555995285511017
+    },
+    {
+      "frame": 261.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.05149543657898903
+    },
+    {
+      "frame": 262.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.09625532478094101
+    },
+    {
+      "frame": 262.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.04879934340715408
+    },
+    {
+      "frame": 262.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.05365031957626343
+    },
+    {
+      "frame": 262.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.037254028022289276
+    },
+    {
+      "frame": 263.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.022471068426966667
+    },
+    {
+      "frame": 263.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.021437255665659904
+    },
+    {
+      "frame": 263.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.012092567048966885
+    },
+    {
+      "frame": 263.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.011583724990487099
+    },
+    {
+      "frame": 264.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 264.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 264.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 264.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 265.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 265.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 265.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 265.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 266.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 266.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 266.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 266.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 267.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 267.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 267.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 267.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 268.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 268.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 268.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 268.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 269.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 269.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 269.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 269.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 270.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 270.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 270.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 270.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 271.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 271.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 271.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 271.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 272.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 272.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 272.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009879120625555515
+    },
+    {
+      "frame": 272.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009879120625555515
+    },
+    {
+      "frame": 273.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 273.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 273.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009877757402136922
+    },
+    {
+      "frame": 273.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009877757402136922
+    },
+    {
+      "frame": 274.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009877757402136922
+    },
+    {
+      "frame": 274.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009877757402136922
+    },
+    {
+      "frame": 274.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009877757402136922
+    },
+    {
+      "frame": 274.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009877757402136922
+    },
+    {
+      "frame": 275.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009876579279080033
+    },
+    {
+      "frame": 275.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009876579279080033
+    },
+    {
+      "frame": 275.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009776430670171976
+    },
+    {
+      "frame": 275.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009776430670171976
+    },
+    {
+      "frame": 276.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000987627194263041
+    },
+    {
+      "frame": 276.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000987627194263041
+    },
+    {
+      "frame": 276.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000987862586043775
+    },
+    {
+      "frame": 276.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000987862586043775
+    },
+    {
+      "frame": 277.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009879990248009562
+    },
+    {
+      "frame": 277.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009879990248009562
+    },
+    {
+      "frame": 277.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000987744890153408
+    },
+    {
+      "frame": 277.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000987744890153408
+    },
+    {
+      "frame": 278.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009873650269582868
+    },
+    {
+      "frame": 278.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009873650269582868
+    },
+    {
+      "frame": 278.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000987627194263041
+    },
+    {
+      "frame": 278.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000987627194263041
+    },
+    {
+      "frame": 279.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000987862586043775
+    },
+    {
+      "frame": 279.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000987862586043775
+    },
+    {
+      "frame": 279.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009877457050606608
+    },
+    {
+      "frame": 279.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009877457050606608
+    },
+    {
+      "frame": 280.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009875093819573522
+    },
+    {
+      "frame": 280.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009875093819573522
+    },
+    {
+      "frame": 280.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009876085678115487
+    },
+    {
+      "frame": 280.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009876085678115487
+    },
+    {
+      "frame": 281.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009875093819573522
+    },
+    {
+      "frame": 281.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009875093819573522
+    },
+    {
+      "frame": 281.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000987627194263041
+    },
+    {
+      "frame": 281.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000987627194263041
+    },
+    {
+      "frame": 282.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000987862586043775
+    },
+    {
+      "frame": 282.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000987862586043775
+    },
+    {
+      "frame": 282.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000987627194263041
+    },
+    {
+      "frame": 282.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000987627194263041
+    },
+    {
+      "frame": 283.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009873916860669851
+    },
+    {
+      "frame": 283.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009873916860669851
+    },
+    {
+      "frame": 283.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000987627194263041
+    },
+    {
+      "frame": 283.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000987627194263041
+    },
+    {
+      "frame": 284.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000987862586043775
+    },
+    {
+      "frame": 284.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000987862586043775
+    },
+    {
+      "frame": 284.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0008638793951831758
+    },
+    {
+      "frame": 284.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0008638793951831758
+    },
+    {
+      "frame": 285.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009874911047518253
+    },
+    {
+      "frame": 285.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009874911047518253
+    },
+    {
+      "frame": 285.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009873734088614583
+    },
+    {
+      "frame": 285.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009873734088614583
+    },
+    {
+      "frame": 286.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009873920353129506
+    },
+    {
+      "frame": 286.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009873920353129506
+    },
+    {
+      "frame": 286.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009873734088614583
+    },
+    {
+      "frame": 286.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009873734088614583
+    },
+    {
+      "frame": 287.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009872557129710913
+    },
+    {
+      "frame": 287.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009872557129710913
+    },
+    {
+      "frame": 287.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009876275435090065
+    },
+    {
+      "frame": 287.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009876275435090065
+    },
+    {
+      "frame": 288.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009879814460873604
+    },
+    {
+      "frame": 288.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009879814460873604
+    },
+    {
+      "frame": 288.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009047962375916541
+    },
+    {
+      "frame": 288.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009047962375916541
+    },
+    {
+      "frame": 289.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009877640986815095
+    },
+    {
+      "frame": 289.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009877640986815095
+    },
+    {
+      "frame": 289.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000987293547950685
+    },
+    {
+      "frame": 289.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000987293547950685
+    },
+    {
+      "frame": 290.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000986801809631288
+    },
+    {
+      "frame": 290.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000986801809631288
+    },
+    {
+      "frame": 290.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009633598965592682
+    },
+    {
+      "frame": 290.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009633598965592682
+    },
+    {
+      "frame": 291.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009399754926562309
+    },
+    {
+      "frame": 291.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009399754926562309
+    },
+    {
+      "frame": 291.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0009133546845987439
+    },
+    {
+      "frame": 291.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009133546845987439
+    },
+    {
+      "frame": 292.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0008964898879639804
+    },
+    {
+      "frame": 292.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0008964898879639804
+    },
+    {
+      "frame": 292.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0008902751142159104
+    },
+    {
+      "frame": 292.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0008902751142159104
+    },
+    {
+      "frame": 293.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0008904541609808803
+    },
+    {
+      "frame": 293.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0008904541609808803
+    },
+    {
+      "frame": 293.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000890348048415035
+    },
+    {
+      "frame": 293.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.000890348048415035
+    },
+    {
+      "frame": 294.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0008904541609808803
+    },
+    {
+      "frame": 294.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0008904541609808803
+    },
+    {
+      "frame": 294.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0008904007845558226
+    },
+    {
+      "frame": 294.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0008904007845558226
+    },
+    {
+      "frame": 295.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0008904548594728112
+    },
+    {
+      "frame": 295.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0008904548594728112
+    },
+    {
+      "frame": 295.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0007922573131509125
+    },
+    {
+      "frame": 295.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0007922573131509125
+    },
+    {
+      "frame": 296.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0008881139219738543
+    },
+    {
+      "frame": 296.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0008881139219738543
+    },
+    {
+      "frame": 296.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.005413100589066744
+    },
+    {
+      "frame": 296.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.006995464209467173
+    },
+    {
+      "frame": 297.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.010932075791060925
+    },
+    {
+      "frame": 297.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.011489584110677242
+    },
+    {
+      "frame": 297.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.025921531021595
+    },
+    {
+      "frame": 297.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.025898125022649765
+    },
+    {
+      "frame": 298.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.03862745314836502
+    },
+    {
+      "frame": 298.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.03883327916264534
+    },
+    {
+      "frame": 298.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0532967783510685
+    },
+    {
+      "frame": 298.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.05201123282313347
+    },
+    {
+      "frame": 299.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.07384199649095535
+    },
+    {
+      "frame": 299.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.07154933363199234
+    },
+    {
+      "frame": 299.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.09779442101716995
+    },
+    {
+      "frame": 299.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.09488342702388763
+    },
+    {
+      "frame": 300.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.12325455993413925
+    },
+    {
+      "frame": 300.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.12021271884441376
+    },
+    {
+      "frame": 300.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.1479034274816513
+    },
+    {
+      "frame": 300.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.14481860399246216
+    },
+    {
+      "frame": 301.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.17355124652385712
+    },
+    {
+      "frame": 301.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.17080548405647278
+    },
+    {
+      "frame": 301.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.1960490196943283
+    },
+    {
+      "frame": 301.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.19372189044952393
+    },
+    {
+      "frame": 302.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.2131958305835724
+    },
+    {
+      "frame": 302.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.2131957858800888
+    },
+    {
+      "frame": 302.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.22340688109397888
+    },
+    {
+      "frame": 302.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.22340694069862366
+    },
+    {
+      "frame": 303.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.2324741780757904
+    },
+    {
+      "frame": 303.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.23247425258159637
+    },
+    {
+      "frame": 303.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.23640753328800201
+    },
+    {
+      "frame": 303.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.23640753328800201
+    },
+    {
+      "frame": 304.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.2403935343027115
+    },
+    {
+      "frame": 304.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.24039357900619507
+    },
+    {
+      "frame": 304.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.24230438470840454
+    },
+    {
+      "frame": 304.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.24230444431304932
+    }
+  ],
+  "method": "Evaluated mesh/curve vertices; closed-rail BVH ray parity for interior vertices and nearest-surface distances; explicit hand/assigned-rail surface intersections. This replaces the broad center-distance exemption for judging rail grips.",
+  "sample_range_frames": [
+    258,
+    304.5
+  ],
+  "rows": [],
+  "maximum_penetration_m": 0,
+  "surface_intersection_pairs": 0,
+  "active_brace_range_frames": [
+    264,
+    296
+  ],
+  "minimum_active_contact_gap_m": 0.0007922573131509125,
+  "maximum_active_contact_gap_m": 0.0009879990248009562,
+  "passed": true
+}

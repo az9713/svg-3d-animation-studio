@@ -1,0 +1,12 @@
+{
+  "missing_parts": [
+    "JO tool hanger bridge",
+    "JO tool hanger mounting link"
+  ],
+  "attachment_samples": [],
+  "stowed_support_samples": [],
+  "tool_leg_surface_intersections": [],
+  "maximum_stowed_head_ring_gap_m": 0,
+  "scope": "Physical belt bridge/link/ring joins, hanging head support and shaft aperture while stowed, plus tool/leg surfaces through curtain call. Hand/hammer volumetric fit remains separate visual review.",
+  "passed": false
+}

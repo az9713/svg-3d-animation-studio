@@ -1,0 +1,18 @@
+{
+  "packed_soundtrack_sha256": "7f1c77b24897edb555e5eebecb5bd3ecdea18c211efa779a851c79083ce84045",
+  "three_dimensional_camera_rendering": true,
+  "max_hinge_separation": 3.371747880871523e-07,
+  "max_moth_root_displacement": 0.0,
+  "max_abs_foot_to_page_gap": 4.753470420060246e-08,
+  "max_abs_all_tarsal_points_to_page_gap": 4.753470420060246e-08,
+  "max_fixed_tarsus_origin_displacement": 0.0,
+  "min_shade_to_wing_vertical_clearance": 0.1868840391017621,
+  "head_translation_per_half_frame": 0.014392113432812307,
+  "lamp_model_scope": "Six fixed tarsus chains with articulated moving coxae/femora/tibiae; continuous SVG pigment membrane and shoulder coverts included in shade clearance. All previous tolerances retained.",
+  "samples": 575,
+  "frames": 288,
+  "material_edit": "Bell shade with visible ivory lining",
+  "static_camera": true,
+  "blender": "5.3.0",
+  "scope": "Fixed supports, selected contacts and screen continuity. The dynamic model is authored and does not solve general whole-scene collisions."
+}

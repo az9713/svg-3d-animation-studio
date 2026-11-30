@@ -1,0 +1,34 @@
+[
+  {
+    "mesh": "ADA continuous pelvis articulated legs",
+    "component_count": 1,
+    "component_vertex_counts": [
+      12548
+    ],
+    "base_vertices": 12548
+  },
+  {
+    "mesh": "ADA continuous shoulder elbow anatomy",
+    "component_count": 1,
+    "component_vertex_counts": [
+      14118
+    ],
+    "base_vertices": 14118
+  },
+  {
+    "mesh": "JO continuous pelvis articulated legs",
+    "component_count": 1,
+    "component_vertex_counts": [
+      15088
+    ],
+    "base_vertices": 15088
+  },
+  {
+    "mesh": "JO continuous shoulder elbow anatomy",
+    "component_count": 1,
+    "component_vertex_counts": [
+      15576
+    ],
+    "base_vertices": 15576
+  }
+]

@@ -1,0 +1,140 @@
+{
+  "iteration": "FINAL R3; ONE coherent creative pass then stop",
+  "native_sha256": "e59e2e0c4b8ac71773eb1d396203416db7e9c2bc760954f3e328fca6bdf40fef",
+  "approval": "UNAPPROVED: known continuous-motion joint separation; parent artistic review pending",
+  "cost_usd": 0,
+  "native_seed_copied": false,
+  "original_pipeline_all_exit_zero": true,
+  "all_owned_processes_collected": true,
+  "published_native_source_evidence_movies_unchanged": true,
+  "source_rebuild_verified": true,
+  "modeled_projected767_controls_pass": true,
+  "actual_source_position_error_px": 6.0532238427373936e-05,
+  "projected_metrics": {
+    "actual_artwork_brace_tooth_error": {
+      "min": 0,
+      "max": 0
+    },
+    "actual_artwork_heel_to_toe_anterior_dot": {
+      "min": 1.0,
+      "max": 1.0
+    },
+    "ankle_target_error": {
+      "min": 0.0,
+      "max": 6.823937919616058e-05
+    },
+    "ankle_toe_anterior_dot": {
+      "min": 0.9999999403953552,
+      "max": 1.0
+    },
+    "brace_tooth_error": {
+      "min": 0,
+      "max": 0
+    },
+    "elbow_flex_deg": {
+      "min": 38.393405154895866,
+      "max": 167.35773466661294
+    },
+    "far_boot_stock_in_front_of_greave": {
+      "min": 0,
+      "max": 29.83001708984375
+    },
+    "forearm_length": {
+      "min": 60.99995047145146,
+      "max": 62.00005414406658
+    },
+    "forearm_to_hand_gap": {
+      "min": 0.0,
+      "max": 6.823937919616058e-05
+    },
+    "hip_mesh_gap": {
+      "min": 0,
+      "max": 0
+    },
+    "knee_flex_deg": {
+      "min": 14.500830040056282,
+      "max": 110.34746610067307
+    },
+    "knee_mesh_gap": {
+      "min": 0.0,
+      "max": 6.103515625e-05
+    },
+    "shaft_grip_error": {
+      "min": 0,
+      "max": 6.823937919616058e-05
+    },
+    "shin_length": {
+      "min": 56.9999544913127,
+      "max": 57.000033194549
+    },
+    "thigh_length": {
+      "min": 56.99995288512307,
+      "max": 57.00004927315172
+    },
+    "upper_arm_length": {
+      "min": 63.99994611737844,
+      "max": 66.00003699099342
+    },
+    "upper_arm_mesh_join_gap": {
+      "min": 0.0,
+      "max": 6.823937919616058e-05
+    }
+  },
+  "continuous_motion_pass": false,
+  "remaining_failures": [
+    {
+      "type": "Native Euler interpolation arm join separation",
+      "actual_mesh_join_gap_px": 131.43688215907747,
+      "witness_frames": [
+        249.5,
+        249.75,
+        250,
+        10.5,
+        10.75,
+        11
+      ],
+      "receipt": "qa/temporal-wrap-witness.json",
+      "image": "diagnostics/retained-failure-249.75.png",
+      "scope": "Finite767 integer/half-frame endpoint tests miss quarter-frame separation. No pose correction under user final cap."
+    }
+  ],
+  "remaining_limits": [
+    "Planar manuscript elbows/shoulders/wrists/palms/individual fingers have no volumetric anatomical axis certificate.",
+    "Fixed-length orthographic contacts do not establish forces, friction, 3D penetration or grasp mechanics.",
+    "Dragon exit remains chiefly group translation with articulated appendage response; no solved walking gait.",
+    "Horn/wing contour quality, effort legibility, mark hierarchy and all five artistic axes require fresh external review; no selfscores.",
+    "Second angles expose actual2degree tilted paper layers, not a sculpted body.",
+    "Full384-frame movie and48-frame proof are parent-owned, pending; existing release movies untouched."
+  ],
+  "render": {
+    "saved_scene": "Open Wide \u2022 editable manuscript stage",
+    "engine": "BLENDER_WORKBENCH",
+    "display_antialiasing": "16",
+    "threads": 2,
+    "frames": [
+      1,
+      384
+    ],
+    "fps": 24,
+    "fps_base": 1.0,
+    "resolution": [
+      1280,
+      720,
+      100
+    ],
+    "audio_relative": "audio/mix.wav",
+    "audio_sha256": "7949a8410a52baaa313f93cea1870fd9c423d17a4b3a84eadcaec036668dcf65"
+  },
+  "preferred_proof": [
+    133,
+    180
+  ],
+  "additional_keyframes": [
+    181,
+    212,
+    220,
+    365
+  ],
+  "current_review": "CURRENT_REVIEW.json",
+  "family_inventory": "FAMILY_RECONCILIATION.json"
+}

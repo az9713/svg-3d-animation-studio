@@ -27,6 +27,7 @@ jobs:
       - run: python tools/verify_anthology.py
       - run: python tools/verify_story_films.py
       - run: python tools/verify_five_film_archives.py
+      - run: python tools/verify_final_seven.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

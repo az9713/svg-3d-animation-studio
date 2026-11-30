@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "body": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "A friendly large dragon quietly exhales one relieved airy smoky sigh through its nostrils, warm low breath and soft billowing whoosh, not a roar, no words, no music.",
+    "duration_seconds": 1.8,
+    "prompt_influence": 0.65
+  },
+  "request_id": null,
+  "sha256": "39ecc9768df7e538dde7fa92bc6bfcbe1eef48130edcea8688e5c8b77ebf5297"
+}

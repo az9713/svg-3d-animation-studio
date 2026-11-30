@@ -1,0 +1,2467 @@
+{
+  "review_type": "Fresh independent actual-film review",
+  "artifact_identity": {
+    "mp4_sha256": "1ce4b6d59ed95e7d70c6b59b8a769ad27b3c91c5162bbfb7d5569e3656b0b9ea",
+    "native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+    "manifest_sha256": "c1cf199ad743b4b283541d104f84425edb357d87aebcc1983411231531ae67d5"
+  },
+  "artifact_paths": {
+    "mp4": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\film.mp4",
+    "native_hash_only": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\One More Tap-r7-final.blend",
+    "manifest": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\review-inputs.json",
+    "inventory": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\root-inventory.json"
+  },
+  "input_scope": "Only review-inputs.json and its named current movie/frame atlases/keyframes/neutral views/inventory/article references/rubric; native hash bytes only. No source/builder narrative/logs/tests/history/earlier grades/sibling documents.",
+  "unaided_story": {
+    "recorded_before_reference_images_and_rubric": true,
+    "basis": "All 384 frames freshly decoded from the bound MP4, viewed in sequential 24-frame contact pages; full-size refinement follows. No reference consulted yet.",
+    "visible_plot": "A white-dressed stage performer presents, lowers her arms, and moves into a tight crouch on a black stool. A cut reveals a blue-clad worker below the stage on a ladder, repeatedly moving a hammer-like tool. The performer is shown upright again, then crouches toward a small silver floor fitting and raises a trapdoor. The worker climbs through the opening, turns to face the audience, and performs a brief lifted-knee/tap-like finish alongside her.",
+    "payoff_inference": "The hidden stage worker becomes an onstage partner; a backstage tapping interruption seems to turn into a shared tap routine. This is an inference from the intercut tool action, title, emergence, and lifted-foot ending.",
+    "uncertainty": [
+      "The silver floor object reads as a hatch fitting/knob, but its exact role is not established in the small-frame view.",
+      "I cannot establish a sound-driven joke, rhythmic synchronization, or actual tapping sounds from still frames.",
+      "The hammer action appears under the stage; its exact struck surface and repair purpose are not yet clear.",
+      "The final relationship is welcoming/invitational by pose; precise emotional cause and whether this is a rescue or simply an entrance remain uncertain."
+    ],
+    "visual_concerns_to_check": [
+      "Worker support during ladder-to-deck transfer around frames 323-344.",
+      "Body/seat relationship in performer crouch around 97-132.",
+      "Continuity and hand/tool contact at the below-stage shot, including frame154."
+    ]
+  },
+  "axes": [
+    {
+      "axis": "Identity",
+      "score": 4,
+      "evidence": [
+        {
+          "movie": "frames1,49,193,378-384",
+          "observation": "Deco silver rays, bob and feather headband, pearl-edged white dress, metal shoe plates and blue-overall worker establish a specific miniature theatre world. The hidden worker becomes a stage partner; costume and facial design remain recognizable across cuts."
+        },
+        {
+          "reference": "pelican.webp RIGHT: swept crest and layered wing, articulated cyclist and fitted bicycle; woodland.webp RIGHT: stump/pool/fern miniature",
+          "observation": "Those exemplars achieve identity through subject-specific details and a consistent physical-object language. The film matches that specificity through theatrical dress, tools and shared tap shoes."
+        }
+      ],
+      "why_not_higher": "The idea is clear and coherent, but the visible work does not demonstrate an identity treatment more fully developed or expressive than the strongest right-panel collectible. More characters or narrative states alone do not establish superiority.",
+      "reference_anchor": "Strongest comparable physical miniature identity: pelican.webp RIGHT; woodland.webp RIGHT corroborates specificity.",
+      "confidence": "high for visual identity; story cause remains qualified by the unaided record"
+    },
+    {
+      "axis": "Form",
+      "score": 3,
+      "evidence": [
+        {
+          "movie": "frames49,193,217; evidence/crop-0049.png and crop-0193.png",
+          "observation": "A raised bare upper-thigh form overlaps the intact fluted skirt front with a hard, nearly flat upper boundary; the garment opening and anatomical transition do not read cleanly in these actual production frames."
+        },
+        {
+          "movie": "frame254,10.542s; evidence/crop-0254.png",
+          "observation": "The arm reaching the hatch knob becomes a long, almost straight taper with an indistinct elbow landmark. This is a visible contour/articulation weakness, not a claim about clinical anatomy or underlying topology."
+        },
+        {
+          "movie": "frames316,330; evidence/crop-0316.png and crop-0330.png",
+          "observation": "The worker pelvis makes a broad pinched pouch/fan during the forward fold and wide transfer. The limbs remain visually connected, but the cloth-to-hip mass relationship is less resolved than the rest of the figure."
+        },
+        {
+          "movie": "frames305-352, especially330,337,344",
+          "observation": "The transfer is readable: foot-to-rung and foot-to-deck relationships are visible, and the deck shoe remains in place as the trailing foot lifts. This positive evidence is included in the whole-film Form judgment."
+        },
+        {
+          "reference": "pelican.webp RIGHT: shoulder/wing layers, bent leg joints, feet/pedals, handlebar grip and wheel/frame connections",
+          "observation": "Secondary shapes explain the pose and construction more cleanly at close inspection. Its designed articulation is the strongest relevant Form comparator, not a demand for realistic human proportions."
+        }
+      ],
+      "why_not_higher": "The film primary silhouettes and many attachments read, but these prominent limb/garment overlaps and deformation contours put visible whole-film Form below the strongest comparable article example. This score is independently judged from the movie, not copied from the family minimum.",
+      "reference_anchor": "pelican.webp RIGHT; woodland.webp RIGHT secondary-shape hierarchy.",
+      "confidence": "high for located visible contours; no mesh/rig/anatomical certification"
+    },
+    {
+      "axis": "Composition",
+      "score": 4,
+      "evidence": [
+        {
+          "movie": "frames1-36",
+          "observation": "The proscenium rays and type frame a single light figure against a quiet dark field; the floor fitting is a small secondary cue rather than competing decoration."
+        },
+        {
+          "movie": "frames49,121,154",
+          "observation": "Closer views keep the expressive head, stool and tool action legible. The underside ladder organizes the worker shot with a strong vertical axis."
+        },
+        {
+          "movie": "frames260-289,330,378-384",
+          "observation": "The camera gives the opening room to develop on the right, then resolves into a separated two-character grouping. The bright hatch area and vertical lid guide attention to the entrance without obscuring the performer."
+        },
+        {
+          "reference": "museum-gallery.webp both panels: repeated roof arches, receding floor and central suspended object; pelican.webp RIGHT: figure/bicycle/plinth spacing",
+          "observation": "The film matches the exemplars ability to organize a dominant subject and supporting structure through a consistent hierarchy, while using the appropriate spare theatrical setting."
+        }
+      ],
+      "why_not_higher": "The film framing is resolved, but the repeated shallow stage arrangement and largely fixed camera axes do not demonstrate spatial orchestration beyond the museum exemplar. Spare staging is appropriate; it simply does not establish a 5.",
+      "reference_anchor": "museum-gallery.webp central object and arch/floor hierarchy; pelican.webp RIGHT spacing.",
+      "confidence": "high"
+    },
+    {
+      "axis": "Surface and light",
+      "score": 3,
+      "evidence": [
+        {
+          "movie": "frames49,121,154,265,378",
+          "observation": "Black shoes and hair, pale skin/dress, silver shoe plates/ladder, brown deck and blue overalls are distinguishable; piping and beads catch light, while warm illumination identifies the hatch/understage area."
+        },
+        {
+          "movie": "frames49,193,254,378",
+          "observation": "Broad smooth highlights and very limited local surface variation make skin, dress, hair and overall masses feel close in finish. The stage boards read as uniform glossy brown slabs; visible fine grain in the dark warm-light field remains noticeable at delivery size."
+        },
+        {
+          "reference": "woodland.webp RIGHT: broken stump fibers, dense moss in crevices, separated fern fronds, wet stone and pool; pelican.webp RIGHT: carved feather layers, wooden plinth, bicycle metal and leather saddle",
+          "observation": "These provide richer material-specific tonal and edge behavior within a miniature/collectible language. The film need not become photoreal or acquire forest texture; comparable deliberate differentiation is the relevant quality gap."
+        },
+        {
+          "reference": "museum-gallery.webp: warm sun, glass cases and reflective floor; storm-to-sunrise-v2.webp frames108-150,10.7-14.9s",
+          "observation": "Museum corroborates material/lighting separation. The storm has visible block-like sky patches late in the cycle; the film does not inherit that defect, and that weaker appearance reference is not used as the strongest surface anchor."
+        }
+      ],
+      "why_not_higher": "The coherent toy finish and functional lighting are effective, but surface and light are below the strongest comparable miniature, particularly in garment/skin separation and material-specific detail. Diagnostic gray colors or shadows were not used as production appearance evidence.",
+      "reference_anchor": "woodland.webp RIGHT and pelican.webp RIGHT; museum-gallery.webp corroboration.",
+      "confidence": "high for delivered appearance; no underlying shader/source diagnosis"
+    },
+    {
+      "axis": "Choreography",
+      "score": 4,
+      "evidence": [
+        {
+          "movie": "frames37-132,133-180,181-232",
+          "observation": "Foot-lift motifs and a stool crouch precede an underside hammer action; returning to the performer connects hidden and visible stage activity. The dismount occurs across a cut rather than being shown continuously."
+        },
+        {
+          "movie": "frames233-289, especially254,258,260,265",
+          "observation": "Approach, crouch, hand-to-knob contact, lid opening and worker appearance create clear sequential states. By260-265 the hand withdraws while the lid continues upward; the lift is legible as an initiated action but not a sustained grip throughout."
+        },
+        {
+          "movie": "every frame305-352; transfer atlases; neutral transfer306/316/323/330/337/344 front/side/rear",
+          "observation": "A staged lean and deck-edge hand precede a stepping foot leaving the ladder; a deck foot lands around328-330, remains apparently planted while the trailing foot clears332-342, and both shoes are on the deck at344. No visible teleport or identity swap was observed in this inspected interval."
+        },
+        {
+          "movie": "frames347-384",
+          "observation": "The worker turns, lifts a knee and settles alongside the performer while she inclines her head. This resolves the entrance, though the shared dance beat is brief and the performer is mostly presenting rather than exchanging an extended phrase."
+        },
+        {
+          "reference": "storm-to-sunrise-v2.webp all150frames:0.0-14.9s at100ms/frame; volcano-wide-v2.webp all151frames:0.0-6.250s with41/42ms frame durations,6.291s total",
+          "observation": "Storm coordinates boat pose, waves, rain, beam and palette through calm0-2.4s, darkening2.5-4s, storm4-8.9s and clearing9-10.5s, with late sky patch defects. Volcano holds quiet through roughly0.79s, ignites0.833-1.0s, grows a plume1.0-2.3s, cools2.4-3.5s and is quiet again by3.583s. These are actual timed assets, not concept stills."
+        }
+      ],
+      "why_not_higher": "The film matches the strongest comparable timed example in readable buildup and connected key states, with a more explicit story. More story events do not alone prove superior timing: repeated foot-lift passages, largely held upper-body acting, the hand/lid release and very short partner finish leave insufficient evidence for demonstrated superiority in coordinated temporal craft. The score is visual/frame-based; no rhythmic audio or real-time perceptual acceptance is claimed.",
+      "reference_anchor": "Actual timed storm-to-sunrise-v2.webp and volcano-wide-v2.webp. Packet scale governs; stored rubric example grades are context, not a mechanical cap.",
+      "confidence": "moderate-high for visible ordering and continuity; limited for perceived pace/rhythm without real-time playback"
+    }
+  ],
+  "scoring_policy": {
+    "integer_range": [
+      0,
+      5
+    ],
+    "axes_independent": true,
+    "average_computed": false,
+    "cross_axis_caps": false,
+    "four": "matches strongest comparable actual article example",
+    "five": "demonstrably exceeds with located film/reference evidence",
+    "all_five_target": "Each of the five whole-film axes must be5."
+  },
+  "target_met": false,
+  "coverage": {
+    "movie": {
+      "sha256": "1ce4b6d59ed95e7d70c6b59b8a769ad27b3c91c5162bbfb7d5569e3656b0b9ea",
+      "decoded_count": 384,
+      "inspected_all_frames": true,
+      "contact_page_frame_ranges": [
+        [
+          1,
+          24
+        ],
+        [
+          25,
+          48
+        ],
+        [
+          49,
+          72
+        ],
+        [
+          73,
+          96
+        ],
+        [
+          97,
+          120
+        ],
+        [
+          121,
+          144
+        ],
+        [
+          145,
+          168
+        ],
+        [
+          169,
+          192
+        ],
+        [
+          193,
+          216
+        ],
+        [
+          217,
+          240
+        ],
+        [
+          241,
+          264
+        ],
+        [
+          265,
+          288
+        ],
+        [
+          289,
+          312
+        ],
+        [
+          313,
+          336
+        ],
+        [
+          337,
+          360
+        ],
+        [
+          361,
+          384
+        ]
+      ],
+      "full_size_decoded_keys": [
+        1,
+        25,
+        49,
+        73,
+        97,
+        121,
+        140,
+        145,
+        154,
+        160,
+        169,
+        190,
+        193,
+        217,
+        240,
+        241,
+        260,
+        265,
+        289,
+        305,
+        313,
+        316,
+        330,
+        337,
+        344,
+        352,
+        361,
+        378,
+        384
+      ],
+      "additional_full_size_frames": [
+        154,
+        156,
+        157,
+        254,
+        258
+      ],
+      "dense_every_frame_interval": [
+        305,
+        352
+      ],
+      "dense_display_size_per_frame": [
+        640,
+        360
+      ],
+      "dense_full_size_keys": [
+        305,
+        313,
+        316,
+        330,
+        337,
+        344,
+        352
+      ],
+      "real_time_playback_accepted": false,
+      "perceptual_audio_accepted": false
+    },
+    "neutral_images": [
+      {
+        "index": 1,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-front.png",
+        "view": "ada-family-front",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 2,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-side.png",
+        "view": "ada-family-side",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 3,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-rear.png",
+        "view": "ada-family-rear",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 4,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-three-quarter.png",
+        "view": "ada-family-three-quarter",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 5,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-shoulder-join.png",
+        "view": "ada-shoulder-join",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 6,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-pelvis-join.png",
+        "view": "ada-pelvis-join",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 7,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-front.png",
+        "view": "jo-family-front",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 8,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-side.png",
+        "view": "jo-family-side",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 9,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-rear.png",
+        "view": "jo-family-rear",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 10,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-three-quarter.png",
+        "view": "jo-family-three-quarter",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 11,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-shoulder-join.png",
+        "view": "jo-shoulder-join",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 12,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-pelvis-join.png",
+        "view": "jo-pelvis-join",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 13,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-306-front.png",
+        "view": "transfer-306-front",
+        "frame": 306,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 14,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-306-side.png",
+        "view": "transfer-306-side",
+        "frame": 306,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 15,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-306-rear.png",
+        "view": "transfer-306-rear",
+        "frame": 306,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 16,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-316-front.png",
+        "view": "transfer-316-front",
+        "frame": 316,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 17,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-316-side.png",
+        "view": "transfer-316-side",
+        "frame": 316,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 18,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-316-rear.png",
+        "view": "transfer-316-rear",
+        "frame": 316,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 19,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-323-front.png",
+        "view": "transfer-323-front",
+        "frame": 323,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 20,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-323-side.png",
+        "view": "transfer-323-side",
+        "frame": 323,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 21,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-323-rear.png",
+        "view": "transfer-323-rear",
+        "frame": 323,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 22,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-330-front.png",
+        "view": "transfer-330-front",
+        "frame": 330,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 23,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-330-side.png",
+        "view": "transfer-330-side",
+        "frame": 330,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 24,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-330-rear.png",
+        "view": "transfer-330-rear",
+        "frame": 330,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 25,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-337-front.png",
+        "view": "transfer-337-front",
+        "frame": 337,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 26,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-337-side.png",
+        "view": "transfer-337-side",
+        "frame": 337,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 27,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-337-rear.png",
+        "view": "transfer-337-rear",
+        "frame": 337,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 28,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-344-front.png",
+        "view": "transfer-344-front",
+        "frame": 344,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 29,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-344-side.png",
+        "view": "transfer-344-side",
+        "frame": 344,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 30,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-344-rear.png",
+        "view": "transfer-344-rear",
+        "frame": 344,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 31,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-356-front.png",
+        "view": "transfer-356-front",
+        "frame": 356,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 32,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-356-side.png",
+        "view": "transfer-356-side",
+        "frame": 356,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 33,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-356-rear.png",
+        "view": "transfer-356-rear",
+        "frame": 356,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 34,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ladder-join-detail.png",
+        "view": "ladder-join-detail",
+        "frame": 316,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 35,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-024.png",
+        "view": "story-024",
+        "frame": 24,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 36,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-108.png",
+        "view": "story-108",
+        "frame": 108,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 37,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-154.png",
+        "view": "story-154",
+        "frame": 154,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 38,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-223.png",
+        "view": "story-223",
+        "frame": 223,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 39,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-254.png",
+        "view": "story-254",
+        "frame": 254,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 40,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-316.png",
+        "view": "story-316",
+        "frame": 316,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 41,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-344.png",
+        "view": "story-344",
+        "frame": 344,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 42,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-370.png",
+        "view": "story-370",
+        "frame": 370,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 43,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-378.png",
+        "view": "story-378",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 44,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-full-front.png",
+        "view": "Workbench diagnostic",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 45,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-full-side.png",
+        "view": "Workbench diagnostic",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 46,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-full-rear.png",
+        "view": "Workbench diagnostic",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 47,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-full-front.png",
+        "view": "Workbench diagnostic",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 48,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-full-side.png",
+        "view": "Workbench diagnostic",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 49,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-full-rear.png",
+        "view": "Workbench diagnostic",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 50,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-024.png",
+        "view": "Workbench diagnostic",
+        "frame": 24,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 51,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-108.png",
+        "view": "Workbench diagnostic",
+        "frame": 108,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 52,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-154.png",
+        "view": "Workbench diagnostic",
+        "frame": 154,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 53,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-223.png",
+        "view": "Workbench diagnostic",
+        "frame": 223,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 54,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-254.png",
+        "view": "Workbench diagnostic",
+        "frame": 254,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 55,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-316.png",
+        "view": "Workbench diagnostic",
+        "frame": 316,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 56,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-344.png",
+        "view": "Workbench diagnostic",
+        "frame": 344,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 57,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-370.png",
+        "view": "Workbench diagnostic",
+        "frame": 370,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      },
+      {
+        "index": 58,
+        "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-378.png",
+        "view": "Workbench diagnostic",
+        "frame": 378,
+        "inspected": true,
+        "diagnostic_materials_not_production": true
+      }
+    ],
+    "references": {
+      "static": [
+        {
+          "path": "__WORKSPACE__\\article-art-direction\\woodland.webp",
+          "inspected": true,
+          "panel": "RIGHT"
+        },
+        {
+          "path": "__WORKSPACE__\\article-art-direction\\pelican.webp",
+          "inspected": true,
+          "panel": "RIGHT"
+        },
+        {
+          "path": "__WORKSPACE__\\article-art-direction\\museum-gallery.webp",
+          "inspected": true,
+          "panel": "both concept and capture"
+        }
+      ],
+      "animated": [
+        {
+          "reference": "__WORKSPACE__\\article-art-direction\\storm-to-sunrise-v2.webp",
+          "frame_count": 150,
+          "duration_ms": 15000,
+          "frame_timing": [
+            {
+              "frame": 1,
+              "start_ms": 0,
+              "duration_ms": 100
+            },
+            {
+              "frame": 2,
+              "start_ms": 100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 3,
+              "start_ms": 200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 4,
+              "start_ms": 300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 5,
+              "start_ms": 400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 6,
+              "start_ms": 500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 7,
+              "start_ms": 600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 8,
+              "start_ms": 700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 9,
+              "start_ms": 800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 10,
+              "start_ms": 900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 11,
+              "start_ms": 1000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 12,
+              "start_ms": 1100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 13,
+              "start_ms": 1200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 14,
+              "start_ms": 1300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 15,
+              "start_ms": 1400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 16,
+              "start_ms": 1500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 17,
+              "start_ms": 1600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 18,
+              "start_ms": 1700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 19,
+              "start_ms": 1800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 20,
+              "start_ms": 1900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 21,
+              "start_ms": 2000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 22,
+              "start_ms": 2100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 23,
+              "start_ms": 2200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 24,
+              "start_ms": 2300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 25,
+              "start_ms": 2400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 26,
+              "start_ms": 2500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 27,
+              "start_ms": 2600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 28,
+              "start_ms": 2700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 29,
+              "start_ms": 2800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 30,
+              "start_ms": 2900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 31,
+              "start_ms": 3000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 32,
+              "start_ms": 3100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 33,
+              "start_ms": 3200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 34,
+              "start_ms": 3300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 35,
+              "start_ms": 3400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 36,
+              "start_ms": 3500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 37,
+              "start_ms": 3600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 38,
+              "start_ms": 3700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 39,
+              "start_ms": 3800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 40,
+              "start_ms": 3900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 41,
+              "start_ms": 4000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 42,
+              "start_ms": 4100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 43,
+              "start_ms": 4200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 44,
+              "start_ms": 4300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 45,
+              "start_ms": 4400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 46,
+              "start_ms": 4500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 47,
+              "start_ms": 4600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 48,
+              "start_ms": 4700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 49,
+              "start_ms": 4800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 50,
+              "start_ms": 4900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 51,
+              "start_ms": 5000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 52,
+              "start_ms": 5100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 53,
+              "start_ms": 5200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 54,
+              "start_ms": 5300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 55,
+              "start_ms": 5400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 56,
+              "start_ms": 5500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 57,
+              "start_ms": 5600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 58,
+              "start_ms": 5700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 59,
+              "start_ms": 5800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 60,
+              "start_ms": 5900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 61,
+              "start_ms": 6000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 62,
+              "start_ms": 6100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 63,
+              "start_ms": 6200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 64,
+              "start_ms": 6300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 65,
+              "start_ms": 6400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 66,
+              "start_ms": 6500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 67,
+              "start_ms": 6600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 68,
+              "start_ms": 6700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 69,
+              "start_ms": 6800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 70,
+              "start_ms": 6900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 71,
+              "start_ms": 7000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 72,
+              "start_ms": 7100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 73,
+              "start_ms": 7200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 74,
+              "start_ms": 7300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 75,
+              "start_ms": 7400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 76,
+              "start_ms": 7500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 77,
+              "start_ms": 7600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 78,
+              "start_ms": 7700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 79,
+              "start_ms": 7800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 80,
+              "start_ms": 7900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 81,
+              "start_ms": 8000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 82,
+              "start_ms": 8100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 83,
+              "start_ms": 8200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 84,
+              "start_ms": 8300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 85,
+              "start_ms": 8400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 86,
+              "start_ms": 8500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 87,
+              "start_ms": 8600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 88,
+              "start_ms": 8700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 89,
+              "start_ms": 8800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 90,
+              "start_ms": 8900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 91,
+              "start_ms": 9000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 92,
+              "start_ms": 9100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 93,
+              "start_ms": 9200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 94,
+              "start_ms": 9300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 95,
+              "start_ms": 9400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 96,
+              "start_ms": 9500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 97,
+              "start_ms": 9600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 98,
+              "start_ms": 9700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 99,
+              "start_ms": 9800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 100,
+              "start_ms": 9900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 101,
+              "start_ms": 10000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 102,
+              "start_ms": 10100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 103,
+              "start_ms": 10200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 104,
+              "start_ms": 10300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 105,
+              "start_ms": 10400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 106,
+              "start_ms": 10500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 107,
+              "start_ms": 10600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 108,
+              "start_ms": 10700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 109,
+              "start_ms": 10800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 110,
+              "start_ms": 10900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 111,
+              "start_ms": 11000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 112,
+              "start_ms": 11100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 113,
+              "start_ms": 11200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 114,
+              "start_ms": 11300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 115,
+              "start_ms": 11400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 116,
+              "start_ms": 11500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 117,
+              "start_ms": 11600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 118,
+              "start_ms": 11700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 119,
+              "start_ms": 11800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 120,
+              "start_ms": 11900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 121,
+              "start_ms": 12000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 122,
+              "start_ms": 12100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 123,
+              "start_ms": 12200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 124,
+              "start_ms": 12300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 125,
+              "start_ms": 12400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 126,
+              "start_ms": 12500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 127,
+              "start_ms": 12600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 128,
+              "start_ms": 12700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 129,
+              "start_ms": 12800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 130,
+              "start_ms": 12900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 131,
+              "start_ms": 13000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 132,
+              "start_ms": 13100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 133,
+              "start_ms": 13200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 134,
+              "start_ms": 13300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 135,
+              "start_ms": 13400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 136,
+              "start_ms": 13500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 137,
+              "start_ms": 13600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 138,
+              "start_ms": 13700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 139,
+              "start_ms": 13800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 140,
+              "start_ms": 13900,
+              "duration_ms": 100
+            },
+            {
+              "frame": 141,
+              "start_ms": 14000,
+              "duration_ms": 100
+            },
+            {
+              "frame": 142,
+              "start_ms": 14100,
+              "duration_ms": 100
+            },
+            {
+              "frame": 143,
+              "start_ms": 14200,
+              "duration_ms": 100
+            },
+            {
+              "frame": 144,
+              "start_ms": 14300,
+              "duration_ms": 100
+            },
+            {
+              "frame": 145,
+              "start_ms": 14400,
+              "duration_ms": 100
+            },
+            {
+              "frame": 146,
+              "start_ms": 14500,
+              "duration_ms": 100
+            },
+            {
+              "frame": 147,
+              "start_ms": 14600,
+              "duration_ms": 100
+            },
+            {
+              "frame": 148,
+              "start_ms": 14700,
+              "duration_ms": 100
+            },
+            {
+              "frame": 149,
+              "start_ms": 14800,
+              "duration_ms": 100
+            },
+            {
+              "frame": 150,
+              "start_ms": 14900,
+              "duration_ms": 100
+            }
+          ]
+        },
+        {
+          "reference": "__WORKSPACE__\\article-art-direction\\volcano-wide-v2.webp",
+          "frame_count": 151,
+          "duration_ms": 6291,
+          "frame_timing": [
+            {
+              "frame": 1,
+              "start_ms": 0,
+              "duration_ms": 41
+            },
+            {
+              "frame": 2,
+              "start_ms": 41,
+              "duration_ms": 42
+            },
+            {
+              "frame": 3,
+              "start_ms": 83,
+              "duration_ms": 42
+            },
+            {
+              "frame": 4,
+              "start_ms": 125,
+              "duration_ms": 41
+            },
+            {
+              "frame": 5,
+              "start_ms": 166,
+              "duration_ms": 42
+            },
+            {
+              "frame": 6,
+              "start_ms": 208,
+              "duration_ms": 42
+            },
+            {
+              "frame": 7,
+              "start_ms": 250,
+              "duration_ms": 41
+            },
+            {
+              "frame": 8,
+              "start_ms": 291,
+              "duration_ms": 42
+            },
+            {
+              "frame": 9,
+              "start_ms": 333,
+              "duration_ms": 42
+            },
+            {
+              "frame": 10,
+              "start_ms": 375,
+              "duration_ms": 41
+            },
+            {
+              "frame": 11,
+              "start_ms": 416,
+              "duration_ms": 42
+            },
+            {
+              "frame": 12,
+              "start_ms": 458,
+              "duration_ms": 42
+            },
+            {
+              "frame": 13,
+              "start_ms": 500,
+              "duration_ms": 41
+            },
+            {
+              "frame": 14,
+              "start_ms": 541,
+              "duration_ms": 42
+            },
+            {
+              "frame": 15,
+              "start_ms": 583,
+              "duration_ms": 42
+            },
+            {
+              "frame": 16,
+              "start_ms": 625,
+              "duration_ms": 41
+            },
+            {
+              "frame": 17,
+              "start_ms": 666,
+              "duration_ms": 42
+            },
+            {
+              "frame": 18,
+              "start_ms": 708,
+              "duration_ms": 42
+            },
+            {
+              "frame": 19,
+              "start_ms": 750,
+              "duration_ms": 41
+            },
+            {
+              "frame": 20,
+              "start_ms": 791,
+              "duration_ms": 42
+            },
+            {
+              "frame": 21,
+              "start_ms": 833,
+              "duration_ms": 42
+            },
+            {
+              "frame": 22,
+              "start_ms": 875,
+              "duration_ms": 41
+            },
+            {
+              "frame": 23,
+              "start_ms": 916,
+              "duration_ms": 42
+            },
+            {
+              "frame": 24,
+              "start_ms": 958,
+              "duration_ms": 42
+            },
+            {
+              "frame": 25,
+              "start_ms": 1000,
+              "duration_ms": 41
+            },
+            {
+              "frame": 26,
+              "start_ms": 1041,
+              "duration_ms": 42
+            },
+            {
+              "frame": 27,
+              "start_ms": 1083,
+              "duration_ms": 42
+            },
+            {
+              "frame": 28,
+              "start_ms": 1125,
+              "duration_ms": 41
+            },
+            {
+              "frame": 29,
+              "start_ms": 1166,
+              "duration_ms": 42
+            },
+            {
+              "frame": 30,
+              "start_ms": 1208,
+              "duration_ms": 42
+            },
+            {
+              "frame": 31,
+              "start_ms": 1250,
+              "duration_ms": 41
+            },
+            {
+              "frame": 32,
+              "start_ms": 1291,
+              "duration_ms": 42
+            },
+            {
+              "frame": 33,
+              "start_ms": 1333,
+              "duration_ms": 42
+            },
+            {
+              "frame": 34,
+              "start_ms": 1375,
+              "duration_ms": 41
+            },
+            {
+              "frame": 35,
+              "start_ms": 1416,
+              "duration_ms": 42
+            },
+            {
+              "frame": 36,
+              "start_ms": 1458,
+              "duration_ms": 42
+            },
+            {
+              "frame": 37,
+              "start_ms": 1500,
+              "duration_ms": 41
+            },
+            {
+              "frame": 38,
+              "start_ms": 1541,
+              "duration_ms": 42
+            },
+            {
+              "frame": 39,
+              "start_ms": 1583,
+              "duration_ms": 42
+            },
+            {
+              "frame": 40,
+              "start_ms": 1625,
+              "duration_ms": 41
+            },
+            {
+              "frame": 41,
+              "start_ms": 1666,
+              "duration_ms": 42
+            },
+            {
+              "frame": 42,
+              "start_ms": 1708,
+              "duration_ms": 42
+            },
+            {
+              "frame": 43,
+              "start_ms": 1750,
+              "duration_ms": 41
+            },
+            {
+              "frame": 44,
+              "start_ms": 1791,
+              "duration_ms": 42
+            },
+            {
+              "frame": 45,
+              "start_ms": 1833,
+              "duration_ms": 42
+            },
+            {
+              "frame": 46,
+              "start_ms": 1875,
+              "duration_ms": 41
+            },
+            {
+              "frame": 47,
+              "start_ms": 1916,
+              "duration_ms": 42
+            },
+            {
+              "frame": 48,
+              "start_ms": 1958,
+              "duration_ms": 42
+            },
+            {
+              "frame": 49,
+              "start_ms": 2000,
+              "duration_ms": 41
+            },
+            {
+              "frame": 50,
+              "start_ms": 2041,
+              "duration_ms": 42
+            },
+            {
+              "frame": 51,
+              "start_ms": 2083,
+              "duration_ms": 42
+            },
+            {
+              "frame": 52,
+              "start_ms": 2125,
+              "duration_ms": 41
+            },
+            {
+              "frame": 53,
+              "start_ms": 2166,
+              "duration_ms": 42
+            },
+            {
+              "frame": 54,
+              "start_ms": 2208,
+              "duration_ms": 42
+            },
+            {
+              "frame": 55,
+              "start_ms": 2250,
+              "duration_ms": 41
+            },
+            {
+              "frame": 56,
+              "start_ms": 2291,
+              "duration_ms": 42
+            },
+            {
+              "frame": 57,
+              "start_ms": 2333,
+              "duration_ms": 42
+            },
+            {
+              "frame": 58,
+              "start_ms": 2375,
+              "duration_ms": 41
+            },
+            {
+              "frame": 59,
+              "start_ms": 2416,
+              "duration_ms": 42
+            },
+            {
+              "frame": 60,
+              "start_ms": 2458,
+              "duration_ms": 42
+            },
+            {
+              "frame": 61,
+              "start_ms": 2500,
+              "duration_ms": 41
+            },
+            {
+              "frame": 62,
+              "start_ms": 2541,
+              "duration_ms": 42
+            },
+            {
+              "frame": 63,
+              "start_ms": 2583,
+              "duration_ms": 42
+            },
+            {
+              "frame": 64,
+              "start_ms": 2625,
+              "duration_ms": 41
+            },
+            {
+              "frame": 65,
+              "start_ms": 2666,
+              "duration_ms": 42
+            },
+            {
+              "frame": 66,
+              "start_ms": 2708,
+              "duration_ms": 42
+            },
+            {
+              "frame": 67,
+              "start_ms": 2750,
+              "duration_ms": 41
+            },
+            {
+              "frame": 68,
+              "start_ms": 2791,
+              "duration_ms": 42
+            },
+            {
+              "frame": 69,
+              "start_ms": 2833,
+              "duration_ms": 42
+            },
+            {
+              "frame": 70,
+              "start_ms": 2875,
+              "duration_ms": 41
+            },
+            {
+              "frame": 71,
+              "start_ms": 2916,
+              "duration_ms": 42
+            },
+            {
+              "frame": 72,
+              "start_ms": 2958,
+              "duration_ms": 42
+            },
+            {
+              "frame": 73,
+              "start_ms": 3000,
+              "duration_ms": 41
+            },
+            {
+              "frame": 74,
+              "start_ms": 3041,
+              "duration_ms": 42
+            },
+            {
+              "frame": 75,
+              "start_ms": 3083,
+              "duration_ms": 42
+            },
+            {
+              "frame": 76,
+              "start_ms": 3125,
+              "duration_ms": 41
+            },
+            {
+              "frame": 77,
+              "start_ms": 3166,
+              "duration_ms": 42
+            },
+            {
+              "frame": 78,
+              "start_ms": 3208,
+              "duration_ms": 42
+            },
+            {
+              "frame": 79,
+              "start_ms": 3250,
+              "duration_ms": 41
+            },
+            {
+              "frame": 80,
+              "start_ms": 3291,
+              "duration_ms": 42
+            },
+            {
+              "frame": 81,
+              "start_ms": 3333,
+              "duration_ms": 42
+            },
+            {
+              "frame": 82,
+              "start_ms": 3375,
+              "duration_ms": 41
+            },
+            {
+              "frame": 83,
+              "start_ms": 3416,
+              "duration_ms": 42
+            },
+            {
+              "frame": 84,
+              "start_ms": 3458,
+              "duration_ms": 42
+            },
+            {
+              "frame": 85,
+              "start_ms": 3500,
+              "duration_ms": 41
+            },
+            {
+              "frame": 86,
+              "start_ms": 3541,
+              "duration_ms": 42
+            },
+            {
+              "frame": 87,
+              "start_ms": 3583,
+              "duration_ms": 42
+            },
+            {
+              "frame": 88,
+              "start_ms": 3625,
+              "duration_ms": 41
+            },
+            {
+              "frame": 89,
+              "start_ms": 3666,
+              "duration_ms": 42
+            },
+            {
+              "frame": 90,
+              "start_ms": 3708,
+              "duration_ms": 42
+            },
+            {
+              "frame": 91,
+              "start_ms": 3750,
+              "duration_ms": 41
+            },
+            {
+              "frame": 92,
+              "start_ms": 3791,
+              "duration_ms": 42
+            },
+            {
+              "frame": 93,
+              "start_ms": 3833,
+              "duration_ms": 42
+            },
+            {
+              "frame": 94,
+              "start_ms": 3875,
+              "duration_ms": 41
+            },
+            {
+              "frame": 95,
+              "start_ms": 3916,
+              "duration_ms": 42
+            },
+            {
+              "frame": 96,
+              "start_ms": 3958,
+              "duration_ms": 42
+            },
+            {
+              "frame": 97,
+              "start_ms": 4000,
+              "duration_ms": 41
+            },
+            {
+              "frame": 98,
+              "start_ms": 4041,
+              "duration_ms": 42
+            },
+            {
+              "frame": 99,
+              "start_ms": 4083,
+              "duration_ms": 42
+            },
+            {
+              "frame": 100,
+              "start_ms": 4125,
+              "duration_ms": 41
+            },
+            {
+              "frame": 101,
+              "start_ms": 4166,
+              "duration_ms": 42
+            },
+            {
+              "frame": 102,
+              "start_ms": 4208,
+              "duration_ms": 42
+            },
+            {
+              "frame": 103,
+              "start_ms": 4250,
+              "duration_ms": 41
+            },
+            {
+              "frame": 104,
+              "start_ms": 4291,
+              "duration_ms": 42
+            },
+            {
+              "frame": 105,
+              "start_ms": 4333,
+              "duration_ms": 42
+            },
+            {
+              "frame": 106,
+              "start_ms": 4375,
+              "duration_ms": 41
+            },
+            {
+              "frame": 107,
+              "start_ms": 4416,
+              "duration_ms": 42
+            },
+            {
+              "frame": 108,
+              "start_ms": 4458,
+              "duration_ms": 42
+            },
+            {
+              "frame": 109,
+              "start_ms": 4500,
+              "duration_ms": 41
+            },
+            {
+              "frame": 110,
+              "start_ms": 4541,
+              "duration_ms": 42
+            },
+            {
+              "frame": 111,
+              "start_ms": 4583,
+              "duration_ms": 42
+            },
+            {
+              "frame": 112,
+              "start_ms": 4625,
+              "duration_ms": 41
+            },
+            {
+              "frame": 113,
+              "start_ms": 4666,
+              "duration_ms": 42
+            },
+            {
+              "frame": 114,
+              "start_ms": 4708,
+              "duration_ms": 42
+            },
+            {
+              "frame": 115,
+              "start_ms": 4750,
+              "duration_ms": 41
+            },
+            {
+              "frame": 116,
+              "start_ms": 4791,
+              "duration_ms": 42
+            },
+            {
+              "frame": 117,
+              "start_ms": 4833,
+              "duration_ms": 42
+            },
+            {
+              "frame": 118,
+              "start_ms": 4875,
+              "duration_ms": 41
+            },
+            {
+              "frame": 119,
+              "start_ms": 4916,
+              "duration_ms": 42
+            },
+            {
+              "frame": 120,
+              "start_ms": 4958,
+              "duration_ms": 42
+            },
+            {
+              "frame": 121,
+              "start_ms": 5000,
+              "duration_ms": 41
+            },
+            {
+              "frame": 122,
+              "start_ms": 5041,
+              "duration_ms": 42
+            },
+            {
+              "frame": 123,
+              "start_ms": 5083,
+              "duration_ms": 42
+            },
+            {
+              "frame": 124,
+              "start_ms": 5125,
+              "duration_ms": 41
+            },
+            {
+              "frame": 125,
+              "start_ms": 5166,
+              "duration_ms": 42
+            },
+            {
+              "frame": 126,
+              "start_ms": 5208,
+              "duration_ms": 42
+            },
+            {
+              "frame": 127,
+              "start_ms": 5250,
+              "duration_ms": 41
+            },
+            {
+              "frame": 128,
+              "start_ms": 5291,
+              "duration_ms": 42
+            },
+            {
+              "frame": 129,
+              "start_ms": 5333,
+              "duration_ms": 42
+            },
+            {
+              "frame": 130,
+              "start_ms": 5375,
+              "duration_ms": 41
+            },
+            {
+              "frame": 131,
+              "start_ms": 5416,
+              "duration_ms": 42
+            },
+            {
+              "frame": 132,
+              "start_ms": 5458,
+              "duration_ms": 42
+            },
+            {
+              "frame": 133,
+              "start_ms": 5500,
+              "duration_ms": 41
+            },
+            {
+              "frame": 134,
+              "start_ms": 5541,
+              "duration_ms": 42
+            },
+            {
+              "frame": 135,
+              "start_ms": 5583,
+              "duration_ms": 42
+            },
+            {
+              "frame": 136,
+              "start_ms": 5625,
+              "duration_ms": 41
+            },
+            {
+              "frame": 137,
+              "start_ms": 5666,
+              "duration_ms": 42
+            },
+            {
+              "frame": 138,
+              "start_ms": 5708,
+              "duration_ms": 42
+            },
+            {
+              "frame": 139,
+              "start_ms": 5750,
+              "duration_ms": 41
+            },
+            {
+              "frame": 140,
+              "start_ms": 5791,
+              "duration_ms": 42
+            },
+            {
+              "frame": 141,
+              "start_ms": 5833,
+              "duration_ms": 42
+            },
+            {
+              "frame": 142,
+              "start_ms": 5875,
+              "duration_ms": 41
+            },
+            {
+              "frame": 143,
+              "start_ms": 5916,
+              "duration_ms": 42
+            },
+            {
+              "frame": 144,
+              "start_ms": 5958,
+              "duration_ms": 42
+            },
+            {
+              "frame": 145,
+              "start_ms": 6000,
+              "duration_ms": 41
+            },
+            {
+              "frame": 146,
+              "start_ms": 6041,
+              "duration_ms": 42
+            },
+            {
+              "frame": 147,
+              "start_ms": 6083,
+              "duration_ms": 42
+            },
+            {
+              "frame": 148,
+              "start_ms": 6125,
+              "duration_ms": 41
+            },
+            {
+              "frame": 149,
+              "start_ms": 6166,
+              "duration_ms": 42
+            },
+            {
+              "frame": 150,
+              "start_ms": 6208,
+              "duration_ms": 42
+            },
+            {
+              "frame": 151,
+              "start_ms": 6250,
+              "duration_ms": 41
+            }
+          ]
+        }
+      ]
+    },
+    "native": "Hash bytes only. No Blender scene, source, topology, rig or materials inspected.",
+    "unaided_story_record": "unaided-story.json, saved before any reference image/rubric was opened."
+  },
+  "hash_verification": {
+    "manifest_matches_assigned_sha256": true,
+    "listed_files_checked": 98,
+    "listed_files_all_match": true,
+    "total_including_manifest": 99,
+    "evidence": "evidence/hash-verification.json",
+    "native_access": "hash bytes only"
+  },
+  "construction_appendix": {
+    "scope": "Separate construction evidence; not an axis cap. Three assessed asset families; context is supporting scene evidence, not a fourth asset.",
+    "families": [
+      {
+        "family": "ADA",
+        "score": 3,
+        "what_is_it": "A stylized feathered stage dancer with bob, fitted bodice, fluted skirt, gloves and plated shoes.",
+        "how_is_it_built": "Neutral front/side/rear/three-quarter and shoulder/pelvis details show head/neck, torso/shoulder/arm contours, wrist cuffs, skirt/leg relationships and shoe/plate layering. The shoulders have inflated transitions and the pelvis is largely occluded by the skirt; no hidden topology is accepted.",
+        "how_is_it_used": "Movie shows presenting, alternating shoe lifts, a stool crouch and hatch-knob reach. Neutral story108/154 and full-story-original-camera108/254 supplement selected poses, not every deformation.",
+        "evidence": [
+          "ada-family-front.png",
+          "ada-family-side.png",
+          "ada-family-rear.png",
+          "ada-family-three-quarter.png",
+          "ada-shoulder-join.png",
+          "ada-pelvis-join.png",
+          "ada-family-full-front.png",
+          "ada-family-full-side.png",
+          "ada-family-full-rear.png",
+          "actualmovie49,121,193,254"
+        ],
+        "limits": "The three full-family views extend visibility to the whole costume. Cloth/skin interfaces under the skirt, full glove interiors and continuous deformation through every pose remain unverified. The source inventory adjective continuous does not establish topology.",
+        "reference": "pelican.webp RIGHT: designed articulated limb and secondary-shape attachments"
+      },
+      {
+        "family": "JO",
+        "score": 3,
+        "what_is_it": "A stylized capped worker in overalls, carrying a hammer/tool assembly and wearing plated shoes.",
+        "how_is_it_built": "Neutral front/side/rear/three-quarter and shoulder/pelvis views explain bib, collar, straps, cuffs and separate waist/hip mass. Transfer views reveal the substantial pinching/pouch contour at forward fold. The continuous visible limb contour is not proof of watertight skin or correct joints.",
+        "how_is_it_used": "Actual movie154 shows a gripped upward tool stroke; transfer306-344 shows rung, deck-edge hand and deck-foot states;356 and370 show the turn/dance pose.",
+        "evidence": [
+          "jo-family-front.png",
+          "jo-family-side.png",
+          "jo-family-rear.png",
+          "jo-family-three-quarter.png",
+          "jo-shoulder-join.png",
+          "jo-pelvis-join.png",
+          "jo-family-full-front.png",
+          "jo-family-full-side.png",
+          "jo-family-full-rear.png",
+          "transfer-316-side.png",
+          "transfer-330-front.png",
+          "transfer-337-side.png",
+          "actualmovie154,316,330,344,378"
+        ],
+        "limits": "Most lower-body anatomy is clothed, and tool retention details/grip apertures are not fully exposed or isolated. Selected neutral poses do not certify continuous-time contact or anatomical plausibility.",
+        "reference": "pelican.webp RIGHT: limb-to-body and contact construction"
+      },
+      {
+        "family": "Ladder/deck",
+        "score": 3,
+        "what_is_it": "A narrow rung ladder serving a rectangular stage hatch/deck opening.",
+        "how_is_it_built": "ladder-join-detail.png shows rung-to-rail sockets/collars and deck adjacency. Context views show the opening and ladder alignment. The dedicated detail does not expose the complete base anchors, ladder-to-stage attachment or hatch spring/hinge mechanism.",
+        "how_is_it_used": "Movie and transfer views show climbing and a staged step onto the adjacent deck. Visible contacts support this reading; they do not establish load capacity.",
+        "evidence": [
+          "ladder-join-detail.png",
+          "transfer-306-side.png",
+          "transfer-330-front.png",
+          "transfer-337-side.png",
+          "transfer-344-front.png",
+          "story-316.png",
+          "full-story-original-camera-154.png",
+          "full-story-original-camera-344.png",
+          "actualmovie154,330,337,344"
+        ],
+        "limits": "Score applies to visible construction relationships only. Inventory lists bolted feet/anchors and a hatch spring housing, but their names are not hidden acceptance. Lower base and mounting verification remains uncovered.",
+        "reference": "pelican.webp RIGHT: explicit small fitted connections and visible support relationships"
+      }
+    ],
+    "minimum_assessed_family_score": 3,
+    "worst_three": [
+      {
+        "family": "ADA",
+        "score": 3,
+        "tie": true
+      },
+      {
+        "family": "JO",
+        "score": 3,
+        "tie": true
+      },
+      {
+        "family": "Ladder/deck",
+        "score": 3,
+        "tie": true
+      }
+    ],
+    "ties": "All three assessed families tie at3; order is not a rank. This is a subset minimum, not an all-scene minimum.",
+    "context": {
+      "score": null,
+      "role": "21 transfer front/side/rear images plus9 selective story views and9 full original-camera story views =39 supporting context images. ADA9+JO9+Ladder1+context39=58 supplied diagnostics. Context is not counted as an additional asset.",
+      "warning": "Selective story views omit some props, including the stool in story108/154. Full original-camera108 shows the stool. Diagnostic omissions/colors/shadows are not production defects or materials."
+    },
+    "inventory_reconciliation": {
+      "total": 352,
+      "counts": {
+        "Cameras and lights": 9,
+        "ADA": 137,
+        "Hammer": 5,
+        "JO grip diagnostic components": 2,
+        "Deck hatch and support scene": 25,
+        "Ladder": 32,
+        "JO": 98,
+        "Theatre architecture and decoration": 37,
+        "Stool": 7
+      },
+      "type_counts": {
+        "CAMERA": 5,
+        "EMPTY": 35,
+        "MESH": 257,
+        "ARMATURE": 2,
+        "CURVE": 47,
+        "LIGHT": 4,
+        "FONT": 2
+      },
+      "all_parent_names_resolve": true,
+      "renderable_geometry_and_text": 306,
+      "technical_control_camera_light_armature_entries": 46,
+      "per_entry_evidence": "evidence/inventory-reconciliation.json",
+      "acceptance": "Every entry assigned exactly once; membership reconciliation only, not an individual construction pass."
+    }
+  },
+  "visible_continuity_and_contact": {
+    "identity": "No observed character identity swap in all384 decoded frames. Costume, head motifs and plated shoes remain recognizable; no claim about unseen surfaces.",
+    "editing": "Clear shot changes at37,133,181. ADA is crouched on the stool at132 and upright at181; the dismount is elliptical, not continuously shown. Later framing follows the hatch entrance.",
+    "hammer": "Frame154 locates the raised tool head at the deck underside and a hand around the handle;140/145/160/169 preserve the tool/hand relationship in the sampled close views. This is visible pose/contact evidence, not impact-force proof.",
+    "knob": "254 and258 show the hand at/near the floor knob, then260-265 show withdrawal as the lid continues upward. No sustained manual grip is claimed across the complete opening.",
+    "transfer": "All48frames305-352 examined densely. Deck-edge hand/readable rung-foot states precede first foot placement on deck around328-330; planted deck foot remains while the other clears332-342;344 shows both shoes on deck. This observed sequence is supported by supplied side/front/rear neutral views and is not a force/friction/safety certificate.",
+    "diagnostic_scope": "Source inventory was not treated as actual topology. Neutral gray materials and omitted props were not substituted for production-film evidence."
+  },
+  "remaining_gaps": [
+    "No real-time/perceptual playback or audio listening acceptance; root technical playback validation is separate from this review.",
+    "Native file was read only as hash bytes. No source, rig, mesh topology, continuous skin, material graph, collision, force, strength or clinical-anatomical inspection occurred.",
+    "All352 inventory entries are reconciled, but inventory names/parent relationships do not establish visibility or construction acceptance. 306 entries are renderable geometry/text;46 are camera/light/control/armature entries.",
+    "No dedicated multiview construction set isolates the stool seat/leg/crossbar connections, hammer tenon/wedge/head/retention path, JO grip apertures, hatch hinge/spring/knob attachment, stage joist/support/fascia junctions, proscenium/light mounts, rear wall or underside floor structure. Context images provide only partial scene evidence.",
+    "Ladder foot anchors/base and complete ladder-to-stage mounting are not exposed by the dedicated joint detail. The hatch opening reads, but unseen mechanism integrity is unverified.",
+    "ADA hidden pelvis under skirt, skirt-to-leg/skin interfaces during lifts, glove interiors, JO clothed pelvis/shoulder interfaces, shoe/plate underside fixings and all unseen skin/anatomical surfaces remain unverified. Recognizable visible continuity is not a whole-body anatomical certificate.",
+    "Character contact observations cover the decoded camera-visible movie and supplied selected neutral states. They do not measure friction, center of mass, support forces or events between sampled frames.",
+    "Unaided interpretation retains uncertainty about the precise interruption/repair cause and sound-based joke. The final partner appearance reads; the sound-driven tap payoff is unaccepted."
+  ],
+  "future_discussion": [
+    "Discuss whether the intended emotional payoff is an invited duet, a reveal of the source of the taps, or a rescue; make that distinction readable without relying on unreviewed sound.",
+    "Discuss a longer two-way final tap phrase and more differentiated upper-body response while preserving the readable entrance and apparently planted transfer foot.",
+    "Discuss resolving ADA thigh/skirt overlap and knob-reaching arm silhouette, and JO folded-pelvis contour, before adding more ornament.",
+    "Discuss material separation within the existing collectible style: a deliberate cloth edge/highlight treatment, skin finish, worked metal and restrained stage-board variation.",
+    "If full-scene construction acceptance is later required, commission dedicated exposed prop/mount/skin-interface views rather than treating this frame-based film grade as that acceptance."
+  ],
+  "repairs_commissioned": false,
+  "publication_ownership": "Root agent; this verdict does not publish, commission repairs, or authorize source changes."
+}

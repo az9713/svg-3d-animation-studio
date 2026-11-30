@@ -1,0 +1,5 @@
+from pathlib import Path
+p=Path('scripts/contact_audit_r5.py');s=p.read_text().replace("# Hammer checks include every actual mesh/curve beneath the same head control, not a name whitelist.","# Hammer/head-only loop does not query hands; skip unrelated hand construction evaluation.\nfor ob in bpy.data.objects:\n for mod in ob.modifiers:\n  if mod.name=='Fitted opposing grip aperture':mod.show_viewport=False\n# Hammer checks include every actual mesh/curve beneath the same head control, not a name whitelist.")
+p.write_text(s)
+p=Path('scripts/self_contact_audit_r5.py');s=p.read_text().replace("D=Path(__file__).resolve().parents[1];S=bpy.context.scene;rows=[];samples=[]", "D=Path(__file__).resolve().parents[1];S=bpy.context.scene;rows=[];samples=[]\n# This audit queries the four actual deforming body skins; hand apertures are in the separate grip audit.\nfor ob in bpy.data.objects:\n for mod in ob.modifiers:\n  if mod.name=='Fitted opposing grip aperture':mod.show_viewport=False")
+p.write_text(s)

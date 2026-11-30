@@ -1,0 +1,10 @@
+__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\scripts\build.py:16: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.diffuse_color=(*c,1);m.use_nodes=True;p=m.node_tree.nodes.get('Principled BSDF');p.inputs['Base Color'].default_value=(*c,1);p.inputs['Metallic'].default_value=metal;p.inputs['Roughness'].default_value=rough;return m
+Info: Applied modifier was not first, result may not be as expected
+R5_RECONSTRUCTION_OK [{'actor': 'ADA', 'upper_mesh': 'ADA continuous shoulder elbow anatomy', 'lower_mesh': 'ADA continuous pelvis articulated legs', 'rig': 'ADA anatomical deformation', 'vertices': [14118, 12548], 'functional_parts': ['continuous torso/deltoid/upper arm', 'shared elbow and knee deformation', 'continuous pelvis/seat/crotch', 'tapered wrist and shaped palm', 'offset articulated finger roots', 'opposing thumb saddle', 'fitted sleeveless bodice over continuous shoulder skin']}, {'actor': 'JO', 'upper_mesh': 'JO continuous shoulder elbow anatomy', 'lower_mesh': 'JO continuous pelvis articulated legs', 'rig': 'JO anatomical deformation', 'vertices': [15576, 15088], 'functional_parts': ['continuous torso/deltoid/upper arm', 'shared elbow and knee deformation', 'continuous pelvis/seat/crotch', 'tapered wrist and shaped palm', 'offset articulated finger roots', 'opposing thumb saddle', 'folded collar leaves with physical thickness']}]
+Info: No new files have been packed
+Info: Saved as "One More Tap.blend"
+BUILD_OK 311
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

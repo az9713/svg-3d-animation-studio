@@ -1,0 +1,34 @@
+{
+  "title": "Open Wide, Your Majesty",
+  "status": "complete",
+  "film": "film.mp4",
+  "film_bytes": 1180507,
+  "film_mib": 1.125819206237793,
+  "film_sha256": "904467bc58a9478e18cc788b17b00f8f6ff43bd5fef8284c790ad0735d2c94ba",
+  "master": "film-master.mp4",
+  "proof": "proof.mp4",
+  "keyframes": [
+    "01-the-inconvenience.png",
+    "02-the-heave.png",
+    "03-the-next-patient.png"
+  ],
+  "contact_sheet": "contact-sheet.jpg",
+  "receipts": "receipts.zip",
+  "receipts_bytes": 7488300,
+  "receipts_mib": 7.141399383544922,
+  "receipts_sha256": "358f59f68bd37b4dcfb11b8eb6568b1d391fdadbd9bfaf3667d11af67f02a2c8",
+  "blend": "Open Wide, Your Majesty.blend",
+  "qa": "qa/video-verification.json",
+  "decoded_frames": 384,
+  "seconds": 16,
+  "fps": 24,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "stereo": true,
+  "browser_dropped_frames": 0,
+  "publication": "None in child chat",
+  "limitation": "Intentionally layered illuminated manuscript illustration, not volumetric character sculpture or rigid-body simulation.",
+  "portable_scene_check": "Passed without external audio or art; rendered keyframe identical"
+}

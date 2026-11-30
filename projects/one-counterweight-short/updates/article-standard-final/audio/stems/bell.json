@@ -1,0 +1,11 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "One triumphant bright brass harbor bell ding struck once with a short musical decay, isolated.",
+    "duration_seconds": 2.1,
+    "prompt_influence": 0.82
+  },
+  "sha256": "44ee8e97d899d04835e75e6997d189f02bc1feffbb36b894f6daaf29fcb50886"
+}

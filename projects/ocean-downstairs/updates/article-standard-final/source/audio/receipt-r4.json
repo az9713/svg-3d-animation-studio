@@ -1,0 +1,45 @@
+{
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "actual_native_verification_reports_sha256": {
+    "all-human-support-r4.json": "942a5df7645d4c8ff26bf90defa89e22117eff5a3150786d731b2095a5f12f8c",
+    "planted-gait-qa.json": "b2b41c337fb2e5a44a7b0db131760872a4d6aad6aeaf610c1ef8e4a815a23032"
+  },
+  "onset_excerpt_lead_seconds": 0.0025,
+  "one_shot_fades_seconds": [
+    0.002,
+    0.005
+  ],
+  "mix": "mix-r4.wav",
+  "sha256": "4d522039fbfa157ee5d0d9b6ea9bfd991c7f9258daa40584d1546ead55fe1acf",
+  "seconds": 16,
+  "sample_rate": 48000,
+  "stereo": true,
+  "peak": 0.6568400687538087,
+  "landing_cues": 139,
+  "footstep_cache_excerpt_seconds": [
+    1.6913958333333334,
+    1.8313958333333333
+  ],
+  "unchanged_cue_stems": [
+    "score",
+    "room",
+    "guide",
+    "cloth",
+    "direct",
+    "invite",
+    "lock",
+    "whoosh"
+  ],
+  "source_cache": {
+    "score": "0934a1531b3aa5d192046ac48eeb6171064212be42dcc4c761f7f98c5204e8a9",
+    "room": "c82f8d57476eedc8909561a8d361d5d8bb565b8fdb73e5753328b9862e68e6ee",
+    "footsteps": "d9838b077dc5ed632ec71c91e90171146c6ce5f3814541b37529fb7fe142c82b",
+    "cloth": "7b46e78514f0a778e3cc05272deae9c908e55e781ecec1c5f4feedeaae0483ba",
+    "lock": "64a4bb0369fc9636f7599fd2fdaf7f2fe533278b1ec9544626c90a97118f921e",
+    "whoosh": "c35d1c9b2827b3dd60aceac88d7a9b94b380397b17453af8c4be8d496f99dd6a",
+    "guide": "8ecf7bce783b28fe491e3792fd76f8c8c2446aa8b8b4ad438b1949bba972b98f",
+    "direct": "eceb4a0277824a02f81d496a6e4b02149d5bed600ff1b9f538c7eb316850b905",
+    "invite": "302736e90021665a86505b9122db0c6d80e7b4c1af5f1516ddc6f2cc5e3d17c9"
+  },
+  "scope": "Strictly offline reuse of cached ElevenLabs stems. One windowed footstep transient aligned to each authored first-planted support sample; actual saved-native all-six support and all-surface terrain gates above are required to pass on the same hash before remix. Other body/prop collision and anatomical audit results remain separate and cannot be inferred as passed from an audio remix. Source first-planted event quantization error is at most0.326ms, cached onset lead is recorded. All one-shot edges have2ms attack and5ms release; footsteps additionally35ms tail fade. No Foley perception or lip-sync acceptance claim. Original mix.wav and cues.json retained unchanged."
+}

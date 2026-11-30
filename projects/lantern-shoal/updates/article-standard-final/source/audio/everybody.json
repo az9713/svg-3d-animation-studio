@@ -1,0 +1,16 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "text-to-speech/EXAVITQu4vr4xnSDxMaL",
+  "request": {
+    "text": "EVERYBODY saw it!",
+    "model_id": "eleven_multilingual_v2",
+    "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.7,
+      "style": 0.65,
+      "speed": 1.12
+    }
+  },
+  "request_id": "HbzRdeD9SaFuZbMMtWgC",
+  "sha256": "639da8803f7b44c12065142e08ec71ba90502a460fce8d7511f2f217af74467b"
+}

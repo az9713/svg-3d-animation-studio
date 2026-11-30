@@ -1,0 +1,11 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "Single small wooden playground seesaw slowly creaks as its load tips over, no voice no music.",
+    "duration_seconds": 1.7,
+    "prompt_influence": 0.82
+  },
+  "sha256": "c1e87bdba294d2ebdb2761dca0b97e04714a86d2b32ad51d4e626c3943149b2c"
+}

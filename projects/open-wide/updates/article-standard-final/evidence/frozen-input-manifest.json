@@ -1,0 +1,211 @@
+{
+  "one_creative_source_pass": true,
+  "no_native_seed_copied": true,
+  "files": [
+    {
+      "path": "author.py",
+      "sha256": "0f301a4e5f865fc6692c3cb284cb034dc8e7411ec618285506dd06c32929efb7",
+      "bytes": 22954,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "build.py",
+      "sha256": "0fd244f9edac664ee89d6f6c4c6da2a7471fa8a8abcfa7413824a0ca33477986",
+      "bytes": 5601,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "check_editable.py",
+      "sha256": "d6cc8d45f35c73bd53c1f3b90d3851ef904f13ff9fdc11986249026c6aaf835a",
+      "bytes": 2557,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "finish.py",
+      "sha256": "839d046ebd2a0b59e14204e9e405afa4b78570176e7f25432273ebbd038a7775",
+      "bytes": 1895,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "joint_orientation_fix.py",
+      "sha256": "20f4d99ebf43a7c1dc1e658c4899848de6b6f923a0cfb7b38a8983b374218c78",
+      "bytes": 1303,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "motion.py",
+      "sha256": "ce4d85f6494713e77114e994ceb3a4effb81de9516edcb6d89fafe9281495a76",
+      "bytes": 8929,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "pack_scene.py",
+      "sha256": "00240c8fad578a8f2dc703a4161caf9cc60bcf422f63c7af94fe899ce6e0aad8",
+      "bytes": 2098,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "physical_tests.py",
+      "sha256": "5089c8834bc8a534d18e17b59c39d3b3d4b1118b33d9c654255dc92628479e25",
+      "bytes": 2270,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "portable_check.py",
+      "sha256": "45a7784b122bfae80be554d5647b2c93912beb0e76674d6fcd728d6f8aa1ce92",
+      "bytes": 1073,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "qa_video.py",
+      "sha256": "874dab017028b6d7545b82959b9e5ebfde5a2191242b1a8f7e7aeb4a5214ec8f",
+      "bytes": 5284,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "render.py",
+      "sha256": "66daf8b1f8a45978d5ffe5f52a378afe86ec03bbbecfea1f1098c1796ecbabe4",
+      "bytes": 696,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "validate_svg.py",
+      "sha256": "f60aabb5acc7615f41b7ffd7369824c6d464794279c800797a5c3a3c441735ed",
+      "bytes": 2054,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "helpers/check_svg_budget.py",
+      "sha256": "6d19088f78e55c0336591a9941ad442bb57a9fd2ab4ae0ed259a6b42a76bbf16",
+      "bytes": 2504,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "validation-tools/final_acceptance_checks.py",
+      "sha256": "17f9a9b68cd30969236bea385e635f01a7e694460f1556f4dc7607a11cc5bc84",
+      "bytes": 3437,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "validation-tools/final_diagnostics.py",
+      "sha256": "10cfd89475d7d1e2bff34702ddd2d45d2740fdceccbb5b819d19cc510294c45c",
+      "bytes": 3874,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "validation-tools/joint_orientation_audit.py",
+      "sha256": "c40b5f9f1ab4f6e2a58e223e6e3d291011c4ca307be1cf29947573b45d14b58a",
+      "bytes": 7085,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "validation-tools/joint_orientation_render.py",
+      "sha256": "dc995a9d28f935a585337d8c06cabe0878457de67d17d249b07b512bc32c3cac",
+      "bytes": 3083,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/armor.json",
+      "sha256": "13bad86fbf4e1ab2fb64e05b20ee41779531da0704c4cff1e94093c22d62d1b2",
+      "bytes": 493,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/armor.mp3",
+      "sha256": "41cae1ef50588401b6eab1018927c4183d602ecea264d8d67870b7b205ca22fd",
+      "bytes": 26792,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/cues.json",
+      "sha256": "c7a9dc0611e925ef77ef94651d60200e043203ddf599029c79b5a21ed0dab2cc",
+      "bytes": 1012,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/heave.json",
+      "sha256": "6e0b898b0d15ab822cb8e4b18783f9ae4ba3be0c07bf23ade7026e442767dc0e",
+      "bytes": 527,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/heave.mp3",
+      "sha256": "473d1307166418d83191b02f98a4a66f645ce2c8d1fab650662e82859d4c2c68",
+      "bytes": 48944,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/mix-measurements.json",
+      "sha256": "3ecdd8dbd254509c8e1914ede831de69b6109347c2469e6eb62935f190fdcdeb",
+      "bytes": 236,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/mix.wav",
+      "sha256": "7949a8410a52baaa313f93cea1870fd9c423d17a4b3a84eadcaec036668dcf65",
+      "bytes": 3072044,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/put-down.json",
+      "sha256": "eda9bc2bbcdd6272270afa3b17a3e4a336e3ae9af3acf9ecb2c136fdb71ea121",
+      "bytes": 452,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/put-down.mp3",
+      "sha256": "865433e3f457634dd29d91cd519bb6a49086fe7315fd6cb9555484fa1950def7",
+      "bytes": 13835,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/score.json",
+      "sha256": "e345a255e5b7060af142b633d2697d99d339411d610585aaff8afa029ce92364",
+      "bytes": 720,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/score.mp3",
+      "sha256": "d837d6c50458ba0e4e3e05f7ca722628674c93675d8606bf6e729fc456dd9d10",
+      "bytes": 384812,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/sigh.json",
+      "sha256": "27c4df7f25d9e818fd35621fee191a8a659bdf6cec2a54bf16f80e584fbb90eb",
+      "bytes": 476,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/sigh.mp3",
+      "sha256": "39ecc9768df7e538dde7fa92bc6bfcbe1eef48130edcea8688e5c8b77ebf5297",
+      "bytes": 29300,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/steel.json",
+      "sha256": "db31d52b70c8833b33c0bb9a12d436070422cc966eea6c923a056ea5130c3015",
+      "bytes": 435,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/steel.mp3",
+      "sha256": "00f949d9549f65303b77ff17b2c5c3ec89571dbf649c5e02fec8591255785ee9",
+      "bytes": 23030,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/steps.json",
+      "sha256": "e912912ffe550f37e8008fefb8842d780a4d56b372d2f4918252aada11630b1b",
+      "bytes": 450,
+      "role": "frozen source or cached input"
+    },
+    {
+      "path": "audio/steps.mp3",
+      "sha256": "1f5d1049cf2afa050dc33bf45e42f6ea1b646766720a581112503b8f8efe0320",
+      "bytes": 33061,
+      "role": "frozen source or cached input"
+    }
+  ],
+  "cost_usd": 0
+}

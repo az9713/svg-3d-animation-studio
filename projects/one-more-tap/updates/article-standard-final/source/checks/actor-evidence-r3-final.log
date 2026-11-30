@@ -1,0 +1,23 @@
+00:05.687  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+00:22.922  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r3-final\film-154.png'
+00:49.265  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r3-final\film-280.png'
+01:16.359  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r3-final\film-289.png'
+01:36.140  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r3-final\film-299.png'
+01:54.062  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r3-final\film-317.png'
+02:12.406  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r3-final\film-342.png'
+__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\scripts\actor_evidence.py:12: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  clay=bpy.data.materials.new('Geometry evidence neutral clay');clay.diffuse_color=(.55,.55,.55,1);clay.use_nodes=True;clay.node_tree.nodes.get('Principled BSDF').inputs['Base Color'].default_value=(.55,.55,.55,1);clay.node_tree.nodes.get('Principled BSDF').inputs['Roughness'].default_value=.7;S.view_layers[0].material_override=clay
+02:21.109  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r3-final\ada-clay-face.png'
+02:27.640  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r3-final\ada-clay-three-quarter.png'
+02:35.515  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r3-final\ada-clay-join-detail.png'
+02:42.219  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r3-final\jo-clay-face.png'
+02:48.656  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r3-final\jo-clay-three-quarter.png'
+02:57.281  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r3-final\jo-clay-join-detail.png'
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+ACTOR_EVIDENCE_OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

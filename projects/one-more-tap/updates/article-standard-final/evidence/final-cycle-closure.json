@@ -1,0 +1,35 @@
+{
+  "utc": "2026-11-30T04:01:43.231418+00:00",
+  "cycle_closed": true,
+  "stop": "No further creative revision authorized.",
+  "scores": {
+    "Identity": 4,
+    "Form": 3,
+    "Composition": 4,
+    "Surface and light": 3,
+    "Choreography": 4
+  },
+  "target_met": false,
+  "physical_status": "FAIL",
+  "approval": "UNAPPROVED where any target or required physical scope is unmet.",
+  "prior_whole_film_review": {
+    "scored_revision": "baseline",
+    "scores": [
+      3,
+      2,
+      2,
+      3,
+      3
+    ],
+    "comparison": "Independent reviews of different artifacts; not a controlled causal A/B study."
+  },
+  "native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+  "film_sha256": "1ce4b6d59ed95e7d70c6b59b8a769ad27b3c91c5162bbfb7d5569e3656b0b9ea",
+  "review_json_sha256": "cf5f489c8e7411e9bb5e73cf1142d4a6e16fe79abdb36e522dcc12f51e91b796",
+  "portable_review_sha256": "be0e296927e31bb1ee81d3abc828c5e27a3fad6ade16feec5b8e7dc27f1e681b",
+  "changelog_sha256": "7f7878c3f9f6f282aa7571d7ad37b7f20ea5c2efeab0129523e0bffb87f64285",
+  "source_archive": "One More Tap-r7-FINAL-SOURCES-LOCAL-ONLY.zip",
+  "source_archive_sha256": "e19e9edaf3512e4a07951e156ad0945941d18b21256f31a04db24d93014e70d5",
+  "source_archive_crc_pass": true,
+  "artifact_inventory_sha256": "86c86ad91c0b4df1bfe67e04a66db02499b5642e929b61185ab8d81fb0b6b1b4"
+}

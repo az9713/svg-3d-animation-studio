@@ -1,0 +1,10 @@
+{
+  "source": "film.mp4 AAC stream, decoded by FFmpeg",
+  "channels": 2,
+  "sample_rate": 48000,
+  "audio_frames": 768000,
+  "decoded_seconds": 16.0,
+  "native_playback_returned_successfully": true,
+  "playback_elapsed_seconds": 17.6075220000057,
+  "independent_perceptual_listening_review": false
+}

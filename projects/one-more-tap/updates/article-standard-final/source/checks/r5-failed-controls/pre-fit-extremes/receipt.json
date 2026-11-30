@@ -1,0 +1,133 @@
+{
+  "native_sha256": "498137d758739aebe6e75aafbeaf50b68d625fef203b609b51f34338ca420f7e",
+  "script_sha256": "858837b93ac7a4b2d91732bf772f1be0c23f25e75cc226aa88415239e0f498e0",
+  "images": [
+    {
+      "actor": "ADA",
+      "frame": 108,
+      "view": "front",
+      "path": "checks\\joint-extremes-r5\\ada-joint-108-front.png",
+      "sha256": "7c17171b074e1705bac7e4f3f84b5320cb3d3578900cb5a0e9c5ff595774848a"
+    },
+    {
+      "actor": "ADA",
+      "frame": 108,
+      "view": "side",
+      "path": "checks\\joint-extremes-r5\\ada-joint-108-side.png",
+      "sha256": "2dfdbec37f5f0ada7df22aad790fbd38a7c45c12b19a3dd797091634b78ccf22"
+    },
+    {
+      "actor": "ADA",
+      "frame": 108,
+      "view": "rear",
+      "path": "checks\\joint-extremes-r5\\ada-joint-108-rear.png",
+      "sha256": "6a16014c503706698f97ccb068e157efd77f5b30c05c7392931309d5108c7d8f"
+    },
+    {
+      "actor": "ADA",
+      "frame": 254,
+      "view": "front",
+      "path": "checks\\joint-extremes-r5\\ada-joint-254-front.png",
+      "sha256": "b96d8cfefef67c2ce1a97b9105ff898329338c5c810de4da94c7c0b5fd176bae"
+    },
+    {
+      "actor": "ADA",
+      "frame": 254,
+      "view": "side",
+      "path": "checks\\joint-extremes-r5\\ada-joint-254-side.png",
+      "sha256": "838fc85d11257bdcaafc8456f1583a91fdb04ef16ee1f43379f60c7e2bea61bd"
+    },
+    {
+      "actor": "ADA",
+      "frame": 254,
+      "view": "rear",
+      "path": "checks\\joint-extremes-r5\\ada-joint-254-rear.png",
+      "sha256": "3e93992bfa786a007eea165d7b3ce9c6ca563dd73515955dfef91fd932807263"
+    },
+    {
+      "actor": "JO",
+      "frame": 154,
+      "view": "front",
+      "path": "checks\\joint-extremes-r5\\jo-joint-154-front.png",
+      "sha256": "ad229a7ec2fb698470bc9059d637e255da085ab4ff6e60fe5159bddb4c59ae4b"
+    },
+    {
+      "actor": "JO",
+      "frame": 154,
+      "view": "side",
+      "path": "checks\\joint-extremes-r5\\jo-joint-154-side.png",
+      "sha256": "e4da67d7e70f09af2faadef4786427f18cb13454e3c45004d02c47e988b4fd26"
+    },
+    {
+      "actor": "JO",
+      "frame": 154,
+      "view": "rear",
+      "path": "checks\\joint-extremes-r5\\jo-joint-154-rear.png",
+      "sha256": "32f0d7b3509de64a90ac0ac153f997b4f012d1793c7fd4322c74063cf22ce9d1"
+    },
+    {
+      "actor": "JO",
+      "frame": 280,
+      "view": "front",
+      "path": "checks\\joint-extremes-r5\\jo-joint-280-front.png",
+      "sha256": "40b6d4bfb4e87c8bd71580fb5f765183804fa3869b2880034076bc6f544a8eee"
+    },
+    {
+      "actor": "JO",
+      "frame": 280,
+      "view": "side",
+      "path": "checks\\joint-extremes-r5\\jo-joint-280-side.png",
+      "sha256": "07c083123c226026a985bdd3e8b24b7834c8c139efdcdeb7f3404c9b30401102"
+    },
+    {
+      "actor": "JO",
+      "frame": 280,
+      "view": "rear",
+      "path": "checks\\joint-extremes-r5\\jo-joint-280-rear.png",
+      "sha256": "b9ce5307619457021a374ca2d35fe254d37740233658bd01b43156264f3377d3"
+    },
+    {
+      "actor": "JO",
+      "frame": 320,
+      "view": "front",
+      "path": "checks\\joint-extremes-r5\\jo-joint-320-front.png",
+      "sha256": "c834a71a667bbee17d2378444ce291ec4bea9380e103713f0cc08fb2f02d36fd"
+    },
+    {
+      "actor": "JO",
+      "frame": 320,
+      "view": "side",
+      "path": "checks\\joint-extremes-r5\\jo-joint-320-side.png",
+      "sha256": "86fefaa28a66641ea38f1b7dc97c5271e42799646265cc33e234cf47dc5ee13c"
+    },
+    {
+      "actor": "JO",
+      "frame": 320,
+      "view": "rear",
+      "path": "checks\\joint-extremes-r5\\jo-joint-320-rear.png",
+      "sha256": "9ca7951059f8adb72dc582dfea1ccd922ae15702618fded48b2a77e32e9082e6"
+    },
+    {
+      "actor": "JO",
+      "frame": 338,
+      "view": "front",
+      "path": "checks\\joint-extremes-r5\\jo-joint-338-front.png",
+      "sha256": "7ca061aaaba84d0d2045ae0f6041c78f2cd565c70610160c081a1cc29611d1bf"
+    },
+    {
+      "actor": "JO",
+      "frame": 338,
+      "view": "side",
+      "path": "checks\\joint-extremes-r5\\jo-joint-338-side.png",
+      "sha256": "07b16206a2b77bf3f222b4cf8f24e05aaa5ec979f47d71517cb66cee3da67d6b"
+    },
+    {
+      "actor": "JO",
+      "frame": 338,
+      "view": "rear",
+      "path": "checks\\joint-extremes-r5\\jo-joint-338-rear.png",
+      "sha256": "50c5461b5f7929420340b25a06eecaf53492ef6b20b92b4ac8812d57a3e13182"
+    }
+  ],
+  "scope": "Actual native extreme-pose front/side/rear clay diagnostics, with support context. No anatomical certificate or Form score."
+}

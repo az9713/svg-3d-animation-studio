@@ -1,0 +1,11 @@
+00:03.109  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+RAIL_GRIP_AUDIT {"native_sha256": "3069b2fea8261af0a5c1e8a9305bac23604e027158e1264e9e97d3d5cb6cac1c", "contact_band_m": 0.002, "penetration_tolerance_m": 0.0001, "method": "Evaluated mesh/curve vertices; closed-rail BVH ray parity with exact AABB exterior rejection for interior vertices and nearest-surface distances; explicit hand/assigned-rail surface intersections. This replaces the broad center-distance exemption for judging rail grips.", "sample_range_frames": [258, 304.5], "maximum_penetration_m": 0.042500462383031845, "surface_intersection_pairs": 122, "active_brace_range_frames": [264, 296], "minimum_active_contact_gap_m": 0.0, "maximum_active_contact_gap_m": 0.012966778129339218, "passed": false}
+HEM_AUDIT r5-inspection True 0.19200000166893005
+TOOL_HANGER_AUDIT r5-inspection False missing [] join [{'frame': 1, 'bridge_to_belt_join': True, 'bridge_to_link_join': True, 'link_to_ring_join': True}, {'frame': 280, 'bridge_to_belt_join': True, 'bridge_to_link_join': True, 'link_to_ring_join': True}, {'frame': 356, 'bridge_to_belt_join': True, 'bridge_to_link_join': True, 'link_to_ring_join': True}] gap 1.2287812012345967e-07 tool_leg 6
+03:59.266  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+CONTACT_MEASURED 3.6954879767403526e-08
+AUDIO_CONTACT_AUDIT_OK 3.6954879767403526e-08
+R5_AUDITS_EXECUTED [{'script': 'grip_audit_r5.py', 'executed': True}, {'script': 'hem_audit_r5.py', 'executed': True}, {'script': 'tool_hanger_audit_r5.py', 'executed': True}, {'script': 'proof.py', 'executed': True}, {'script': 'audio_contact_audit_r5.py', 'executed': True}]
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

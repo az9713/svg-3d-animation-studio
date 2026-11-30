@@ -1,0 +1,201 @@
+{
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "user_iteration_cap": "Final ec79 model frozen; no more modeling even below5. Parent renders once and performs one fresh final review.",
+  "results": {
+    "physical.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "30b5b57adf2b67d84ccacbefbfa6fca7a60b0cf6e3887593a8a9b36905967cb8",
+      "sample_times": 384,
+      "raw_report_predicate": true,
+      "scope": "True mirror normal and single ray center, opaque parapet BVH, exact hand endpoint, rendered tyre meshes, support meshes. Not a full collision or biomechanics simulation."
+    },
+    "planted-gait-qa.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "b2b41c337fb2e5a44a7b0db131760872a4d6aad6aeaf610c1ef8e4a815a23032",
+      "sample_times": 3441,
+      "raw_report_predicate": true,
+      "scope": "Every authored shoe vertex against actual static tread/floor BVH at every integer, quarter frame and support-boundary samples quantized to 1/64 frame (nearest-time error at most 0.326 ms). Lowest sole vertex contact checked for each planned planted foot; every planted surface vertex checked for displacement while target is unchanged. Root displacement normalized to one frame using actual elapsed fractional frames. No biomechanical or dynamic simulation."
+    },
+    "all-human-support-r4.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "942a5df7645d4c8ff26bf90defa89e22117eff5a3150786d731b2095a5f12f8c",
+      "sample_times": 6461,
+      "raw_report_predicate": true,
+      "scope": "Actual evaluated shoe vertices and lowest contact point against evaluated native support surfaces. Every sixteenth frame plus authored support times. Girl supports are wheelchair footplates, not floor. Cleaner both soles must contact floor with no static planted surface sliding. Four walkers use native evaluated sole points and authored support-state intervals; planted displacement covers every evaluated shoe vertex at every shared sixteenth-frame/support time when the sole target remains unchanged. Complete all-vertex terrain clearance is additionally physical.py, bound to the same native SHA. This report does not conflate those coverages."
+    },
+    "anatomy-r4.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "4c0bbdb2bc21be8b34943c9e2a110eceaa3645134866bb8269c539185817a83a",
+      "sample_times": 3441,
+      "raw_report_predicate": true,
+      "scope": "Actual rigid mesh cap centers checked against hip/knee/ankle rig landmarks. Signed knee flexion, heel posterior flexion, anterior pole, toe/femur plane and handed lateral axis in actor-local frames. Eighth frames plus quantized support samples. Axis1degree is a rig-plane consistency criterion, not a clinical joint range. Actual upper/forearm cap centers measured in transported humerus-parent frame with independent elbow and wrist controls. Modeled seated girl femur/knee/calf chain included despite film-camera skirt occlusion. Shoulder/hip/wrist/ankle proxy angles are reported for visual/anatomical review, not passed from arbitrary angle limits."
+    },
+    "bone-lengths-r4.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "fd22002f9770c05f481e91308230a4d1eb4f21ddb86a281d3363d9a44334dccc",
+      "sample_times": 3441,
+      "raw_report_predicate": true,
+      "scope": "Actual evaluated cone-mesh cap separations in WORLD metres, not normalized bone endpoints alone. Template residual and across-pose range both checked. Authored ankle goal from planned sole anchor, measured shoe heading, and anatomical ankle offset; independent of FK endpoint. Goal residual evaluated at each actor authored samples; mesh length/scale invariance at every shared eighth-frame/support time. Existing grip-arm scaling is reported separately and is not normalized away. Seated girl actual modeled femur and calf lengths and static control scales included; film-camera occlusion does not remove them from evaluated-mesh measurements."
+    },
+    "joint-contacts-r4.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "10b24882a94f78066b79b867d8cce72bb923745da56a9ad26e5409536a2e9ed0",
+      "sample_times": 3441,
+      "raw_report_predicate": true,
+      "scope": "Evaluated actual mesh triangles including modifiers. All left-leg vs right-leg part pairs: thigh/shin/kneecap/shoe; no contralateral exclusions. Thigh/shin/kneecap vs each actual stair, floor and upper-gallery mesh. Shoes additionally test exact triangles against every actual rail post and sloping handrail. Shoe-ground uses the separate all-vertex planted/contact clearance audit to distinguish intended floor support. Intentional same-leg cap/kneecap/ankle/boot joins not tested against themselves. Seated girl actual lower-leg/stocking/shoe contralateral meshes are included; her actual modeled static hip/thigh/knee chain is included. Not all-body self-collision or continuous swept volume."
+    },
+    "shoulder-union-r4.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "3dcf8db4a4ed4bb4fa51412c69cc7cf1e1364025b55f7e6927d79a3737ff41f7",
+      "sample_times": 3441,
+      "raw_report_predicate": false,
+      "scope": "Actual evaluated closed garment triangulation and actual proximal sleeve cap vertices. A joint-center inside a closed mesh with actual nearest-boundary distance greater than the entire actual cap circumradius proves that cap disk is enclosed by garment, at every sampled pose. The cached garment is rigid in its uniformly scaled parent; relative matrix stability and uniform scale are checked at every time. World cap positions/radii and cap-center alignment are reread every time. This certifies proximal sleeve coverage only, not all biology or continuous swept contacts. Arm-self audit independently retains its unchanged145mm bounded exact sleeve/torso construction union; every distal/nonadjacent contact still fails. No liveBoolean or contact-eraser."
+    },
+    "shoulder-union-direct-witness-ec79.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "67c3b5fd81b723db6fa24245ef35d83590bdeba0f87926243da88dc9f0f2a4ed",
+      "sample_times": null,
+      "raw_report_predicate": true,
+      "scope": "Every exact retained failed cache-guard row remeasures the current evaluated closed garment WORLD triangles and actual WORLD sleeve cap vertices. No parent-frame inverse is used for the distance/inside proof. Positive nearest-boundary distance minus cap circumradius certifies entire cap disk inside actual closed garment. Original full audit FAIL is not rewritten and its1e-6 guard is not relaxed. No model changes or native save. Quotient/native-local difference is recorded to diagnose the cache predicate; this is read-only failure classification, not a new modeling iteration."
+    },
+    "arm-self-r4.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "33080dcec26bf0f05b7856a41621ca1d4945290c2655e82180c59f74cf1649cd",
+      "sample_times": 3441,
+      "raw_report_predicate": true,
+      "scope": "Actual evaluated mesh and curve triangles at quarter frames plus authored support times. Each upper/forearm/hand/finger versus its own torso, neck, complete head geometry and lower-body geometry; seated girl also versus chair. All opposite-arm part pairs and same-arm hand/fingers versus upper arm. Closed solid containment checked when surfaces do not intersect. Only exact proximal sleeve/torso pair may form a construction union, and each actual triangle-intersection witness must stay within .145 actor metres of its shoulder. Adjacent elbow and wrist garment/skin construction interfaces are not scored here and remain separate review items. Open-ended curve solids support surface tests but not containment certification. Finite samples are not a swept-volume proof."
+    },
+    "own-props-r4.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "3cbb37e13e2df6d115ad5b75f19ab8f36fcce62122aa3f4814cd42bc48829690",
+      "sample_times": 6461,
+      "raw_report_predicate": true,
+      "scope": "All six actual human body/skin/clothing/foot meshes and curves versus all museum/mirror set geometry; carried pennant also versus the set and its holder. Non-shoe body parts additionally versus every grounded stair, floor and flush inlay. Shoe-ground support/penetration is independently all_human_support_r4.py plus physical.py. Wheelchair relations are independently full seated_contacts_r4.py and actor-contact-r4.json. Aquarium inhabitants are outside this six-human scope. Current native world matrices include the moving mirror and every moving actor; conservative aggregate/part boxes only prune before exact triangle/solid tests. Grasp contacts are not exempt: channels must avoid intersections too. Wiping palm/upright numerical touches only pass with a complete evaluated-hand/evaluated-prop separating contact plane within10micrometres; every raw touch is retained with plane witnesses. All evaluated native triangle surfaces, plus containment for individually closed meshes; sixteenth frames plus authored support boundaries. Open single-face cloth/glass has surface tests but no closed volume. Finite temporal sampling is not a swept-volume proof."
+    },
+    "actor-contact-r4.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "373d0693da2155e690cb334d9bdaa01550fd488c026d6bd1cd80ffecdf68a137",
+      "sample_times": 3441,
+      "raw_report_predicate": false,
+      "scope": "Evaluated Blender meshes and curves in world space, modifiers included; all descendants including hands, shoes and Guide pennant. Conservative evaluated-local-box-corner world AABB broadphase; lazy exact world BVH narrowphase, no root-distance exclusion for actor pairs. Local evaluated topology cached for rigid parent-animated objects; every frame applies current evaluated world matrices. Static wheelchair BVH. Global sampled actor-vertex/chair distance uses a conservative AABB distance lower bound to skip only samples that cannot improve the current minimum; it is not triangle-to-triangle or continuous clearance. Surface crossing plus individual closed-part solid containment by actual mesh vertex ray parity when no surfaces cross. Open target curves have no containment claim. Not dynamics or continuous swept geometry. Chair tested against four walking actors and Cleaner; seated girl-chair internal joins excluded and her arm/chair contacts tested separately by arm_self_contacts_r4.py."
+    },
+    "grasp-solids-r4.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "eaf57ed78707bec9ace54f18aa8e059a3eca7acaab1d71e0deee209a9f320549",
+      "sample_times": 3441,
+      "raw_report_predicate": true,
+      "scope": "Actual evaluated triangulated closed mitten skin with real nonconvex cavity. Every eighth frame plus authored support times. Exact hand/prop surface intersection, nearest actual hand vertex to actual prop surface, and closed-solid double-precision winding when surfaces do not intersect. Staff and knob vs upper/forearm sleeves independently tested. Initial closed holds are present from frame1; no approach, release, or handoff occurs in this story. Explicit Open grip pose asset tested in an unsaved native diagnostics copy: closed fingers block a13-position release path, open fingers clear it. These deliberate prop translations are instrument/asset controls, not events claimed to occur in the movie. Wipe contact remains separate. Finite temporal sampling is not a continuous swept-volume proof."
+    },
+    "seated-contacts-r4.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "0c2b3362a76724a04b31034c6c8c7553461b4d69223e67d37d8290416cd8dec1",
+      "sample_times": 3065,
+      "raw_report_predicate": true,
+      "scope": "Every actual evaluated Girl body/skin/hair/clothes/hand/leg/shoe mesh or curve versus every actual chair part. Exact triangles plus closed-solid containment. Only intended lap-seat and shoe-footplate numerical touches can pass, with a separating plane for every actual vertex within10micrometres; independent props are never unioned. Every eighth frame. Rigid topology cached, current native transforms evaluated every time. Open curve containment remains unverified; their surfaces are tested. Finite samples are not a continuous-time proof."
+    },
+    "quarter-motion-r4.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "6e8693ec028a9377432966bd008d9a310e06cb7f0ec1a1bea0787faf5d444df6",
+      "sample_times": 1533,
+      "raw_report_predicate": null,
+      "scope": "Actual saved-native transforms at quarter frames. Finite-difference speed estimate, not continuous maximum velocity/acceleration. Stair-floor window: authored descent end minus .85s through plus .55s; shoe center y between-1.35 and-.25m, z below.65m. Origin metrics remain labeled separately. Additional surface metrics measure every evaluated rigid shoe, Guide gripping hand, staff and pennant cloth vertex at the same quarter frames, with actual vertex/world witnesses; local evaluated topology cached because these film shapes are rigid. This is not an exhaustive all-body maximum or a continuous-time velocity bound. physical.py and all_human_support separately check actual support surfaces."
+    },
+    "native-motion-r4.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "b45c1cfa68cf474176f051e77044db29537e202a8c82a0c616bbe764ef37ca48",
+      "sample_times": null,
+      "raw_report_predicate": null,
+      "scope": "Persistent native datablocks and hierarchy, root positions, all child object origin frame deltas, girl seated root anchor. Origin deltas are not max surface-vertex displacements or biomechanics."
+    },
+    "final-native-inventory-ec79.json": {
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "report_sha256": "665ea2fe22f7df4fe9d8dd2296c58c54bd9036b60de7de295d29465c6e32d7a2",
+      "sample_times": null,
+      "raw_report_predicate": null,
+      "scope": "Persistent actual native datablock inventory, including external world-support helpers by actor prefix, all12 foot meshes and all non-family scene objects explicitly unscored. No model change, render, native save, or artistic self-score."
+    }
+  },
+  "known_physical_failure": {
+    "actors": [
+      "Guide",
+      "Child 1"
+    ],
+    "actual_contact_events": 32,
+    "intervals": [
+      [
+        355.125,
+        357.125
+      ],
+      [
+        380.5,
+        381.875
+      ]
+    ],
+    "worst_frame": 381.25,
+    "worst_triangle_pairs": 376,
+    "model_fix_after_cap": false
+  },
+  "retained_raw_cache_guard_failure": "shoulder-union-r4.json:218 cached relative-matrix guard failures, threshold unchanged. Exact failed rows directly remeasured on WORLD geometry; all218 actual cap disks enclosed with minimum7.807529mm margin.",
+  "not_anatomical_acceptance": "Level swing shoes and ankle proxy75.80846deg remain an explicit plausibility limit. Correct bend signs/lengths/support do not certify all clinical joints.",
+  "not_artistic_acceptance": "No self-score or all5 claim. Parent movie/audio/five-axis review pending.",
+  "single_full_render_proofs": {
+    "stair": [
+      205,
+      252
+    ],
+    "turnback": [
+      144,
+      191
+    ],
+    "floor_launch": [
+      286,
+      333
+    ],
+    "ending": [
+      337,
+      384
+    ]
+  },
+  "actual_audio_review": "Encoded correlation and audible review are performed by parent after its single full render; helper provided.",
+  "full_render_launched_by_worker": false,
+  "parent_final_media_settings": {
+    "engine": "CYCLES",
+    "samples": 20,
+    "device": "OPTIX",
+    "resolution": [
+      1280,
+      720
+    ],
+    "fps": 24,
+    "frames": 384,
+    "device_only_override": true,
+    "legacy_probe_and_cpu_wrapper_samples": 12,
+    "authoritative_plan": "final-r4/media-config.json"
+  },
+  "diagnostic_outputs": {
+    "anatomy-views-ec79": {
+      "manifest": "checks/anatomy-views-ec79/manifest.json",
+      "manifest_sha256": "6e8c0c0465d4838c0531d719e21a18ab8efece1671311754b4d75f92c486e91a",
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "render_count": 84
+    },
+    "seated-chain-ec79": {
+      "manifest": "checks/seated-chain-ec79/manifest.json",
+      "manifest_sha256": "3981b8a7e6a7356c7b2c5a1d5f4dfc3dbd15e3d68ceacb34147d14b929699447",
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "render_count": 3
+    },
+    "grasp-views-ec79": {
+      "manifest": "checks/grasp-views-ec79/manifest.json",
+      "manifest_sha256": "c0896ce359c4d4d56ccee8b08f7d08f9b483b218455ea4948e0ee80bccea0aaf",
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "render_count": 9
+    },
+    "evidence-ec79": {
+      "manifest": "checks/evidence-ec79/manifest.json",
+      "manifest_sha256": "57bc74af366b5e63f9ecbbc841e3ac919774bb466c9f7ff3ca555d3ae374167d",
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "render_count": 3
+    }
+  }
+}

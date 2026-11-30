@@ -1,0 +1,20 @@
+{
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "frames": 384,
+  "sample_times": 3441,
+  "actors": 4,
+  "actual_shoe_mesh_samples_stride": 1,
+  "maximum_planted_surface_displacement_m": 0.0,
+  "maximum_planted_sole_gap_m": 4.410743713378906e-06,
+  "minimum_shoe_vertex_terrain_clearance_m": -4.410743713378906e-06,
+  "maximum_actual_sole_to_plan_error_m": 4.915266096013947e-07,
+  "maximum_root_displacement_per_frame_m": 0.10750358393955409,
+  "worst_terrain_sample": {
+    "actor": "Guide",
+    "frame": 182.0,
+    "shoe": "left",
+    "gap": -4.410743713378906e-06
+  },
+  "scope": "Every authored shoe vertex against actual static tread/floor BVH at every integer, quarter frame and support-boundary samples quantized to 1/64 frame (nearest-time error at most 0.326 ms). Lowest sole vertex contact checked for each planned planted foot; every planted surface vertex checked for displacement while target is unchanged. Root displacement normalized to one frame using actual elapsed fractional frames. No biomechanical or dynamic simulation.",
+  "passed": true
+}

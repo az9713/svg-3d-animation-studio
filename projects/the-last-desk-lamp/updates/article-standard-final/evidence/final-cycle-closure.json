@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-30T02:54:58.295482+00:00",
+  "cycle_closed": true,
+  "stop": "No further creative iteration authorized.",
+  "native_sha256": "c75fb6105cfdc09e8c19caefc756d177e861eb5f3032808b1c77901183220ef5",
+  "film_sha256": "1934b4630e09781c7c9032c307e38197eb8587c8c4d2e2281ee714840408be86",
+  "review_json_sha256": "691507f6f0ea58115a4ae6181bb4b59e0f6e80c5c272d0bd86d9dcfc525db99d",
+  "review_markdown_sha256": "44042eb8a06765d6f44a5bd5361998175963f776e73cc3914f04ca14ce681066",
+  "portable_review_sha256": "44042eb8a06765d6f44a5bd5361998175963f776e73cc3914f04ca14ce681066",
+  "changelog_sha256": "d74c7665fd0775ef9812400d611440d1246a288f8872be78107f845540093190",
+  "scores": {
+    "Identity": 4,
+    "Form": 3,
+    "Composition": 4,
+    "Surface and light": 3,
+    "Choreography": 3
+  },
+  "target_met": false,
+  "approval": "UNAPPROVED against all-five target",
+  "local_source_bundle": "final-cycle-source-and-records-local.zip",
+  "local_source_bundle_sha256": "feed2b3e156e1822617c1fd5b3f80d52e2715bf7d411e3483210e77433d46336",
+  "local_source_bundle_bytes": 84459758,
+  "local_source_bundle_crc": true,
+  "publication": "Local raw development record; no public-export claim.",
+  "bounded_physical_scope": "See unchanged sampled physical reports and known-bad controls under qa/r6. No general hidden anatomy/contact certificate."
+}

@@ -1,0 +1,90 @@
+{
+  "native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+  "scope": "Supplemental uncropped front/true side/rear at identical scale4.6 for both locked actors, plus nine full-scene original-camera story frames (all saved visibility restored); actual Workbench render with textures off",
+  "renders": [
+    {
+      "path": "checks\\r7-final\\ada-family-full-front.png",
+      "frame": 378,
+      "sha256": "dc02a2bc7298d6b69710aa71ccf03bc38c73a1cf5e951e2e9752b1f3d8365440"
+    },
+    {
+      "path": "checks\\r7-final\\ada-family-full-side.png",
+      "frame": 378,
+      "sha256": "f88a967cdaba235977dd4c5c5f5b273b9a0ea053b8fe4ea4ec9f84c302db0d3e"
+    },
+    {
+      "path": "checks\\r7-final\\ada-family-full-rear.png",
+      "frame": 378,
+      "sha256": "81c3cf20dbd5be7df78082c68377a732c85603e6ac571bfb0671871732055cdc"
+    },
+    {
+      "path": "checks\\r7-final\\jo-family-full-front.png",
+      "frame": 378,
+      "sha256": "8f338bf8dc28a9b9328fee1815c56e7f9a043a22f9f28b343e8e76bfc95f82a1"
+    },
+    {
+      "path": "checks\\r7-final\\jo-family-full-side.png",
+      "frame": 378,
+      "sha256": "87c28da023444ecff99fa05b3b108e1b61362ad64dcc192e43729f66d417abbb"
+    },
+    {
+      "path": "checks\\r7-final\\jo-family-full-rear.png",
+      "frame": 378,
+      "sha256": "6345d1ea8f4424233e88122324257d498aef073cf058b7666192187f00b47653"
+    },
+    {
+      "path": "checks\\r7-final\\full-story-original-camera-024.png",
+      "frame": 24,
+      "camera": "01 Proscenium",
+      "sha256": "939200de6d37308ec719abb7d975aabc64da7c5f367933fe9fc14d993a4dae03"
+    },
+    {
+      "path": "checks\\r7-final\\full-story-original-camera-108.png",
+      "frame": 108,
+      "camera": "02 The floor answers",
+      "sha256": "696ef841f34c05306c5f83bda6a4c115747e43edbec52199284a47322b0c90bf"
+    },
+    {
+      "path": "checks\\r7-final\\full-story-original-camera-154.png",
+      "frame": 154,
+      "camera": "03 Honest underside",
+      "sha256": "a46b815df0a9d0384aca42c7619306babed2606ec0c7c022bb5510bfc3fa9b2b"
+    },
+    {
+      "path": "checks\\r7-final\\full-story-original-camera-223.png",
+      "frame": 223,
+      "camera": "04 Trading rhythm",
+      "sha256": "9bc24b4ff3ef61e7b3744b9a5257dd0e22c7e1f0f0f47785d7b0ebb63872a1b2"
+    },
+    {
+      "path": "checks\\r7-final\\full-story-original-camera-254.png",
+      "frame": 254,
+      "camera": "05 A first curtain call",
+      "sha256": "b6923f22e5dcba363e24a182d92652eadc5ea783262ea4ae2afca16f26d58cb6"
+    },
+    {
+      "path": "checks\\r7-final\\full-story-original-camera-316.png",
+      "frame": 316,
+      "camera": "05 A first curtain call",
+      "sha256": "49ef15746c9b4cffe2fbe9487623696cbdb344998a69e75642abe8975e3211bb"
+    },
+    {
+      "path": "checks\\r7-final\\full-story-original-camera-344.png",
+      "frame": 344,
+      "camera": "05 A first curtain call",
+      "sha256": "601bc8ac5da6400323178a13dfbde556c7a7d4074bfa095bd60e00f9fbe1dcfa"
+    },
+    {
+      "path": "checks\\r7-final\\full-story-original-camera-370.png",
+      "frame": 370,
+      "camera": "05 A first curtain call",
+      "sha256": "c9fa54d2b51cb9d2082a70e163fbdb094e6e4973c2d72414392a4d2595a098b2"
+    },
+    {
+      "path": "checks\\r7-final\\full-story-original-camera-378.png",
+      "frame": 378,
+      "camera": "05 A first curtain call",
+      "sha256": "69aacb0ef4da3c1f81d49ce1b04ef3aa998623830d12c6b4ebe8f7a535f67c1c"
+    }
+  ]
+}

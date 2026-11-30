@@ -1,0 +1,146 @@
+{
+  "dimensions": [
+    {
+      "name": "Identity",
+      "question": "What gives this work a distinctive character?",
+      "scope": "Expressive idea, specificity, personality and consistency of visual language.",
+      "evidence": "A subject-specific motif or treatment replaces generic decoration. A viewer can describe its character in one sentence.",
+      "independence_test": "Keep geometry and lighting fixed while changing the motif, palette family or cultural/artistic reference."
+    },
+    {
+      "name": "Form",
+      "question": "Are its shapes and relationships convincingly designed?",
+      "scope": "Silhouette, proportions, contour, articulation, attachment, overlap and structural detail.",
+      "evidence": "Primary shapes read immediately. Secondary shapes explain anatomy or construction. Connections survive close inspection.",
+      "independence_test": "Change the pelican's feather shapes or the bicycle's connections while holding camera, palette and lighting fixed."
+    },
+    {
+      "name": "Composition",
+      "question": "Does the frame guide the eye?",
+      "scope": "Framing, scale, focal hierarchy, spacing, negative space, depth arrangement and visual rhythm.",
+      "evidence": "The focal feature reads at delivery size. Supporting elements establish context without obscuring the subject.",
+      "independence_test": "Reframe the same finished scene or rearrange its objects without changing their geometry or materials."
+    },
+    {
+      "name": "Surface and light",
+      "question": "What makes the depicted world feel tangible?",
+      "scope": "Color relationships, tonal transitions, edge character, texture placement, material response and illumination.",
+      "evidence": "Marks follow the depicted surface. Metal, glass, bark and water have differentiated responses, or flat graphic fields follow a deliberate print language.",
+      "independence_test": "Hold geometry and camera fixed while replacing wet stone with rough clay or changing the light direction."
+    },
+    {
+      "name": "Choreography",
+      "question": "Does change over time deepen the experience?",
+      "scope": "Timing, paths, coordination, continuity, camera movement, buildup, transformation and resolution.",
+      "evidence": "Each moving part belongs to the same event. Key states read clearly and transitions connect them. Still artworks receive N/A.",
+      "independence_test": "Keep the same start, peak and end images while changing the timing, trajectories and coordination between them."
+    }
+  ],
+  "calibration": [
+    {
+      "artifact": "Moth icon",
+      "asset": "moth.png",
+      "style": "Ornamental natural history",
+      "observation": "Scalloped contours, crescent eyespots and repeated bands give the moth a recognizable design. The small icon tests hierarchy. The two themes keep the same shape language while redistributing contrast.",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        null
+      ]
+    },
+    {
+      "artifact": "Tide pool",
+      "asset": "tide-pool.webp",
+      "style": "Color woodcut",
+      "observation": "The right panel concentrates attention around a curling octopus and uses rock, kelp and foam as interlocking directional forms. Repeated suckers and mussels enrich the large shapes. This is a useful reference for organized density.",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        null
+      ]
+    },
+    {
+      "artifact": "Woodland",
+      "asset": "woodland.webp",
+      "style": "Tactile miniature",
+      "observation": "In the right panel, broken stump fibers, varied fern structures, wet stones and moss organized around crevices produce distinct material scales. The dark pool provides a quiet opening within the dense vegetation.",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        null
+      ]
+    },
+    {
+      "artifact": "Pelican cyclist",
+      "asset": "pelican.webp",
+      "style": "Carved collectible sculpture",
+      "observation": "The right panel coordinates swept feather layers, thin bicycle fittings, long articulated legs and a wooden plinth. The treatment makes the figure feel like a designed physical object. The still supports judgments about the visible pose and contacts.",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        null
+      ]
+    },
+    {
+      "artifact": "Museum",
+      "asset": "museum-gallery.webp",
+      "style": "Architectural spectacle",
+      "observation": "The concept and capture both organize the view through repeated roof arches, gallery depth and a suspended central object. Warm sun and reflective flooring provide scale and atmosphere. The capture changes exhibit spacing and some proportions.",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        null
+      ]
+    },
+    {
+      "artifact": "Eruption concepts",
+      "asset": "eruption-concept.webp",
+      "style": "A contained catastrophe",
+      "observation": "Ignition, a curling incandescent peak and a cooling aftermath form three distinct states inside the same display. The still triptych establishes dramatic design targets. Its transitions require separate evaluation in the animation.",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        null
+      ]
+    },
+    {
+      "artifact": "Seascape animation",
+      "asset": "storm-to-sunrise-v2.webp",
+      "style": "A moving print",
+      "observation": "Across the 15-second asset, wave shapes, boat pose, rain, lighthouse beam and palette create a coordinated weather cycle. Rectangular patches appear in the inspected WebP frames and in Chrome playback around 12 seconds. This lowers the published appearance score. The evidence does not identify the defect in the underlying SVG or its renderer.",
+      "scores": [
+        4,
+        4,
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "artifact": "Volcano animation",
+      "asset": "volcano-wide-v2.webp",
+      "style": "An exhibit with a timed eruption",
+      "observation": "The 6.291-second asset shows a short emission, rising fiery plume, cooling smoke and return to a quiet vent. The camera preserves the full case and pedestal. The rendered plume has a more compact, simpler silhouette than the concept peak.",
+      "scores": [
+        4,
+        3,
+        4,
+        4,
+        3
+      ]
+    }
+  ],
+  "source": "https://learn.chatgpt.com/guides/svg-3d-design"
+}

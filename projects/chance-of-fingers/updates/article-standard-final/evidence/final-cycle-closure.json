@@ -1,0 +1,35 @@
+{
+  "utc": "2026-11-30T04:18:36.413946+00:00",
+  "cycle_closed": true,
+  "stop": "No further creative revision authorized.",
+  "scores": {
+    "Identity": 4,
+    "Form": 3,
+    "Composition": 4,
+    "Surface and light": 4,
+    "Choreography": 4
+  },
+  "target_met": false,
+  "physical_status": "FAIL",
+  "approval": "UNAPPROVED where any target or required physical scope is unmet.",
+  "prior_whole_film_review": {
+    "scored_revision": "r2g",
+    "scores": [
+      4,
+      2,
+      3,
+      3,
+      3
+    ],
+    "comparison": "Independent reviews of different artifacts; not a controlled causal A/B study."
+  },
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "film_sha256": "ded1a1514a7dc927c334efa442cf733e41f64fee756ecdc5caab28360e74c274",
+  "review_json_sha256": "e12a258c237f57518ae59f400f5b118fc371c47e0b73353934561e0c070ae196",
+  "portable_review_sha256": "a66f8e17809afd8b89515897084ef2528e94fba962ba5ca5cdcb31d6584b0e17",
+  "changelog_sha256": "e91b94c6e30bdd9b2dd9dbefe1c8cfe85957d042f9d8c5f8f8a0011bc72d6cbe",
+  "source_archive": "final-cycle-v9/editable-source-v9-local-record.zip",
+  "source_archive_sha256": "bf77a65caed473fb0e81b7a2d637db2c8b76ae8bd49f6bc18c43ebc8d6ee550f",
+  "source_archive_crc_pass": true,
+  "artifact_inventory_sha256": "5d0819b0e4752232e5d8c697d293f17a935bb4ed9e936fe1337d007e2c98b633"
+}

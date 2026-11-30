@@ -1,0 +1,79 @@
+{
+  "utc": "2026-11-29T23:52:30.844713+00:00",
+  "pid": 32248,
+  "terminal": true,
+  "stage": "stopped_failed_experiment_for_contact_reblock",
+  "reason": "Current numerical trajectory still violates reach, ankle and speed constraints at the rung/deck transfer. Fixing old sliding-marker rung contacts at their first position retains incompatible staging. Stop this unadopted experiment and rebuild actual supported contacts rather than wait on this dense local solve. Local frame330 differential-evolution diagnostic did not find a feasible point; this is diagnostic evidence, not a mathematical infeasibility proof.",
+  "last_live_status": {
+    "schema": "JO-exit-leg-feasibility-r5-v3",
+    "pid": 32248,
+    "source_sha256": "bd8ab8c2239f83cd141960fd711a6d633309390a88601e1843510e2b3197c249",
+    "input_sha256": "32fe52317271f7fa0ae9c8518cf1a5e13d240ad815fedb713347f7ae25af0c8c",
+    "source_native_sha256": "f1abf6ef34a50c0de8e54e694eb99de2068207fb1127bc2a90f9fc2393984e9e",
+    "started_utc": "2026-11-29T23:29:56.190988+00:00",
+    "stage": "coupled_solve",
+    "terminal": false,
+    "matrix_columns": [
+      "root_x",
+      "root_y",
+      "root_z",
+      "RIGHT_foot_x",
+      "RIGHT_foot_y",
+      "RIGHT_foot_z",
+      "LEFT_foot_x",
+      "LEFT_foot_y",
+      "LEFT_foot_z",
+      "RIGHT_foot_yaw",
+      "LEFT_foot_yaw"
+    ],
+    "matrix_shape": [
+      109,
+      11
+    ],
+    "frame_range": [
+      296.0,
+      350.0
+    ],
+    "sample_interval_frames": 0.5,
+    "threads": 1,
+    "iteration": 90,
+    "elapsed_s": 1295.065369129181,
+    "minimum_internal_constraint": -0.22113036435707673,
+    "minimum_physical_constraint": -0.21071369769041004,
+    "checkpoint": "checks/r5-solver-live/checkpoint.npy"
+  },
+  "optimizer_success": false,
+  "passed_leg_feasibility": false,
+  "adopted": false,
+  "goal_status": "active",
+  "files": [
+    {
+      "path": "checkpoint.json",
+      "sha256": "2662501e5b9f16eb4d56e0eb3b84c0578a70893e9a64a9b1de86f712fbe192c0"
+    },
+    {
+      "path": "checkpoint.npy",
+      "sha256": "b349d5ab77b6fc89185915b29647f794a2cded64626a89413dfb3a2724fe9a9d"
+    },
+    {
+      "path": "planned-contact-anchors.json",
+      "sha256": "32b40acee392e469be208b83766afe9c8114a0ec119fcb0f883ab4204bc3ca3a"
+    },
+    {
+      "path": "root-checkpoint-diagnosis.json",
+      "sha256": "6d52523eed1d2022a7c567562e67ce1b44fbb090bf4b6fe4b096b82042c42d6f"
+    },
+    {
+      "path": "root-frame330-feasibility.json",
+      "sha256": "4d200f1350ef68acab854a13cc46daf1942cc9e3f7a0128f448047511bb8771f"
+    },
+    {
+      "path": "run-status.json",
+      "sha256": "2662501e5b9f16eb4d56e0eb3b84c0578a70893e9a64a9b1de86f712fbe192c0"
+    },
+    {
+      "path": "solver.log",
+      "sha256": "cc7b74d689d35dda3a4c3eb4066fb2d4deaac7882b0013594003111044b528e0"
+    }
+  ]
+}

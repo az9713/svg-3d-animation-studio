@@ -1,0 +1,40 @@
+00:02.562  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+00:12.500  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-327.png'
+00:22.140  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-328.png'
+00:31.765  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-329.png'
+00:41.937  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-330.png'
+00:51.781  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-331.png'
+01:04.203  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-332.png'
+01:16.406  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-333.png'
+01:31.234  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-334.png'
+01:46.187  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-335.png'
+01:59.500  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-336.png'
+02:10.546  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-337.png'
+02:21.046  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-338.png'
+02:33.812  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-339.png'
+02:45.671  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-340.png'
+02:56.671  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-341.png'
+03:08.203  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-342.png'
+03:22.593  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-343.png'
+03:38.375  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-344.png'
+03:50.296  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-345.png'
+04:04.640  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-346.png'
+04:20.281  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\exit-proof-r4\frame-347.png'
+LATE_LEG_PROOF_OK
+04:43.250  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r4-final\film-338.png'
+05:04.234  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r4-final\film-356.png'
+ACTOR_EVIDENCE_OK
+scripts/actor_evidence.py:12: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  clay=bpy.data.materials.new('Geometry evidence neutral clay');clay.diffuse_color=(.55,.55,.55,1);clay.use_nodes=True;clay.node_tree.nodes.get('Principled BSDF').inputs['Base Color'].default_value=(.55,.55,.55,1);clay.node_tree.nodes.get('Principled BSDF').inputs['Roughness'].default_value=.7;S.view_layers[0].material_override=clay
+05:16.359  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r4-final\jo-clay-face.png'
+05:28.859  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r4-final\jo-clay-three-quarter.png'
+05:43.750  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r4-final\jo-clay-join-detail.png'
+05:57.687  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r4-final\jo-clay-hand-detail.png'
+ACTOR_EVIDENCE_OK
+scripts/brace_evidence.py:6: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  clay=bpy.data.materials.new('Measured ladder brace clay');clay.use_nodes=True;clay.node_tree.nodes.get('Principled BSDF').inputs['Base Color'].default_value=(.55,.55,.55,1);clay.node_tree.nodes.get('Principled BSDF').inputs['Roughness'].default_value=.7;S.view_layers[0].material_override=clay
+06:10.031  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r4-final\jo-clay-turn-rear-support.png'
+BRACE_EVIDENCE_OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path(__file__).resolve().parent/'source-project/validation-tools/joint_orientation_audit.py';s=p.read_text();a="bootmesh=next(o for o in boot.children if o.type=='MESH');toe=pt(bootmesh,bootmesh.data.vertices[6].co);heel=pt(bootmesh,bootmesh.data.vertices[12].co)";b="bootmesh=next(o for o in boot.children if o.type=='MESH');toe=pt(bootmesh,max(bootmesh.data.vertices,key=lambda v:(v.co.x,-v.co.y)).co);heel=pt(bootmesh,min(bootmesh.data.vertices,key=lambda v:(v.co.x,v.co.y)).co)";assert a in s;s=s.replace(a,b);p.write_text(s)

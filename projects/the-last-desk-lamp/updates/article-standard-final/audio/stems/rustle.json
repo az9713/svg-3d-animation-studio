@@ -1,0 +1,11 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "One delicate flutter of a small silkmoth opening two soft papery wings, close foley, isolated, no voices or music.",
+    "duration_seconds": 1.4,
+    "prompt_influence": 0.82
+  },
+  "sha256": "323bea1a01883066c521d271c702575c40e7fd3046651f11e8720f91232c047f"
+}

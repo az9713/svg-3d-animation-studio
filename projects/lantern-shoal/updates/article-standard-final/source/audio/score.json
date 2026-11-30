@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "music",
+  "request": {
+    "model_id": "music_v2",
+    "music_length_ms": 16000,
+    "force_instrumental": true,
+    "prompt": "Sixteen second original cinematic Japanese harbor miniature, beautiful intimate solo cello and shakuhachi with soft plucked koto. Cold misty dangerous opening, a red lantern fish rises at four seconds, warm soaring hopeful phrase from six to ten seconds, tender reunion at twelve seconds, smiling luminous final cadence. Instrumental only, no voices, no ocean foley. Leave space for dialogue."
+  },
+  "request_id": null,
+  "sha256": "79b50a3e1c0439153485bd1d5efdc04bb6a1d16247f2f30643b118e42decbcfc"
+}

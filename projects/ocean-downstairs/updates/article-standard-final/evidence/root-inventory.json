@@ -1,0 +1,6403 @@
+{
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "objects": [
+    {
+      "name": "01 Fixed museum geography",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "02 Girl directs the mirror",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "03 Girl leads the whole flock",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Approved reference art in the actual set",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Aquarium back wall",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Arm rest support",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Arm rest support.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Blue pennant staff",
+      "type": "MESH",
+      "parent": "Guide pennant grip",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Bronze mirror panel back",
+      "type": "MESH",
+      "parent": "Mirror tilt around real trunnion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Bronze push rim",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Bronze push rim.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chair upright",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chair upright.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 aligned femur skin frame left",
+      "type": "EMPTY",
+      "parent": "Child 1 evaluated femur bone frame left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 aligned femur skin frame right",
+      "type": "EMPTY",
+      "parent": "Child 1 evaluated femur bone frame right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 aligned tibia skin frame left",
+      "type": "EMPTY",
+      "parent": "Child 1 evaluated tibia bone frame left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 aligned tibia skin frame right",
+      "type": "EMPTY",
+      "parent": "Child 1 evaluated tibia bone frame right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 anterior knee pole left",
+      "type": "EMPTY",
+      "parent": "Child 1 world ankle support left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 anterior knee pole right",
+      "type": "EMPTY",
+      "parent": "Child 1 world ankle support right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 articulated leg left",
+      "type": "EMPTY",
+      "parent": "Child 1 locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 articulated leg right",
+      "type": "EMPTY",
+      "parent": "Child 1 locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 body performance",
+      "type": "EMPTY",
+      "parent": "Child 1 locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 catchlight",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 catchlight.001",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 cheek",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 cheek.001",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 coat button",
+      "type": "MESH",
+      "parent": "Child 1 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 coat button.001",
+      "type": "MESH",
+      "parent": "Child 1 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 coat button.002",
+      "type": "MESH",
+      "parent": "Child 1 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 coat button.003",
+      "type": "MESH",
+      "parent": "Child 1 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 coat button.004",
+      "type": "MESH",
+      "parent": "Child 1 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 coat button.005",
+      "type": "MESH",
+      "parent": "Child 1 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 coat sleeve",
+      "type": "MESH",
+      "parent": "Child 1 left arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 coat sleeve.001",
+      "type": "MESH",
+      "parent": "Child 1 right arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 coat torso",
+      "type": "MESH",
+      "parent": "Child 1 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 ear",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 ear.001",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 elbow left",
+      "type": "EMPTY",
+      "parent": "Child 1 left arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 elbow right",
+      "type": "EMPTY",
+      "parent": "Child 1 right arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 evaluated femur bone frame left",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 evaluated femur bone frame right",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 evaluated tibia bone frame left",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 evaluated tibia bone frame right",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 expressive head",
+      "type": "EMPTY",
+      "parent": "Child 1 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 eye white",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 eye white.001",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 eyebrow",
+      "type": "CURVE",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 eyebrow.001",
+      "type": "CURVE",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 face",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 finger",
+      "type": "MESH",
+      "parent": "Child 1 wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 finger.001",
+      "type": "MESH",
+      "parent": "Child 1 wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 finger.002",
+      "type": "MESH",
+      "parent": "Child 1 wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 finger.003",
+      "type": "MESH",
+      "parent": "Child 1 wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 finger.004",
+      "type": "MESH",
+      "parent": "Child 1 wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 finger.005",
+      "type": "MESH",
+      "parent": "Child 1 wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 forearm sleeve",
+      "type": "MESH",
+      "parent": "Child 1 elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 forearm sleeve.001",
+      "type": "MESH",
+      "parent": "Child 1 elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 hair cap",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 hand",
+      "type": "MESH",
+      "parent": "Child 1 wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 hand.001",
+      "type": "MESH",
+      "parent": "Child 1 wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 knee left",
+      "type": "EMPTY",
+      "parent": "Child 1 articulated leg left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 knee right",
+      "type": "EMPTY",
+      "parent": "Child 1 articulated leg right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 left arm bank",
+      "type": "EMPTY",
+      "parent": "Child 1 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 level ankle left",
+      "type": "EMPTY",
+      "parent": "Child 1 knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 level ankle right",
+      "type": "EMPTY",
+      "parent": "Child 1 knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 locomotion",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 native fixed-length support rig",
+      "type": "ARMATURE",
+      "parent": "Child 1 locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 neck",
+      "type": "MESH",
+      "parent": "Child 1 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 nose",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 pupil",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 pupil.001",
+      "type": "MESH",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 right arm bank",
+      "type": "EMPTY",
+      "parent": "Child 1 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 shoe left",
+      "type": "MESH",
+      "parent": "Child 1 level ankle left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 shoe right",
+      "type": "MESH",
+      "parent": "Child 1 level ankle right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 smile",
+      "type": "CURVE",
+      "parent": "Child 1 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 tailored elbow left",
+      "type": "MESH",
+      "parent": "Child 1 elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 tailored elbow right",
+      "type": "MESH",
+      "parent": "Child 1 elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 tailored knee left",
+      "type": "MESH",
+      "parent": "Child 1 knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 tailored knee right",
+      "type": "MESH",
+      "parent": "Child 1 knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 trouser shin left",
+      "type": "MESH",
+      "parent": "Child 1 knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 trouser shin right",
+      "type": "MESH",
+      "parent": "Child 1 knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 trouser thigh left",
+      "type": "MESH",
+      "parent": "Child 1 articulated leg left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 trouser thigh right",
+      "type": "MESH",
+      "parent": "Child 1 articulated leg right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 waist band",
+      "type": "MESH",
+      "parent": "Child 1 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 world ankle support left",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 world ankle support right",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 wrist left",
+      "type": "EMPTY",
+      "parent": "Child 1 elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 1 wrist right",
+      "type": "EMPTY",
+      "parent": "Child 1 elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 aligned femur skin frame left",
+      "type": "EMPTY",
+      "parent": "Child 2 evaluated femur bone frame left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 aligned femur skin frame right",
+      "type": "EMPTY",
+      "parent": "Child 2 evaluated femur bone frame right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 aligned tibia skin frame left",
+      "type": "EMPTY",
+      "parent": "Child 2 evaluated tibia bone frame left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 aligned tibia skin frame right",
+      "type": "EMPTY",
+      "parent": "Child 2 evaluated tibia bone frame right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 anterior knee pole left",
+      "type": "EMPTY",
+      "parent": "Child 2 world ankle support left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 anterior knee pole right",
+      "type": "EMPTY",
+      "parent": "Child 2 world ankle support right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 articulated leg left",
+      "type": "EMPTY",
+      "parent": "Child 2 locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 articulated leg right",
+      "type": "EMPTY",
+      "parent": "Child 2 locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 body performance",
+      "type": "EMPTY",
+      "parent": "Child 2 locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 catchlight",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 catchlight.001",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 cheek",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 cheek.001",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 coat button",
+      "type": "MESH",
+      "parent": "Child 2 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 coat button.001",
+      "type": "MESH",
+      "parent": "Child 2 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 coat button.002",
+      "type": "MESH",
+      "parent": "Child 2 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 coat button.003",
+      "type": "MESH",
+      "parent": "Child 2 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 coat button.004",
+      "type": "MESH",
+      "parent": "Child 2 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 coat button.005",
+      "type": "MESH",
+      "parent": "Child 2 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 coat sleeve",
+      "type": "MESH",
+      "parent": "Child 2 left arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 coat sleeve.001",
+      "type": "MESH",
+      "parent": "Child 2 right arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 coat torso",
+      "type": "MESH",
+      "parent": "Child 2 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 ear",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 ear.001",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 elbow left",
+      "type": "EMPTY",
+      "parent": "Child 2 left arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 elbow right",
+      "type": "EMPTY",
+      "parent": "Child 2 right arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 evaluated femur bone frame left",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 evaluated femur bone frame right",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 evaluated tibia bone frame left",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 evaluated tibia bone frame right",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 expressive head",
+      "type": "EMPTY",
+      "parent": "Child 2 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 eye white",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 eye white.001",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 eyebrow",
+      "type": "CURVE",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 eyebrow.001",
+      "type": "CURVE",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 face",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 finger",
+      "type": "MESH",
+      "parent": "Child 2 wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 finger.001",
+      "type": "MESH",
+      "parent": "Child 2 wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 finger.002",
+      "type": "MESH",
+      "parent": "Child 2 wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 finger.003",
+      "type": "MESH",
+      "parent": "Child 2 wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 finger.004",
+      "type": "MESH",
+      "parent": "Child 2 wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 finger.005",
+      "type": "MESH",
+      "parent": "Child 2 wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 forearm sleeve",
+      "type": "MESH",
+      "parent": "Child 2 elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 forearm sleeve.001",
+      "type": "MESH",
+      "parent": "Child 2 elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 hair cap",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 hand",
+      "type": "MESH",
+      "parent": "Child 2 wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 hand.001",
+      "type": "MESH",
+      "parent": "Child 2 wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 knee left",
+      "type": "EMPTY",
+      "parent": "Child 2 articulated leg left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 knee right",
+      "type": "EMPTY",
+      "parent": "Child 2 articulated leg right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 left arm bank",
+      "type": "EMPTY",
+      "parent": "Child 2 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 level ankle left",
+      "type": "EMPTY",
+      "parent": "Child 2 knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 level ankle right",
+      "type": "EMPTY",
+      "parent": "Child 2 knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 locomotion",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 native fixed-length support rig",
+      "type": "ARMATURE",
+      "parent": "Child 2 locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 neck",
+      "type": "MESH",
+      "parent": "Child 2 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 nose",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 pupil",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 pupil.001",
+      "type": "MESH",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 right arm bank",
+      "type": "EMPTY",
+      "parent": "Child 2 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 shoe left",
+      "type": "MESH",
+      "parent": "Child 2 level ankle left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 shoe right",
+      "type": "MESH",
+      "parent": "Child 2 level ankle right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 smile",
+      "type": "CURVE",
+      "parent": "Child 2 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 tailored elbow left",
+      "type": "MESH",
+      "parent": "Child 2 elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 tailored elbow right",
+      "type": "MESH",
+      "parent": "Child 2 elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 tailored knee left",
+      "type": "MESH",
+      "parent": "Child 2 knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 tailored knee right",
+      "type": "MESH",
+      "parent": "Child 2 knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 trouser shin left",
+      "type": "MESH",
+      "parent": "Child 2 knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 trouser shin right",
+      "type": "MESH",
+      "parent": "Child 2 knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 trouser thigh left",
+      "type": "MESH",
+      "parent": "Child 2 articulated leg left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 trouser thigh right",
+      "type": "MESH",
+      "parent": "Child 2 articulated leg right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 waist band",
+      "type": "MESH",
+      "parent": "Child 2 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 world ankle support left",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 world ankle support right",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 wrist left",
+      "type": "EMPTY",
+      "parent": "Child 2 elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 2 wrist right",
+      "type": "EMPTY",
+      "parent": "Child 2 elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 aligned femur skin frame left",
+      "type": "EMPTY",
+      "parent": "Child 3 evaluated femur bone frame left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 aligned femur skin frame right",
+      "type": "EMPTY",
+      "parent": "Child 3 evaluated femur bone frame right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 aligned tibia skin frame left",
+      "type": "EMPTY",
+      "parent": "Child 3 evaluated tibia bone frame left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 aligned tibia skin frame right",
+      "type": "EMPTY",
+      "parent": "Child 3 evaluated tibia bone frame right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 anterior knee pole left",
+      "type": "EMPTY",
+      "parent": "Child 3 world ankle support left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 anterior knee pole right",
+      "type": "EMPTY",
+      "parent": "Child 3 world ankle support right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 articulated leg left",
+      "type": "EMPTY",
+      "parent": "Child 3 locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 articulated leg right",
+      "type": "EMPTY",
+      "parent": "Child 3 locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 body performance",
+      "type": "EMPTY",
+      "parent": "Child 3 locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 catchlight",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 catchlight.001",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 cheek",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 cheek.001",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 coat button",
+      "type": "MESH",
+      "parent": "Child 3 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 coat button.001",
+      "type": "MESH",
+      "parent": "Child 3 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 coat button.002",
+      "type": "MESH",
+      "parent": "Child 3 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 coat button.003",
+      "type": "MESH",
+      "parent": "Child 3 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 coat button.004",
+      "type": "MESH",
+      "parent": "Child 3 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 coat button.005",
+      "type": "MESH",
+      "parent": "Child 3 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 coat sleeve",
+      "type": "MESH",
+      "parent": "Child 3 left arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 coat sleeve.001",
+      "type": "MESH",
+      "parent": "Child 3 right arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 coat torso",
+      "type": "MESH",
+      "parent": "Child 3 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 ear",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 ear.001",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 elbow left",
+      "type": "EMPTY",
+      "parent": "Child 3 left arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 elbow right",
+      "type": "EMPTY",
+      "parent": "Child 3 right arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 evaluated femur bone frame left",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 evaluated femur bone frame right",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 evaluated tibia bone frame left",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 evaluated tibia bone frame right",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 expressive head",
+      "type": "EMPTY",
+      "parent": "Child 3 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 eye white",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 eye white.001",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 eyebrow",
+      "type": "CURVE",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 eyebrow.001",
+      "type": "CURVE",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 face",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 finger",
+      "type": "MESH",
+      "parent": "Child 3 wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 finger.001",
+      "type": "MESH",
+      "parent": "Child 3 wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 finger.002",
+      "type": "MESH",
+      "parent": "Child 3 wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 finger.003",
+      "type": "MESH",
+      "parent": "Child 3 wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 finger.004",
+      "type": "MESH",
+      "parent": "Child 3 wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 finger.005",
+      "type": "MESH",
+      "parent": "Child 3 wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 forearm sleeve",
+      "type": "MESH",
+      "parent": "Child 3 elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 forearm sleeve.001",
+      "type": "MESH",
+      "parent": "Child 3 elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 hair cap",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 hand",
+      "type": "MESH",
+      "parent": "Child 3 wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 hand.001",
+      "type": "MESH",
+      "parent": "Child 3 wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 knee left",
+      "type": "EMPTY",
+      "parent": "Child 3 articulated leg left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 knee right",
+      "type": "EMPTY",
+      "parent": "Child 3 articulated leg right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 left arm bank",
+      "type": "EMPTY",
+      "parent": "Child 3 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 level ankle left",
+      "type": "EMPTY",
+      "parent": "Child 3 knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 level ankle right",
+      "type": "EMPTY",
+      "parent": "Child 3 knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 locomotion",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 native fixed-length support rig",
+      "type": "ARMATURE",
+      "parent": "Child 3 locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 neck",
+      "type": "MESH",
+      "parent": "Child 3 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 nose",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 pupil",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 pupil.001",
+      "type": "MESH",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 right arm bank",
+      "type": "EMPTY",
+      "parent": "Child 3 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 shoe left",
+      "type": "MESH",
+      "parent": "Child 3 level ankle left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 shoe right",
+      "type": "MESH",
+      "parent": "Child 3 level ankle right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 smile",
+      "type": "CURVE",
+      "parent": "Child 3 expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 tailored elbow left",
+      "type": "MESH",
+      "parent": "Child 3 elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 tailored elbow right",
+      "type": "MESH",
+      "parent": "Child 3 elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 tailored knee left",
+      "type": "MESH",
+      "parent": "Child 3 knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 tailored knee right",
+      "type": "MESH",
+      "parent": "Child 3 knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 trouser shin left",
+      "type": "MESH",
+      "parent": "Child 3 knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 trouser shin right",
+      "type": "MESH",
+      "parent": "Child 3 knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 trouser thigh left",
+      "type": "MESH",
+      "parent": "Child 3 articulated leg left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 trouser thigh right",
+      "type": "MESH",
+      "parent": "Child 3 articulated leg right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 waist band",
+      "type": "MESH",
+      "parent": "Child 3 body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 world ankle support left",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 world ankle support right",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 wrist left",
+      "type": "EMPTY",
+      "parent": "Child 3 elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Child 3 wrist right",
+      "type": "EMPTY",
+      "parent": "Child 3 elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner articulated leg left",
+      "type": "EMPTY",
+      "parent": "Cleaner locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner articulated leg right",
+      "type": "EMPTY",
+      "parent": "Cleaner locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner body performance",
+      "type": "EMPTY",
+      "parent": "Cleaner locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner brass cap badge",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner cap visor",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner catchlight",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner catchlight.001",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner cheek",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner cheek.001",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner coat button",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner coat button.001",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner coat button.002",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner coat button.003",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner coat button.004",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner coat button.005",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner coat sleeve",
+      "type": "MESH",
+      "parent": "Cleaner left arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner coat sleeve.001",
+      "type": "MESH",
+      "parent": "Cleaner right arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner coat torso",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner connected wrist skin",
+      "type": "MESH",
+      "parent": "Cleaner wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner ear",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner ear.001",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner elbow left",
+      "type": "EMPTY",
+      "parent": "Cleaner left arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner elbow right",
+      "type": "EMPTY",
+      "parent": "Cleaner right arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner expressive head",
+      "type": "EMPTY",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner eye white",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner eye white.001",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner eyebrow",
+      "type": "CURVE",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner eyebrow.001",
+      "type": "CURVE",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner face",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner finger",
+      "type": "MESH",
+      "parent": "Cleaner wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner finger.001",
+      "type": "MESH",
+      "parent": "Cleaner wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner finger.002",
+      "type": "MESH",
+      "parent": "Cleaner wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner folded wiping cloth",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner forearm sleeve",
+      "type": "MESH",
+      "parent": "Cleaner elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner forearm sleeve.001",
+      "type": "MESH",
+      "parent": "Cleaner elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner hair cap",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner hand",
+      "type": "MESH",
+      "parent": "Cleaner wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner hand.001",
+      "type": "MESH",
+      "parent": "Cleaner wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner knee left",
+      "type": "EMPTY",
+      "parent": "Cleaner articulated leg left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner knee right",
+      "type": "EMPTY",
+      "parent": "Cleaner articulated leg right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner left arm bank",
+      "type": "EMPTY",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner level ankle left",
+      "type": "EMPTY",
+      "parent": "Cleaner knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner level ankle right",
+      "type": "EMPTY",
+      "parent": "Cleaner knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner locomotion",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner navy peaked cap",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner navy suspender",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner navy suspender.001",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner neck",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner nose",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner pupil",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner pupil.001",
+      "type": "MESH",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner right arm bank",
+      "type": "EMPTY",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner shoe left",
+      "type": "MESH",
+      "parent": "Cleaner level ankle left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner shoe right",
+      "type": "MESH",
+      "parent": "Cleaner level ankle right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner smile",
+      "type": "CURVE",
+      "parent": "Cleaner expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner tailored elbow left",
+      "type": "MESH",
+      "parent": "Cleaner elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner tailored elbow right",
+      "type": "MESH",
+      "parent": "Cleaner elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner tailored knee left",
+      "type": "MESH",
+      "parent": "Cleaner knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner tailored knee right",
+      "type": "MESH",
+      "parent": "Cleaner knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner trouser shin left",
+      "type": "MESH",
+      "parent": "Cleaner knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner trouser shin right",
+      "type": "MESH",
+      "parent": "Cleaner knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner trouser thigh left",
+      "type": "MESH",
+      "parent": "Cleaner articulated leg left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner trouser thigh right",
+      "type": "MESH",
+      "parent": "Cleaner articulated leg right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner waist band",
+      "type": "MESH",
+      "parent": "Cleaner body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner wrist left",
+      "type": "EMPTY",
+      "parent": "Cleaner elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cleaner wrist right",
+      "type": "EMPTY",
+      "parent": "Cleaner elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Continuous museum floor",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.001",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.002",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.003",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.004",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.005",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.006",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.007",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.008",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.009",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.010",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.011",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.012",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.013",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.014",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.015",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.016",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.017",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.018",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.019",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.020",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.021",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.022",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.023",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.024",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.025",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.026",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.027",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.028",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.029",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.030",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.031",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.032",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.033",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.034",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.035",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.036",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.037",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.038",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.039",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.040",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.041",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.042",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.043",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Crossing floor inlay",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Crossing floor inlay.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Crossing floor inlay.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Crossing floor inlay.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Crossing floor inlay.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Editable blue pennant cloth",
+      "type": "MESH",
+      "parent": "Guide pennant grip",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.006",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.007",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.008",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.009",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.010",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.011",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.012",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.013",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.014",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.015",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.016",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.017",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.018",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.019",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.020",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.021",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.022",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.023",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.024",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.025",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.026",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.027",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.028",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.029",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.030",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.031",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Front caster fork",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Front caster fork.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Front caster tyre",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Front caster tyre.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl ivory stocking",
+      "type": "MESH",
+      "parent": "Girl red coat knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl ivory stocking.001",
+      "type": "MESH",
+      "parent": "Girl red coat knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl lower leg",
+      "type": "MESH",
+      "parent": "Girl red coat knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl lower leg.001",
+      "type": "MESH",
+      "parent": "Girl red coat knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl polished shoe",
+      "type": "MESH",
+      "parent": "Girl red coat level ankle left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl polished shoe.001",
+      "type": "MESH",
+      "parent": "Girl red coat level ankle right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat articulated leg left",
+      "type": "EMPTY",
+      "parent": "Girl red coat locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat articulated leg right",
+      "type": "EMPTY",
+      "parent": "Girl red coat locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat body performance",
+      "type": "EMPTY",
+      "parent": "Girl red coat locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat catchlight",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat catchlight.001",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat cheek",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat cheek.001",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat coat button",
+      "type": "MESH",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat coat button.001",
+      "type": "MESH",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat coat button.002",
+      "type": "MESH",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat coat button.003",
+      "type": "MESH",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat coat button.004",
+      "type": "MESH",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat coat button.005",
+      "type": "MESH",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat coat sleeve",
+      "type": "MESH",
+      "parent": "Girl red coat left arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat coat sleeve.001",
+      "type": "MESH",
+      "parent": "Girl red coat right arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat coat torso",
+      "type": "MESH",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat ear",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat ear.001",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat elbow left",
+      "type": "EMPTY",
+      "parent": "Girl red coat left arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat elbow right",
+      "type": "EMPTY",
+      "parent": "Girl red coat right arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat expressive head",
+      "type": "EMPTY",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat eye white",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat eye white.001",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat eyebrow",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat eyebrow.001",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat face",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat finger",
+      "type": "MESH",
+      "parent": "Girl red coat wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat finger.001",
+      "type": "MESH",
+      "parent": "Girl red coat wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat finger.002",
+      "type": "MESH",
+      "parent": "Girl red coat wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat finger.003",
+      "type": "MESH",
+      "parent": "Girl red coat wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat finger.004",
+      "type": "MESH",
+      "parent": "Girl red coat wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat finger.005",
+      "type": "MESH",
+      "parent": "Girl red coat wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat forearm sleeve",
+      "type": "MESH",
+      "parent": "Girl red coat elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat forearm sleeve.001",
+      "type": "MESH",
+      "parent": "Girl red coat elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat forehead ringlet",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat forehead ringlet.001",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat forehead ringlet.002",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat forehead ringlet.003",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat forehead ringlet.004",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat forehead ringlet.005",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat forehead ringlet.006",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat hair cap",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat hand",
+      "type": "MESH",
+      "parent": "Girl red coat wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat hand.001",
+      "type": "MESH",
+      "parent": "Girl red coat wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat knee left",
+      "type": "EMPTY",
+      "parent": "Girl red coat articulated leg left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat knee right",
+      "type": "EMPTY",
+      "parent": "Girl red coat articulated leg right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat lapel",
+      "type": "MESH",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat lapel.001",
+      "type": "MESH",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat left arm bank",
+      "type": "EMPTY",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat level ankle left",
+      "type": "EMPTY",
+      "parent": "Girl red coat knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat level ankle right",
+      "type": "EMPTY",
+      "parent": "Girl red coat knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat locomotion",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat neck",
+      "type": "MESH",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat nose",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat pupil",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat pupil.001",
+      "type": "MESH",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat right arm bank",
+      "type": "EMPTY",
+      "parent": "Girl red coat body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.001",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.002",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.003",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.004",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.005",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.006",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.007",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.008",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.009",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.010",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.011",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.012",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.013",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.014",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.015",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat sculpted ringlet.016",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat smile",
+      "type": "CURVE",
+      "parent": "Girl red coat expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat tailored elbow left",
+      "type": "MESH",
+      "parent": "Girl red coat elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat tailored elbow right",
+      "type": "MESH",
+      "parent": "Girl red coat elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat tailored knee left",
+      "type": "MESH",
+      "parent": "Girl red coat knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat tailored knee right",
+      "type": "MESH",
+      "parent": "Girl red coat knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat trouser thigh left",
+      "type": "MESH",
+      "parent": "Girl red coat articulated leg left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat trouser thigh right",
+      "type": "MESH",
+      "parent": "Girl red coat articulated leg right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat waist band",
+      "type": "MESH",
+      "parent": "Girl red coat locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat wrist left",
+      "type": "EMPTY",
+      "parent": "Girl red coat elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl red coat wrist right",
+      "type": "EMPTY",
+      "parent": "Girl red coat elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Great stone pier",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Great stone pier.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Great west window",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide aligned femur skin frame left",
+      "type": "EMPTY",
+      "parent": "Guide evaluated femur bone frame left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide aligned femur skin frame right",
+      "type": "EMPTY",
+      "parent": "Guide evaluated femur bone frame right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide aligned tibia skin frame left",
+      "type": "EMPTY",
+      "parent": "Guide evaluated tibia bone frame left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide aligned tibia skin frame right",
+      "type": "EMPTY",
+      "parent": "Guide evaluated tibia bone frame right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide anterior knee pole left",
+      "type": "EMPTY",
+      "parent": "Guide world ankle support left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide anterior knee pole right",
+      "type": "EMPTY",
+      "parent": "Guide world ankle support right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide articulated leg left",
+      "type": "EMPTY",
+      "parent": "Guide locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide articulated leg right",
+      "type": "EMPTY",
+      "parent": "Guide locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide body performance",
+      "type": "EMPTY",
+      "parent": "Guide locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide brass cap badge",
+      "type": "MESH",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide cap visor",
+      "type": "MESH",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide catchlight",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide catchlight.001",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide cheek",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide cheek.001",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide coat button",
+      "type": "MESH",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide coat button.001",
+      "type": "MESH",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide coat button.002",
+      "type": "MESH",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide coat button.003",
+      "type": "MESH",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide coat button.004",
+      "type": "MESH",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide coat button.005",
+      "type": "MESH",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide coat sleeve",
+      "type": "MESH",
+      "parent": "Guide left arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide coat sleeve.001",
+      "type": "MESH",
+      "parent": "Guide right arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide coat torso",
+      "type": "MESH",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide ear",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide ear.001",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide elbow left",
+      "type": "EMPTY",
+      "parent": "Guide left arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide elbow right",
+      "type": "EMPTY",
+      "parent": "Guide right arm bank",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide evaluated femur bone frame left",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide evaluated femur bone frame right",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide evaluated tibia bone frame left",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide evaluated tibia bone frame right",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide expressive head",
+      "type": "EMPTY",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide eye white",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide eye white.001",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide eyebrow",
+      "type": "CURVE",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide eyebrow.001",
+      "type": "CURVE",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide face",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide finger",
+      "type": "MESH",
+      "parent": "Guide wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide finger.001",
+      "type": "MESH",
+      "parent": "Guide wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide finger.002",
+      "type": "MESH",
+      "parent": "Guide wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide forearm sleeve",
+      "type": "MESH",
+      "parent": "Guide elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide forearm sleeve.001",
+      "type": "MESH",
+      "parent": "Guide elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide hair cap",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide hand",
+      "type": "MESH",
+      "parent": "Guide wrist left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide hand.001",
+      "type": "MESH",
+      "parent": "Guide wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide knee left",
+      "type": "EMPTY",
+      "parent": "Guide articulated leg left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide knee right",
+      "type": "EMPTY",
+      "parent": "Guide articulated leg right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide left arm bank",
+      "type": "EMPTY",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide level ankle left",
+      "type": "EMPTY",
+      "parent": "Guide knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide level ankle right",
+      "type": "EMPTY",
+      "parent": "Guide knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide locomotion",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide native fixed-length support rig",
+      "type": "ARMATURE",
+      "parent": "Guide locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide navy peaked cap",
+      "type": "MESH",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide neck",
+      "type": "MESH",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide nose",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide pennant grip",
+      "type": "EMPTY",
+      "parent": "Guide wrist right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide pupil",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide pupil.001",
+      "type": "MESH",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide right arm bank",
+      "type": "EMPTY",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide shoe left",
+      "type": "MESH",
+      "parent": "Guide level ankle left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide shoe right",
+      "type": "MESH",
+      "parent": "Guide level ankle right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide smile",
+      "type": "CURVE",
+      "parent": "Guide expressive head",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide tailored elbow left",
+      "type": "MESH",
+      "parent": "Guide elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide tailored elbow right",
+      "type": "MESH",
+      "parent": "Guide elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide tailored knee left",
+      "type": "MESH",
+      "parent": "Guide knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide tailored knee right",
+      "type": "MESH",
+      "parent": "Guide knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide trouser shin left",
+      "type": "MESH",
+      "parent": "Guide knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide trouser shin right",
+      "type": "MESH",
+      "parent": "Guide knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide trouser thigh left",
+      "type": "MESH",
+      "parent": "Guide articulated leg left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide trouser thigh right",
+      "type": "MESH",
+      "parent": "Guide articulated leg right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide waist band",
+      "type": "MESH",
+      "parent": "Guide body performance",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide world ankle support left",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide world ankle support right",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide wrist left",
+      "type": "EMPTY",
+      "parent": "Guide elbow left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Guide wrist right",
+      "type": "EMPTY",
+      "parent": "Guide elbow right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.006",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.007",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.008",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.002",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.003",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.004",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.005",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.006",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.007",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.008",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.009",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.010",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.011",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.012",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.013",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.014",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.015",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.016",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.017",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.018",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.019",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.020",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.021",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.022",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.023",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.024",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.025",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.026",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.027",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.028",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.029",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.030",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.031",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.032",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.033",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.034",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.035",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.036",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.037",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.038",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.039",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Inspection rear supports",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Leather armrest",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Leather armrest.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Leather seat",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Leather wheelchair back",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror bounce fill",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror bronze crosspiece",
+      "type": "MESH",
+      "parent": "Mirror tilt around real trunnion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror bronze crosspiece.001",
+      "type": "MESH",
+      "parent": "Mirror tilt around real trunnion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror bronze upright",
+      "type": "MESH",
+      "parent": "Mirror tilt around real trunnion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror bronze upright.001",
+      "type": "MESH",
+      "parent": "Mirror tilt around real trunnion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror curved bronze brace",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror curved bronze brace.001",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror fixed bronze pedestal",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror floor foot",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror floor foot.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror grounded support",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror grounded support.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror pivot pin",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror pivot pin.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror tilt around real trunnion",
+      "type": "EMPTY",
+      "parent": "Mirror fixed bronze pedestal",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Museum exhibition label",
+      "type": "FONT",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Opal wall globe",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Opal wall globe.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Opal wall globe.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Opal wall globe.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Opal wall globe.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Opal wall globe.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Parapet carved cap",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pearl ventral body",
+      "type": "MESH",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pier capital",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pier capital.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pier capital.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pier capital.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pier capital.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pier capital.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Positive mirror locking knob",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Print bronze edging",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Print bronze edging.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Print bronze edging.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Print bronze edging.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray central body",
+      "type": "MESH",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray cream wing underside",
+      "type": "MESH",
+      "parent": "Ray left wing",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray cream wing underside.001",
+      "type": "MESH",
+      "parent": "Ray right wing",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray curled cephalic lobe",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray curled cephalic lobe.001",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray dark eye",
+      "type": "MESH",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray dark eye.001",
+      "type": "MESH",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray eye glint",
+      "type": "MESH",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray eye glint.001",
+      "type": "MESH",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray left wing",
+      "type": "EMPTY",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray path master",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray right wing",
+      "type": "EMPTY",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray sculpted dorsal wing",
+      "type": "MESH",
+      "parent": "Ray left wing",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray sculpted dorsal wing.001",
+      "type": "MESH",
+      "parent": "Ray right wing",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray slender trailing tail",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray underwater key",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.001",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.002",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.003",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.004",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.005",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.006",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.007",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.008",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.009",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Rear axle",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Rear axle.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Rear tyre",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Rear tyre.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Red wool skirt on lap",
+      "type": "MESH",
+      "parent": "Girl red coat locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.006",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.007",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.008",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.009",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.010",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "SVG ocean emblem in actual film",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Separate editable SVG wave one",
+      "type": "CURVE",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Separate editable SVG wave three",
+      "type": "CURVE",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Separate editable SVG wave two",
+      "type": "CURVE",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Side museum wall",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Side museum wall.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sloping bronze stair handrail",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sloping bronze stair handrail.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 00 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 01 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 02 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 03 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 04 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 05 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 06 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 07 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 08 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 09 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 10 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 11 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 12 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 13 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 14 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 15 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 16 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 17 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 18 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 19 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.006",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.007",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.008",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.009",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.010",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.011",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.012",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.013",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Tank bronze sill",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Tank upper arch lintel",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Tank water backdrop",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Terracotta floor inlay",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Terracotta floor inlay.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Terracotta floor inlay.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Terracotta floor inlay.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Terracotta floor inlay.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Terracotta floor inlay.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "True specular mirror surface",
+      "type": "MESH",
+      "parent": "Mirror tilt around real trunnion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Trunnion bearing",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Trunnion bearing.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Turquoise aquarium glow",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Unbroken gallery handrail",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Upper brass baluster.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Upper brass baluster.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Upper brass baluster.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Upper gallery floor",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Upper gallery solid parapet",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.006",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.007",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.008",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.009",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.010",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.011",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.012",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.013",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.014",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.015",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.016",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.017",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.018",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.019",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.020",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.021",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.022",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.023",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.024",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.025",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.026",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.027",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.028",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.029",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.030",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.031",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wall lamp arm",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wall lamp arm.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wall lamp arm.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wall lamp arm.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wall lamp arm.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wall lamp arm.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Warm frontal softbox",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair foot plate",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair foot plate.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair front frame",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair front frame.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair grounded chassis",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair push handle",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair push handle.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    }
+  ],
+  "object_count": 798,
+  "frame_start": 1,
+  "frame_end": 384,
+  "fps": 24,
+  "fps_base": 1.0,
+  "engine": "CYCLES",
+  "size": [
+    1280,
+    720
+  ],
+  "resolution_percentage": 100,
+  "eevee_samples": 64,
+  "cycles_samples": 20,
+  "scope": "Actual saved-native scene inventory; object presence is not a construction or motion pass."
+}

@@ -1,0 +1,97 @@
+00:02.812  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+{
+  "tag": "r4",
+  "fps": 24,
+  "sampling_interval_frames": 0.5,
+  "sampling_interval_s": 0.020833333333333332,
+  "shoe_speed_limit_m_per_s": 5.0,
+  "worst": {
+    "from_frame": 286.0,
+    "to_frame": 286.5,
+    "side": 1,
+    "distance_m": 0.09151613648388748,
+    "elapsed_s": 0.020833333333333332,
+    "speed_m_per_s": 4.3927745512266
+  },
+  "passed": true,
+  "control_motion_maxima": {
+    "JO MASTER": {
+      "frame": 332.5,
+      "name": "JO MASTER",
+      "displacement_m": 0.047227878446533963,
+      "elapsed_s": 0.020833333333333332,
+      "speed_m_per_s": 2.2669381654336305
+    },
+    "ADA MASTER": {
+      "frame": 248.0,
+      "name": "ADA MASTER",
+      "displacement_m": 0.05517513245226447,
+      "elapsed_s": 0.020833333333333332,
+      "speed_m_per_s": 2.6484063577086947
+    },
+    "JO expressive head": {
+      "frame": 332.5,
+      "name": "JO expressive head",
+      "displacement_m": 0.047227922815980095,
+      "elapsed_s": 0.020833333333333332,
+      "speed_m_per_s": 2.2669402951670445
+    },
+    "ADA expressive head": {
+      "frame": 247.5,
+      "name": "ADA expressive head",
+      "displacement_m": 0.05517518414537189,
+      "elapsed_s": 0.020833333333333332,
+      "speed_m_per_s": 2.648408838977851
+    },
+    "JO glove-1": {
+      "frame": 261.0,
+      "name": "JO glove-1",
+      "displacement_m": 0.10954597340887934,
+      "elapsed_s": 0.020833333333333332,
+      "speed_m_per_s": 5.258206723626208
+    },
+    "JO glove1": {
+      "frame": 329.5,
+      "name": "JO glove1",
+      "displacement_m": 0.13511885259296555,
+      "elapsed_s": 0.020833333333333332,
+      "speed_m_per_s": 6.485704924462347
+    },
+    "ADA glove-1": {
+      "frame": 248.0,
+      "name": "ADA glove-1",
+      "displacement_m": 0.0551751124079853,
+      "elapsed_s": 0.020833333333333332,
+      "speed_m_per_s": 2.6484053955832945
+    },
+    "ADA glove1": {
+      "frame": 250.5,
+      "name": "ADA glove1",
+      "displacement_m": 0.1272161244636488,
+      "elapsed_s": 0.020833333333333332,
+      "speed_m_per_s": 6.106373974255143
+    },
+    "HAMMER grip": {
+      "frame": 250.0,
+      "name": "HAMMER grip",
+      "displacement_m": 0.07536124741399602,
+      "elapsed_s": 0.020833333333333332,
+      "speed_m_per_s": 3.617339875871809
+    }
+  },
+  "longest_leg_segment": {
+    "frame": 309.0,
+    "name": "JO thigh1",
+    "joint_to_joint_length_m": 0.6000001445412636
+  },
+  "shortest_leg_segment": {
+    "frame": 309.0,
+    "name": "JO shin1",
+    "joint_to_joint_length_m": 0.5999997645616532
+  }
+}
+MOTION_GATE_PASS
+AUDIO_CONTACT_AUDIT_OK 3.6954879767403526e-08
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

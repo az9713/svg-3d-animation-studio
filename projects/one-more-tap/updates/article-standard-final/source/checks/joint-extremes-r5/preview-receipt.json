@@ -1,0 +1,28 @@
+{
+  "native_sha256": "1023db8786632e3d7c89ede1d6a10d0250e4d0115fc22c0dd0580ad566258147",
+  "script_sha256": "a966a4a87f4e9105042c320413077d6e5a087e8be944566bffb8919c2511d0d3",
+  "images": [
+    {
+      "actor": "ADA",
+      "frame": 108,
+      "view": "side",
+      "path": "checks\\joint-extremes-r5\\ada-joint-108-side.png",
+      "sha256": "4d361bddca92982c17979c19c05dd422f8372f2bfbb57c03e763f6dea0989531"
+    },
+    {
+      "actor": "ADA",
+      "frame": 254,
+      "view": "side",
+      "path": "checks\\joint-extremes-r5\\ada-joint-254-side.png",
+      "sha256": "8266506ae205648fc3abb9fde8423fba1e458a7963220ffcb3cfd90da181626f"
+    },
+    {
+      "actor": "JO",
+      "frame": 338,
+      "view": "side",
+      "path": "checks\\joint-extremes-r5\\jo-joint-338-side.png",
+      "sha256": "2ce5268729efad013a3b8700b0b7a10f74f86ec5a1f3bed675bbb4ee558f136c"
+    }
+  ],
+  "scope": "Actual native extreme-pose front/side/rear clay diagnostics, with support context. No anatomical certificate or Form score."
+}

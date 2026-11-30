@@ -1,0 +1,223 @@
+{
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "epsilon": 1e-06,
+  "unsaved_synthetic_objects_only": true,
+  "all_controls_passed": true,
+  "rows": [
+    {
+      "case": "shaft completely inside authored open channel",
+      "expected_intersection": false,
+      "actual_intersection": false,
+      "passed": true,
+      "classification": "independent solids",
+      "inside_vertices": 0,
+      "maximum_depth": 0.0,
+      "witness": null,
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "case": "identical nonconvex closed solids overlap in volume",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "classification": "independent solids",
+      "inside_vertices": 0,
+      "maximum_depth": 0.0,
+      "witness": null,
+      "narrow_crossing": {
+        "kind": "shared_closed_solid_interior",
+        "source": "A",
+        "triangle": 0,
+        "point": [
+          0.06908197700977325,
+          0.006023957394063473,
+          0.0025481078773736954
+        ],
+        "inside_depth": 1.6000738469301723e-05,
+        "offset_from_actual_face": 1.6e-05
+      },
+      "aabb_separated": false
+    },
+    {
+      "case": "shifted shaft crosses channel wall",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "classification": "independent solids",
+      "inside_vertices": 41,
+      "maximum_depth": 0.01159754954278469,
+      "witness": {
+        "source": "A",
+        "vertex": 5,
+        "point": [
+          0.04234633222222328,
+          0.0,
+          0.01847759075462818
+        ],
+        "depth": 0.01159754954278469
+      },
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "case": "known separated",
+      "expected_intersection": false,
+      "actual_intersection": false,
+      "passed": true,
+      "classification": "independent solids",
+      "inside_vertices": 0,
+      "maximum_depth": 0.0,
+      "witness": null,
+      "narrow_crossing": null,
+      "aabb_separated": true
+    },
+    {
+      "case": "exact support face contact, no positive interior interval",
+      "expected_intersection": false,
+      "actual_intersection": false,
+      "passed": true,
+      "classification": "independent solids",
+      "inside_vertices": 0,
+      "maximum_depth": 0.0,
+      "witness": null,
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "case": "real shallow penetration at ten times unchanged EPS",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "classification": "independent solids",
+      "inside_vertices": 0,
+      "maximum_depth": 1.0006142474594526e-05,
+      "witness": null,
+      "narrow_crossing": {
+        "kind": "actual_triangle_centroid_inside",
+        "source": "A",
+        "triangle": 10,
+        "point": [
+          -0.03333333507180214,
+          0.03333333507180214,
+          0.10000000894069672
+        ],
+        "inside_depth": 1.0006142474594526e-05
+      },
+      "aabb_separated": false
+    },
+    {
+      "case": "identical convex closed solids overlap in volume",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "classification": "independent solids",
+      "inside_vertices": 0,
+      "maximum_depth": 0.0,
+      "witness": null,
+      "narrow_crossing": {
+        "kind": "shared_closed_solid_interior",
+        "source": "A",
+        "triangle": 0,
+        "point": [
+          -0.09998401254415512,
+          -0.03333333507180214,
+          0.03333333507180214
+        ],
+        "inside_depth": 1.5988956874934956e-05,
+        "offset_from_actual_face": 1.6e-05
+      },
+      "aabb_separated": false
+    },
+    {
+      "case": "original closed solid glove proxy contains shaft",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "classification": "independent solids",
+      "inside_vertices": 64,
+      "maximum_depth": 0.027692453935742378,
+      "witness": {
+        "source": "B",
+        "vertex": 2,
+        "point": [
+          0.0027312645688652992,
+          0.013730993494391441,
+          -0.05000000074505806
+        ],
+        "depth": 0.027692453935742378
+      },
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "case": "full containment with no crossing edges",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "classification": "independent solids",
+      "inside_vertices": 8,
+      "maximum_depth": 0.8999999761581421,
+      "witness": {
+        "source": "B",
+        "vertex": 0,
+        "point": [
+          -0.10000000149011612,
+          -0.10000000149011612,
+          -0.10000000149011612
+        ],
+        "depth": 0.8999999761581421
+      },
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "case": "edge crossing bars with no inside vertices",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "classification": "independent solids",
+      "inside_vertices": 0,
+      "maximum_depth": 0.0,
+      "witness": null,
+      "narrow_crossing": {
+        "source": "A",
+        "edge": [
+          0,
+          4
+        ],
+        "entry_parameter": 0.4699999988079071,
+        "exit_parameter": 0.5299999713897705,
+        "inside_witness": [
+          0.0,
+          -0.05999999865889549,
+          -0.05999999865889549
+        ],
+        "inside_depth": 1.8829896362149157e-06,
+        "positive_interior_interval": 0.1199999451637268
+      },
+      "aabb_separated": false
+    },
+    {
+      "case": "adjacent authored cap construction union",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "classification": "Expected local garment union; instrument must detect raw overlap, never exempt by geometry.",
+      "inside_vertices": 193,
+      "maximum_depth": 0.08956662565469742,
+      "witness": {
+        "source": "A",
+        "vertex": 11,
+        "point": [
+          0.0,
+          0.0,
+          -0.020000003278255463
+        ],
+        "depth": 0.08956662565469742
+      },
+      "narrow_crossing": null,
+      "aabb_separated": false
+    }
+  ]
+}

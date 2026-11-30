@@ -1,0 +1,5 @@
+00:02.266  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+RAIL_GRIP_AUDIT {"contact_band_m": 0.0005, "method": "Evaluated mesh/curve vertices; closed-rail BVH ray parity for interior vertices and nearest-surface distances; explicit hand/assigned-rail surface intersections. This replaces the broad center-distance exemption for judging rail grips.", "sample_range_frames": [258, 304.5], "maximum_penetration_m": 0.029035380110144615, "surface_intersection_pairs": 151, "passed": false}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

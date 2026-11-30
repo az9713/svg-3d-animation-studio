@@ -1,0 +1,69 @@
+{
+  "scope": "Execution-only interruption; frozen native19eeb unchanged, no creative iteration.",
+  "stopped_owned_waiter_pid": 34556,
+  "stopped_owned_render_pid": 28952,
+  "reason": "Per-still invocation13\u201317s/frame. Resume using nativeanimationoperator and4threads; same nativeEEVEE64samples/res/camera/geometry.",
+  "preserved_initial_frames": [
+    {
+      "file": "frame-0001.jpg",
+      "sha256": "92a8d7c9949c7bc1d4889cf932b5e8b19d1543a2b8384d99b1baac78a08bfff5"
+    },
+    {
+      "file": "frame-0002.jpg",
+      "sha256": "261a08550ef9346e3772cc99f0af6cad8fbc3a46dab8dda9116258a11af5e6f9"
+    },
+    {
+      "file": "frame-0003.jpg",
+      "sha256": "7430e640f57520089b5001b5ebaf9b5cf07e5757dd633a58fa283b66b3d09dfc"
+    },
+    {
+      "file": "frame-0004.jpg",
+      "sha256": "491681cbefaa2abfbad3c0e68fe6577ac3fd3b462bf79595fc7a53ecc34be414"
+    },
+    {
+      "file": "frame-0005.jpg",
+      "sha256": "7a9117a265e0aa4b7e42aeef7d22a9b42709cbf245280f2e6becb0e07c16e673"
+    },
+    {
+      "file": "frame-0006.jpg",
+      "sha256": "27d2c58826a5661c8c593a8508568346bd8487b49900cba3b3131718221a4f27"
+    },
+    {
+      "file": "frame-0007.jpg",
+      "sha256": "59799a368106ac841d3464dd0f031f41f41fa55be73644750f9c57a2854a44a8"
+    },
+    {
+      "file": "frame-0008.jpg",
+      "sha256": "9c3c17767616cdf24b8db9d3d26fe9f4cfd65819b0aeba275fdae2c69b069cb1"
+    },
+    {
+      "file": "frame-0009.jpg",
+      "sha256": "c64d3cfe70923a2aed2b624d6b4bcb481c2d6f0ce0f4fc58383c41042accedbd"
+    },
+    {
+      "file": "frame-0010.jpg",
+      "sha256": "1fdc903f0a3ff79db3ffef29850ca9bded1058eebad4754a1f0a9e1226b4c346"
+    },
+    {
+      "file": "frame-0011.jpg",
+      "sha256": "3a07684d3a30fd9f2465a2ee0f17b93c236a23b06625a785aabc079dd069e14c"
+    },
+    {
+      "file": "frame-0012.jpg",
+      "sha256": "489262bda893447585a2d419dbc356c0e9e6527677afccb0d70910dac52d7fe0"
+    },
+    {
+      "file": "frame-0013.jpg",
+      "sha256": "38c911a2c7de40e752d0fca9fa24b98528e08aa78b393322474ba855b0dee882"
+    },
+    {
+      "file": "frame-0014.jpg",
+      "sha256": "49de110687655c8cfe975fdfdbe5b6fd32ef6b1b5e06642a3acc2e3d2a1a053b"
+    },
+    {
+      "file": "frame-0015.jpg",
+      "sha256": "13826b531fbb9cc5e4da3ae4675d4e511f986d72f06f3cd1f83361b32895d867"
+    }
+  ],
+  "requeue_required": "Fingers andLantern behind new Tap parent, previous waiter67138 intentionally stopped before anyrender."
+}

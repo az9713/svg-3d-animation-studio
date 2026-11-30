@@ -1,0 +1,201 @@
+{
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "instrument_sha256": "5b228ba509c6b92520ed920f7c7949f23dbbc577ee0604d0f1ec301387a76c75",
+  "epsilon": 1e-06,
+  "all_controls_passed": true,
+  "objects_unsaved": true,
+  "rows": [
+    {
+      "frame": 1,
+      "side": -1,
+      "anatomical_side": "RIGHT",
+      "target": "Sun ray.009",
+      "case": "actual shaft/handle inside authored cavity",
+      "expected_intersection": false,
+      "actual_intersection": false,
+      "passed": true,
+      "witness_gap_upper_bound": 5.0378588639432564e-05,
+      "inside_vertices": 0,
+      "maximum_depth": 0.0,
+      "witness": null,
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "frame": 1,
+      "side": -1,
+      "anatomical_side": "RIGHT",
+      "target": "Sun ray.009",
+      "case": "same actual prop translated through authored hand wall",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "witness_gap_upper_bound": 7.837105658836663e-05,
+      "inside_vertices": 55,
+      "maximum_depth": 0.027641436085104942,
+      "witness": {
+        "source": "B",
+        "vertex": 5,
+        "point": [
+          -0.36352962255477905,
+          -0.21139660477638245,
+          0.7199999690055847
+        ],
+        "depth": 0.027641436085104942
+      },
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "frame": 1,
+      "side": -1,
+      "target": "Sun ray.009",
+      "case": "matching original closed ellipsoid proxy must fail real grip clearance",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "inside_vertices": 30,
+      "maximum_depth": 0.04962703213095665,
+      "witness": {
+        "source": "B",
+        "vertex": 3,
+        "point": [
+          -0.40535756945610046,
+          -0.22706563770771027,
+          0.7199999690055847
+        ],
+        "depth": 0.04962703213095665
+      },
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "frame": 88,
+      "side": -1,
+      "anatomical_side": "RIGHT",
+      "target": "Placard wooden handle",
+      "case": "actual shaft/handle inside authored cavity",
+      "expected_intersection": false,
+      "actual_intersection": false,
+      "passed": true,
+      "witness_gap_upper_bound": 5.306140155880712e-05,
+      "inside_vertices": 0,
+      "maximum_depth": 0.0,
+      "witness": null,
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "frame": 88,
+      "side": -1,
+      "anatomical_side": "RIGHT",
+      "target": "Placard wooden handle",
+      "case": "same actual prop translated through authored hand wall",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "witness_gap_upper_bound": 1.9129747670376673e-05,
+      "inside_vertices": 313,
+      "maximum_depth": 0.023479584604501724,
+      "witness": {
+        "source": "A",
+        "vertex": 977,
+        "point": [
+          -0.48111358284950256,
+          -0.4148244559764862,
+          0.5778641104698181
+        ],
+        "depth": 0.023479584604501724
+      },
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "frame": 88,
+      "side": -1,
+      "target": "Placard wooden handle",
+      "case": "matching original closed ellipsoid proxy must fail real grip clearance",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "inside_vertices": 37,
+      "maximum_depth": 0.02451951615512371,
+      "witness": {
+        "source": "A",
+        "vertex": 10,
+        "point": [
+          -0.45531946420669556,
+          -0.4603413939476013,
+          0.5963701605796814
+        ],
+        "depth": 0.02451951615512371
+      },
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "frame": 88,
+      "side": 1,
+      "anatomical_side": "LEFT",
+      "target": "Umbrella grip",
+      "case": "actual shaft/handle inside authored cavity",
+      "expected_intersection": false,
+      "actual_intersection": false,
+      "passed": true,
+      "witness_gap_upper_bound": 4.419873948791064e-05,
+      "inside_vertices": 0,
+      "maximum_depth": 0.0,
+      "witness": null,
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "frame": 88,
+      "side": 1,
+      "anatomical_side": "LEFT",
+      "target": "Umbrella grip",
+      "case": "same actual prop translated through authored hand wall",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "witness_gap_upper_bound": 4.77014655189123e-05,
+      "inside_vertices": 555,
+      "maximum_depth": 0.03072388656437397,
+      "witness": {
+        "source": "A",
+        "vertex": 975,
+        "point": [
+          0.42581140995025635,
+          -0.014069764874875546,
+          0.7077642679214478
+        ],
+        "depth": 0.03072388656437397
+      },
+      "narrow_crossing": null,
+      "aabb_separated": false
+    },
+    {
+      "frame": 88,
+      "side": 1,
+      "target": "Umbrella grip",
+      "case": "matching original closed ellipsoid proxy must fail real grip clearance",
+      "expected_intersection": true,
+      "actual_intersection": true,
+      "passed": true,
+      "inside_vertices": 312,
+      "maximum_depth": 0.02523314580321312,
+      "witness": {
+        "source": "B",
+        "vertex": 290,
+        "point": [
+          0.3672010600566864,
+          0.009038591757416725,
+          0.7455617785453796
+        ],
+        "depth": 0.02523314580321312
+      },
+      "narrow_crossing": null,
+      "aabb_separated": false
+    }
+  ]
+}

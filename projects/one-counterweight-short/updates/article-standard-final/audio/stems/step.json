@@ -1,0 +1,11 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "One short comic rubbery penguin flipper-foot pat on a wooden plank, one dry isolated tok, immediate attack, no music.",
+    "duration_seconds": 0.6,
+    "prompt_influence": 0.82
+  },
+  "sha256": "3c186f3024a2b42980018ed4699c522c0b05fab8a366d59235d8fce3a9e11331"
+}

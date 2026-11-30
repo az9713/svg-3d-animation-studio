@@ -1,0 +1,74 @@
+[
+  {
+    "tag": "img",
+    "src": "/images/codex/svg-3d-design/moth-icon.svg",
+    "alt": "The same moth SVG in light and dark palettes, at large and home-screen sizes.",
+    "type": null
+  },
+  {
+    "tag": "img",
+    "src": "/images/codex/svg-3d-design/tide-pool.webp",
+    "alt": "GPT-6.2 Astra tide-pool illustrations from the same prompt. Without the skill, a starfish and crab. With the skill, an octopus among sandstone, mussels, and kelp.",
+    "type": null
+  },
+  {
+    "tag": "source",
+    "src": "/images/codex/svg-3d-design/storm-at-sea.webp",
+    "alt": null,
+    "type": null
+  },
+  {
+    "tag": "source",
+    "src": "https://cdn.openai.com/devhub/docs/codex/svg-3d-design/storm-to-sunrise-v2.avif",
+    "alt": null,
+    "type": "image/avif"
+  },
+  {
+    "tag": "img",
+    "src": "https://cdn.openai.com/devhub/docs/codex/svg-3d-design/storm-to-sunrise-v2.webp",
+    "alt": "A fishing boat rides through a squall. After sunrise the rain clears, while low swells keep the hull and reflected sunlight moving.",
+    "type": null
+  },
+  {
+    "tag": "img",
+    "src": "/images/codex/svg-3d-design/woodland.webp",
+    "alt": "Two woodland models after rain. The same prompt produced a smooth pond bank on the left and moss growing around the stones and stump on the right.",
+    "type": null
+  },
+  {
+    "tag": "img",
+    "src": "/images/codex/svg-3d-design/pelican.webp",
+    "alt": "Two GPT-6.2 Astra pelicans riding bicycles on display stands. The direct model wears a cap. The reference-guided Sunday Rider has carved wing feathers and stands on a wooden plinth, shown with the film\u2019s studio lighting.",
+    "type": null
+  },
+  {
+    "tag": "img",
+    "src": "/images/codex/svg-3d-design/museum-gallery.webp",
+    "alt": "The museum entrance in the original concept art and in the finished game, both viewed from the front door.",
+    "type": null
+  },
+  {
+    "tag": "img",
+    "src": "/images/codex/svg-3d-design/eruption-concept.webp",
+    "alt": "Three generated concept frames showing ignition, an eruption at its peak, and embers in a glass exhibit.",
+    "type": null
+  },
+  {
+    "tag": "source",
+    "src": "/images/codex/svg-3d-design/volcano-still.webp",
+    "alt": null,
+    "type": null
+  },
+  {
+    "tag": "source",
+    "src": "https://cdn.openai.com/devhub/docs/codex/svg-3d-design/volcano-wide-v2.avif",
+    "alt": null,
+    "type": "image/avif"
+  },
+  {
+    "tag": "img",
+    "src": "https://cdn.openai.com/devhub/docs/codex/svg-3d-design/volcano-wide-v2.webp",
+    "alt": "A miniature volcano erupts in a museum. The wide view keeps the crater, rising ash, pedestal, and whole glass case in frame.",
+    "type": null
+  }
+]

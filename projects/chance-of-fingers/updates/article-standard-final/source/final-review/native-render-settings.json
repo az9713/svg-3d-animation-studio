@@ -1,0 +1,36 @@
+{
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "engine": "CYCLES",
+  "cycles_samples": 20,
+  "cycles_device": "CPU",
+  "denoising": true,
+  "frame_start": 1,
+  "frame_end": 384,
+  "fps": 24,
+  "fps_base": 1.0,
+  "resolution": [
+    1280,
+    720,
+    100
+  ],
+  "unit_scale": 0.02500000037252903,
+  "cached_audio_relative": "audio/mix.wav",
+  "cached_audio_sha256": "cebe1ea99c3eccf9364fdaf4616eeff8083d5374f73e86547ab59ee73bee407a",
+  "cached_audio_bytes": 3072078,
+  "sound_strips": [
+    {
+      "name": "ElevenLabs original score and miniature Foley",
+      "filepath": "//audio\\mix.wav",
+      "packed": true,
+      "frame_start": 1.0,
+      "frame_final_end": 385
+    }
+  ],
+  "use_sequencer": false,
+  "proof_preferred_frames": [
+    24,
+    71
+  ],
+  "proof_duration_seconds": 2,
+  "approval": "UNAPPROVED; remaining physical failures preserved under final iteration cap"
+}

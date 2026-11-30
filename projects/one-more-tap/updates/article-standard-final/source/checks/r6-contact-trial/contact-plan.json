@@ -1,0 +1,193 @@
+{
+  "failed_control_sha256": "f1abf6ef34a50c0de8e54e694eb99de2068207fb1127bc2a90f9fc2393984e9e",
+  "native_sha256": "d9ee9cc601131827a9a203a9513fef03347462a6b6f07274ab5eeff46d3201a2",
+  "source_sha256": {
+    "contact_trial_r6.py": "678e7fb1f0fbdc8259fe353ce6d2f1b97467c4fa6c62421ca6f0e43797a46d3b",
+    "contact_plan_r6.py": "ec33ca0ed23142984e8c859186bf2fafa76d135e8adbf03d8fd0c16dc011df9e",
+    "build.py": "8dbda97f20aa4dd8a8629d421c963ad7433e562ce2e4f2b41a42c54a4f256b2d"
+  },
+  "leg_length_m": 0.54,
+  "rung_z_m": [
+    -2.3,
+    -2.0,
+    -1.7,
+    -1.4,
+    -1.1,
+    -0.8,
+    -0.5,
+    -0.2
+  ],
+  "steps": [
+    {
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "release": 260,
+      "settle": 267,
+      "ankle_m": [
+        1.34,
+        1.05,
+        -2.165
+      ],
+      "yaw_rad": 3.141592653589793,
+      "support": "R6 rung 00"
+    },
+    {
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "release": 267,
+      "settle": 274,
+      "ankle_m": [
+        1.7,
+        1.05,
+        -1.865
+      ],
+      "yaw_rad": 3.141592653589793,
+      "support": "R6 rung 01"
+    },
+    {
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "release": 274,
+      "settle": 281,
+      "ankle_m": [
+        1.34,
+        1.05,
+        -1.565
+      ],
+      "yaw_rad": 3.141592653589793,
+      "support": "R6 rung 02"
+    },
+    {
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "release": 281,
+      "settle": 288,
+      "ankle_m": [
+        1.7,
+        1.05,
+        -1.265
+      ],
+      "yaw_rad": 3.141592653589793,
+      "support": "R6 rung 03"
+    },
+    {
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "release": 288,
+      "settle": 295,
+      "ankle_m": [
+        1.34,
+        1.05,
+        -0.9650000000000001
+      ],
+      "yaw_rad": 3.141592653589793,
+      "support": "R6 rung 04"
+    },
+    {
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "release": 295,
+      "settle": 302,
+      "ankle_m": [
+        1.7,
+        1.05,
+        -0.665
+      ],
+      "yaw_rad": 3.141592653589793,
+      "support": "R6 rung 05"
+    },
+    {
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "release": 302,
+      "settle": 309,
+      "ankle_m": [
+        1.34,
+        1.05,
+        -0.365
+      ],
+      "yaw_rad": 3.141592653589793,
+      "support": "R6 rung 06"
+    },
+    {
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "release": 309,
+      "settle": 316,
+      "ankle_m": [
+        1.7,
+        1.05,
+        -0.065
+      ],
+      "yaw_rad": 3.141592653589793,
+      "support": "R6 rung 07"
+    },
+    {
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "release": 316,
+      "settle": 330,
+      "ankle_m": [
+        0.32,
+        1.05,
+        0.1
+      ],
+      "yaw_rad": 3.141592653589793,
+      "support": "Fixed stage plank"
+    },
+    {
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "release": 330,
+      "settle": 344,
+      "ankle_m": [
+        0.65,
+        0.55,
+        0.1
+      ],
+      "yaw_rad": 3.141592653589793,
+      "support": "Fixed stage plank"
+    },
+    {
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "release": 344,
+      "settle": 354,
+      "ankle_m": [
+        0.25,
+        0.4,
+        0.1
+      ],
+      "yaw_rad": 1.5707963267948966,
+      "support": "Fixed stage plank"
+    },
+    {
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "release": 354,
+      "settle": 366,
+      "ankle_m": [
+        0.65,
+        0.8,
+        0.1
+      ],
+      "yaw_rad": 0.0,
+      "support": "Fixed stage plank"
+    },
+    {
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "release": 366,
+      "settle": 378,
+      "ankle_m": [
+        0.32,
+        0.8,
+        0.1
+      ],
+      "yaw_rad": 0.0,
+      "support": "Fixed stage plank"
+    }
+  ],
+  "scope": "JO legs/contact reblock only. Arms, skin/clothing and artistic acceptance UNVERIFIED.",
+  "pipeline": "existing SVG -> original build.py -> original reconstruct_r5.py -> opt-in private contact reblock -> native Blender -> local Workbench evidence"
+}

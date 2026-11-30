@@ -1,0 +1,13 @@
+{
+  "archive": "editable-source-v9-local-record.zip",
+  "sha256": "bf77a65caed473fb0e81b7a2d637db2c8b76ae8bd49f6bc18c43ebc8d6ee550f",
+  "bytes": 65726105,
+  "frozen_native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "inventoried_files_verified": 117,
+  "zip_members": 119,
+  "crc_and_content_sha256_pass": true,
+  "source_inventory_sha256": "41cfcc0b8f0711c54f9c139903aa16fbc59fe0c46cdc760f682b55e7dfa2798c",
+  "scope": "Local frozen source plus exact validation records. Archive packaging is not a new outside-Git rebuild test or artistic/physical approval.",
+  "publication": "Local-only raw development record. Native, logs and compiled caches may contain workstation paths. Not uploaded or approved for public distribution.",
+  "limitations": "The final source remains physically unapproved:13 prop-contact rows, seated-support gap and coverage limits documented in FINAL_RESULTS.json."
+}

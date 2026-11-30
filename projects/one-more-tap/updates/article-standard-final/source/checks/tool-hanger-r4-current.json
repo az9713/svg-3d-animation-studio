@@ -1,0 +1,1044 @@
+{
+  "missing_parts": [],
+  "attachment_samples": [
+    {
+      "frame": 1,
+      "bridge_to_belt_join": true,
+      "bridge_to_link_join": true,
+      "link_to_ring_join": true
+    },
+    {
+      "frame": 280,
+      "bridge_to_belt_join": true,
+      "bridge_to_link_join": true,
+      "link_to_ring_join": true
+    },
+    {
+      "frame": 356,
+      "bridge_to_belt_join": true,
+      "bridge_to_link_join": true,
+      "link_to_ring_join": true
+    }
+  ],
+  "stowed_support_samples": [
+    {
+      "frame": 258.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 258.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 259.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 259.5,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 260.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 260.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 261.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 261.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 262.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 262.5,
+      "hammer_head_to_ring_gap_m": 5.960464477539063e-08,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 263.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 263.5,
+      "hammer_head_to_ring_gap_m": 1.3328003944934608e-07,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 264.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 264.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 265.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 265.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 266.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 266.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 267.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 267.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 268.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 268.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 269.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 269.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 270.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 270.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 271.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 271.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 272.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6228280067443848,
+      "ring_top_z_m": -1.6100000143051147,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 272.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6174378395080566,
+      "ring_top_z_m": -1.6046098470687866,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 273.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.6120479106903076,
+      "ring_top_z_m": -1.5992199182510376,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 273.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.5974178314208984,
+      "ring_top_z_m": -1.5845898389816284,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 274.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.5827879905700684,
+      "ring_top_z_m": -1.5699599981307983,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 274.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.561227798461914,
+      "ring_top_z_m": -1.548399806022644,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 275.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.5396678447723389,
+      "ring_top_z_m": -1.5268398523330688,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 275.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.5134878158569336,
+      "ring_top_z_m": -1.5006598234176636,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 276.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.4873080253601074,
+      "ring_top_z_m": -1.4744800329208374,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 276.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.458817958831787,
+      "ring_top_z_m": -1.445989966392517,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 277.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.4303278923034668,
+      "ring_top_z_m": -1.4174998998641968,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 277.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.4018378257751465,
+      "ring_top_z_m": -1.3890098333358765,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 278.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.3733479976654053,
+      "ring_top_z_m": -1.3605200052261353,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 278.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.34716796875,
+      "ring_top_z_m": -1.33433997631073,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 279.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -1.3209879398345947,
+      "ring_top_z_m": -1.3081599473953247,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 279.5,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.2994279861450195,
+      "ring_top_z_m": -1.286600112915039,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 280.0,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.2778677940368652,
+      "ring_top_z_m": -1.2650399208068848,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 280.5,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.2632379531860352,
+      "ring_top_z_m": -1.2504100799560547,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 281.0,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.248607873916626,
+      "ring_top_z_m": -1.2357800006866455,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 281.5,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.243217945098877,
+      "ring_top_z_m": -1.2303900718688965,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 282.0,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.237828016281128,
+      "ring_top_z_m": -1.2250001430511475,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 282.5,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.2315278053283691,
+      "ring_top_z_m": -1.2186999320983887,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 283.0,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.2252278327941895,
+      "ring_top_z_m": -1.212399959564209,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 283.5,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.2081279754638672,
+      "ring_top_z_m": -1.1953001022338867,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 284.0,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.1910278797149658,
+      "ring_top_z_m": -1.1782000064849854,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 284.5,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.165827751159668,
+      "ring_top_z_m": -1.1529998779296875,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 285.0,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.1406278610229492,
+      "ring_top_z_m": -1.1277999877929688,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 285.5,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.11002779006958,
+      "ring_top_z_m": -1.0971999168395996,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 286.0,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.07942795753479,
+      "ring_top_z_m": -1.0666000843048096,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 286.5,
+      "hammer_head_to_ring_gap_m": 1.1920928955078125e-07,
+      "head_bottom_z_m": -1.0461277961730957,
+      "ring_top_z_m": -1.0332999229431152,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 287.0,
+      "hammer_head_to_ring_gap_m": 5.960464477539063e-08,
+      "head_bottom_z_m": -1.0128278732299805,
+      "ring_top_z_m": -0.9999999403953552,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 287.5,
+      "hammer_head_to_ring_gap_m": 5.960464477539063e-08,
+      "head_bottom_z_m": -0.97952800989151,
+      "ring_top_z_m": -0.96670001745224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 288.0,
+      "hammer_head_to_ring_gap_m": 5.960464477539063e-08,
+      "head_bottom_z_m": -0.9462279677391052,
+      "ring_top_z_m": -0.9333999752998352,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 288.5,
+      "hammer_head_to_ring_gap_m": 5.960464477539063e-08,
+      "head_bottom_z_m": -0.9156280159950256,
+      "ring_top_z_m": -0.9028000235557556,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 289.0,
+      "hammer_head_to_ring_gap_m": 5.960464477539063e-08,
+      "head_bottom_z_m": -0.8850279450416565,
+      "ring_top_z_m": -0.8721999526023865,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 289.5,
+      "hammer_head_to_ring_gap_m": 5.960464477539063e-08,
+      "head_bottom_z_m": -0.8598279356956482,
+      "ring_top_z_m": -0.8469999432563782,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 290.0,
+      "hammer_head_to_ring_gap_m": 5.960464477539063e-08,
+      "head_bottom_z_m": -0.8346279263496399,
+      "ring_top_z_m": -0.8217999339103699,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 290.5,
+      "hammer_head_to_ring_gap_m": 5.960464477539063e-08,
+      "head_bottom_z_m": -0.8175279498100281,
+      "ring_top_z_m": -0.8046999573707581,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 291.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.8004279732704163,
+      "ring_top_z_m": -0.7875999212265015,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 291.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.7941280007362366,
+      "ring_top_z_m": -0.7812999486923218,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 292.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.7878280282020569,
+      "ring_top_z_m": -0.7749999761581421,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 292.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.7815280556678772,
+      "ring_top_z_m": -0.7687000036239624,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 293.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.775227963924408,
+      "ring_top_z_m": -0.7623999118804932,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 293.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.7581279873847961,
+      "ring_top_z_m": -0.7452999353408813,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 294.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.7410280108451843,
+      "ring_top_z_m": -0.7281999588012695,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 294.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.715828001499176,
+      "ring_top_z_m": -0.7029999494552612,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 295.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.6906279921531677,
+      "ring_top_z_m": -0.6777999401092529,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 295.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.6600280404090881,
+      "ring_top_z_m": -0.6471999883651733,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 296.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.629427969455719,
+      "ring_top_z_m": -0.6165999174118042,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 296.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.5961280465126038,
+      "ring_top_z_m": -0.583299994468689,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 297.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.562828004360199,
+      "ring_top_z_m": -0.5499999523162842,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 297.5,
+      "hammer_head_to_ring_gap_m": 5.960464477539063e-08,
+      "head_bottom_z_m": -0.5295279622077942,
+      "ring_top_z_m": -0.5166999697685242,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 298.0,
+      "hammer_head_to_ring_gap_m": 2.9802322387695312e-08,
+      "head_bottom_z_m": -0.4962279200553894,
+      "ring_top_z_m": -0.4833999276161194,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 298.5,
+      "hammer_head_to_ring_gap_m": 2.9802322387695312e-08,
+      "head_bottom_z_m": -0.4656279683113098,
+      "ring_top_z_m": -0.4527999758720398,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 299.0,
+      "hammer_head_to_ring_gap_m": 2.9802322387695312e-08,
+      "head_bottom_z_m": -0.4350280165672302,
+      "ring_top_z_m": -0.4222000241279602,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 299.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.4098280072212219,
+      "ring_top_z_m": -0.3969999849796295,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 300.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.3846279978752136,
+      "ring_top_z_m": -0.3717999756336212,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 300.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.3675280213356018,
+      "ring_top_z_m": -0.3546999990940094,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 301.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.35042792558670044,
+      "ring_top_z_m": -0.33759990334510803,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 301.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.34412795305252075,
+      "ring_top_z_m": -0.33129993081092834,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 302.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.33782798051834106,
+      "ring_top_z_m": -0.32499995827674866,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 302.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.3315280079841614,
+      "ring_top_z_m": -0.31869998574256897,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 303.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.32522791624069214,
+      "ring_top_z_m": -0.31239989399909973,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 303.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.3081279397010803,
+      "ring_top_z_m": -0.2952999174594879,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 304.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.2910279631614685,
+      "ring_top_z_m": -0.2781999409198761,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 304.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.2658279538154602,
+      "ring_top_z_m": -0.2529999315738678,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 305.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.2406279444694519,
+      "ring_top_z_m": -0.2277999222278595,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 305.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.21002799272537231,
+      "ring_top_z_m": -0.1971999704837799,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 306.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": -0.17942792177200317,
+      "ring_top_z_m": -0.16659989953041077,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 306.5,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": -0.14612799882888794,
+      "ring_top_z_m": -0.13329999148845673,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 307.0,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": -0.11282795667648315,
+      "ring_top_z_m": -0.09999994933605194,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 307.5,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": -0.07952791452407837,
+      "ring_top_z_m": -0.06669990718364716,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 308.0,
+      "hammer_head_to_ring_gap_m": 3.725290298461914e-09,
+      "head_bottom_z_m": -0.046227987855672836,
+      "ring_top_z_m": -0.03339996933937073,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 308.5,
+      "hammer_head_to_ring_gap_m": 4.6566128730773926e-09,
+      "head_bottom_z_m": -0.015627916902303696,
+      "ring_top_z_m": -0.002799898386001587,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 309.0,
+      "hammer_head_to_ring_gap_m": 3.725290298461914e-09,
+      "head_bottom_z_m": 0.014972034841775894,
+      "ring_top_z_m": 0.027800053358078003,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 309.5,
+      "hammer_head_to_ring_gap_m": 3.725290298461914e-09,
+      "head_bottom_z_m": 0.040172044187784195,
+      "ring_top_z_m": 0.053000062704086304,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 310.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.0653720498085022,
+      "ring_top_z_m": 0.0782000720500946,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 310.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.08247202634811401,
+      "ring_top_z_m": 0.09530004858970642,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 311.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.09957200288772583,
+      "ring_top_z_m": 0.11240002512931824,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 311.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.10587197542190552,
+      "ring_top_z_m": 0.11869999766349792,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 312.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 312.5,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 313.0,
+      "hammer_head_to_ring_gap_m": 2.9802322387695312e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 313.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 314.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 314.5,
+      "hammer_head_to_ring_gap_m": 1.2731557319511921e-07,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 315.0,
+      "hammer_head_to_ring_gap_m": 1.3677447441295953e-07,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 315.5,
+      "hammer_head_to_ring_gap_m": 2.9802322387695312e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 316.0,
+      "hammer_head_to_ring_gap_m": 4.470348358154297e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 316.5,
+      "hammer_head_to_ring_gap_m": 4.470348358154297e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 317.0,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 317.5,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 318.0,
+      "hammer_head_to_ring_gap_m": 7.028863535651908e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 318.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 319.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 319.5,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 320.0,
+      "hammer_head_to_ring_gap_m": 2.9802322387695312e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 320.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 321.0,
+      "hammer_head_to_ring_gap_m": 3.332000986233652e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 321.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 322.0,
+      "hammer_head_to_ring_gap_m": 2.9802322387695312e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 322.5,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 323.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 323.5,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 324.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 324.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 325.0,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 325.5,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 326.0,
+      "hammer_head_to_ring_gap_m": 1.2013700256829907e-07,
+      "head_bottom_z_m": 0.11217200756072998,
+      "ring_top_z_m": 0.1250000298023224,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 326.5,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.11625123023986816,
+      "ring_top_z_m": 0.12907925248146057,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 327.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.12033045291900635,
+      "ring_top_z_m": 0.13315847516059875,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 327.5,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.1319405436515808,
+      "ring_top_z_m": 0.14476856589317322,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 328.0,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.14355063438415527,
+      "ring_top_z_m": 0.15637865662574768,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 328.5,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.16175025701522827,
+      "ring_top_z_m": 0.17457827925682068,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 329.0,
+      "hammer_head_to_ring_gap_m": 0.0,
+      "head_bottom_z_m": 0.1799498200416565,
+      "ring_top_z_m": 0.1927778422832489,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 329.5,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.20379751920700073,
+      "ring_top_z_m": 0.21662551164627075,
+      "shaft_ring_surface_intersection": false
+    },
+    {
+      "frame": 330.0,
+      "hammer_head_to_ring_gap_m": 1.4901161193847656e-08,
+      "head_bottom_z_m": 0.22764527797698975,
+      "ring_top_z_m": 0.24047327041625977,
+      "shaft_ring_surface_intersection": false
+    }
+  ],
+  "tool_leg_surface_intersections": [],
+  "maximum_stowed_head_ring_gap_m": 1.3677447441295953e-07,
+  "scope": "Physical belt bridge/link/ring joins, hanging head support and shaft aperture while stowed, plus tool/leg surfaces through curtain call. Hand/hammer volumetric fit remains separate visual review.",
+  "passed": true
+}

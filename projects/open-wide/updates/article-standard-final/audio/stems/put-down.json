@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "body": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "A single light steel sword laid flat on packed earth, soft metal clink and short dry thud, close intimate foley, no ringing clang, no voices.",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.65
+  },
+  "request_id": null,
+  "sha256": "865433e3f457634dd29d91cd519bb6a49086fe7315fd6cb9555484fa1950def7"
+}

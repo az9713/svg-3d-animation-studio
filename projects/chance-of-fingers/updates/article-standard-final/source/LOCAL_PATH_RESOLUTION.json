@@ -1,0 +1,22 @@
+{
+  "privacy": "LOCAL ONLY path resolution; do not publish raw local paths",
+  "frozen_root": "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01",
+  "current_native": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+    "sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e"
+  },
+  "published_control": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\scene.blend",
+    "sha256": "9435a03fb9b634d6f3877ad6ef3e41da3d9d3060d806ffa31e9f65517b87c2e6"
+  },
+  "historic_frozen_maps": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\editions\\76f8226b-skin-failure\\frozen-version-map.json",
+      "sha256": "b91713376b8972f2bd50c266b6ff726bb79e064be8989723446b990fc279f352"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\editions\\9435a03f-grazing-candidate\\frozen-version-map.json",
+      "sha256": "634b14fd755e50588582cf71e207f79cb125ef875e5bd80fe585bc4c55112754"
+    }
+  ]
+}

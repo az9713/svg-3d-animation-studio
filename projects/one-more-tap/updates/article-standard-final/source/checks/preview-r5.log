@@ -1,0 +1,15 @@
+00:06.391  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\scripts\actor_evidence_r5.py:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  clay=bpy.data.materials.new('R5 geometry only clay');clay.use_nodes=True;p=clay.node_tree.nodes.get('Principled BSDF');p.inputs['Base Color'].default_value=(.55,.55,.55,1);p.inputs['Roughness'].default_value=.7;S.view_layers[0].material_override=clay
+00:27.704  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r5\ada-clay-face.png'
+00:38.125  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r5\ada-clay-three-quarter.png'
+00:50.157  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r5\ada-clay-join-detail.png'
+01:00.766  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r5\ada-clay-hand-detail.png'
+01:19.860  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r5\jo-clay-face.png'
+01:30.829  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r5\jo-clay-three-quarter.png'
+01:42.407  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r5\jo-clay-join-detail.png'
+01:53.000  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r5\jo-clay-hand-detail.png'
+R5_EVIDENCE_OK 8
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

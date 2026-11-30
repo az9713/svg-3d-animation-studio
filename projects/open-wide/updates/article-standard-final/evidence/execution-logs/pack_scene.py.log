@@ -1,0 +1,22 @@
+00:02.172  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\open-wide\final-cycle-r3\source-project\Open Wide, Your Majesty.blend"
+Info: No new files have been packed
+Info: Saved as "Open Wide, Your Majesty.blend"
+{
+  "scenes": [
+    "Master \u2022 picture and stereo",
+    "Open Wide \u2022 editable manuscript stage"
+  ],
+  "objects": 1453,
+  "meshes": 698,
+  "curves": 705,
+  "packed_fonts": [
+    "Georgia Regular"
+  ],
+  "packed_sounds": [
+    "mix.wav"
+  ],
+  "external_images": []
+}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

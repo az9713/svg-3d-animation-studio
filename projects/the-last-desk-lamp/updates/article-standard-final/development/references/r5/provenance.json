@@ -1,0 +1,40 @@
+{
+  "kind": "design-only generated reference",
+  "tool": "built-in image generation",
+  "model_version": "not exposed",
+  "created_utc": "2026-11-29T22:43:15.687467+00:00",
+  "size": [
+    1672,
+    941
+  ],
+  "preview_private_metadata_removed": false,
+  "not_film_footage": true,
+  "not_approved_keyframe": true,
+  "not_anatomy_certificate": true,
+  "files": [
+    {
+      "path": "references/r5/moth-design-reference.png",
+      "sha256": "9575504fe8cef7326e2e1892588ba49d08678e7139cd7cd3f0533b859ed7c970",
+      "bytes": 2148958
+    },
+    {
+      "path": "references/r5/moth-design-reference-preview.jpg",
+      "sha256": "11fb46f7fe7c88e55e35d5851b8040760945a9e1d35fe0c0d97428b10f65d4ec",
+      "bytes": 424751
+    },
+    {
+      "path": "references/r5/PROMPT.md",
+      "sha256": "90711ab2414801f5bfb673c5940ea5806e508e2ef529daf8ba7dcdaa3ec689aa",
+      "bytes": 2331
+    },
+    {
+      "path": "qa/r4/textured-188.png",
+      "sha256": "1700ce81ac0735ebfe9aaeb9c085908dbceeff337b6d562f083cf593a18f8b29",
+      "bytes": 982708
+    }
+  ],
+  "article_reference": {
+    "path": "article-art-direction/moth.png",
+    "sha256": "137be992a48a310acbb4ef6e1196e7ae9ba664757298a2dc8e80731c1793ff1e"
+  }
+}

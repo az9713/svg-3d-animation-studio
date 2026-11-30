@@ -1,0 +1,138 @@
+{
+  "utc": "2026-11-30T04:02:56.793337+00:00",
+  "scope": "Final user-capped native-film technical checks. No artistic, general anatomy, collision or perceptual-audio acceptance.",
+  "native": "chance-of-fingers/checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/scene.blend",
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "film_sha256": "ded1a1514a7dc927c334efa442cf733e41f64fee756ecdc5caab28360e74c274",
+  "audio_sha256": "cebe1ea99c3eccf9364fdaf4616eeff8083d5374f73e86547ab59ee73bee407a",
+  "configuration": {
+    "native": "chance-of-fingers/checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/scene.blend",
+    "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+    "audio": "chance-of-fingers/audio/mix.wav",
+    "audio_sha256": "cebe1ea99c3eccf9364fdaf4616eeff8083d5374f73e86547ab59ee73bee407a",
+    "output": "chance-of-fingers/final-cycle-v9",
+    "frames": 384,
+    "proof_ranges": [
+      [
+        24,
+        71
+      ]
+    ],
+    "keyframes": [
+      1,
+      12,
+      27,
+      42,
+      54,
+      71,
+      88,
+      189,
+      192,
+      195,
+      276,
+      384
+    ],
+    "render_execution": "native-cycles-optix",
+    "scope": "Single final capped cycle. Known contact failures retained. Saved Cycles20 samples unchanged; execution device only.",
+    "execution_flags": [
+      "--persistent",
+      "--threads4",
+      "--gpu-denoise",
+      "--animation"
+    ],
+    "denoising_execution": "Same saved denoiser/quality/prefilter, GPU execution only. Native sample count retained."
+  },
+  "verification_helper_sha256": "fd4e23e709314dc46bb1012c1a3f3620d7b87901ee86cd8be6c05579bb63ec11",
+  "frames": 384,
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "duration_s": 16.0,
+  "strict_decode": true,
+  "browser": {
+    "ended": true,
+    "time": 16,
+    "duration": 16,
+    "muted": false,
+    "volume": 1,
+    "audio_analyser_peak": 0.7168647050857544,
+    "presentedFrames": 384,
+    "totalVideoFrames": 384,
+    "droppedVideoFrames": 0,
+    "error": null
+  },
+  "audio_source_correlations": [
+    0.9996023534635563,
+    0.9996637407700742
+  ],
+  "decoded_peak": 0.8626792430877686,
+  "decoded_rms": [
+    0.07517290860414505,
+    0.08197548985481262
+  ],
+  "adjacent_frame_mean_difference_max": 7.333032407407408,
+  "keyframe_correspondence": [
+    {
+      "frame": 1,
+      "psnr_to_native_source_frame": 44.487407793219035
+    },
+    {
+      "frame": 12,
+      "psnr_to_native_source_frame": 43.563795910057614
+    },
+    {
+      "frame": 27,
+      "psnr_to_native_source_frame": 43.667570009103116
+    },
+    {
+      "frame": 42,
+      "psnr_to_native_source_frame": 43.566037268233416
+    },
+    {
+      "frame": 54,
+      "psnr_to_native_source_frame": 43.72292064991945
+    },
+    {
+      "frame": 71,
+      "psnr_to_native_source_frame": 43.87713170107938
+    },
+    {
+      "frame": 88,
+      "psnr_to_native_source_frame": 44.030412062748326
+    },
+    {
+      "frame": 189,
+      "psnr_to_native_source_frame": 42.55692878170832
+    },
+    {
+      "frame": 192,
+      "psnr_to_native_source_frame": 41.6306059657932
+    },
+    {
+      "frame": 195,
+      "psnr_to_native_source_frame": 42.05623902604759
+    },
+    {
+      "frame": 276,
+      "psnr_to_native_source_frame": 41.978499354401926
+    },
+    {
+      "frame": 384,
+      "psnr_to_native_source_frame": 43.44139311173343
+    }
+  ],
+  "proofs": [
+    {
+      "file": "proof-024-071.mp4",
+      "sha256": "35ca166a007b7301175268c813ab65a5f56f3310b141a82796f7d73470bb747f",
+      "source_frames": [
+        24,
+        71
+      ],
+      "audio_offset_s": 0.9583333333333334,
+      "frames": 48
+    }
+  ]
+}

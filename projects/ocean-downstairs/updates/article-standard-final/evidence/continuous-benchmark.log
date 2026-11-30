@@ -1,0 +1,9 @@
+00:02.500  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\ocean-downstairs\An Ocean Downstairs.blend"
+00:03.687  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+FROZEN_RENDER_EXECUTION {"native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542", "engine": "CYCLES", "cycles_samples": 20, "eevee_samples": 64, "device": "GPU", "threads": 4, "persistent_data": true, "animation_operator": true, "size": [1280, 720], "frames": [9, 11], "scope": "Read-only execution of frozen candidate; no saving, model, pose, camera or timing edit."}
+00:22.125  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\ocean-downstairs\final-r4\continuous-benchmark\frames\frame-0009.jpg'
+00:39.250  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\ocean-downstairs\final-r4\continuous-benchmark\frames\frame-0010.jpg'
+01:00.640  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\ocean-downstairs\final-r4\continuous-benchmark\frames\frame-0011.jpg'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

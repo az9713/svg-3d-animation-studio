@@ -1,0 +1,42 @@
+{
+  "reopened_actual_blend": true,
+  "projected_keyed_control_max_error_px": 3.057329017410928e-05,
+  "frames_checked": [
+    139,
+    181,
+    204,
+    212,
+    215,
+    220,
+    248
+  ],
+  "sword_and_smoke_visibility": {
+    "sword": {
+      "frame": 24,
+      "projected_bounds": [
+        428.7530212402344,
+        343.6771545410156,
+        587.9305419921875,
+        417.7615661621094
+      ]
+    },
+    "smoke": {
+      "frame": 278,
+      "projected_bounds": [
+        503.102294921875,
+        263.8974304199219,
+        557.860107421875,
+        297.8850402832031
+      ]
+    }
+  },
+  "representative_edit": "Moved the lance rig 12px and recolored its dedicated shaft pigment; rendered qa/representative-edit.png; restored values, did not save the diagnostic edit.",
+  "rig_groups": 49,
+  "packed_sounds": [
+    "mix.wav"
+  ],
+  "packed_fonts": [
+    "Georgia Regular"
+  ],
+  "geometry": "Editable filled SVG meshes and ink curves, with original SVG path strings stored on objects. Orthographic layered illustration, intentionally not a volumetric character sculpture."
+}

@@ -1,0 +1,56 @@
+{
+  "frames_audited": 384,
+  "render_size": [
+    1280,
+    720
+  ],
+  "fps": 24,
+  "assembly_anchor_matrix_max_error": 3.5762786865234375e-07,
+  "plinth_min_table_clearance_scene_units": 0.030000011920928937,
+  "plinth_min_table_clearance_mm": 0.7500002980232234,
+  "snow_max_outer_penetration_scene_units": -0.06499947510665205,
+  "snow_mean_path_length_after_globe_stop_frames_240_264": 0.30598836673642693,
+  "snow_upward_steps_after_300": 21,
+  "snow_on_low_stage_at_end_count": 26,
+  "snow_total": 185,
+  "glass_nonmanifold_edges": 0,
+  "glass_signed_volume": 5.508213537653205,
+  "svg_letter_curve_count": 14,
+  "packed_sounds": [
+    {
+      "name": "mix.wav",
+      "packed": true
+    }
+  ],
+  "external_images": [],
+  "passed": true,
+  "felt_pad_min_table_clearance_mm": 1.0132789607375514e-06,
+  "packed_audio_matches_master": true,
+  "hand_skin_connected_components": [
+    84236
+  ],
+  "prop_grip_max_errors_scene_units": {
+    "umbrella": 2.7314279645418166e-07,
+    "sun_first_30_frames": 0.0,
+    "placard_from_frame_50": 2.6656007498500226e-07
+  },
+  "prop_alignment_scope": "Actual authored grip-frame centre to native prop datum. Surface contacts and open/close clearance are separately audited; frame alignment is not a surface PASS.",
+  "all_frame_hand_glass_min_clearance_scene_units": {
+    "CHILD continuous palm index and fingers": 0.00039970982063053384
+  },
+  "placard_min_stage_local_z": 1.6194025889515622,
+  "placard_max_radius_from_globe_center": 2.390354639664084,
+  "umbrella_max_interior_radius": 2.552572671690713,
+  "hand_r4_half_frame_checks": {
+    "one_skin_component": true,
+    "closed_manifold_skin": true,
+    "no_skin_glass_penetration": true,
+    "no_nail_glass_penetration": true,
+    "four_loaded_pads_in_contact_band_0_to_0_001": true,
+    "upper_thumb_and_lower_ring_contacts_oppose": true,
+    "lower_contact_support_surface": true,
+    "no_skin_plinth_triangle_intersection": true,
+    "no_skin_table_penetration": true,
+    "closure_before_lift_and_release_after_setdown": true
+  }
+}

@@ -1,0 +1,2465 @@
+{
+  "reviewed_native_sha256": "a859db29c2a91743268fdae1807e79c5ed83516e38e471565476f96e45b9880f",
+  "native_snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\One More Tap.blend",
+  "frozen_sources_directory": "checks\\snapshots\\r5-before-character-reconstruction\\scripts",
+  "diagnostic_images_directory": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4",
+  "proof_snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-native-cpu-r4-48f.mp4",
+  "manifest_policy": "Historical manifests are unchanged. Resolve their mutable live native/source/check paths through original_relative_path under this snapshot root. The root native and scripts are now r5 working artifacts; they must not be claimed as r4 evidence.",
+  "files": [
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actor-diagnostic-r4.log",
+      "original_relative_path": "checks\\actor-diagnostic-r4.log",
+      "sha256": "c89dd7fa067169421ad08a0c6b1061c4d464718303e3f1a3ff8ffad17d374038"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actor-evidence-r3-final.log",
+      "original_relative_path": "checks\\actor-evidence-r3-final.log",
+      "sha256": "cfaa4fb68e3024480aaa770b8e0a4c15d95b2a6da56200a1548a694e0b3ea68f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actor-evidence-r3.log",
+      "original_relative_path": "checks\\actor-evidence-r3.log",
+      "sha256": "98ef358c46f090601e183805aebb4b206f1eb5951048d126ab7368f5733d5476"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\ACTOR_MANIFEST_R4.md",
+      "original_relative_path": "checks\\ACTOR_MANIFEST_R4.md",
+      "sha256": "3e924ba87d9f8445b5f163b490c0de6b736fb3fc95773e5752bc69f99388aeed"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3\\ada-clay-face.png",
+      "original_relative_path": "checks\\actors-r3\\ada-clay-face.png",
+      "sha256": "5646cac4802e3af6e7fa21484ae4897b8d9f3f01e9f50b43dd001a26f27cde23"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3\\ada-clay-join-detail.png",
+      "original_relative_path": "checks\\actors-r3\\ada-clay-join-detail.png",
+      "sha256": "a8bb3107277f6b3acd5df82358f137bac2053d10ace1584fcfab0e8e71808706"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3\\ada-clay-three-quarter.png",
+      "original_relative_path": "checks\\actors-r3\\ada-clay-three-quarter.png",
+      "sha256": "364c3dda3b8d7a270e965a2e9aeb858715151c842451fe22120dfbb47b6a178c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3\\film-154.png",
+      "original_relative_path": "checks\\actors-r3\\film-154.png",
+      "sha256": "8efd0dc1dbb033df0ed249abfebbf6852cf96a0e2629fb873697b8788f4230b0"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3\\film-289.png",
+      "original_relative_path": "checks\\actors-r3\\film-289.png",
+      "sha256": "919a30b9e22b4b24a2ee1a0a3508d7b4386001e1e7a4c2f7e14c56c2e3375223"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3\\film-299.png",
+      "original_relative_path": "checks\\actors-r3\\film-299.png",
+      "sha256": "e985ab0038523faca51ed98401128484a4102bf87db42d331bb9eaba4bb4da3b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3\\film-317.png",
+      "original_relative_path": "checks\\actors-r3\\film-317.png",
+      "sha256": "8192b3b7c5a20b3649e6ae3a4f27f9733a160c1c0bd4792508d5dcac20f38ade"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3\\film-342.png",
+      "original_relative_path": "checks\\actors-r3\\film-342.png",
+      "sha256": "a7b5d202e2e7892a6760baf844dc64a2ac5b1df3f8220156ec69b649ce7df187"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3\\jo-clay-face.png",
+      "original_relative_path": "checks\\actors-r3\\jo-clay-face.png",
+      "sha256": "eec698bfdd47c7bbeb0ac75f9b5bbe42ab50ccc6e61e6f0cd4163aa43849e0d6"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3\\jo-clay-join-detail.png",
+      "original_relative_path": "checks\\actors-r3\\jo-clay-join-detail.png",
+      "sha256": "45ed14bcd269383cb20f2bf3e06bd8fc0e87b058a754dcbc08468fb5b8bf5f5f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3\\jo-clay-three-quarter.png",
+      "original_relative_path": "checks\\actors-r3\\jo-clay-three-quarter.png",
+      "sha256": "0210f972c2b7ae33fda77c6ad1357032866fc25e05e91ca2e96a4a84d521fdce"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3-final\\ada-clay-face.png",
+      "original_relative_path": "checks\\actors-r3-final\\ada-clay-face.png",
+      "sha256": "eb02770fc1d429a9e2d187590284647d8150c312d452603ca935f85f2676279d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3-final\\ada-clay-join-detail.png",
+      "original_relative_path": "checks\\actors-r3-final\\ada-clay-join-detail.png",
+      "sha256": "b5ae70cd615afe6a16e1d57e7e42711cdafc1f43e6b36f713e3e2e78c9b5dd62"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3-final\\ada-clay-three-quarter.png",
+      "original_relative_path": "checks\\actors-r3-final\\ada-clay-three-quarter.png",
+      "sha256": "6caaf763e6d88e63af27152416d6f9ee92ef5bff77dfd0c3e365d912cbfa3f88"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3-final\\film-154.png",
+      "original_relative_path": "checks\\actors-r3-final\\film-154.png",
+      "sha256": "f1976df08cd6ddf319be13297aa2cbc7bf5c24749f3abde375282f1848e77c0e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3-final\\film-280.png",
+      "original_relative_path": "checks\\actors-r3-final\\film-280.png",
+      "sha256": "e21035f9b57be30d2b8a774f949eb2fe88ed3e9fb1c5cd3999f1442cfdad6d46"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3-final\\film-289.png",
+      "original_relative_path": "checks\\actors-r3-final\\film-289.png",
+      "sha256": "ff7ff109f8d2649033a589a9f5de7e345543c79e8ee9ae70027d3b167f57235c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3-final\\film-299.png",
+      "original_relative_path": "checks\\actors-r3-final\\film-299.png",
+      "sha256": "fa9297622d5e407cc15841c9ecc6e81b2fc2075b411d491a4a13da896617543f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3-final\\film-317.png",
+      "original_relative_path": "checks\\actors-r3-final\\film-317.png",
+      "sha256": "c6f36702f3249bf8d1892e500fc42e39de6d493d210156e0fc7202085a510236"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3-final\\film-342.png",
+      "original_relative_path": "checks\\actors-r3-final\\film-342.png",
+      "sha256": "5e7df32b28fd7adddb54407637d03a46ab8b97f9f61d0f8171112722bb4f12f3"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3-final\\jo-clay-face.png",
+      "original_relative_path": "checks\\actors-r3-final\\jo-clay-face.png",
+      "sha256": "0a6c9ff832200259086bb83fa095ad520d271cc0fafdf50c7915046f810b1f02"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3-final\\jo-clay-join-detail.png",
+      "original_relative_path": "checks\\actors-r3-final\\jo-clay-join-detail.png",
+      "sha256": "cb305c7d58518e14f03ea6556f908290f4628ba239a237806208696ca3685c07"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r3-final\\jo-clay-three-quarter.png",
+      "original_relative_path": "checks\\actors-r3-final\\jo-clay-three-quarter.png",
+      "sha256": "71877e105fc5f4edd8b8471ab493a85e3e26f96e7bb8a29bc969fa1ee643159a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-diagnostic\\film-254.png",
+      "original_relative_path": "checks\\actors-r4-diagnostic\\film-254.png",
+      "sha256": "8107aa60f789b0fc54041817ef97adced067746891b262b0f2ef64f7de47885d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-diagnostic\\film-280.png",
+      "original_relative_path": "checks\\actors-r4-diagnostic\\film-280.png",
+      "sha256": "33eb4b7a088c873ebdf501efd0d3a1c4e6974943547018610308d9ef511bb16c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-diagnostic\\film-318.png",
+      "original_relative_path": "checks\\actors-r4-diagnostic\\film-318.png",
+      "sha256": "c3416560bbe7543add4bf5138ab019bc5c4a0ce13bbd3aec678971d78af1244a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-diagnostic\\film-326.png",
+      "original_relative_path": "checks\\actors-r4-diagnostic\\film-326.png",
+      "sha256": "c818b8d5f152c7105814de91236e78eba3bfd0ce11fc0ba83d253caf88ac6059"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-diagnostic\\film-338.png",
+      "original_relative_path": "checks\\actors-r4-diagnostic\\film-338.png",
+      "sha256": "c50d317d391befe3775f81c4f801dd133182200025b47a653948a53715419a2c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\ada-clay-face.png",
+      "original_relative_path": "checks\\actors-r4-final\\ada-clay-face.png",
+      "sha256": "9989dd9dab39475570ecb69612c114f801f6dd9a77a7a077b85ebe3629e19aa8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\ada-clay-hand-detail.png",
+      "original_relative_path": "checks\\actors-r4-final\\ada-clay-hand-detail.png",
+      "sha256": "c547377dca8c4f8f92fcf9b14782e022c0c0f8f876b5489f71170055c162327e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\ada-clay-join-detail.png",
+      "original_relative_path": "checks\\actors-r4-final\\ada-clay-join-detail.png",
+      "sha256": "c88f3efd505c44576e1e8b5117ca0d7117ce09b98740072bf566f4b3fe934db0"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\ada-clay-three-quarter.png",
+      "original_relative_path": "checks\\actors-r4-final\\ada-clay-three-quarter.png",
+      "sha256": "fc44bff04e39ed35e1e65c835483bb9a43f6f0f469065e170fbae57a78816777"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\film-154.png",
+      "original_relative_path": "checks\\actors-r4-final\\film-154.png",
+      "sha256": "7b7431728cc43aa215ab2845e71a7acf2e4a00353065baf57eb3518999e42c9c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\film-254.png",
+      "original_relative_path": "checks\\actors-r4-final\\film-254.png",
+      "sha256": "c5b9ad296a4a1d2e84159df9d091f1abe86d4398ec9b365e50cae71f8f9f560c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\film-280.png",
+      "original_relative_path": "checks\\actors-r4-final\\film-280.png",
+      "sha256": "a34add3c96febe344c947944596c7aeae3277cbd02a45fca86d08a5cb72a39d8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\film-299.png",
+      "original_relative_path": "checks\\actors-r4-final\\film-299.png",
+      "sha256": "d94035ed5856e0ace123a758b63a9019a9fb2efe4039eb1b2a14ca85fc97e878"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\film-318.png",
+      "original_relative_path": "checks\\actors-r4-final\\film-318.png",
+      "sha256": "59d6761c06e87202bfc3f727261d11cfdd5f43e1ce4e64f57de2b2719eebf4ba"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\film-326.png",
+      "original_relative_path": "checks\\actors-r4-final\\film-326.png",
+      "sha256": "69fc282b0884830ec160f42e5c2d81b46385291888bd619fe8136954c609e46e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\film-338.png",
+      "original_relative_path": "checks\\actors-r4-final\\film-338.png",
+      "sha256": "eca9ee41e7dce2fd4c37716ac38ef62f1178da10fdbfa69feea651f0efdaec33"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\film-356.png",
+      "original_relative_path": "checks\\actors-r4-final\\film-356.png",
+      "sha256": "ceb2f9a83e28507c4e161d982aa83c706d63e3768bce67855f1073a14e13c733"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\jo-clay-face.png",
+      "original_relative_path": "checks\\actors-r4-final\\jo-clay-face.png",
+      "sha256": "b96ada94938e4b63fc60f7cc0c0a6d290f00b7c8c1e3943150160cb92a557dba"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\jo-clay-hand-detail.png",
+      "original_relative_path": "checks\\actors-r4-final\\jo-clay-hand-detail.png",
+      "sha256": "48b82ba3527d12faf490ba6b1d1a60f16d68d48a84870f1b3759be6dbcd7596a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\jo-clay-join-detail.png",
+      "original_relative_path": "checks\\actors-r4-final\\jo-clay-join-detail.png",
+      "sha256": "a8b2da255e8047391cb6c9f56533623b5e6bc8b067df7ef825e9bc9bc1f33eb0"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\jo-clay-ladder-brace-front.png",
+      "original_relative_path": "checks\\actors-r4-final\\jo-clay-ladder-brace-front.png",
+      "sha256": "28866f31a568ad39b612e69bce9093c2bf144fbb828887e6e8e326fa9fb8a05a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\jo-clay-ladder-brace-side.png",
+      "original_relative_path": "checks\\actors-r4-final\\jo-clay-ladder-brace-side.png",
+      "sha256": "d650eda3fff84a97b56df56da26b635b9d913b6d377c4d2117caa24e7bff383b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\jo-clay-three-quarter.png",
+      "original_relative_path": "checks\\actors-r4-final\\jo-clay-three-quarter.png",
+      "sha256": "37b571da29246cbf87bc12e0753e2e07bb4fcfed78291fa6b1f1fce610157441"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\actors-r4-final\\jo-clay-turn-rear-support.png",
+      "original_relative_path": "checks\\actors-r4-final\\jo-clay-turn-rear-support.png",
+      "sha256": "d0463905084c2a5fbd74b1556c1cb67c6cf35435488932679ff9a0c086dc6933"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\audio-contact-audit-r4.json",
+      "original_relative_path": "checks\\audio-contact-audit-r4.json",
+      "sha256": "8ecf796ccbacd87b5b8f20070a7a12e0b16d2c4c813aca2217be0b019d1a6d3f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\audio-contact-audit-r4.log",
+      "original_relative_path": "checks\\audio-contact-audit-r4.log",
+      "sha256": "00e7ef755473c577d927062276b893d334b83f892e24256426bf033bd1a07cbe"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\build-actors-r3.log",
+      "original_relative_path": "checks\\build-actors-r3.log",
+      "sha256": "9ca9893b35fb7d2836e48431e3e142c82702b38d10da87ff31039695e3885ed8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\build-actors-r4-brace.log",
+      "original_relative_path": "checks\\build-actors-r4-brace.log",
+      "sha256": "58ae3ecd93adc6729e40b40c198f73bffb472e6e9ea5b5fa3afe3e6114c99eef"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\build-actors-r4-hanger.log",
+      "original_relative_path": "checks\\build-actors-r4-hanger.log",
+      "sha256": "3f7bfff151c6424a7acebc09942bc5fa88a9f9b9c100d37e403d302933fcebcc"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\build-actors-r4-leg-repair.log",
+      "original_relative_path": "checks\\build-actors-r4-leg-repair.log",
+      "sha256": "58ae3ecd93adc6729e40b40c198f73bffb472e6e9ea5b5fa3afe3e6114c99eef"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\build-actors-r4.log",
+      "original_relative_path": "checks\\build-actors-r4.log",
+      "sha256": "84bcedab52c9907a15084ad256f9799fb594ff6fb66e7efaea8d529e36961749"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\build.py-invitation-r2c.log",
+      "original_relative_path": "checks\\build.py-invitation-r2c.log",
+      "sha256": "dd393c6332c2d0a029c2df4b80a26b20ecdbcdf9cbb409c69ef0138e82aec525"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4-fifth-failure.json",
+      "original_relative_path": "checks\\contact-audit-r4-fifth-failure.json",
+      "sha256": "17d0cdf056b6142fb31c2cc49d39d754b472d8601506a996dcd48a6850458a1e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4-fifth-failure.log",
+      "original_relative_path": "checks\\contact-audit-r4-fifth-failure.log",
+      "sha256": "66f51d0950a8d5935fdf2edc54bb2b1edf6289ac185929ba59d587ace40072cb"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4-first-failure.json",
+      "original_relative_path": "checks\\contact-audit-r4-first-failure.json",
+      "sha256": "0466fed49e869e68555a9745bfa7511691d1fb317654487ecbd04f92ae4a973d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4-first-failure.log",
+      "original_relative_path": "checks\\contact-audit-r4-first-failure.log",
+      "sha256": "8956a51a09787008706431cbc89f16485afccb92b76b858e3943acbe49493ace"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4-fourth-failure.json",
+      "original_relative_path": "checks\\contact-audit-r4-fourth-failure.json",
+      "sha256": "6142b1ab37d484071b1fc1d0fd73ab18fa68a87b4325e48cd952bc142c1a05b0"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4-fourth-failure.log",
+      "original_relative_path": "checks\\contact-audit-r4-fourth-failure.log",
+      "sha256": "42486f855a5b8dc255db08d92a7c74ddf84e39ba5c074c1eb5f9e4c78aec53c5"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4-pre-grip-review.json",
+      "original_relative_path": "checks\\contact-audit-r4-pre-grip-review.json",
+      "sha256": "bdba93eb7ee1314d2a8da1ad80c74a33154a669c661a26bde46ec595bd44bdc9"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4-pre-grip-review.log",
+      "original_relative_path": "checks\\contact-audit-r4-pre-grip-review.log",
+      "sha256": "9e61baa62a18b51e73c9a9e9bf4820ddadfa27c596866eb6e783a18b5dc9fd4e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4-second-failure.json",
+      "original_relative_path": "checks\\contact-audit-r4-second-failure.json",
+      "sha256": "4066c546290f1af7a133fe37ef591deec7c0f76f12a4e9c27bdb50d77aa771b5"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4-second-failure.log",
+      "original_relative_path": "checks\\contact-audit-r4-second-failure.log",
+      "sha256": "0417ca3c58b1f826a7ea560fab18cae0314451289f15a547d147e4a2109c41db"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4-third-failure.json",
+      "original_relative_path": "checks\\contact-audit-r4-third-failure.json",
+      "sha256": "caf143da64fa5133ad8f67b7343c30a60438b0818aad6f388a701606670b618f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4-third-failure.log",
+      "original_relative_path": "checks\\contact-audit-r4-third-failure.log",
+      "sha256": "61749ae8584884d083c731150b8a02dec26974961e9108d3cd20132dadd212c0"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4.json",
+      "original_relative_path": "checks\\contact-audit-r4.json",
+      "sha256": "5c640dbcf613ad8d72bdb84e770d9b120bf312474d42d29e4c7119a6b44acf2a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contact-audit-r4.log",
+      "original_relative_path": "checks\\contact-audit-r4.log",
+      "sha256": "dcc7d8bd64c39f32b48aa0a75afc700c652615887016348403ae51ba4f324be4"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\contacts-measured.json",
+      "original_relative_path": "checks\\contacts-measured.json",
+      "sha256": "89deb425b60d46f0a6057af016c5bc721af2322912d3b8a3e1a7940ca2e720d8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\debug-brace-r4.log",
+      "original_relative_path": "checks\\debug-brace-r4.log",
+      "sha256": "dc99cee2954392c3db7e1d332441faad71dcf68c5d47789bc910e50ff3de429d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\debug-geometry-equivalence-r4.json",
+      "original_relative_path": "checks\\debug-geometry-equivalence-r4.json",
+      "sha256": "fcfb2a28bb224919e61f53e7adc870aa98481db3b79e6632b9140844c047af72"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\debug-geometry-equivalence-r4.log",
+      "original_relative_path": "checks\\debug-geometry-equivalence-r4.log",
+      "sha256": "2bb05eb76f748a8271370c05b1c490a0631de2bc1248953adb8cb719b76d9b7e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\delivery-hashes.json",
+      "original_relative_path": "checks\\delivery-hashes.json",
+      "sha256": "0bc18c15a002421fbb528a001530682bc7c04539b1c10358f4175968d114b989"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0321.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0321.jpg",
+      "sha256": "74a16ef9df355bdcef91da830bd3c825cdb4bf886190259615ef2ffd26a0cdf1"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0322.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0322.jpg",
+      "sha256": "d47cf9629657d92eed4faaa1bd89fb5fdd5c949cbfbaec7d11294f8348acca75"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0323.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0323.jpg",
+      "sha256": "a0cd59e865b025d83f89d9027c090660f4d76d622ddea88703aa559475a25128"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0324.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0324.jpg",
+      "sha256": "8ff002c2c58b92f99134f585071e0873c86d45904dd2bac99df032f7f172a961"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0325.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0325.jpg",
+      "sha256": "1aae38eb22f164995d958d1a0de48bb6c59bb7d56465253b4a8bf594c9be990c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0326.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0326.jpg",
+      "sha256": "6b636a687bd0b657b26d35322fc4761d7bd75d9a13d0dcedd4a745b03f1062fd"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0327.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0327.jpg",
+      "sha256": "251b41bfdeb42ac5e2000e90c9804964bbea6a69e363a8aaa9856cd9cbeb9a15"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0328.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0328.jpg",
+      "sha256": "8b4d3a30285342c615067c4b9f8c9db93d60aea7c64ed8dbd3545d05247cf0c2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0329.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0329.jpg",
+      "sha256": "5c7525be9b5df8a91c2ce0b5cb72d88bdf004d4091531079d4290d1a7c885b21"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0330.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0330.jpg",
+      "sha256": "f44f9bd0170567da617cb3d64ccb6d917b20c17cf7f3e747d71456c15cc234b7"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0331.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0331.jpg",
+      "sha256": "ef42d22f1f42a9fe4ab6ae5268e8a10931d4f27779b77f7a14b2273b50edec5e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0332.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0332.jpg",
+      "sha256": "958bfc521c6ecec1e2ce772af193960d672f6ce4b289f2c782bc0790689b3a43"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0333.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0333.jpg",
+      "sha256": "ac1a886d06f292d1eb971c5352a19b635d4f04903eb561b1c5aec65dc6fd370d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0334.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0334.jpg",
+      "sha256": "7a1aacc17a59f816e6a0bcab2725c18c7f6f957ca74abae18cce322a3ab6f3b1"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0335.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0335.jpg",
+      "sha256": "d38f9cca8ac330de1b0b7f75ee6ea669dc8e814e0295aaaede64054fa105f12f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0336.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0336.jpg",
+      "sha256": "5f854b09333b0ac58d9d6876ab22dd63de7d4cff08dc753401da045d3d3da0dc"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0337.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0337.jpg",
+      "sha256": "134d5f4681884ab94bbf5d27039e79850166a52923e9029b0ec0074ba266aafe"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0338.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0338.jpg",
+      "sha256": "80ae660da0d3ed8d836c7dbb22e84d886b1a7af51b1676e58d7c60499b9ce378"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0339.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0339.jpg",
+      "sha256": "a39c46c695a6b930c3ab695911fc8408eaeeeff93389074369174e8943c0a412"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0340.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0340.jpg",
+      "sha256": "6585949da7f987a0954586c398569a51c5239de99d010751051b9f84cb7f8678"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0341.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0341.jpg",
+      "sha256": "6e17b9e612eca261a5e7b3634fd1a3122da2ebec43e4f72b929296f8dc99dad1"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0342.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0342.jpg",
+      "sha256": "8f1f675dc06a29ac253504ca7e742291e854a57816da5a03cdd461755b103bd1"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0343.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0343.jpg",
+      "sha256": "ac2b54d7b8719244a75fc8ed1ee237ac66982cf2b6d8b6311f629f75ff0b1ebe"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0344.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0344.jpg",
+      "sha256": "d9edf0ab68c2b09c1e7f9cd1b1f88b91e3edc436c5df181da0b34bafcbe83622"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0345.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0345.jpg",
+      "sha256": "0be75552e80b134ae7e983d213cf21617a19e1a644d701f926513145a32b3d0a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0346.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0346.jpg",
+      "sha256": "555866f905b3ac0b5e6c848a6e31a835c5429dc0ad14526bbc68343a77be4dde"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0347.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0347.jpg",
+      "sha256": "5f2bdd97d1df698c7289e9407b8f17a7b6839c76b49bae40094dde6f28b6a27d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0348.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0348.jpg",
+      "sha256": "39a1a3f88ca56d1677bf949b1d7e6200a6c54354470dd1ff52b4d82afc18cb81"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0349.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0349.jpg",
+      "sha256": "f0359bdcbc29d2b6c296e6d4f22c910e412408c2731b4032899f6570d5dc55de"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0350.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0350.jpg",
+      "sha256": "d6e67b7692153304a7382f25157b4704b9a86aa4f9338335c9e35ade03a4eb12"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0351.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0351.jpg",
+      "sha256": "7bd207afa4ad8958609d29fb60b4fdd74285805d28ee2e16e90c35509cb5ed5d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0352.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0352.jpg",
+      "sha256": "53037aeec7a02854f3504e8af4f5992f6431578fef00c6c4b4c5d771e8e24679"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0353.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0353.jpg",
+      "sha256": "f65f9042e0afd15fde41000624e57563ff4b23a0d9932839cce71cb2fa0191ea"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0354.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0354.jpg",
+      "sha256": "dea5a997b49fee1567435d47c35a98599364919a0bf2aff275ffd5a7fd3c19e8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0355.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0355.jpg",
+      "sha256": "c9234eda0f0b4c437546b7b3e22480ff0b34ba01ff8a197985b286dabae1a7e3"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0356.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0356.jpg",
+      "sha256": "7ebe2caef98416f0884123642cded25a3ba4e57f776bb36596602adf64cd110c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0357.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0357.jpg",
+      "sha256": "eac4d54c606530697c89b4637781ed8f796d443712af78f1f86fcee517c9261e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0358.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0358.jpg",
+      "sha256": "3874e6867823f5d40daea026c4b365b5150536a27aa8902f72f4e31298ce2e7d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0359.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0359.jpg",
+      "sha256": "4fe0b229289f7ceaa77bffc43abad85d6e61ab485a3ab35debc1766bc63bdb92"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0360.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0360.jpg",
+      "sha256": "40e6b7e5997296ba3503c3d0a2a8402d0ac3d5eb8d6db551ec2196809567dbd6"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-call\\frame_0361.jpg",
+      "original_relative_path": "checks\\draft-call\\frame_0361.jpg",
+      "sha256": "2dfe01038cb9add5908eb47161baa63e0ab3ebaebf4d9ad40a3473d774114793"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0001.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0001.jpg",
+      "sha256": "00ff784566d86b2c0047ca1a87b6ff23d37a3ac2c058954edc58623f06a65437"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0002.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0002.jpg",
+      "sha256": "7439f4b645d40490ce07bf31819cd342adfce631b25c38073e2e7612d509c8f7"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0003.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0003.jpg",
+      "sha256": "af69ac8df8dcbd94787082fa7d141b826ed5f249fae93f609eab54d1facd71bc"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0004.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0004.jpg",
+      "sha256": "d36224edf2bb7c617bee654a1c9d7475b13a0e0019f62d55dbb57129ad926bd9"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0005.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0005.jpg",
+      "sha256": "7a8e0527b5087015e3ea1ae247e4ab36a53b73e83fcb19f6b5a26e3a61d8bde6"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0006.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0006.jpg",
+      "sha256": "eb2fff90960157881b69a25d00d8ab3f34188b1616ff92df0a2c0000c07afd2b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0007.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0007.jpg",
+      "sha256": "d669df66754c30550cbe3a3e8e43086fa10c6ec940ba75b65a2c75908624e1d8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0008.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0008.jpg",
+      "sha256": "a56fbdb4dc07c1a78564ecdad53b1391807299bed153e3299f4bfe3882ea2744"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0009.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0009.jpg",
+      "sha256": "7fb34f2be690675eaf6eda629c3332ac47b97ed379982c7b01753e72e87b7029"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0010.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0010.jpg",
+      "sha256": "429903a8eb972b6801126573980195a72ba6b07e8356c38f14c35dc39fdd67f7"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0011.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0011.jpg",
+      "sha256": "cd78a2e85784a470916d403f1377ff34958319b55cb292071a9ff5c8a5ff47e1"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0012.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0012.jpg",
+      "sha256": "5c828084af2c0c2e1d4717b98addf7a2221480ff5ee6280d94c01be777cae3ab"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0013.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0013.jpg",
+      "sha256": "d10dd7b45a84883c9f42fe51fe6a481fb9c4f6eae6366752cdf260c66996de50"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0014.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0014.jpg",
+      "sha256": "45a5a7a3b53a835f7fdfc4d49352142de208c9522db973f773cf42dde4b20bfd"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0015.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0015.jpg",
+      "sha256": "67b97213474960369dfea23669ea1ef85cbb1281e7c05c8187974292ef4e4a5a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0016.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0016.jpg",
+      "sha256": "d84e465c0dfb6bbb56febcb3e8e8b245291311b25a422b964e642c8ca39d6e92"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0017.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0017.jpg",
+      "sha256": "632bd1a35a401e0b3c016abd683e8a997818a2ab48e08c6e7d464220a1b783d8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0018.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0018.jpg",
+      "sha256": "3d1ab140c9076c18cbef3fc08a59b12b04529e8579c30729d409bf2d3002a4f2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0019.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0019.jpg",
+      "sha256": "94edad60eb435cb4559b7d3a3416ed1cc90ce5aab5b22378df591bc241be0e6b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0020.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0020.jpg",
+      "sha256": "134b5402fb0837246564a58be51f1628702424286ce732f11a58a578ece7ba33"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0021.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0021.jpg",
+      "sha256": "25c42524cb11672c080566fa1ead4fde7041e34ceb4b8613349097516240646c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0022.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0022.jpg",
+      "sha256": "0676815109edeb9bb9ffa45b033cc9eb0014a3419a782bd205440630c8ee18f6"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0023.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0023.jpg",
+      "sha256": "61c3cf4d489e31c0f79b97ed3b58916db120fa7ed6492c269f70b0a718bcb93c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0024.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0024.jpg",
+      "sha256": "365cabcb7e74d1ed90a73ee2498fc553ab2c277be4f9c1c17c112dcd07e844dd"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0025.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0025.jpg",
+      "sha256": "cf804191205184ce17cbe85f54e63fb63e88b9f0b3046266f0ff2884c9df5df8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0026.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0026.jpg",
+      "sha256": "f4a8d29f19012b2fcb7b3d6a0df93f363ca2cd603aab985f7401b31bc950c47b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0027.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0027.jpg",
+      "sha256": "8bbf5ffba0d011d33699bbc6642298126f94d010e8f90da04a4bca85bbe60e71"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0028.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0028.jpg",
+      "sha256": "e5f3260095efdc06b7bf96486e7df85e43921e96e99b23c9313e465f58893029"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0029.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0029.jpg",
+      "sha256": "8100461b836112bc9636ffd01c3e26885b7f00e8f68e4a07e737560ed82b9f80"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0030.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0030.jpg",
+      "sha256": "aca18a011d07031f52b8ba35a2019f2ca19b631d00496371d95541fdeb916811"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0031.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0031.jpg",
+      "sha256": "922eff60ab88393460dabdb24548d6dd13b785312232fcd438d0d89134aa1eb4"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\draft-wide\\frame_0032.jpg",
+      "original_relative_path": "checks\\draft-wide\\frame_0032.jpg",
+      "sha256": "3e0b24c0ce70efd390924cd928844d86821337e52e24f3cf515f95c1c2511431"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\edit-and-second-angle.jpg",
+      "original_relative_path": "checks\\edit-and-second-angle.jpg",
+      "sha256": "37534a6a9c53b13dd7cb3dd365e4f52b15919c8e0d39a5cb2488ff5677c9b29a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\eevee342.jpg",
+      "original_relative_path": "checks\\eevee342.jpg",
+      "sha256": "b2972fbdcbbb5dd790314ba6d289ea34b11d47e5c0d9cab9f662f1df2f3bae66"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\encode-exit-proof-r4-48f.log",
+      "original_relative_path": "checks\\encode-exit-proof-r4-48f.log",
+      "sha256": "0c820ef1dc2f61ef9a6dd827e73334bc38bbfa0a05c18998f609b7daa263acba"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\encode-exit-proof-r4.log",
+      "original_relative_path": "checks\\encode-exit-proof-r4.log",
+      "sha256": "10a7f234c66e6f31e49f0cce83f84e58da175d22ba0b90aac53a6cb4dc397305"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-and-actor-evidence-r4.log",
+      "original_relative_path": "checks\\exit-and-actor-evidence-r4.log",
+      "sha256": "aa9128b24cc123ef634fdad2285d909bb432db034700858556be73b887c4e034"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-native-contact-sheet-r4-48f.jpg",
+      "original_relative_path": "checks\\exit-native-contact-sheet-r4-48f.jpg",
+      "sha256": "78d3933b5051aa64b31fa02abde579948553d6a54285a042d72584e1594a2d6c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-native-contact-sheet-r4.jpg",
+      "original_relative_path": "checks\\exit-native-contact-sheet-r4.jpg",
+      "sha256": "39d2821bb88b98f751a1943f28b79975e52c0b9feb7c3054d0c6b9896b9e2c0a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-native-cpu-r4-48f.mp4",
+      "original_relative_path": "checks\\exit-native-cpu-r4-48f.mp4",
+      "sha256": "a36039990caf206967d138897c89b482df5a80d6ebf1e0d1f6ca183417c98ee4"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-native-cpu-r4.mp4",
+      "original_relative_path": "checks\\exit-native-cpu-r4.mp4",
+      "sha256": "a2edd1881aab96fba8d3fc1fc2062be16ff079e4d98fe1534a8068ea1eb177ad"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-extend-r4.log",
+      "original_relative_path": "checks\\exit-proof-extend-r4.log",
+      "sha256": "2ad5ba809baf4f6598968db2ae7b783f66e0682799f66457b72d18522bd6398f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-300.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-300.png",
+      "sha256": "1080f58658ba474de2d7cbe820b08bebd41a5f890cc94a52fd45729a14963900"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-301.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-301.png",
+      "sha256": "eaf562d56fd27adfb2ab6fe198bcb1b15a3bdd262b486ac21ed1edceea547aea"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-302.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-302.png",
+      "sha256": "348b1613f03ba71f80a77166ef25ffe1d72910cb3694ebeb4f15300db0029d1e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-303.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-303.png",
+      "sha256": "2e1f2c48ebab8e72c0b1f2944f48f0cf404a59324f7dfdd55c910883840b9258"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-304.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-304.png",
+      "sha256": "6ea339efc0f74b00c3c29af46e4be012e881bed38d63734dedebc0d1f298aea2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-305.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-305.png",
+      "sha256": "3e41f16bd17a48e0db3e05eb63b3ba69f47f4645a27b82ed76d54a0ab1e3ddac"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-306.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-306.png",
+      "sha256": "13684e793278c6b42fff076c63198cde9098d579962343f3b663d5b8c4abe150"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-307.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-307.png",
+      "sha256": "db08f36095f8406282a5775b9947688c7a19035e9489e36289aacaa584f5694b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-308.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-308.png",
+      "sha256": "656e34c34855ef9a801b0ab2b8018b349cfe01e2d85f7aef6a03a489e8ba117b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-309.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-309.png",
+      "sha256": "14100af86ca321a21291a404d9854f6d5e5e55911d43f669d63b851baa6c886d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-310.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-310.png",
+      "sha256": "1ce44e003a5a7d0bd4bc1c2847b085e633e304a4956e52e3917a6d6ab009b910"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-311.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-311.png",
+      "sha256": "8ca436a5c90c20b371dd30093864e7c41fa7dd8258e40c1aabde82c6f5b80658"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-312.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-312.png",
+      "sha256": "8d06c15dbabfcd80b71c16048838fbb414f0433b97c722bd1d6d2ac2aa0437af"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-313.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-313.png",
+      "sha256": "050f029db86076359c55caff44c48eb6c25338959c6ef17415b3689e2be18624"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-314.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-314.png",
+      "sha256": "a97650f8ec31038ce3421ed781029e9bde8e6374f1be4bc2bea1a3c6cae8ef37"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-315.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-315.png",
+      "sha256": "5220f614bc963269e67398d197cd2af49ede94162db1450259daddecd81a39cc"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-316.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-316.png",
+      "sha256": "a8c31d7815293dceb1a74ad5c4994d6497cf40cb8ef96c6dbe0bf5b2d6f23026"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-317.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-317.png",
+      "sha256": "5080249599ba1669243add9424ed6c8dded69b8bd4fb80cacce91e447401db7c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-318.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-318.png",
+      "sha256": "17ad1d90bc0ebb030b08a1f2e0e13a89a2384e389a0b5165ebae344ddde5a73b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-319.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-319.png",
+      "sha256": "6672e5860a96dd7e0ae1eaa310209706bd6ac2aab414a547b384c9f72efc6c9e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-320.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-320.png",
+      "sha256": "a4afbeebe5cefaf0b625f34e4645d3fb842342957a81fb0a0ffc65cd1487f93e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-321.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-321.png",
+      "sha256": "c19a6dc72dbea111cbd563b530b09726e72fc8716f2ab92f56fda5c4db1fee87"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-322.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-322.png",
+      "sha256": "d21312fefb7befe9991a3bda4e5671bf7ae4b2ee5cef1322e1b1d6b425df8ef2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-323.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-323.png",
+      "sha256": "d6048ef09ca64026c8fc5caf290818fe805673af85a74c61df7e9f98b6fccf33"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-324.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-324.png",
+      "sha256": "16c3e983c53feb0779652ed57275beb985a7fb64d2d1f60404d408cc391636c4"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-325.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-325.png",
+      "sha256": "0deae1e046afb8b543c50d341cf87f519d2019dd537c9d8df97cb684d2862eb3"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-326.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-326.png",
+      "sha256": "a546c5e420d34d2c503e16226cb7d7bd9ffe51c41a452312bb81cf2cf0b72574"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-327.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-327.png",
+      "sha256": "8dd91f95a5a746688bf3727b9d136f190d98b58f07689d2dbb2e6b5df516f1c8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-328.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-328.png",
+      "sha256": "336124a1bcfd34e92903865ab5530dfe331029a5f7bc4a3cd8e0344f24222d00"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-329.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-329.png",
+      "sha256": "9b4b3304cb978883d8a8c543133dae3cd923a48f10c7087d802ad4181b41fb18"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-330.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-330.png",
+      "sha256": "a285af668be7a2504ea8ad012b61a1f6d241ac565a79c7f9e3fcb9e5374e07f5"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-331.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-331.png",
+      "sha256": "c153e9dbab4ecb2bc4bcb0fd2cfbf0069fbd08f7abfd3e8a723f2307edd40bb5"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-332.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-332.png",
+      "sha256": "158026fb9e17d206a1267288de93fc4b4a966b26b58bc7c46c45ce21ed3f8093"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-333.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-333.png",
+      "sha256": "f9eedd69cdba37c032291b5309fe6c3bfc3f931189691a11d8debcfb6cd81214"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-334.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-334.png",
+      "sha256": "2e36712de59e0c86556c1adad8355683d5678086e14b22b03501b49ae9393857"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-335.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-335.png",
+      "sha256": "75e82a45dbd15476f54be49d05b1ecae9144f753e5d4dc1e29c95c0ac5f7ceb1"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-336.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-336.png",
+      "sha256": "9c42642ef822cd2c2c20a081b75145f43ba96459e522b94954d33c18d6f8ca01"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-337.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-337.png",
+      "sha256": "9174eb5e7e7ef16680c68402377e43573f7a229edabc487c1778844e87361097"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-338.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-338.png",
+      "sha256": "5daa8cc81a5e42abb332a87547d74a43dabafa577a3ed0ebd3ec059eaf3399e7"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-339.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-339.png",
+      "sha256": "e605d23fa82944b95941ef0fbca00904b632ef75f7fdb10fa57ada7602b5764c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-340.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-340.png",
+      "sha256": "9069f1a04f1dbf43db198c818c00f358977e18a8762632453691aa8e2881d129"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-341.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-341.png",
+      "sha256": "ff3d5269c550f840e2ce0bfe528c5cc280dcf17f7bd7c3cd937e80656bc1bae3"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-342.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-342.png",
+      "sha256": "a6ac9502ba006c94b8f03463aa86d5a32e9bf90bc41bebe9e3f081882c3dc89a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-343.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-343.png",
+      "sha256": "b0ad8f32c6c8657ba7311eac64b890266c41c5bbd6a7668ba6160e2f4f71f8b9"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-344.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-344.png",
+      "sha256": "da93b3c55fbf1a086d204a72f68d76e7faf37c4e071169b01809fbe91e705f86"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-345.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-345.png",
+      "sha256": "7fd8c58b45362f507c22cb855f486fcb6b1adeaee615d442df7b25b914890c11"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-346.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-346.png",
+      "sha256": "4fa586d504ea8e1ce683de83bdfedea0070444f17d0b59b22ba29b1263fb3da8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4\\frame-347.png",
+      "original_relative_path": "checks\\exit-proof-r4\\frame-347.png",
+      "sha256": "e9aef5cd1a50da2146aa95fb69be1000f88ddc63bde7c7280bed23e5dee58ede"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4-48f.json",
+      "original_relative_path": "checks\\exit-proof-r4-48f.json",
+      "sha256": "4b063ea2ca667097cb0ca4ed406cb267cc7f7bce5eadcecbd9149d84cc5ec788"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-proof-r4.json",
+      "original_relative_path": "checks\\exit-proof-r4.json",
+      "sha256": "c7d2a3c7cbfd444f8f6dcf8f57262da229e77119a2c6f95944fa73fcce6e05cc"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-render-state-equivalence-r4.json",
+      "original_relative_path": "checks\\exit-render-state-equivalence-r4.json",
+      "sha256": "b018d90f7ec5b0b0558ceecb567194f45e6309119a4d5477d956b8f8a6a9e745"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\exit-render-state-equivalence-r4.log",
+      "original_relative_path": "checks\\exit-render-state-equivalence-r4.log",
+      "sha256": "c704bcec0a2fc5070f6af58c6e687c871ff055f3e0bd1b2a40440019cced226f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\fast-108.jpg",
+      "original_relative_path": "checks\\fast-108.jpg",
+      "sha256": "57a94457f8bb5890bbed4291d2683b72228a1d382d29959afd534e6577d88171"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\fast-255.jpg",
+      "original_relative_path": "checks\\fast-255.jpg",
+      "sha256": "fd282f513dc775d22e7f2001e1ba93bcb6faf342586931ffa34555be31e0e914"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\fast-260.jpg",
+      "original_relative_path": "checks\\fast-260.jpg",
+      "sha256": "9f37f20c637a07cce25f886f53a33af6ba089506bd64c47546a9aaee0a815916"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\fast-305.jpg",
+      "original_relative_path": "checks\\fast-305.jpg",
+      "sha256": "9ab170510662010e2eb91efd9459015f95c9246a9a895a8c4770b6f881d2826d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\fast-341.jpg",
+      "original_relative_path": "checks\\fast-341.jpg",
+      "sha256": "e90411505ca19373508cb19c37cfbfc8e3424000c3ebbd4a760806d00b06df89"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\final-brace-proof-evidence-r4.log",
+      "original_relative_path": "checks\\final-brace-proof-evidence-r4.log",
+      "sha256": "293b12f13e5de2f4f11f3c7a739d5d16961624bb1509296bff49b04dc88243a2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\final-motion-audio-audits-r4.log",
+      "original_relative_path": "checks\\final-motion-audio-audits-r4.log",
+      "sha256": "81bb18f0f35da3a5f813bc04de814279a80f82c27865ce7b3786ab78328e389b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\final-motion-audio-brace-r4.log",
+      "original_relative_path": "checks\\final-motion-audio-brace-r4.log",
+      "sha256": "4b9945ff90027e820e07891568168787256bc11f24ea2ff93e26051b8e7fb06f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\final-playback.json",
+      "original_relative_path": "checks\\final-playback.json",
+      "sha256": "0a84df3a6edf7615e4fed7a3eaa457ffb2ac350deb26cd17e19ab5ff43df28fc"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\hem-contact-r4-current.json",
+      "original_relative_path": "checks\\hem-contact-r4-current.json",
+      "sha256": "da74964700df0737c2273d95122bfa9de96564ba6c9a45d35289bfe1e5ceda65"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\hem-contact-r4-current.log",
+      "original_relative_path": "checks\\hem-contact-r4-current.log",
+      "sha256": "1a37ecd5ccae21afa8f6462ff0c0eee3e81461c7de1fcd7922adeea7856e0cd2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\hem-contact-r4-known-bad.json",
+      "original_relative_path": "checks\\hem-contact-r4-known-bad.json",
+      "sha256": "e753de101f65c6d62a763fcb675b26cb34b0f5203f144bb5657a42b8bf0a50ad"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\hem-contact-r4-known-bad.log",
+      "original_relative_path": "checks\\hem-contact-r4-known-bad.log",
+      "sha256": "4d97c0b1193a98b4a170a3982d9e7985e67c98f81f0e6382522be40578e57f59"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\late-leg-final-evidence-r4.log",
+      "original_relative_path": "checks\\late-leg-final-evidence-r4.log",
+      "sha256": "fb895e977f3e11c5970e9bf5db206708fe01554cb85ad0cc5e936b0e1166b9eb"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\late-proof-render-receipt-r4.json",
+      "original_relative_path": "checks\\late-proof-render-receipt-r4.json",
+      "sha256": "d75178dd8e945e60d67e18d6e66264220ad1ffeac42f57e382f50039895cf261"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\leg-self-contact-r4-current.json",
+      "original_relative_path": "checks\\leg-self-contact-r4-current.json",
+      "sha256": "89177c497fc41674cf16a3a8a5eb6bfbfb749adadfda9bf725ececfa2008b70b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\leg-self-contact-r4-current.log",
+      "original_relative_path": "checks\\leg-self-contact-r4-current.log",
+      "sha256": "b91f9dd66511eb179ad8c0a44370d61dfab76fbea9fbf6c493cd7c5167e888a1"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\leg-self-contact-r4-first-repair-failure.json",
+      "original_relative_path": "checks\\leg-self-contact-r4-first-repair-failure.json",
+      "sha256": "640443361343f0f3309e7e3723263244e12496070ef229248d95a4b9af850bd6"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\leg-self-contact-r4-first-repair-failure.log",
+      "original_relative_path": "checks\\leg-self-contact-r4-first-repair-failure.log",
+      "sha256": "e3fc066008e8ce2226e15aec15fd2dbb773f0ef7de9f7c29733ba9c55566f98a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\leg-self-contact-r4-known-bad.json",
+      "original_relative_path": "checks\\leg-self-contact-r4-known-bad.json",
+      "sha256": "ea007420ddb37a84c405ef513170ed19a114f600c8231cad20e420f7c018c511"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\leg-self-contact-r4-known-bad.log",
+      "original_relative_path": "checks\\leg-self-contact-r4-known-bad.log",
+      "sha256": "d4795158f565b45689266b9ccc6307de0ed4be5774371824ad0e34980e03439b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\leg-self-contact-r4-second-repair-failure.json",
+      "original_relative_path": "checks\\leg-self-contact-r4-second-repair-failure.json",
+      "sha256": "7e41cd5a7c2766132f3c89bbcbccb01ce97dcb373026fc87b00773ae15a2a73e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\leg-self-contact-r4-second-repair-failure.log",
+      "original_relative_path": "checks\\leg-self-contact-r4-second-repair-failure.log",
+      "sha256": "d1ee46fd74d1d07218e0236b030a50b2877e8e1a947678f3c06944a0a47d2216"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\motion-r3-known-bad.json",
+      "original_relative_path": "checks\\motion-r3-known-bad.json",
+      "sha256": "43b63a22f1234fbb9861767e6a8b94adb59d5738d5ef82ff2d7da59589b053f3"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\motion-r3-known-bad.log",
+      "original_relative_path": "checks\\motion-r3-known-bad.log",
+      "sha256": "d4284c22bef9cf92b67095d1193aeba7f6dacb4d93297f456c1f8efd65707b84"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\motion-r4.json",
+      "original_relative_path": "checks\\motion-r4.json",
+      "sha256": "139184d73328f0b9260b06e45729b3ecc5e0e1100fc59bf0dc4a8424c7d5af20"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\motion-r4.log",
+      "original_relative_path": "checks\\motion-r4.log",
+      "sha256": "1d45a0c925808a45bcdc8e6fa6280ed96c88cc6fde6cf4d69edda1b253632d2c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\One More Tap.blend",
+      "original_relative_path": "One More Tap.blend",
+      "sha256": "a859db29c2a91743268fdae1807e79c5ed83516e38e471565476f96e45b9880f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\plugin-validator.json",
+      "original_relative_path": "checks\\plugin-validator.json",
+      "sha256": "62b3d8d977668fb7a9d3de8c4f4e942f6067cc03b9f0ffd547ea515dff4c732b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\pose-315-r4.txt",
+      "original_relative_path": "checks\\pose-315-r4.txt",
+      "sha256": "7496bc50a1d5d8447bb91e198c86a177d4b27c2fc9b9e0e6e0b2f4587c4a7558"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-300.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-300.png",
+      "sha256": "d9c61194bc736f3cb163b972492cff0b6f70c63ce1b4a2b0ca4ba7a1f3804975"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-301.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-301.png",
+      "sha256": "00bf364f8c8e09202ff21d486e556906cb62f7b0c7c497a45a4bdaaacbab63ce"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-302.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-302.png",
+      "sha256": "260cd7cec65672af1e8433622b6a79d3a10937738037b3ceb39c50540f3711e1"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-303.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-303.png",
+      "sha256": "1a1bd9f407839319d29fb74287bc8490c17e9af3dbf5c0847e92737edfaa3880"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-304.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-304.png",
+      "sha256": "a3bb1c38e2d50b8d9e68104e44a45f4e52c1265d783fb3f7328ab194010fc591"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-305.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-305.png",
+      "sha256": "b08dccf9816d663f1151f5f76d2ede2d48b1bfb2250e9e7767d4714901700aa2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-306.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-306.png",
+      "sha256": "c264d1b0f0e3587f7f594a32ae57baf0bef9516c80d990ac1d4817e539843ed9"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-307.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-307.png",
+      "sha256": "014d2361ee828316d6f28984f4e768a04fdaeeccd27b0e053f9368e23df0f2c4"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-308.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-308.png",
+      "sha256": "6c7b06534abe8be9140137d29de4d971293c21b459382e939f907304ca1175f5"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-309.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-309.png",
+      "sha256": "b11ce92862f23e08eb2a582be54fe11ce8c1250f5e3343ca60403b02091171e8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-310.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-310.png",
+      "sha256": "b0fd03b785a4b5acaafe99eedc492bcab8bba047d44c8039ff47c34cac7dacbe"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-311.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-311.png",
+      "sha256": "d83d6cfa9d98606adc4fa6a2e8f52cbcd5c65778542deac18a9e6319acb97a9c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-312.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-312.png",
+      "sha256": "7d3a4d107049079e368baba44b54cc1c41b75152c6ec3f52e15606e995a2b85c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-313.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-313.png",
+      "sha256": "3241f50dd5bd00d8b0c5fca0a5e33c4f794ff1d478af8ee0c02b417e1f075bc6"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-314.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-314.png",
+      "sha256": "0ac736163fc56f4703b1d881d7f0fbb9f7245466ded6a2fdcf3b7af795ba2647"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-315.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-315.png",
+      "sha256": "b075c7a5cab6c2485c10f0019b1850bec0b333a8dd89fec091a111bf6c1b421d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-316.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-316.png",
+      "sha256": "65e9f38623e826cb1167bf4e49f6a4b3bf174fa7c6e42aca7365cdcb0e4ef83a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-317.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-317.png",
+      "sha256": "b89a23618bea154482d16adab3efccd55b82ed19d85d55d70d547f7822deedfa"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-318.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-318.png",
+      "sha256": "93d3e3e8e1d0d3476078b32181df9bd94974ec0d19c6899a0e62052ed5cbd229"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-319.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-319.png",
+      "sha256": "2197aadf8a163c7edee7032a952b3052b7010c4f36dc7a1bd4f6d98770fe718b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-320.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-320.png",
+      "sha256": "f6a14578b88bd14b2674567977f67267d07eaf218a5b6d0179774604a31a9b63"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-321.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-321.png",
+      "sha256": "49041370258c7714abcc9cf16f4b0d04119411a2390b90f13a113946fc799eb3"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-322.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-322.png",
+      "sha256": "e4b47febe78d22db2559e6362c5ff78a254d9ff7750c94bee7114be1b2c1f969"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-323.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-323.png",
+      "sha256": "1aeed68ed66ddbb7d31c77123fd83ccc82d07a4005b93774345f2ea23f48777d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-324.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-324.png",
+      "sha256": "d2b57ec47fa6b8ba07991b74f84fecf7471558b8cadeb7afa0ebfd30e71bc645"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-325.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-325.png",
+      "sha256": "fc61a65dc24b5f59d4fc8faae60d376cdb2564eb0131570bd48930bc29bded99"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-326.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-326.png",
+      "sha256": "00317965c61fcd45362ce442cf62babf158a1ffe9b642953e8c29019e1ab52e3"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-327.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-327.png",
+      "sha256": "1bf977eda35a9fca7a7a1d175b9155ead513f3d4bf534e063648fac5bb743c72"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-328.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-328.png",
+      "sha256": "2be59dd6c6753555c5e3a479966248d997da3fbc0cf62026909ed054403a2710"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-329.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-329.png",
+      "sha256": "ab07ab6eb0becdd6b4fec83973251e7714e0932a2ca6e9a048f7f978b35a7c88"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-330.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-330.png",
+      "sha256": "756af2675a9ba990f0cd5cdf5febff858e96443d53dba76e92de99e4e59f480c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-331.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-331.png",
+      "sha256": "72ff0bcaa9f707cdd035665b9ce0b298ce4621cf8c188c002e65e6085788ce57"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-332.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-332.png",
+      "sha256": "5bcd4ef8d20cf49677e037ce6751493f7365f55b1d86acb3510bfccf10e0c558"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-333.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-333.png",
+      "sha256": "1532b310a465aa0d97567517f97a5612f3392c4daddea8775f10539d92a06a9b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-334.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-334.png",
+      "sha256": "6fbfe760a80a5414774b4e0900a4309405ff840c0ab1f55bdf306a14c0bc6ac8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-335.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-335.png",
+      "sha256": "b510d7236b514a042c00fc912fc783430bdca113f6dfee43a1fa06abec7ff710"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-336.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-336.png",
+      "sha256": "2f5d4655f1a3ced3a2cbaa59ada4cc4ed74c65b5fc3b893f31602406a1f2316f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-337.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-337.png",
+      "sha256": "608e8c34882e2144daa901a928d731c43352971232145e5e16c9249fd8429d75"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-338.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-338.png",
+      "sha256": "a97249564636b2b0484da58160239bdb70e68037a573ef3203070e2c9b2be038"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-339.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-339.png",
+      "sha256": "23d6bccc36d86289bbeb6f808e409ce5ea340384b1097f714a4dfff982770c6f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-340.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-340.png",
+      "sha256": "790bba1c8ec184ded6609846d4dfb1da4639fd9eb5dd43ea13fb9dea9aa7f1b5"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-341.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-341.png",
+      "sha256": "acb43a524cdfde98b21314f9d4262040d7d67f0d1604300196de8c3c0e62f255"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-342.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-342.png",
+      "sha256": "cf809c20b72946d92dc9e62a31505fb9a4467e8785221d62e28daf083ab39d82"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-343.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-343.png",
+      "sha256": "d9fcf924049124959d3cb59e0c5cec8c01a4dc2eff8d8c4a80788da67913a161"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-344.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-344.png",
+      "sha256": "0c4b7ce1b578f842fd2b0c94162821af2f158bfa9d555e0531745f23b139ba43"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-345.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-345.png",
+      "sha256": "f58e7df7d44537ea1363787870838487c04f40867ff33173d4c5a37c4392e600"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-346.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-346.png",
+      "sha256": "9ba1e5fed45e8c7c56f03d0f7af5804a6e0e6851635393883322172acdf8314b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-r4\\frame-347.png",
+      "original_relative_path": "checks\\post-hook-proof-r4\\frame-347.png",
+      "sha256": "8b9d4a0071bc53897ffa28ec52e175775686b58d7ce188f59cc77341559a28e6"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-proof-render-receipt-r4.json",
+      "original_relative_path": "checks\\post-hook-proof-render-receipt-r4.json",
+      "sha256": "0f08facd85c8d018dedff6ea39d1a719a140def05283fef51f8316bc29090bf8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\ada-clay-face.png",
+      "original_relative_path": "checks\\post-hook-r4\\ada-clay-face.png",
+      "sha256": "63e104bdd88d9583a5cf58513a6717500a656275b263d00a29c564fe01375dae"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\ada-clay-hand-detail.png",
+      "original_relative_path": "checks\\post-hook-r4\\ada-clay-hand-detail.png",
+      "sha256": "78507ff428cc873b65c0d4b332410ff3f331d036998a4fc7f732d97713499d7e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\ada-clay-join-detail.png",
+      "original_relative_path": "checks\\post-hook-r4\\ada-clay-join-detail.png",
+      "sha256": "9d777198bb8d1b78a05786552db55eaa40caa297ebd9cb3a1816b81f650caf8a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\ada-clay-three-quarter.png",
+      "original_relative_path": "checks\\post-hook-r4\\ada-clay-three-quarter.png",
+      "sha256": "2f66be265697e3340d35a547c81e18d0b7241efde785db769835aa8adec1795a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\film-154.png",
+      "original_relative_path": "checks\\post-hook-r4\\film-154.png",
+      "sha256": "3646bdbf8997a8035d596ee894df5dccb3771129ac15536abf1c1466a63c20f8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\film-254.png",
+      "original_relative_path": "checks\\post-hook-r4\\film-254.png",
+      "sha256": "3f8cdbcd3d66d91b6d0a1e4f31aa01968b2438839cc4640ebf4e2fea262d820b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\film-280.png",
+      "original_relative_path": "checks\\post-hook-r4\\film-280.png",
+      "sha256": "e424ba68f5d6a9ad782270e8cfe5659b116b4fd40305149290bfe6c7316ae692"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\film-299.png",
+      "original_relative_path": "checks\\post-hook-r4\\film-299.png",
+      "sha256": "26ffaa8988302e6f3510e34e942aa9cf1585d37212a29a974f880997838ef4d0"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\film-318.png",
+      "original_relative_path": "checks\\post-hook-r4\\film-318.png",
+      "sha256": "d4d3aabd9c4756e7a7da06f52b38d69e558a401b5ba7e4b6a3ab9713c762d017"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\film-326.png",
+      "original_relative_path": "checks\\post-hook-r4\\film-326.png",
+      "sha256": "0471f1e56666296ffe3ac6eca4a1535dc02123cbd47130ace531b4df2b240795"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\film-338.png",
+      "original_relative_path": "checks\\post-hook-r4\\film-338.png",
+      "sha256": "17e7b3dfcaa0ead19ebc67c6f08dad154d45d1ce70c96946015c2cf10dd5bf35"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\film-356.png",
+      "original_relative_path": "checks\\post-hook-r4\\film-356.png",
+      "sha256": "d18355f018eb59f01d1f905eb77adba19bd939bb722c0ae58e0afa5914273723"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\image-inspection.json",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\image-inspection.json",
+      "sha256": "2f75d937a279dc617d3aa72d727c77e4506558b587c7d9a1ad7232422b8dd04a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\inventory-reconciliation.csv",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\inventory-reconciliation.csv",
+      "sha256": "64433613132de55a272c226da9e21366e63f6b64c578818b40430704e11b921e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\inventory-reconciliation.json",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\inventory-reconciliation.json",
+      "sha256": "b3ec078eb4c973e5638f7d399dd289c43e74a7aa321823fddfc91fcb96ab1a11"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-300.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-300.png",
+      "sha256": "0415a2043badf1f0ef691dae3d887f45a8e9c75a823fc3206e6b472672b29344"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-301.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-301.png",
+      "sha256": "29f4516b6283563b22285da710d27b6b89b60166ed2e95a6739e325dddc25887"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-302.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-302.png",
+      "sha256": "f1aa4a874ae518dd4a33c606eaf75653e25e73d719dd944c10576023c8c050e0"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-303.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-303.png",
+      "sha256": "467a978ea870157cb6d77f0d48b22c3bfd07468c3c4ceb75b3b3061501eca8ad"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-304.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-304.png",
+      "sha256": "55f4741115cf2bfbc0aaba3f3e7080e9350fd3f6bd44cae798de758e10371c63"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-305.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-305.png",
+      "sha256": "38cd9e0adca67c58be896e75511db0dff3e76679de0a93239d74e2139e6fa176"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-306.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-306.png",
+      "sha256": "8748ffef7aed0d3849849bafaba595dab586d36727d57f3934a620de64622d71"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-307.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-307.png",
+      "sha256": "d0b71b810dbeb6c8839559de3f3c51e30583629183ddd845cbabb9339c5be783"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-308.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-308.png",
+      "sha256": "c3e6db0e2b2262c9e380c1db86ef82866bf7f488d00d3d703db6acee7fa9e075"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-309.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-309.png",
+      "sha256": "b45049230e2fd66e65647cf6ac32d3265482cd85ec507a438d463e10db8544f0"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-310.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-310.png",
+      "sha256": "9cc36f6476da0321c44fe34ae9c702f151a4c1bb70087fd23219ab56830d0543"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-311.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-311.png",
+      "sha256": "d34bd83381ff3545ec36fcbe21607d598a7cd17a25854d21ca18ac0498bb1bd3"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-312.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-312.png",
+      "sha256": "2985afdcd68be55585395eb89568b425e1ce3283d63c13e835de3bb79ae5de52"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-313.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-313.png",
+      "sha256": "ce04552117e07f91c89f41ebbfd129171459e21644427b37c2338ed84327f72e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-314.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-314.png",
+      "sha256": "593f889bec6cd45f739ea7cde92657bc0b341ef5cf3c0f4e2441752e25d90193"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-315.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-315.png",
+      "sha256": "605f172dfcf506858911f1e374563fc7e3c2453eca6aec46f44dbafef2ec1da1"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-316.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-316.png",
+      "sha256": "f64bb78bca5eefb2f391574b902f17b079d667db911c980105742aeabf1dd348"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-317.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-317.png",
+      "sha256": "8600b9883138d79e48b523c49d4f7ed3528d91da81c85f5d1fd71df6e49f0541"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-318.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-318.png",
+      "sha256": "19038be90e64b7bdf674b9796ab5a197324fa04b1b902ab9371e5452230b15a1"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-319.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-319.png",
+      "sha256": "f3a342e325995c62e266c8676b2863d83fdd52c2f460626a305e017e07ab0878"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-320.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-320.png",
+      "sha256": "2fe81c64ea5c623f5aa0c39bcbf7439b9715d2ed4afb6650f43aee2843b1342b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-321.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-321.png",
+      "sha256": "e84e6024e68479083d02398e3a5a3a73c00c6f2389c6af722555041a4bbda8c0"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-322.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-322.png",
+      "sha256": "efea2974b83d76ede146150096b443ac8e923dd4cbb0c80d16aedaaa302d02bc"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-323.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-323.png",
+      "sha256": "504d92fd61aacdbb544ca3dd6bcb8aea115bc7ec43526f49e5c72dc5ffa5b646"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-324.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-324.png",
+      "sha256": "044125b5db8384b9f15ca07d06e7fccca593f855e479fe1035321f1fe8c6e2e0"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-325.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-325.png",
+      "sha256": "f3cc8b8adb4358347cc7e251f5a15b8fb25ca123741fe9fd6cab76af68163fc6"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-326.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-326.png",
+      "sha256": "fa331f0150cb3303f66b9d262dd6eb126d30cf4a0a17bd96f58c52409704b08d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-327.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-327.png",
+      "sha256": "12d0fb54e00f081f1f6f8cf856e02f82e04229fee5122b01e1ea718f792949d4"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-328.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-328.png",
+      "sha256": "8edc96b0928086f0284a0d7a0949b72f2e37840d505d4f9254b2972dd8bf35d2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-329.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-329.png",
+      "sha256": "d86c685bf7da3b1d01871ea8912a9e9d1135c6f15a305530192b731d6c8cf837"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-330.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-330.png",
+      "sha256": "beeb5c94976b170f16551380da5bf27e33dbae815acad25a411beb0d0fe05784"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-331.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-331.png",
+      "sha256": "e16cc503cdd44702f8c6a08af6391ca6486f4b81e84bb2fbaf2a45c3f1eb2801"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-332.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-332.png",
+      "sha256": "cf1a7a3c722500b702cd64d3399c4b8ea3b0788df3c0ca7358626a822f282c6e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-333.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-333.png",
+      "sha256": "e4cd1a46f3e83dd937b2179a7f77a9f7e6b6f330c465dd11b6274b35db6db0b1"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-334.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-334.png",
+      "sha256": "22d783173c55169da6465187f247aa03cdd20bfcf1abcceefc67710173f4b111"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-335.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-335.png",
+      "sha256": "6a11564733c918ebbeeff07e2f31efb165a12665025a35f64dce838778a3970f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-336.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-336.png",
+      "sha256": "084bd6511a7fe48f793623192869d9616bd990bbb5673aefa3956cbef1d7bc33"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-337.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-337.png",
+      "sha256": "1552a1385e8808eced573dcb2f2a46cf6ae31b3ce2e42353a2751b5281e9a43d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-338.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-338.png",
+      "sha256": "ed3027cb3e582cc3cdba81c7ed004a134613a830768da01a2054479fec9c86e4"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-339.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-339.png",
+      "sha256": "6da08490f566929fa5980501df228d182e06d4e6952214e384b5c6feff33c0b7"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-340.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-340.png",
+      "sha256": "956ec889c1dc029477c01ffd1a4bfef303cf81a11d8e717950dcc5a328e8da62"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-341.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-341.png",
+      "sha256": "00e6ee9a81b6bb6dfc515d370a7eb18c0441fe824a03d320e30fcc6e025e5d85"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-342.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-342.png",
+      "sha256": "87eca5e9f926de8f72a4f340b09d572b9a8a85929e5941d2551b48ab3ee5e7c5"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-343.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-343.png",
+      "sha256": "769905bd002a7406d188db73abf1ec9edc331facd0dfdb16f760cbde363d97c8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-344.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-344.png",
+      "sha256": "2b8774afadf6b6529454fbb830b3db9254644642b62fd602f3f9ae760f7d8e5d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-345.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-345.png",
+      "sha256": "cfae2e6894954af3d97f8ba02137f05928f916de406048c1118e85623c0b070a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-346.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-346.png",
+      "sha256": "702beb9340d8ae0dad9201e86130a4661ee7bb515d4ef3e595d2aa4c5caefd6b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\proof-native-347.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\proof-native-347.png",
+      "sha256": "905c34d938d93f2011ecbcd8303cf96ba1a0ecf1889a190250cf4887a95ef865"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\sequential-300-311.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\sequential-300-311.png",
+      "sha256": "35e7372a66944e7adc11b15f9ca7a894884c4fa172edb5cbf5e68ab98d468da6"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\sequential-312-323.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\sequential-312-323.png",
+      "sha256": "da36ed46dd1f2a890c312bbd07c3875dda4def883a7a61618a7d7dbec7625801"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\sequential-324-335.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\sequential-324-335.png",
+      "sha256": "8c2ff89fb8aedd6f4201ad6231f9300ae0c45264bac8e5470b0ba311a1f1f1cb"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\sequential-336-347.png",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\sequential-336-347.png",
+      "sha256": "ef8123773cc46a070adb40142f433317855171534106ead1e20212d9741f06a0"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\verdict.json",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\verdict.json",
+      "sha256": "3e90691a71b417470f83e0512ca2471f551600c1554ba3dc6efa59573c225d06"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\verdict.md",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\verdict.md",
+      "sha256": "2892b0c3bb436052dc250febfc2dea783a10a2dff28f5567821db172bacf8179"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\verified-evidence.json",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\verified-evidence.json",
+      "sha256": "f7831f64952e3e2118abbfbdef72b87f16fbab02b96b796cba009dec36b4a7d1"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\verify_and_decode.py",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\verify_and_decode.py",
+      "sha256": "ba75568f5d745d4fcc431719dc88d6ca4d3c38a477ceb18971727aabc4ac9a04"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\verify_receipts.py",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\verify_receipts.py",
+      "sha256": "c356ab244a0c8b1d4a44baf9762b13c6019ea5fa928661406cf014c3d84c6d9b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\independent-review\\write_review_data.py",
+      "original_relative_path": "checks\\post-hook-r4\\independent-review\\write_review_data.py",
+      "sha256": "b262c5fe5b917b4900bece09e2b01e2f6bc4c1a1eb79d19ba96d9a8a707dd9c2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\jo-clay-face.png",
+      "original_relative_path": "checks\\post-hook-r4\\jo-clay-face.png",
+      "sha256": "6def85abe0c1c4f8e1e491650d7fc52b24ac91369a8d14f5b99291d30c36c25f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\jo-clay-hand-detail.png",
+      "original_relative_path": "checks\\post-hook-r4\\jo-clay-hand-detail.png",
+      "sha256": "ad50ebf28ef3ecdb04b33bf28cdcfea1bd952ceb33153f960a228a78b74c1af9"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\jo-clay-join-detail.png",
+      "original_relative_path": "checks\\post-hook-r4\\jo-clay-join-detail.png",
+      "sha256": "9910f21ca4d9e85b209307f790b27e7beae719fa1b98c40ab7dc30d75d89c5db"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\jo-clay-ladder-brace-front.png",
+      "original_relative_path": "checks\\post-hook-r4\\jo-clay-ladder-brace-front.png",
+      "sha256": "234d9e988682d7bbc85676673a780f37096d733f7b9100024740c39e4666be1c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\jo-clay-ladder-brace-side.png",
+      "original_relative_path": "checks\\post-hook-r4\\jo-clay-ladder-brace-side.png",
+      "sha256": "e113fb761f556f932d342cf782b3b0097b0f1ef06ef2c0a52bcfefc18d2556d9"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\jo-clay-three-quarter.png",
+      "original_relative_path": "checks\\post-hook-r4\\jo-clay-three-quarter.png",
+      "sha256": "197dfc2eb8ba087a349ffbc40be95e6dda0b7f50d804f4dec3dfa8c77fe2baff"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\jo-clay-turn-rear-support.png",
+      "original_relative_path": "checks\\post-hook-r4\\jo-clay-turn-rear-support.png",
+      "sha256": "ea945c3ef81fbec547da163388c9100533bcb4d11ea4b1ac95fb639722f1168c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\jo-tool-hanger-color.png",
+      "original_relative_path": "checks\\post-hook-r4\\jo-tool-hanger-color.png",
+      "sha256": "b526225c70f2b5e1e787f0f0188b6d3758e5cc563bd8d45336b225f9278c272b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\jo-tool-hanger-front.png",
+      "original_relative_path": "checks\\post-hook-r4\\jo-tool-hanger-front.png",
+      "sha256": "15ffa275fd5b5adf12f228c7f0dc58529e9a819ab0738842f7f6d2205b488744"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\jo-tool-hanger-side.png",
+      "original_relative_path": "checks\\post-hook-r4\\jo-tool-hanger-side.png",
+      "sha256": "7009bd39a8250e9f423d87f5bcd6665aed865996281f63462ef61eae100d3962"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\PROOF-RECEIPT.md",
+      "original_relative_path": "checks\\post-hook-r4\\PROOF-RECEIPT.md",
+      "sha256": "1c30bf2811f540faa6c30584641381d454ccd7db7e959c7ff7be0f90cb394c16"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\proof-sequential.jpg",
+      "original_relative_path": "checks\\post-hook-r4\\proof-sequential.jpg",
+      "sha256": "7f7bfc86ebee7311f455b12661ff42a5e48f98ce0104b38e22bb2cd74dd1349d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\render-ledger.json",
+      "original_relative_path": "checks\\post-hook-r4\\render-ledger.json",
+      "sha256": "f3e2310027435be700e15b8a32f2891f4498b7093093c5c2b8a6c763c10deb8b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\review-manifest.json",
+      "original_relative_path": "checks\\post-hook-r4\\review-manifest.json",
+      "sha256": "b224a708af1d112f891646720a835f395d734cc72115d5947b890d654458d144"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\REVIEW-RECEIPT.md",
+      "original_relative_path": "checks\\post-hook-r4\\REVIEW-RECEIPT.md",
+      "sha256": "c8ca20a32b6bf86561dfb1eac33d7c1fe1929ed50e1e95f3a7d90604c399e4b8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\root-inventory.json",
+      "original_relative_path": "checks\\post-hook-r4\\root-inventory.json",
+      "sha256": "6ba06bf1c6a9f024783ca7583cd920c95646c15fd997785dba00aabf4fed6034"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\actor_evidence.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\actor_evidence.py",
+      "sha256": "018e0610e46490d48b70c7d2cf82885de0f77557995c46f3281239dc12a50c9e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\audio.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\audio.py",
+      "sha256": "b8a3815657086601fb81895d26d54e8b67d1a6fa63baf4d13c5698c02d6e366f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\audio_contact_audit.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\audio_contact_audit.py",
+      "sha256": "0692f16a5713255844c4307fe780d8370a1e9847053cf78919ce4e8b49558e4f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\brace_evidence.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\brace_evidence.py",
+      "sha256": "87e7cacd557ce47c9f035729799a84bb714ca98961b9e83eeed6b46b5739a87b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\build.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\build.py",
+      "sha256": "2c0191883cc6b4dfffc7d7efd324b43851c602ce0569303db59ec2defe5049e2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\check_svg_budget.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\check_svg_budget.py",
+      "sha256": "6d19088f78e55c0336591a9941ad442bb57a9fd2ab4ae0ed259a6b42a76bbf16"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\contact_audit.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\contact_audit.py",
+      "sha256": "da544be06850107d474157e00ec41f2580fb8eb21a0487ca9aaee576a40c45eb"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\debug_brace.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\debug_brace.py",
+      "sha256": "4b88b2a9400100649684508b911d5131691e0f91e69a1233953e157f6e8c564c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\debug_geometry_equivalence.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\debug_geometry_equivalence.py",
+      "sha256": "3d1420b3906ede8cf77076b12e77e952df948bebafdce6266370c27fb2457605"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\deliver.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\deliver.py",
+      "sha256": "41f2b8b6850e1d8eb497f494d364f60353172b00083b3a28aed146db39ef7793"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\eevee_test.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\eevee_test.py",
+      "sha256": "20838daec1560a48be05ff7642da9f0f44f470b7e682d7b4da0e85555acccd34"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\encode_exit_proof.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\encode_exit_proof.py",
+      "sha256": "5a2c548b655581be8e564f2814257d84761c08ec930340906fc45c9cd4b0f11d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\encode_exit_proof_48.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\encode_exit_proof_48.py",
+      "sha256": "5fab1c17e561e01c599a93211b69b2ecaec73d0893fdaf35056bafb4d43b78a5"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\exit_proof.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\exit_proof.py",
+      "sha256": "a0f39078bd882c128077ffb575957f7d158784cfba89d838286725b2eb5b96f2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\exit_proof_extend.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\exit_proof_extend.py",
+      "sha256": "492a3b3306da18c690867a3e4411f7f37dacb60f7ab7cdcff24667af5fdec13d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\final_proof_render.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\final_proof_render.py",
+      "sha256": "c87b8cccf6f1aec383caee4dbb45cb95618df2d86321f1ee4ed0d402670a0d92"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\grip_audit.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\grip_audit.py",
+      "sha256": "8e8e929619747fb4debb6603d1767f2151707a6b3f5ff285dfea964b677f84e7"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\hanger_evidence.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\hanger_evidence.py",
+      "sha256": "aef283a248044ddd1ace8973e0da2757af78e60c861d442d647c17f3f0ec0f6f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\hem_audit.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\hem_audit.py",
+      "sha256": "5c83627135aaf1dff109593fa389aee76944c536522e15f978415880f3cd577a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\late_leg_proof.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\late_leg_proof.py",
+      "sha256": "6d63eda45ce818f2b4d49040173f87ea559e17459eb35991b5d1fb07f4e5cd56"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\motion_audit.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\motion_audit.py",
+      "sha256": "68759018825e97bc95f4f547b04a922a8a2ca57fbfc9aaf8a2651bad11be117b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\proof.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\proof.py",
+      "sha256": "c56fff15058c003b4820169c865e04707c41de3cf25f71925b19439305ab21e8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\rebuild_verify.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\rebuild_verify.py",
+      "sha256": "9e09308750434aec69487694c754a6f32fd27544a131d706dc17d42d3c7f0cd9"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\render.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\render.py",
+      "sha256": "40c4f39a47759eb35f924073a612edc9ea0af57bbecf012e4f5a78b0145aff00"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\render_state_audit.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\render_state_audit.py",
+      "sha256": "a7144b9fb5fb950715589042d5703f21926b59f706b23508a68cdc1b3aec4f41"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\scene_qa.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\scene_qa.py",
+      "sha256": "0ed7ca6cf98bbcdda88f3b19d5c0435171433f57935de5da22d152f5d2923420"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\self_contact_audit.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\self_contact_audit.py",
+      "sha256": "46e7c3aa8bc5e683561f73c38e73daa9fd82060656af6a3cfeb45e1fa66eb314"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\tool_hanger_audit.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\tool_hanger_audit.py",
+      "sha256": "72eec629aeece3a12992a57f1fd392a2ee0579d6a91ad920ae1e0c93f5968aed"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4\\source-snapshot\\vector_export.py",
+      "original_relative_path": "checks\\post-hook-r4\\source-snapshot\\vector_export.py",
+      "sha256": "86aa4a4dc693101e0726929b1a8bef11baabef5e01507624ed460b6f0f9eda60"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4-proof.audio-match.json",
+      "original_relative_path": "checks\\post-hook-r4-proof.audio-match.json",
+      "sha256": "7f88ef430f4d493044487dded704016d1ce4628ec177fa78ee43569be93f962e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4-proof.mp4",
+      "original_relative_path": "checks\\post-hook-r4-proof.mp4",
+      "sha256": "80a779f41f9c9589d4890004b373eb6c070d128f6eeed6ac5a91b9c51081c318"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4-proof.playback.json",
+      "original_relative_path": "checks\\post-hook-r4-proof.playback.json",
+      "sha256": "b3ceabbd70082f615f5afcabd55adf0db2eb5ec00a896b3d1de5fb3f53cb2da0"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\post-hook-r4-render.log",
+      "original_relative_path": "checks\\post-hook-r4-render.log",
+      "sha256": "fe3cd4a6e7025aa8d800630d8218d8d7265f06c66a8335212f7926996a7e6ac2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\proof-playback.json",
+      "original_relative_path": "checks\\proof-playback.json",
+      "sha256": "b53241bfe23b0b3e1523bd8cafa1886ad3a6505a871e59a984dea11bc81bae35"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\proof-sheet.jpg",
+      "original_relative_path": "checks\\proof-sheet.jpg",
+      "sha256": "cfc2328b77a94cc441b4c94312d848d051bf6b5ac70233aedbb59fb731c388ee"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\rail-grip-audit-r4-brace.log",
+      "original_relative_path": "checks\\rail-grip-audit-r4-brace.log",
+      "sha256": "cd2fb805e4ec71d5db1eeb36a7330da4123122ce6111a52477af34fa62cb0c89"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\rail-grip-audit-r4-interim-known-bad.json",
+      "original_relative_path": "checks\\rail-grip-audit-r4-interim-known-bad.json",
+      "sha256": "b409e6f50503b0ae7a11b97f5a8ebd90ca6c560563fd4b3ee6d108bca71fff33"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\rail-grip-audit-r4-interim-known-bad.log",
+      "original_relative_path": "checks\\rail-grip-audit-r4-interim-known-bad.log",
+      "sha256": "4df3253542cd1403085c2f1011305b04ad62cc5845104d66ffcee1021e04601f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\rail-grip-audit-r4.json",
+      "original_relative_path": "checks\\rail-grip-audit-r4.json",
+      "sha256": "baedbc423fb56580d431cba72671d8c3ef3353998e32126ccf4c75bd07c85f69"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\rail-grip-audit-r4.log",
+      "original_relative_path": "checks\\rail-grip-audit-r4.log",
+      "sha256": "a9077f3ff54779ab3e8d86d3303c6cdd60615ea245bcbf196edd1e9ae158aae3"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\ray-108.jpg",
+      "original_relative_path": "checks\\ray-108.jpg",
+      "sha256": "d40948daa85e3e942762491c8308298b718ce765aefa5eb474b9556979076d05"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\ray-154.jpg",
+      "original_relative_path": "checks\\ray-154.jpg",
+      "sha256": "cd751a329e28e5c6a6b6a0e113dc1e71319a5d82bb450f7e627b294753c80295"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\ray-24.jpg",
+      "original_relative_path": "checks\\ray-24.jpg",
+      "sha256": "8a786f8dcb268ed4486d16020c0c89d5b140bf63e87c805ce51145ace35dae41"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\rebuild-check.json",
+      "original_relative_path": "checks\\rebuild-check.json",
+      "sha256": "1d50e7ca11ec8871f0c28e57423ffe757ea7b6463ed3b3ceea68ef9e24a8522a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\receipts-manifest.json",
+      "original_relative_path": "checks\\receipts-manifest.json",
+      "sha256": "ce0726b1ef6081351ed873f464343ca94e1be55998fe11f386191f90233cfcf6"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\references\\r5\\character-design-reference-preview.png",
+      "original_relative_path": "references\\r5\\character-design-reference-preview.png",
+      "sha256": "08ee2c12357ec1d63d7b436ea76c845236824729d5ea79f5d503615f8e839610"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\references\\r5\\character-design-reference.png",
+      "original_relative_path": "references\\r5\\character-design-reference.png",
+      "sha256": "08ee2c12357ec1d63d7b436ea76c845236824729d5ea79f5d503615f8e839610"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\references\\r5\\provenance.json",
+      "original_relative_path": "references\\r5\\provenance.json",
+      "sha256": "55aa2152b76bff385cc0b924308446b77a3862ced3486ac742439f3fbb55d4bf"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\references\\r5\\REFERENCE-RECEIPT.md",
+      "original_relative_path": "references\\r5\\REFERENCE-RECEIPT.md",
+      "sha256": "5557c7e2959bb888d62184889a3cd8654e0d7b045c362b4d347e2cdf3933ad32"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\render_post_hook_evidence.py",
+      "original_relative_path": "checks\\render_post_hook_evidence.py",
+      "sha256": "4f5085cb9e240d9387ad165249b5f5ff0fecb54f9dc11469812654102770c7c4"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\sample-024.jpg",
+      "original_relative_path": "checks\\sample-024.jpg",
+      "sha256": "ea3f62ba47547e109f1ad402a384d611ba7c899d1525f4dbfa27e38bf7bd92f8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\sample-108.jpg",
+      "original_relative_path": "checks\\sample-108.jpg",
+      "sha256": "f56de665bd6b1fda6e2ffcdba1dca2731c894ac17588ef1e623bda100c42f92b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\sample-154.jpg",
+      "original_relative_path": "checks\\sample-154.jpg",
+      "sha256": "0c91f718242521175221672a88aec9c53e69d336fb94120b799ba33c8f081bf8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\sample-223.jpg",
+      "original_relative_path": "checks\\sample-223.jpg",
+      "sha256": "d489ec65d9b09ec46f577ba73378a544f71588554d6bec596c85c159caf02f26"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\sample-305.jpg",
+      "original_relative_path": "checks\\sample-305.jpg",
+      "sha256": "6bda462c19a783fa76aeb131a71735b17e419478cdc32ff9b5de757df1c2446e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\sample-342.jpg",
+      "original_relative_path": "checks\\sample-342.jpg",
+      "sha256": "f44af09fb0e7a18cdd6f360228197041987951bcfb4cf524c4dc2a73b62c2444"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\sample-380.jpg",
+      "original_relative_path": "checks\\sample-380.jpg",
+      "sha256": "28b2578a7f74adfa17c5dc0fb1a12df40c96da9bf23c06fe42a10b1bbeefd9fb"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scene-qa-actors-r3.log",
+      "original_relative_path": "checks\\scene-qa-actors-r3.log",
+      "sha256": "12f5f25413fa3e0a2c5d56ef85f7164bc900050e18856ab40b7cf56ed503a64a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scene-qa-r3-contact-tangency-failure.json",
+      "original_relative_path": "checks\\scene-qa-r3-contact-tangency-failure.json",
+      "sha256": "425eec7d0b9b4a922e4cf2dee8b492995ca3c92e4ebcbabe18edfc188be81cdc"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scene-qa-r3-contact-tangency-failure.log",
+      "original_relative_path": "checks\\scene-qa-r3-contact-tangency-failure.log",
+      "sha256": "1c250eee1a6dd31f5aadf62335e975809adca0639561c3086e21c30594078aaf"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scene-qa-r3.json",
+      "original_relative_path": "checks\\scene-qa-r3.json",
+      "sha256": "6dc99883a67e017dc9d336eabf5af48b276e385255b2b11f88a6fb069f5233c9"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scene-qa-r4-all.log",
+      "original_relative_path": "checks\\scene-qa-r4-all.log",
+      "sha256": "c82e16e37fcc4c94e61ab3d893a44821a1a4c6cb5d32c62f869bb0761aec17bf"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scene-qa.json",
+      "original_relative_path": "checks\\scene-qa.json",
+      "sha256": "46487a2df374522e7d888e2def0ea2105ef1168500b8937c49bda426f3ec9b4b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scene_qa.py-invitation-r2c.log",
+      "original_relative_path": "checks\\scene_qa.py-invitation-r2c.log",
+      "sha256": "6699588aa0b08e3e33aa54f2a15c85fa702ccf1fe1a0362af3fcb31bafaf59a4"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\actor_evidence.py",
+      "original_relative_path": "scripts\\actor_evidence.py",
+      "sha256": "018e0610e46490d48b70c7d2cf82885de0f77557995c46f3281239dc12a50c9e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\audio.py",
+      "original_relative_path": "scripts\\audio.py",
+      "sha256": "b8a3815657086601fb81895d26d54e8b67d1a6fa63baf4d13c5698c02d6e366f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\audio_contact_audit.py",
+      "original_relative_path": "scripts\\audio_contact_audit.py",
+      "sha256": "0692f16a5713255844c4307fe780d8370a1e9847053cf78919ce4e8b49558e4f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\brace_evidence.py",
+      "original_relative_path": "scripts\\brace_evidence.py",
+      "sha256": "87e7cacd557ce47c9f035729799a84bb714ca98961b9e83eeed6b46b5739a87b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\build.py",
+      "original_relative_path": "scripts\\build.py",
+      "sha256": "2c0191883cc6b4dfffc7d7efd324b43851c602ce0569303db59ec2defe5049e2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\check_svg_budget.py",
+      "original_relative_path": "scripts\\check_svg_budget.py",
+      "sha256": "6d19088f78e55c0336591a9941ad442bb57a9fd2ab4ae0ed259a6b42a76bbf16"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\contact_audit.py",
+      "original_relative_path": "scripts\\contact_audit.py",
+      "sha256": "da544be06850107d474157e00ec41f2580fb8eb21a0487ca9aaee576a40c45eb"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\debug_brace.py",
+      "original_relative_path": "scripts\\debug_brace.py",
+      "sha256": "4b88b2a9400100649684508b911d5131691e0f91e69a1233953e157f6e8c564c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\debug_geometry_equivalence.py",
+      "original_relative_path": "scripts\\debug_geometry_equivalence.py",
+      "sha256": "3d1420b3906ede8cf77076b12e77e952df948bebafdce6266370c27fb2457605"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\deliver.py",
+      "original_relative_path": "scripts\\deliver.py",
+      "sha256": "41f2b8b6850e1d8eb497f494d364f60353172b00083b3a28aed146db39ef7793"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\eevee_test.py",
+      "original_relative_path": "scripts\\eevee_test.py",
+      "sha256": "20838daec1560a48be05ff7642da9f0f44f470b7e682d7b4da0e85555acccd34"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\encode_exit_proof.py",
+      "original_relative_path": "scripts\\encode_exit_proof.py",
+      "sha256": "5a2c548b655581be8e564f2814257d84761c08ec930340906fc45c9cd4b0f11d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\encode_exit_proof_48.py",
+      "original_relative_path": "scripts\\encode_exit_proof_48.py",
+      "sha256": "5fab1c17e561e01c599a93211b69b2ecaec73d0893fdaf35056bafb4d43b78a5"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\exit_proof.py",
+      "original_relative_path": "scripts\\exit_proof.py",
+      "sha256": "a0f39078bd882c128077ffb575957f7d158784cfba89d838286725b2eb5b96f2"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\exit_proof_extend.py",
+      "original_relative_path": "scripts\\exit_proof_extend.py",
+      "sha256": "492a3b3306da18c690867a3e4411f7f37dacb60f7ab7cdcff24667af5fdec13d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\final_proof_render.py",
+      "original_relative_path": "scripts\\final_proof_render.py",
+      "sha256": "c87b8cccf6f1aec383caee4dbb45cb95618df2d86321f1ee4ed0d402670a0d92"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\grip_audit.py",
+      "original_relative_path": "scripts\\grip_audit.py",
+      "sha256": "8e8e929619747fb4debb6603d1767f2151707a6b3f5ff285dfea964b677f84e7"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\hanger_evidence.py",
+      "original_relative_path": "scripts\\hanger_evidence.py",
+      "sha256": "aef283a248044ddd1ace8973e0da2757af78e60c861d442d647c17f3f0ec0f6f"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\hem_audit.py",
+      "original_relative_path": "scripts\\hem_audit.py",
+      "sha256": "5c83627135aaf1dff109593fa389aee76944c536522e15f978415880f3cd577a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\late_leg_proof.py",
+      "original_relative_path": "scripts\\late_leg_proof.py",
+      "sha256": "6d63eda45ce818f2b4d49040173f87ea559e17459eb35991b5d1fb07f4e5cd56"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\motion_audit.py",
+      "original_relative_path": "scripts\\motion_audit.py",
+      "sha256": "68759018825e97bc95f4f547b04a922a8a2ca57fbfc9aaf8a2651bad11be117b"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\proof.py",
+      "original_relative_path": "scripts\\proof.py",
+      "sha256": "c56fff15058c003b4820169c865e04707c41de3cf25f71925b19439305ab21e8"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\rebuild_verify.py",
+      "original_relative_path": "scripts\\rebuild_verify.py",
+      "sha256": "9e09308750434aec69487694c754a6f32fd27544a131d706dc17d42d3c7f0cd9"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\render.py",
+      "original_relative_path": "scripts\\render.py",
+      "sha256": "40c4f39a47759eb35f924073a612edc9ea0af57bbecf012e4f5a78b0145aff00"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\render_state_audit.py",
+      "original_relative_path": "scripts\\render_state_audit.py",
+      "sha256": "a7144b9fb5fb950715589042d5703f21926b59f706b23508a68cdc1b3aec4f41"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\scene_qa.py",
+      "original_relative_path": "scripts\\scene_qa.py",
+      "sha256": "0ed7ca6cf98bbcdda88f3b19d5c0435171433f57935de5da22d152f5d2923420"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\self_contact_audit.py",
+      "original_relative_path": "scripts\\self_contact_audit.py",
+      "sha256": "46e7c3aa8bc5e683561f73c38e73daa9fd82060656af6a3cfeb45e1fa66eb314"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\tool_hanger_audit.py",
+      "original_relative_path": "scripts\\tool_hanger_audit.py",
+      "sha256": "72eec629aeece3a12992a57f1fd392a2ee0579d6a91ad920ae1e0c93f5968aed"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\scripts\\vector_export.py",
+      "original_relative_path": "scripts\\vector_export.py",
+      "sha256": "86aa4a4dc693101e0726929b1a8bef11baabef5e01507624ed460b6f0f9eda60"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\source-r2b\\build.py",
+      "original_relative_path": "checks\\source-r2b\\build.py",
+      "sha256": "89f86c0dc51c357bd98e64bff9728ff6ce357c859b849c7692ada3bdf173d1a3"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\svg\\theatre.png",
+      "original_relative_path": "svg\\theatre.png",
+      "sha256": "fc1384e29c601c2ec28ceb8d9c59337c775eec4e7744e6cf22d3ec683c81bd72"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\svg\\theatre.svg",
+      "original_relative_path": "svg\\theatre.svg",
+      "sha256": "4be507bbf9997d4374a031f9253ddce51a1775a398692c2a755d03b0b819ed7c"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\svg-budget.json",
+      "original_relative_path": "checks\\svg-budget.json",
+      "sha256": "790d769b9c61828c7c7adee47b66f05fb536ab777d2a635c01c1c28b7cdb812a"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\svg-structure.json",
+      "original_relative_path": "checks\\svg-structure.json",
+      "sha256": "7248877e5777f35fb5024b2672d9505cbf11a38601b6d39c1f784ebdf0ef6488"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\tool-hanger-r4-current.json",
+      "original_relative_path": "checks\\tool-hanger-r4-current.json",
+      "sha256": "afab96ce97d7c2ffe1aa8d4d568378250a4ad6b13241a0544b3377101ddb514d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\tool-hanger-r4-current.log",
+      "original_relative_path": "checks\\tool-hanger-r4-current.log",
+      "sha256": "308e294054799ac927c328fddee35a378c7d7324aa8983f2a364f32c07f4a732"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\tool-hanger-r4-first-fit-failure.json",
+      "original_relative_path": "checks\\tool-hanger-r4-first-fit-failure.json",
+      "sha256": "cc128c8baf86fe1d8db00e391857ca48f4b999eb359d8fc9681c68f684336663"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\tool-hanger-r4-first-fit-failure.log",
+      "original_relative_path": "checks\\tool-hanger-r4-first-fit-failure.log",
+      "sha256": "750e85554390844f207fb02fda819b2ecbd0d09e65350ec2684927487c29b3b9"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\tool-hanger-r4-known-bad.json",
+      "original_relative_path": "checks\\tool-hanger-r4-known-bad.json",
+      "sha256": "0022c8d17d47e00300089f61f9c6902e649d73b977a7cc608ea7fd60545b3326"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\tool-hanger-r4-known-bad.log",
+      "original_relative_path": "checks\\tool-hanger-r4-known-bad.log",
+      "sha256": "08b2d6e5d2edefb9e62bd529313278583b37c5fa333f6d17148afbcd0ac6ab36"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\tool-hanger-r4-second-fit-failure.json",
+      "original_relative_path": "checks\\tool-hanger-r4-second-fit-failure.json",
+      "sha256": "4dae4783801677eb9fe9219c0e709afe5a8a91c0112ce37a9ae26bcada40e8e9"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\tool-hanger-r4-second-fit-failure.log",
+      "original_relative_path": "checks\\tool-hanger-r4-second-fit-failure.log",
+      "sha256": "7db56c19509c72b83d8447649bb97a11e81b4412b0077a7a06efd653d97911d7"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\tool-hanger-r4-third-fit-failure.json",
+      "original_relative_path": "checks\\tool-hanger-r4-third-fit-failure.json",
+      "sha256": "7d258a2d89386da39fba6899130c0a9e6b829f0e80837df8acc53d4a35d78a0e"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\tool-hanger-r4-third-fit-failure.log",
+      "original_relative_path": "checks\\tool-hanger-r4-third-fit-failure.log",
+      "sha256": "6dec312b3da8233def9e3988837b0786362997b67386c4f1b99d2da648e1da6d"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\tool-versions.json",
+      "original_relative_path": "checks\\tool-versions.json",
+      "sha256": "272092efc832655aad3f3caf4d92b0bb04d07de34730912b078aaecef58d25bb"
+    },
+    {
+      "snapshot_path": "checks\\snapshots\\r5-before-character-reconstruction\\WORKORDER-r5.md",
+      "original_relative_path": "checks\\WORKORDER-r5.md",
+      "sha256": "c82d688c01c0ed75600433d8a74cc461e849f9bd25f9b4146fcef9d483814a9a"
+    }
+  ]
+}

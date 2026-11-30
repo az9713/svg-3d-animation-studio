@@ -1,0 +1,21 @@
+{
+  "artifact": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\exit-native-cpu-r4.mp4",
+  "frame_range": [
+    308,
+    344
+  ],
+  "decoded_frames": 37,
+  "fps": 24,
+  "width": 640,
+  "height": 360,
+  "duration_s": 1.541667,
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "cached_mix_excerpt_start_s": 12.791666666666666,
+  "cached_mix_excerpt_duration_s": 1.5416666666666667,
+  "full_decode_passed": true,
+  "render_backend": "CPU Cycles, 3 threads, 4 samples, film camera",
+  "native_sha256": "9466cd6d8ad749bf5298b1baec3a914a666d8d48d992a71dc960b0ff4116586f",
+  "video_sha256": "a2edd1881aab96fba8d3fc1fc2062be16ff079e4d98fe1534a8068ea1eb177ad",
+  "scope": "Partial exit proof only; no full-film render."
+}

@@ -1,0 +1,699 @@
+{
+  "version": "f1ab-before-physical-reblock",
+  "native_sha256": "f1abf6ef34a50c0de8e54e694eb99de2068207fb1127bc2a90f9fc2393984e9e",
+  "status": "FAILED CONTROL - no physical, artistic or full-film approval",
+  "scope": "Complete current native/source/SVG/pinned-reference/local-scaffold/cached-mix/control-receipt snapshot. Experiment artifacts are bound by immutable external path/hash below. Existing older r4/r5 controls remain in their own version folders.",
+  "snapshot_root": "checks\\r5-failed-controls\\f1ab-before-physical-reblock",
+  "files": [
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\asset-sources\\makehuman-core\\base.obj",
+      "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+      "bytes": 1749303
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\asset-sources\\makehuman-core\\LICENSE.ASSETS.md",
+      "sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c",
+      "bytes": 6962
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\asset-sources\\makehuman-core\\provenance.json",
+      "sha256": "2ee8c9e4258a6e644340926e7d8d3de2d13d99ccfdd32ec240c309f50feb5c88",
+      "bytes": 1539
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\asset-sources\\makehuman-core\\rig.default.json",
+      "sha256": "8b949de35c2dd70dbb5094e57a8586c3b9a9f650775a293212581a8f67be6797",
+      "bytes": 126355
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\asset-sources\\makehuman-core\\weights.default.json",
+      "sha256": "154b866774a8c2b055a8e86419f22a87b76c60440fdcb70bcb78345f00924e89",
+      "bytes": 5034981
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\audio\\contacts.json",
+      "sha256": "ed60890e0610291136f3acd6691f80ce2a482702d57100718bb5fc810b7369aa",
+      "bytes": 2490
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\audio\\mix.wav",
+      "sha256": "0efa7fe0ef0d30513021adcd8b8cf6054ef0b14dd213c8ef8c66ad519f6a09ac",
+      "bytes": 3072044
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\audio-contact-audit-r5.json",
+      "sha256": "8ecf796ccbacd87b5b8f20070a7a12e0b16d2c4c813aca2217be0b019d1a6d3f",
+      "bytes": 5286
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\exit-trajectory-solve-r5.json",
+      "sha256": "36bfad70c9d26507d2d907b9bff2f099780fd09e6357f669cd666aeb6158eb97",
+      "bytes": 144921
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\hem-contact-r5-r5-inspection.json",
+      "sha256": "c87e45c315db1c4723da749096c6953ab3ca866e60d8bc4fe07aafa1233f6f98",
+      "bytes": 1079
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\r5-audit-execution.json",
+      "sha256": "9623fe9173e2e4ee8de8cd136656402691c71137206a95559d8be3511861f80b",
+      "bytes": 350
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\r5-body-self-contact.json",
+      "sha256": "f1b1dc4cf2f820c3bbd0525352aeaa97f8c1eb0307fef24f875bbe499fa623e5",
+      "bytes": 189404
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\r5-construction.json",
+      "sha256": "7a43355437a0a7a86d64349ba4781ab9db70f97c48a4ef55e59fd5b11b705cba",
+      "bytes": 1755
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\r5-frozen-version-index.json",
+      "sha256": "a4dbb0db4b083043c9658e17107835de229fd8a7754f6adea6e3bbe6065b56b4",
+      "bytes": 144183
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\r5-joint-orientation-audit.json",
+      "sha256": "9148f0efa26b0a747b2b7f05c87da8e6fdd8b70db7cf05b0f4f752313fe4c6ba",
+      "bytes": 8106179
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\r5-located-body-self-contact.json",
+      "sha256": "66d12228b23611434baa96c23e1f148775fdfe59cf739093408f3237189a34cc",
+      "bytes": 237622
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\r5-segment-invariance-audit.json",
+      "sha256": "585fcdefe3ca8878d23a602ef72581acdf8a3b229c56041367e8e2a6d266ecb8",
+      "bytes": 2817677
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\r5-skin-topology-components.json",
+      "sha256": "c2aaa0258f466cde29751146a57a6ee5583c3a67c2061701e80c74c70264bc78",
+      "bytes": 703
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\rail-grip-audit-r5-r5-inspection.json",
+      "sha256": "4afeabd677888307294160ab47945c0e6fab430b1c4d3cc18caacfb14b0211e4",
+      "bytes": 60745
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\checks\\tool-hanger-r5-r5-inspection.json",
+      "sha256": "403b441db75d532ba260eae9b3f15b17c2ca69c8c3e2d5e6e099a442281f7dc4",
+      "bytes": 34525
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\One More Tap.blend",
+      "sha256": "f1abf6ef34a50c0de8e54e694eb99de2068207fb1127bc2a90f9fc2393984e9e",
+      "bytes": 5327803
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\PHYSICAL-ACCEPTANCE.md",
+      "sha256": "43a45a2ddc4b3dbc548d0327b4b6a609ff81b29448978df939d561cb21499069",
+      "bytes": 3807
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\references\\r5\\character-design-reference-preview.png",
+      "sha256": "08ee2c12357ec1d63d7b436ea76c845236824729d5ea79f5d503615f8e839610",
+      "bytes": 2059425
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\references\\r5\\character-design-reference.png",
+      "sha256": "08ee2c12357ec1d63d7b436ea76c845236824729d5ea79f5d503615f8e839610",
+      "bytes": 2059425
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\references\\r5\\provenance.json",
+      "sha256": "55aa2152b76bff385cc0b924308446b77a3862ced3486ac742439f3fbb55d4bf",
+      "bytes": 948
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\references\\r5\\REFERENCE-RECEIPT.md",
+      "sha256": "5557c7e2959bb888d62184889a3cd8654e0d7b045c362b4d347e2cdf3933ad32",
+      "bytes": 3188
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\__pycache__\\actor_evidence_r5.cpython-313.pyc",
+      "sha256": "fa11dfe42c4ab4c36d84c8328ffbe882b9e863b0ff59c89c5714f4635a275d4c",
+      "bytes": 10034
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\__pycache__\\build.cpython-313.pyc",
+      "sha256": "857d496ee06a1bd8dd26ec554535cb3d3462a498016c259e8b789f4bb3b8b11f",
+      "bytes": 73960
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\__pycache__\\contact_audit_r5.cpython-313.pyc",
+      "sha256": "50f181506cf4133b83d409ae3a60b66fe1c9a276a638209d2875a354d89bb470",
+      "bytes": 19039
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\__pycache__\\joint_evidence_r5.cpython-313.pyc",
+      "sha256": "5f746e9f6ea8243dd2cd34ca3bae114a93d576dc27fca570954266b4d8ddcd41",
+      "bytes": 5990
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\__pycache__\\joint_orientation_audit_r5.cpython-313.pyc",
+      "sha256": "dc659b545d45273e07f9c40a4ebc4e747c89f9180de50dc336043ea5a03f29c7",
+      "bytes": 13152
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\__pycache__\\rebuild_verify.cpython-313.pyc",
+      "sha256": "aff66b05f63ee12254a2077e9ae29c65aef4b4b85c43a27330e093fd98373bd9",
+      "bytes": 5644
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\__pycache__\\reconstruct_r5.cpython-313.pyc",
+      "sha256": "8133d01bc3ec3ba5e72ce67823a8fe02c7f65e643ea1fc802675f44acfe03fc2",
+      "bytes": 50071
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\action_slot_wrist_r5.py",
+      "sha256": "e21ba0b7d7883dbdfea3ade8f6f355c349440363f8eb6861918ef099206dfaa2",
+      "bytes": 635
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\actor_evidence.py",
+      "sha256": "018e0610e46490d48b70c7d2cf82885de0f77557995c46f3281239dc12a50c9e",
+      "bytes": 2621
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\actor_evidence_r5.py",
+      "sha256": "fb7fe0d171f13fdcfb243c5b2f8565b3f7d690617b112c0c8a38ebe6ed4598e0",
+      "bytes": 4154
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\actual_brace_fit_r5.py",
+      "sha256": "0d112f42dfdc1b94c7b1b705eb6962c69c3ee6bdfcd2ee482c96d9956b2b74da",
+      "bytes": 3077
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\add_hand_views_r5.py",
+      "sha256": "6f355f00c2b7dfc8408641504a02d9a262888b6375c822c960b7dbdec4eca5bb",
+      "bytes": 517
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\anatomical_poles_r5.py",
+      "sha256": "ca48de55a53c653d6f0f2cc67f338d393079ec61aa311e4be671537159b9b63b",
+      "bytes": 2686
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\audio.py",
+      "sha256": "b8a3815657086601fb81895d26d54e8b67d1a6fa63baf4d13c5698c02d6e366f",
+      "bytes": 4008
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\audio_contact_audit.py",
+      "sha256": "0692f16a5713255844c4307fe780d8370a1e9847053cf78919ce4e8b49558e4f",
+      "bytes": 1335
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\audio_contact_audit_r5.py",
+      "sha256": "31dd236e77de97ff030bab2a4a6e72ca6b616b6fb7282c57855cde771bbe9d18",
+      "bytes": 1335
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\bind_audits_r5.py",
+      "sha256": "5d0c3519b983f87cf648f284f0cc8075dd863320831ac2802fc265bcbfb22fe7",
+      "bytes": 1082
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\bone_basis_r5.py",
+      "sha256": "0c878ea16c0cf26d40d57f3c244d64bd76f8116e1c179d915ae71f256690c84d",
+      "bytes": 1606
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\bounded_audit_evaluation_r5.py",
+      "sha256": "377cd16c1cbff9c752cc77256a8b38b4d93e59352c584ca01baae46834c50e07",
+      "bytes": 1009
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\brace_evidence.py",
+      "sha256": "87e7cacd557ce47c9f035729799a84bb714ca98961b9e83eeed6b46b5739a87b",
+      "bytes": 2002
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\build.py",
+      "sha256": "fe131028d0da37a528973463092527237c77e39888d645b7222ff7bc2bde5a25",
+      "bytes": 34960
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\check_svg_budget.py",
+      "sha256": "6d19088f78e55c0336591a9941ad442bb57a9fd2ab4ae0ed259a6b42a76bbf16",
+      "bytes": 2504
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\complete_control_snapshot_r5.py",
+      "sha256": "ab4f5e16feede17bf0b1520b0686d84a3b8af756cf1107a74909c00088fbeb78",
+      "bytes": 2395
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\construction_controls_r5.py",
+      "sha256": "34c0efb1658197779c7d6a7d48430c4e01d87dbf499ec38fc42432454e53c402",
+      "bytes": 491
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\contact_audit.py",
+      "sha256": "da544be06850107d474157e00ec41f2580fb8eb21a0487ca9aaee576a40c45eb",
+      "bytes": 6548
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\contact_audit_r5.py",
+      "sha256": "eff0f1af01f96927be84a5a6c35183ec4174362047db2fc059e4170c3b8fa9e1",
+      "bytes": 7557
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\correct_joint_framing_r5.py",
+      "sha256": "de8e184b4432f89392f54dd226fb122fccc5878c21f40e21d28ea1fae9da8625",
+      "bytes": 448
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\debug_ankles_r5.py",
+      "sha256": "7865de2adafaf8e3c1f769a23eff703e4c331cedafb219d38287ced67e70f25e",
+      "bytes": 521
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\debug_brace.py",
+      "sha256": "4b88b2a9400100649684508b911d5131691e0f91e69a1233953e157f6e8c564c",
+      "bytes": 1365
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\debug_control_r5.py",
+      "sha256": "b548bddc7aadeea797f666cb0ac0eb27b8e2d7d004d878a96e4e2586d726b525",
+      "bytes": 607
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\debug_geometry_equivalence.py",
+      "sha256": "3d1420b3906ede8cf77076b12e77e952df948bebafdce6266370c27fb2457605",
+      "bytes": 1156
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\debug_native_joint_r5.py",
+      "sha256": "52b1e67bfdd2168f9cb50ba17a851bad29a0823189a3754176a3e964ac4ee272",
+      "bytes": 520
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\deliver.py",
+      "sha256": "41f2b8b6850e1d8eb497f494d364f60353172b00083b3a28aed146db39ef7793",
+      "bytes": 5741
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\directional_grips_r5.py",
+      "sha256": "9f7bc3cd99469503f4506c3025d96c0561316cd2d25c40ad050fbc8c07042fb0",
+      "bytes": 3054
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\eevee_test.py",
+      "sha256": "20838daec1560a48be05ff7642da9f0f44f470b7e682d7b4da0e85555acccd34",
+      "bytes": 304
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\efficient_contact_bake_r5.py",
+      "sha256": "9e25ecbf8c1f61fd26d9316154ebcfd335f34c6726e4ce9074c01f661e832136",
+      "bytes": 803
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\efficient_joint_audit_r5.py",
+      "sha256": "9826aa866177b367cf7de640d1aa13925e3913015c8aa16e1a3d5117d7825c9e",
+      "bytes": 626
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\encode_exit_proof.py",
+      "sha256": "5a2c548b655581be8e564f2814257d84761c08ec930340906fc45c9cd4b0f11d",
+      "bytes": 2393
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\encode_exit_proof_48.py",
+      "sha256": "5fab1c17e561e01c599a93211b69b2ecaec73d0893fdaf35056bafb4d43b78a5",
+      "bytes": 2731
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\encode_exit_proof_48_r5.py",
+      "sha256": "03970235c0549c905aca90db7104354a1258e027bd789fac5e1c3b8d67da0679",
+      "bytes": 2731
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\exit_proof.py",
+      "sha256": "a0f39078bd882c128077ffb575957f7d158784cfba89d838286725b2eb5b96f2",
+      "bytes": 569
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\exit_proof_extend.py",
+      "sha256": "492a3b3306da18c690867a3e4411f7f37dacb60f7ab7cdcff24667af5fdec13d",
+      "bytes": 571
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\experiment_corrective_skin_r5.py",
+      "sha256": "702f43a43bd5751d5e58d1d79c086c3fd8dfe3b113f6ff49aad4c8c242e8312b",
+      "bytes": 1339
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\experiment_makehuman_body_r5.py",
+      "sha256": "c4204e1e86d97733a653f8e712e20244d64fdb43710a2a9f3aefd3ba57b6d106",
+      "bytes": 6811
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\experiment_skin_variants_r5.py",
+      "sha256": "cb43dd8f8c577e483f98fc73e31bcabf8b538c2e02f2879ca9aefe4ff7d785a4",
+      "bytes": 1662
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\export_exit_solver_input_r5.py",
+      "sha256": "c15d69da6e173c43ca4a1b788c6e787e473daa74f865d06c729951d06093f212",
+      "bytes": 1460
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\extend_rebuild_r5.py",
+      "sha256": "068e04e6c523bf8b7ed5ef2e0503517dfdfdf58d526e0a20d8d5b8b6dd6a7fa1",
+      "bytes": 1372
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\final_proof_render.py",
+      "sha256": "c87b8cccf6f1aec383caee4dbb45cb95618df2d86321f1ee4ed0d402670a0d92",
+      "bytes": 1113
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\final_proof_render_r5.py",
+      "sha256": "e62f4c4aca9bd65a260fc81b3865a648f4d4df92a53d4c2888cadcc2239d31e0",
+      "bytes": 1113
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\fitted_skirt_r5.py",
+      "sha256": "7b0a6ada415f68eb4f0968b65da1dae5ee61f27d75c84bd67a84a29ed9e6b71d",
+      "bytes": 1954
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\fix_freeze_index_r5.py",
+      "sha256": "964844b3cca261c4c555a216852ae83d424fadfd66d579c3302e52f95a463520",
+      "bytes": 340
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\freeze_index_r5.py",
+      "sha256": "f37d9293cd868b353d870254e4562b1a4c721fdc9308f1675bf18d83f420656a",
+      "bytes": 1930
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\garment_joint_fit_r5.py",
+      "sha256": "fe8c3ba7217b92c42142e96ce5cbe1d6a87effd3c5d409da1962b5dd7891dc2c",
+      "bytes": 2289
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\grip_audit.py",
+      "sha256": "8e8e929619747fb4debb6603d1767f2151707a6b3f5ff285dfea964b677f84e7",
+      "bytes": 3066
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\grip_audit_r5.py",
+      "sha256": "5636ec326c8957c9b3e79c16d3e5c871d26bc579d3ac0b61b9b4f5704e37fde7",
+      "bytes": 3416
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\handedness_metadata_r5.py",
+      "sha256": "26528a6948af03b5df0ba5885af15aa93df376c7c55e0c7181265190f913cd0e",
+      "bytes": 496
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\hanger_evidence.py",
+      "sha256": "aef283a248044ddd1ace8973e0da2757af78e60c861d442d647c17f3f0ec0f6f",
+      "bytes": 1474
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\hem_audit.py",
+      "sha256": "5c83627135aaf1dff109593fa389aee76944c536522e15f978415880f3cd577a",
+      "bytes": 1029
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\hem_audit_r5.py",
+      "sha256": "723471799ceb38756dda556df3520a35ca561f7f81944f9dcd2f4cbba2fb80f1",
+      "bytes": 1257
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\joint_evidence_r5.py",
+      "sha256": "a966a4a87f4e9105042c320413077d6e5a087e8be944566bffb8919c2511d0d3",
+      "bytes": 2470
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\joint_orientation_audit_r5.py",
+      "sha256": "5e961c22aec49ef004631f37fffc17bd1a3acc676b24c05fbf8ef0dd65ebea6e",
+      "bytes": 7152
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\joint_preview_r5.py",
+      "sha256": "15163786e8aa60c24a99d97d354fc50f2d6e904e4bf3c0b671a8e93d66fcdc47",
+      "bytes": 783
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\joint_repair_r5.py",
+      "sha256": "83550a8850293ec5a10157c8c667e2f44d8b5918758e2a90152b8db515f61a7d",
+      "bytes": 922
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\last_joint_fit_r5.py",
+      "sha256": "5480e858975f6004caf044db38cb3e941994a76ca05cdefe58e0fc6676f474cc",
+      "bytes": 2767
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\late_leg_proof.py",
+      "sha256": "6d63eda45ce818f2b4d49040173f87ea559e17459eb35991b5d1fb07f4e5cd56",
+      "bytes": 1055
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\linear_native_r5.py",
+      "sha256": "f2a24de7ba62b1034aa7abe3417bcc91765989997b5303391648333e1af8d003",
+      "bytes": 409
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\localized_transfer_r5.py",
+      "sha256": "96990ba99fd2a9890641e7009f18a647c13b1a569c2cb1903342068f647ccdc0",
+      "bytes": 919
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\locate_self_contact_r5.py",
+      "sha256": "563a7e1d1e22598b7bd3dc052514f89112fb32f124ecb52429ede97bd822f681",
+      "bytes": 2356
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\motion_audit.py",
+      "sha256": "68759018825e97bc95f4f547b04a922a8a2ca57fbfc9aaf8a2651bad11be117b",
+      "bytes": 2145
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\optimize_contact_r5.py",
+      "sha256": "b3f4e72de08836b03e18a031240aaf6a77cc944e648df41060cf8dd8c65ac6dc",
+      "bytes": 1314
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\optimize_mesh_r5.py",
+      "sha256": "970f832207b48e4d3c88231f17b5fd7596b16cfba72fc43b23e6db46ed577856",
+      "bytes": 305
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\patch_r5_entry.py",
+      "sha256": "71ebd12f67fd61552b23ca2b62b7fbcc2be9470c4e7677dc54e7cdb04b35c47c",
+      "bytes": 1025
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\prepare_r5_checks.py",
+      "sha256": "3695322f1ae085068eb9795e9a326596756a74ae7185086e9d169e2cd3886688",
+      "bytes": 1540
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\proof.py",
+      "sha256": "c56fff15058c003b4820169c865e04707c41de3cf25f71925b19439305ab21e8",
+      "bytes": 2663
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\rebuild_verify.py",
+      "sha256": "dfa438453c550e57be52d0331309e6c38a266c241fd73fc0ce85897014f1888a",
+      "bytes": 4483
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\reconstruct_r5.py",
+      "sha256": "14cb55a92c922532384a02bdf9a7f6fd9abcd573a647db5c105f7b36865df9de",
+      "bytes": 24609
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\refine_r5.py",
+      "sha256": "cf56c77c587aa31e1204d184c5bcc0f2001d9ace9086cc5316475b04c6de59c5",
+      "bytes": 2780
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\render.py",
+      "sha256": "40c4f39a47759eb35f924073a612edc9ea0af57bbecf012e4f5a78b0145aff00",
+      "bytes": 834
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\render_state_audit.py",
+      "sha256": "a7144b9fb5fb950715589042d5703f21926b59f706b23508a68cdc1b3aec4f41",
+      "bytes": 3739
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\run_audits_r5.py",
+      "sha256": "e97fe9e3ba41b768b40751363d10a760f349ce6949be483d9860e1ceb292723a",
+      "bytes": 683
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\scene_qa.py",
+      "sha256": "0ed7ca6cf98bbcdda88f3b19d5c0435171433f57935de5da22d152f5d2923420",
+      "bytes": 518
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\segment_invariance_audit_r5.py",
+      "sha256": "5bb7d07fe58af8197479e539332137331d98c7d5ff6c6baae21ecdaa120f4c59",
+      "bytes": 3176
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\self_contact_audit.py",
+      "sha256": "46e7c3aa8bc5e683561f73c38e73daa9fd82060656af6a3cfeb45e1fa66eb314",
+      "bytes": 1638
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\self_contact_audit_r5.py",
+      "sha256": "58303983023a12b4ed23197ebfca59e3be05487ab24fcc5fbec9633e15ec4ea6",
+      "bytes": 2372
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\skin_topology_components_r5.py",
+      "sha256": "882fb8b75de6abbc6bfae9bc9ccd371df0720d6b13009d8a43c18a0c1138d9c2",
+      "bytes": 945
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\solve_exit_trajectory_r5.py",
+      "sha256": "0d686a43191c1fb9e66f404fa215ff467a9962e50de1a43554fa04dc2a3380d5",
+      "bytes": 6734
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\solver_json_r5.py",
+      "sha256": "0f98b324b690991b82e326c0ed857f079a735a5e00faf5c922911cdc4227763f",
+      "bytes": 381
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\support_schedule_r5.py",
+      "sha256": "e5d7d94b89cc89d3b54b47b1702bf096b7644cc056aaf5a3c8e60b525477574c",
+      "bytes": 1281
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\tool_hanger_audit.py",
+      "sha256": "72eec629aeece3a12992a57f1fd392a2ee0579d6a91ad920ae1e0c93f5968aed",
+      "bytes": 3065
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\tool_hanger_audit_r5.py",
+      "sha256": "66853b1b66d77bafe198c2e13980a202c9e0dd1bcb94effdbf7e3c63783a5c74",
+      "bytes": 3057
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\vector_export.py",
+      "sha256": "86aa4a4dc693101e0726929b1a8bef11baabef5e01507624ed460b6f0f9eda60",
+      "bytes": 1365
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\volume_skin_weights_r5.py",
+      "sha256": "6ec1f16ce0d296331d7fe4b13ab9145653978eff997356ca089882ca214a1152",
+      "bytes": 2764
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\scripts\\wrist_ankle_r5.py",
+      "sha256": "177338c873df747be969e9d8535586d3f4826fb3de6395ee28cd80f12e778996",
+      "bytes": 1282
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\svg\\theatre.png",
+      "sha256": "fc1384e29c601c2ec28ceb8d9c59337c775eec4e7744e6cf22d3ec683c81bd72",
+      "bytes": 91681
+    },
+    {
+      "path": "checks\\r5-failed-controls\\f1ab-before-physical-reblock\\svg\\theatre.svg",
+      "sha256": "4be507bbf9997d4374a031f9253ddce51a1775a398692c2a755d03b0b819ed7c",
+      "bytes": 1669
+    }
+  ],
+  "experiment_artifacts_do_not_overwrite": [
+    {
+      "path": "checks\\r5-experiments\\bendy6-corrective-receipt.json",
+      "sha256": "852c7e8c6a5e967a62309ee8278942c2c3c73c3c7084258c4960dbdbb958e30b",
+      "bytes": 271
+    },
+    {
+      "path": "checks\\r5-experiments\\bendy6-corrective-self-contact.json",
+      "sha256": "fdf3b1da1c0cec1f796d58c3a8d49eb940277bfcdff64c67207ffa741e7fc789",
+      "bytes": 168838
+    },
+    {
+      "path": "checks\\r5-experiments\\bendy6-corrective.blend",
+      "sha256": "12c27694e333f89300f7cb4ca83abb6b6010e894a262c2d50b3282d0d7678816",
+      "bytes": 5323104
+    },
+    {
+      "path": "checks\\r5-experiments\\bendy6-skin-receipt.json",
+      "sha256": "f257cdee0f1ec10aef21c2ad0077f6ed77180c7f23c857c832ecc622e64613f4",
+      "bytes": 265
+    },
+    {
+      "path": "checks\\r5-experiments\\bendy6-skin-self-contact.json",
+      "sha256": "abcd5f1b52418d32a184700b4154aaee77541323a325fb1de582bef116c8b195",
+      "bytes": 237090
+    },
+    {
+      "path": "checks\\r5-experiments\\bendy6-skin.blend",
+      "sha256": "c2a3232606deae0b7ba614bd52a459803fc6d838080444807f688b577b68d9d2",
+      "bytes": 5322917
+    },
+    {
+      "path": "checks\\r5-experiments\\corrective-self-contact.json",
+      "sha256": "d277f364db28b5f2e835df1c21cd8bf1f1271a04ce5e61fff0f7a8f4d7afef6c",
+      "bytes": 168997
+    },
+    {
+      "path": "checks\\r5-experiments\\corrective-skin-receipt.json",
+      "sha256": "a5254606924f18c650eef11bc2d7dd963bfda6b59754d470a55af46e62e4689f",
+      "bytes": 1001
+    },
+    {
+      "path": "checks\\r5-experiments\\corrective-skin.blend",
+      "sha256": "b24889b86893f62990fc0f404d5453650d72cfd1943220911340b71d2cea6aed",
+      "bytes": 5322826
+    },
+    {
+      "path": "checks\\r5-experiments\\linear-skin-receipt.json",
+      "sha256": "2c95a193d3f4abc82d7e62a4d927b33d38f9a2381549574baaf01b6a7a19af9a",
+      "bytes": 265
+    },
+    {
+      "path": "checks\\r5-experiments\\linear-skin-self-contact.json",
+      "sha256": "a71fc5c9eb8c07cc4328478b38848e335a5b5520657ee3b978a502d7fb083c49",
+      "bytes": 287212
+    },
+    {
+      "path": "checks\\r5-experiments\\linear-skin.blend",
+      "sha256": "640d1054659ce30a50336d49bbf20b634cd0c42de9744beee4bde7762fc3c45c",
+      "bytes": 5322918
+    },
+    {
+      "path": "checks\\r5-experiments\\makehuman-body-scaffold-map.json",
+      "sha256": "f744f8432ccab8f5e493cf58fd6fb408265e71e6ae19982a1b241f6eebec8330",
+      "bytes": 121055
+    },
+    {
+      "path": "checks\\r5-experiments\\makehuman-body-scaffold.blend",
+      "sha256": "52b6a151a099e2ac67987440d6b41c42daa13628d96456d627c45d45eebe32bc",
+      "bytes": 3380436
+    },
+    {
+      "path": "checks\\r5-experiments\\makehuman-body-self-contact.json",
+      "sha256": "e9cdc87508b8da4824962c2969bb4c6a47dc1d83e82a7545fa188ee925cc2826",
+      "bytes": 270132
+    }
+  ],
+  "known_failures": {
+    "joint_orientation_screens": 4,
+    "segment_invariance_samples": 3049,
+    "maximum_reach_excess_m": 0.6294577086219235,
+    "new_skin_self_intersections": "unresolved; located-pair receipts retained",
+    "new_rail_contacts": "failed; stale transform correction needs new native audit"
+  },
+  "long_job_status": "No live solver/render/audit job at snapshot time. Last coupled SLSQP hit iteration limit; JSON numpy-bool serialization failed. Raw log preserved; serializer corrected and checkpoint saving added; no candidate adopted."
+}

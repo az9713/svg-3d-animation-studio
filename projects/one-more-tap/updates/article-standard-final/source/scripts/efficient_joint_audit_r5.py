@@ -1,0 +1,3 @@
+from pathlib import Path
+p=Path('scripts/joint_orientation_audit_r5.py');s=p.read_text().replace("D=Path(__file__).resolve().parents[1];S=bpy.context.scene;rows=[];failures=[];skin=[];TOL=.005", "D=Path(__file__).resolve().parents[1];S=bpy.context.scene;rows=[];failures=[];skin=[];TOL=.005\n# Hand aperture booleans do not change armature landmarks or the four body skins measured here.\n# Their actual evaluated contact surfaces are tested in the separate rail/contact audits.\nfor ob in bpy.data.objects:\n for mod in ob.modifiers:\n  if mod.name=='Fitted opposing grip aperture':mod.show_viewport=False")
+p.write_text(s)

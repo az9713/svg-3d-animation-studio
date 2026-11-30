@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "projects": 7,
+  "indexed_members_verified": 7885,
+  "all_release_archives_crc_and_member_hashes_verified": true,
+  "public_native_equivalence_passed": 7,
+  "earlier_five_project_inventories_verified_paths": 3527,
+  "earlier_story_films_verified": 2,
+  "earlier_anthology_verified": 10,
+  "site": {
+    "html_documents": 120,
+    "local_links_and_assets": 1803,
+    "passed": true
+  },
+  "privacy": {
+    "passed": true,
+    "projects": 7,
+    "git_files_scanned": 3322,
+    "git_payload_bytes_scanned": 1103977052,
+    "native_blend_files_decompressed_and_scanned": 28,
+    "compressed_metric_records_scanned": 8831239,
+    "email_contact_literals_found": 0,
+    "python_matrix_operator_literals_preserved": 4,
+    "known_workstation_identities_absent": true,
+    "private_home_paths_and_account_references_absent": true,
+    "credential_signatures_and_literal_key_fields_absent": true,
+    "raster_metadata_removed_by_export": true,
+    "release_member_hashes_verified_separately": true,
+    "scope": "Sanitized exports only. No environment/key files read or exported; original frozen records are unchanged."
+  },
+  "unchanged_final_movie_sha256": {
+    "lantern-shoal": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+    "ocean-downstairs": "6dd9e776375d9b07b780a42b5a87d8c8154e71af8ceb1301d6dfc4641671cd77",
+    "open-wide": "fb0b60e3cd391f3168ceab66b87e837ae65e42823eb1fe724a56114cc37ca3b1",
+    "one-more-tap": "1ce4b6d59ed95e7d70c6b59b8a769ad27b3c91c5162bbfb7d5569e3656b0b9ea",
+    "chance-of-fingers": "ded1a1514a7dc927c334efa442cf733e41f64fee756ecdc5caab28360e74c274",
+    "the-last-desk-lamp": "1934b4630e09781c7c9032c307e38197eb8587c8c4d2e2281ee714840408be86",
+    "one-counterweight-short": "c6544cfeb9b4f8495a13dc68bf72c2e29fd47e593ae7e41db6e8f0ddd83e4d69"
+  },
+  "scope": "Publication validation of exact final movies and sanitized source copies. No new creative work, full source rebuild, perceptual audio acceptance or universal physics pass is claimed."
+}

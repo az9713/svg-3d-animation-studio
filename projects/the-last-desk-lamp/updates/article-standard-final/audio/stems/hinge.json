@@ -1,0 +1,11 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "A small vintage brass desk lamp arm gently uncoils and settles on a hinge, quiet brass spring with a felt stop, no music.",
+    "duration_seconds": 2.0,
+    "prompt_influence": 0.82
+  },
+  "sha256": "0b67c0e8b2ee2791387a007e3624f600625e7203d28ca1bf5d0388eb2906ac0f"
+}

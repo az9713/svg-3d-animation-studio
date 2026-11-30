@@ -1,0 +1,46 @@
+{
+  "scope": "Historical original baseline vs final capped iteration; diagnostic framing/materials differ, no artistic score. Original and intermediate failed editions stay preserved.",
+  "before_native_sha256": "d46b52a6dbdd13527f6faa3e41e49900a4d092ab57b0ba694b682c6caf9a63a7",
+  "after_native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "rows": [
+    {
+      "frame": 88,
+      "view": "front",
+      "before": {
+        "path": "fingers-088-front-clay.png",
+        "sha256": "fb41be558b73109969e65a4b51da1c5ac29fa4b8bf3473cecd04b4a2e5daecd3",
+        "frozen_origin_relative_to_film": "checks/joint-orientation/before/renders/fingers-088-front-clay.png"
+      },
+      "after": {
+        "path": "../final-review/renders/forecaster-88-front.png",
+        "sha256": "ac42ec5782fb7f6f8ca8085e5264715830c68a9a5236fc66df2209812fdf9d9a"
+      }
+    },
+    {
+      "frame": 88,
+      "view": "side",
+      "before": {
+        "path": "fingers-088-side-clay.png",
+        "sha256": "aed754039b55c5434b208965ac860f05c62004bb6a20821afd180253fb205a01",
+        "frozen_origin_relative_to_film": "checks/joint-orientation/before/renders/fingers-088-side-clay.png"
+      },
+      "after": {
+        "path": "../final-review/renders/forecaster-88-side.png",
+        "sha256": "38c6d2f9415af82aee9eedddf677a08a774f6829d78ddd86e583659c3eef36db"
+      }
+    },
+    {
+      "frame": 88,
+      "view": "rear",
+      "before": {
+        "path": "fingers-088-rear-clay.png",
+        "sha256": "891cdcd6bc7a962ab6729068db0f977c184ffa2e0275b8fbc6d0fee68dca2d4c",
+        "frozen_origin_relative_to_film": "checks/joint-orientation/before/renders/fingers-088-rear-clay.png"
+      },
+      "after": {
+        "path": "../final-review/renders/forecaster-88-rear.png",
+        "sha256": "e367414f61fb632b5fbcd6eccb76f9936be1c0beceae0a8ee60f49b9b7bf6f85"
+      }
+    }
+  ]
+}

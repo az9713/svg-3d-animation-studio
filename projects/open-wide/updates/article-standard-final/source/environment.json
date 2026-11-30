@@ -1,0 +1,24 @@
+{
+  "python": "3.13.5",
+  "platform": "Windows",
+  "Blender": "5.3.0",
+  "required_source_packages": {
+    "svgpathtools": "1.8.0",
+    "playwright": "1.57.0",
+    "Pillow": "11.0.0"
+  },
+  "optional_finishing_packages": {
+    "svgpathtools": "1.8.0",
+    "playwright": "1.57.0",
+    "Pillow": "11.0.0",
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "opencv-python": "4.13.0.92"
+  },
+  "system_dependencies": [
+    "Chrome at documented path",
+    "Georgia Windows font",
+    "FFmpeg/ffprobe for parent finishing"
+  ],
+  "no_environment_or_text_input": true
+}

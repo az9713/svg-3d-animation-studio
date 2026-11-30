@@ -1,0 +1,4811 @@
+{
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "objects": [
+    {
+      "name": "Anatomical hip -1",
+      "type": "EMPTY",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Anatomical hip 1",
+      "type": "EMPTY",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Anemometer axle",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Anemometer rotor",
+      "type": "EMPTY",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY authored grip datum -1",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY authored grip datum 1",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY authored grip frame -1",
+      "type": "EMPTY",
+      "parent": "WEATHERMAN master root",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY authored grip frame 1",
+      "type": "EMPTY",
+      "parent": "WEATHERMAN master root",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY authored wrist -1",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY authored wrist 1",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY finger compartment -1 pad 0",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY finger compartment -1 pad 1",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY finger compartment -1 pad 2",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY finger compartment -1 pad 3",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY finger compartment -1 pad 4",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY finger compartment -1 pad 5",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY finger compartment 1 pad 0",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY finger compartment 1 pad 1",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY finger compartment 1 pad 2",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY finger compartment 1 pad 3",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY finger compartment 1 pad 4",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY finger compartment 1 pad 5",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY forearm roll -1",
+      "type": "EMPTY",
+      "parent": "Elbow -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY forearm roll 1",
+      "type": "EMPTY",
+      "parent": "Elbow 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY middle MCP -1",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY middle MCP 1",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch edge rail",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch edge rail.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 00",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 01",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 02",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 03",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 04",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 05",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 06",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 07",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 08",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 09",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 10",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 11",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 12",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 13",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 14",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 15",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 16",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 17",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY porch extension 18",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY single-surface mitten setup",
+      "type": "EMPTY",
+      "parent": "WEATHERMAN master root",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY thumb compartment -1 pad 0",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY thumb compartment -1 pad 1",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY thumb compartment -1 pad 2",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY thumb compartment 1 pad 0",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY thumb compartment 1 pad 1",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY thumb compartment 1 pad 2",
+      "type": "EMPTY",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "BODY trouser pelvis seat",
+      "type": "MESH",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Black pupil",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Black pupil.001",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Brass coat fastening",
+      "type": "MESH",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Brass coat fastening.001",
+      "type": "MESH",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Brass coat fastening.002",
+      "type": "MESH",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Brass coat fastening.003",
+      "type": "MESH",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Brass sign rivet",
+      "type": "MESH",
+      "parent": "station-name.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Brass sign rivet.001",
+      "type": "MESH",
+      "parent": "station-name.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Brass sign rivet.002",
+      "type": "MESH",
+      "parent": "dont-placard.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Brass sign rivet.003",
+      "type": "MESH",
+      "parent": "dont-placard.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "CHILD Index thin seated nail",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "CHILD Little thin seated nail",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "CHILD Middle thin seated nail",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "CHILD Ring thin seated nail",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "CHILD Thumb thin seated nail",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "CHILD continuous offscreen winter sleeve",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "CHILD continuous palm index and fingers",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "CHILD cuff knit rib",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "CHILD cuff knit rib.001",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "CHILD cuff knit rib.002",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "CHILD cuff knit rib.003",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "CHILD cuff knit rib.004",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "CHILD cuff knit rib.005",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "CHILD cuff knit rib.006",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "CHILD fitted knit cuff",
+      "type": "MESH",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "CHILD hand contact rig",
+      "type": "EMPTY",
+      "parent": "GLOBE assembly anchored station + man",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Camera",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.001",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.002",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.003",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.004",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.005",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.006",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.007",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.008",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.009",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.010",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.011",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.012",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.013",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.014",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.015",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.016",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap knit rib.017",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cap pompom",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Carved slate mountain",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Carved slate mountain.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Carved slate mountain.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chair back",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chair back leg",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chair back leg.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chair back.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chair brass hinge",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chair brass hinge.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chair front leg",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chair front leg.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chimney cap",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coat zip",
+      "type": "MESH",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cool glass rim",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Copper chimney",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Corner framing",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Corner framing.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cup arm",
+      "type": "MESH",
+      "parent": "Anemometer rotor",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cup arm.001",
+      "type": "MESH",
+      "parent": "Anemometer rotor",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Cup arm.002",
+      "type": "MESH",
+      "parent": "Anemometer rotor",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat.003",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat.004",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat.005",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat.006",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat.007",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat.008",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat.009",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat.010",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat.011",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Deck slat.012",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ear",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ear.001",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Elbow -1",
+      "type": "EMPTY",
+      "parent": "Shoulder -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Elbow 1",
+      "type": "EMPTY",
+      "parent": "Shoulder 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Expressive white brow",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Expressive white brow joint A",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Expressive white brow joint A.001",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Expressive white brow joint B",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Expressive white brow joint B.001",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Expressive white brow.001",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Eye white",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Eye white.001",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Face clay master",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Felt underside contact pad",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fir bough",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fir bough.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fir bough.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fir bough.003",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fir bough.004",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fir bough.005",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fir bough.006",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fir bough.007",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fir bough.008",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fir trunk",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fir trunk.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fir trunk.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Forearm",
+      "type": "MESH",
+      "parent": "BODY forearm roll -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Forearm joint A",
+      "type": "MESH",
+      "parent": "BODY forearm roll -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Forearm joint A.001",
+      "type": "MESH",
+      "parent": "BODY forearm roll 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Forearm joint B",
+      "type": "MESH",
+      "parent": "BODY forearm roll -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Forearm joint B.001",
+      "type": "MESH",
+      "parent": "BODY forearm roll 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Forearm.001",
+      "type": "MESH",
+      "parent": "BODY forearm roll 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Front portrait fill",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "GLASS watertight optical wall 1.875 mm",
+      "type": "MESH",
+      "parent": "GLOBE assembly anchored station + man",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "GLOBE assembly anchored station + man",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Glass gasket seated on base",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Hammered brass sun disk",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Head look pivot",
+      "type": "EMPTY",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Heavy black boot",
+      "type": "MESH",
+      "parent": "Planted ankle -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Heavy black boot.001",
+      "type": "MESH",
+      "parent": "Planted ankle 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Horizontal clapboard edge",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Horizontal clapboard edge.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Horizontal clapboard edge.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Horizontal clapboard edge.003",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Horizontal clapboard edge.004",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Horizontal clapboard edge.005",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Horizontal clapboard edge.006",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ivory cap ribbing",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Knee -1",
+      "type": "EMPTY",
+      "parent": "Anatomical hip -1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Knee 1",
+      "type": "EMPTY",
+      "parent": "Anatomical hip 1",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Knitted cap crown",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Low piled snow bank",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Low piled snow bank.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Low piled snow bank.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Low piled snow bank.003",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Lower lip",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "MINIATURE fixed stage",
+      "type": "EMPTY",
+      "parent": "GLOBE assembly anchored station + man",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Moustache swept tip -1",
+      "type": "CURVE",
+      "parent": "Head look pivot",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Moustache swept tip 1",
+      "type": "CURVE",
+      "parent": "Head look pivot",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Narrow glass reflection",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Ochre parka body",
+      "type": "MESH",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Painted mountain snowcap",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Painted mountain snowcap.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Painted mountain snowcap.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Parka patch pocket",
+      "type": "MESH",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Parka patch pocket.001",
+      "type": "MESH",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Parka shoulder seam -1",
+      "type": "CURVE",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Parka shoulder seam 1",
+      "type": "CURVE",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Parka sleeve",
+      "type": "MESH",
+      "parent": "Shoulder -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Parka sleeve joint A",
+      "type": "MESH",
+      "parent": "Shoulder -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Parka sleeve joint A.001",
+      "type": "MESH",
+      "parent": "Shoulder 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Parka sleeve joint B",
+      "type": "MESH",
+      "parent": "Shoulder -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Parka sleeve joint B.001",
+      "type": "MESH",
+      "parent": "Shoulder 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Parka sleeve.001",
+      "type": "MESH",
+      "parent": "Shoulder 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Parka stitched lower hem",
+      "type": "CURVE",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Pelvis pivot",
+      "type": "EMPTY",
+      "parent": "WEATHERMAN master root",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Pink nose",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pitched metal roof",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Placard linen safety lanyard -1",
+      "type": "CURVE",
+      "parent": "WEATHERMAN master root",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Placard linen safety lanyard 1",
+      "type": "CURVE",
+      "parent": "WEATHERMAN master root",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Placard wooden handle",
+      "type": "MESH",
+      "parent": "dont-placard.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Planted ankle -1",
+      "type": "EMPTY",
+      "parent": "WEATHERMAN master root",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Planted ankle 1",
+      "type": "EMPTY",
+      "parent": "WEATHERMAN master root",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "SUN pendulum pivot",
+      "type": "EMPTY",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Shoulder -1",
+      "type": "EMPTY",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Shoulder 1",
+      "type": "EMPTY",
+      "parent": "Pelvis pivot",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Snow covered fixed stage",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof joint A",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof joint A.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof joint A.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof joint A.003",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof joint A.004",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof joint A.005",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof joint B",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof joint B.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof joint B.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof joint B.003",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof joint B.004",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof joint B.005",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof.003",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof.004",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow on roof.005",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow sill",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snow sill.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 000",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 006",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 007",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 008",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 009",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 010",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 011",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 012",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 013",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 014",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 015",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 016",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 017",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 018",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 019",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 020",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 021",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 022",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 023",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 024",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 025",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 026",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 027",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 028",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 029",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 030",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 031",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 032",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 033",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 034",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 035",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 036",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 037",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 038",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 039",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 040",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 041",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 042",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 043",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 044",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 045",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 046",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 047",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 048",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 049",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 050",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 051",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 052",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 053",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 054",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 055",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 056",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 057",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 058",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 059",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 060",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 061",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 062",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 063",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 064",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 065",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 066",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 067",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 068",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 069",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 070",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 071",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 072",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 073",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 074",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 075",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 076",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 077",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 078",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 079",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 080",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 081",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 082",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 083",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 084",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 085",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 086",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 087",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 088",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 089",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 090",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 091",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 092",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 093",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 094",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 095",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 096",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 097",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 098",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 099",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 100",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 101",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 102",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 103",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 104",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 105",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 106",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 107",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 108",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 109",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 110",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 111",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 112",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 113",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 114",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 115",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 116",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 117",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 118",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 119",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 120",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 121",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 122",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 123",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 124",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 125",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 126",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 127",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 128",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 129",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 130",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 131",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 132",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 133",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 134",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 135",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 136",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 137",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 138",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 139",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 140",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 141",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 142",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 143",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 144",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 145",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 146",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 147",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 148",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 149",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 150",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 151",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 152",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 153",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 154",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 155",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 156",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 157",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 158",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 159",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 160",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 161",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 162",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 163",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 164",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 165",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 166",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 167",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 168",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 169",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 170",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 171",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 172",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 173",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 174",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 175",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 176",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 177",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 178",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 179",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 180",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 181",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 182",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 183",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Snowflake 184",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Soft snow on fir",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Soft snow on fir.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Soft snow on fir.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Soft snow on fir.003",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Soft snow on fir.004",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Soft snow on fir.005",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Soft snow on fir.006",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Soft snow on fir.007",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Soft snow on fir.008",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Standing roof seam",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Standing roof seam.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Standing roof seam.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Standing roof seam.003",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Standing roof seam.004",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Standing roof seam.005",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Standing roof seam.006",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Standing roof seam.007",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Standing roof seam.008",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Standing roof seam.009",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Standing roof seam.010",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Standing roof seam.011",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Station foundation",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Striped chair sling",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Striped chair sling.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Striped chair sling.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Striped chair sling.003",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Striped chair sling.004",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Striped chair sling.005",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Striped chair sling.006",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Striped chair sling.007",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Striped chair sling.008",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Sun hanging arm",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun ray",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun ray.001",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun ray.002",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun ray.003",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun ray.004",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun ray.005",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun ray.006",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun ray.007",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun ray.008",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun ray.009",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun ray.010",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun ray.011",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun support mast",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sun suspension wire",
+      "type": "MESH",
+      "parent": "SUN pendulum pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Teal chalet",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Thumb gripping hinge",
+      "type": "EMPTY",
+      "parent": "CHILD hand contact rig",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Trouser thigh",
+      "type": "MESH",
+      "parent": "Anatomical hip -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Trouser thigh joint A",
+      "type": "MESH",
+      "parent": "Anatomical hip -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Trouser thigh joint A.001",
+      "type": "MESH",
+      "parent": "Anatomical hip 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Trouser thigh joint B",
+      "type": "MESH",
+      "parent": "Anatomical hip -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Trouser thigh joint B.001",
+      "type": "MESH",
+      "parent": "Anatomical hip 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Trouser thigh.001",
+      "type": "MESH",
+      "parent": "Anatomical hip 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Turned brass plinth inlay",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Turned brass plinth inlay.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Turned brass plinth inlay.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "UMBRELLA common hinge",
+      "type": "EMPTY",
+      "parent": "WEATHERMAN master root",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Umbrella brass shaft",
+      "type": "MESH",
+      "parent": "UMBRELLA common hinge",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Umbrella folding canopy",
+      "type": "EMPTY",
+      "parent": "UMBRELLA common hinge",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Umbrella grip",
+      "type": "MESH",
+      "parent": "UMBRELLA common hinge",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Umbrella rib",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Umbrella rib.001",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Umbrella rib.002",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Umbrella rib.003",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Umbrella rib.004",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Umbrella rib.005",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Umbrella rib.006",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Umbrella rib.007",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Umbrella rib.008",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Umbrella rib.009",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Umbrella sewn panel 0",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Umbrella sewn panel 1",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Umbrella sewn panel 2",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Umbrella sewn panel 3",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Umbrella sewn panel 4",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Umbrella sewn panel 5",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Umbrella sewn panel 6",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Umbrella sewn panel 7",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Umbrella sewn panel 8",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Umbrella sewn panel 9",
+      "type": "MESH",
+      "parent": "Umbrella folding canopy",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "WEATHERMAN master root",
+      "type": "EMPTY",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.002",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.003",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.004",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.005",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.006",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.007",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.008",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.009",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.010",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.011",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.012",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.013",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.014",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.015",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.016",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.017",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.018",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.019",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.020",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.021",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.022",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.023",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.024",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.025",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.026",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.027",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.028",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.029",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.030",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.031",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.032",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.033",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.034",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.035",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.036",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.037",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.038",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.039",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.040",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.041",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.042",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.043",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.044",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.045",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.046",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut fluting.047",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walnut plinth",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walrus moustache",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Walrus moustache.001",
+      "type": "MESH",
+      "parent": "Head look pivot",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Warm frosted glass",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Warm frosted glass.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Warm large softbox",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "Weather cup",
+      "type": "MESH",
+      "parent": "Anemometer rotor",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Weather cup.001",
+      "type": "MESH",
+      "parent": "Anemometer rotor",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Weather cup.002",
+      "type": "MESH",
+      "parent": "Anemometer rotor",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Weather mast",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Window brass frame",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Window brass frame.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Window cross rail",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Window cross rail.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Window mullion",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Window mullion.001",
+      "type": "MESH",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wool mitten",
+      "type": "MESH",
+      "parent": "BODY authored grip frame -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wool mitten.001",
+      "type": "MESH",
+      "parent": "BODY authored grip frame 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wool shin",
+      "type": "MESH",
+      "parent": "Knee -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wool shin joint A",
+      "type": "MESH",
+      "parent": "Knee -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wool shin joint A.001",
+      "type": "MESH",
+      "parent": "Knee 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wool shin joint B",
+      "type": "MESH",
+      "parent": "Knee -1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wool shin joint B.001",
+      "type": "MESH",
+      "parent": "Knee 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wool shin.001",
+      "type": "MESH",
+      "parent": "Knee 1",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "World tabletop",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "dont-placard.svg EDITABLE SVG MASTER",
+      "type": "EMPTY",
+      "parent": "WEATHERMAN master root",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "dont-placard.svg board",
+      "type": "MESH",
+      "parent": "dont-placard.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "dont-placard.svg letter-0",
+      "type": "CURVE",
+      "parent": "dont-placard.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "dont-placard.svg letter-1",
+      "type": "CURVE",
+      "parent": "dont-placard.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "dont-placard.svg letter-2",
+      "type": "CURVE",
+      "parent": "dont-placard.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "dont-placard.svg letter-3",
+      "type": "CURVE",
+      "parent": "dont-placard.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "dont-placard.svg letter-4",
+      "type": "CURVE",
+      "parent": "dont-placard.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "dont-placard.svg letter-5",
+      "type": "CURVE",
+      "parent": "dont-placard.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "station-name.svg EDITABLE SVG MASTER",
+      "type": "EMPTY",
+      "parent": "MINIATURE fixed stage",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "station-name.svg board",
+      "type": "MESH",
+      "parent": "station-name.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "station-name.svg letter-0",
+      "type": "CURVE",
+      "parent": "station-name.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "station-name.svg letter-1",
+      "type": "CURVE",
+      "parent": "station-name.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "station-name.svg letter-2",
+      "type": "CURVE",
+      "parent": "station-name.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "station-name.svg letter-3",
+      "type": "CURVE",
+      "parent": "station-name.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "station-name.svg letter-4",
+      "type": "CURVE",
+      "parent": "station-name.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "station-name.svg letter-5",
+      "type": "CURVE",
+      "parent": "station-name.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "station-name.svg letter-7",
+      "type": "CURVE",
+      "parent": "station-name.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    },
+    {
+      "name": "station-name.svg letter-8",
+      "type": "CURVE",
+      "parent": "station-name.svg EDITABLE SVG MASTER",
+      "collections": [
+        "Scene Collection"
+      ]
+    }
+  ],
+  "object_count": 599,
+  "frame_start": 1,
+  "frame_end": 384,
+  "fps": 24,
+  "fps_base": 1.0,
+  "engine": "CYCLES",
+  "size": [
+    1280,
+    720
+  ],
+  "resolution_percentage": 100,
+  "eevee_samples": 64,
+  "cycles_samples": 20,
+  "scope": "Actual saved-native scene inventory; object presence is not a construction or motion pass."
+}

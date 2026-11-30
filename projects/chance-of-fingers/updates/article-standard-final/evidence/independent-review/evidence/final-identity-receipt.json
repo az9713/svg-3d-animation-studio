@@ -1,0 +1,8 @@
+{
+  "mp4_sha256": "ded1a1514a7dc927c334efa442cf733e41f64fee756ecdc5caab28360e74c274",
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "manifest_sha256": "7e298446f8294f277b7da25711b994a0c924563e9848f0c3d115956e915a8adc",
+  "verdict.md_sha256": "fcfe531b08cacce7cae5602238638ff32505d3c6fe1fc31f3906b064b93765cd",
+  "verdict.json_sha256": "e12a258c237f57518ae59f400f5b118fc371c47e0b73353934561e0c070ae196",
+  "rechecked_after_verdict": true
+}

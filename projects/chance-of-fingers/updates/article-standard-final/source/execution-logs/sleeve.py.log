@@ -1,0 +1,13 @@
+00:01.922  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\checks\joint-orientation\rebuild-control\source-rebuild-final-v9-attempt-01\scene.blend"
+Info: Saved as "scene.blend"
+{
+  "frames_audited": 384,
+  "frames_where_old_wrist_end_would_be_visible": 0,
+  "failures": [],
+  "minimum_sleeve_to_glass_horizontal_clearance_fraction": 1,
+  "passed": true,
+  "visibility_note": "The enlarged wrist may remain fully outside the film crop; the audit checks every frame in which its terminal plane would appear."
+}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

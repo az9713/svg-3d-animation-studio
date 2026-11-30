@@ -1,0 +1,14 @@
+00:04.219  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+00:10.344  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r4-diagnostic\film-254.png'
+00:16.438  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r4-diagnostic\film-280.png'
+00:22.875  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r4-diagnostic\film-318.png'
+00:29.203  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r4-diagnostic\film-326.png'
+00:35.266  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\actors-r4-diagnostic\film-338.png'
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+ACTOR_EVIDENCE_OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

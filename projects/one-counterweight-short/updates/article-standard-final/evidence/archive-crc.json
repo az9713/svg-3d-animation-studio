@@ -1,0 +1,192 @@
+[
+  {
+    "path": "one-counterweight-short/FINAL-CHANGELOG.md",
+    "crc32": "0xde52fe54",
+    "bytes": 11862
+  },
+  {
+    "path": "one-counterweight-short/audio/bell.json",
+    "crc32": "0x5aa3e5c1",
+    "bytes": 385
+  },
+  {
+    "path": "one-counterweight-short/audio/bell.mp3",
+    "crc32": "0xee1b1cce",
+    "bytes": 34315
+  },
+  {
+    "path": "one-counterweight-short/audio/creak.json",
+    "crc32": "0x2c6c1f9e",
+    "bytes": 384
+  },
+  {
+    "path": "one-counterweight-short/audio/creak.mp3",
+    "crc32": "0x452a010f",
+    "bytes": 28046
+  },
+  {
+    "path": "one-counterweight-short/audio/cues.json",
+    "crc32": "0x9985c5da",
+    "bytes": 2129
+  },
+  {
+    "path": "one-counterweight-short/audio/mix.wav",
+    "crc32": "0x92b38ce8",
+    "bytes": 2304044
+  },
+  {
+    "path": "one-counterweight-short/audio/score.json",
+    "crc32": "0xdeef8f19",
+    "bytes": 513
+  },
+  {
+    "path": "one-counterweight-short/audio/score.mp3",
+    "crc32": "0xedcd3af1",
+    "bytes": 288620
+  },
+  {
+    "path": "one-counterweight-short/audio/step.json",
+    "crc32": "0x8afbeabe",
+    "bytes": 408
+  },
+  {
+    "path": "one-counterweight-short/audio/step.mp3",
+    "crc32": "0xdd8b27a2",
+    "bytes": 10492
+  },
+  {
+    "path": "one-counterweight-short/curves.json",
+    "crc32": "0xee05ac8b",
+    "bytes": 1888
+  },
+  {
+    "path": "one-counterweight-short/design.png",
+    "crc32": "0xc9c0c205",
+    "bytes": 8139
+  },
+  {
+    "path": "one-counterweight-short/design.svg",
+    "crc32": "0xcaaa1970",
+    "bytes": 689
+  },
+  {
+    "path": "one-counterweight-short/motion.json",
+    "crc32": "0x4db0b313",
+    "bytes": 3718
+  },
+  {
+    "path": "one-counterweight-short/references/construction-design-reference.png",
+    "crc32": "0x6e394262",
+    "bytes": 2162543
+  },
+  {
+    "path": "one-counterweight-short/scene.blend",
+    "crc32": "0xf3dd9ff4",
+    "bytes": 3445507
+  },
+  {
+    "path": "one-counterweight-short/source-r3/diagnostic_views.py",
+    "crc32": "0x97c575f5",
+    "bytes": 4957
+  },
+  {
+    "path": "one-counterweight-short/source-r3/final_geometry.py",
+    "crc32": "0x446bd3ad",
+    "bytes": 11951
+  },
+  {
+    "path": "one-counterweight-short/source-r3/native_probe.py",
+    "crc32": "0x8c3acd34",
+    "bytes": 1107
+  },
+  {
+    "path": "one-counterweight-short/source-r3/package_final.py",
+    "crc32": "0x4d5d2fd8",
+    "bytes": 2822
+  },
+  {
+    "path": "one-counterweight-short/source-r3/physical_checks.py",
+    "crc32": "0x3836fc24",
+    "bytes": 5510
+  },
+  {
+    "path": "one-counterweight-short/source-r3/rebuild.py",
+    "crc32": "0xe6478c34",
+    "bytes": 1555
+  },
+  {
+    "path": "one-counterweight-short/source-r3/source_edit_control.py",
+    "crc32": "0xb614d138",
+    "bytes": 2214
+  },
+  {
+    "path": "one-counterweight-short/source-r3/support_control.py",
+    "crc32": "0x4a7ae487",
+    "bytes": 1442
+  },
+  {
+    "path": "one-counterweight-short/svg-budget.json",
+    "crc32": "0x40ef38a2",
+    "bytes": 249
+  },
+  {
+    "path": "source-helper-inventory.json",
+    "crc32": "0x7d37cbd0",
+    "bytes": 6135
+  },
+  {
+    "path": "tools/REBUILD.md",
+    "crc32": "0x15e4ed52",
+    "bytes": 2814
+  },
+  {
+    "path": "tools/build.py",
+    "crc32": "0x9a3e0d3",
+    "bytes": 6685
+  },
+  {
+    "path": "tools/check_scene.py",
+    "crc32": "0x8848a0",
+    "bytes": 6591
+  },
+  {
+    "path": "tools/check_svg_budget.py",
+    "crc32": "0x13c49af1",
+    "bytes": 2504
+  },
+  {
+    "path": "tools/finish.py",
+    "crc32": "0xa184c118",
+    "bytes": 7885
+  },
+  {
+    "path": "tools/ice.py",
+    "crc32": "0x74b41cf1",
+    "bytes": 15640
+  },
+  {
+    "path": "tools/public_scene.py",
+    "crc32": "0x7628e0cf",
+    "bytes": 2641
+  },
+  {
+    "path": "tools/second_angle.py",
+    "crc32": "0xd693abc",
+    "bytes": 547
+  },
+  {
+    "path": "tools/sound.py",
+    "crc32": "0xba715563",
+    "bytes": 4865
+  },
+  {
+    "path": "tools/vectors.py",
+    "crc32": "0x91da1801",
+    "bytes": 3667
+  },
+  {
+    "path": "tools/verify_proof.py",
+    "crc32": "0x1d95f6f7",
+    "bytes": 4432
+  }
+]

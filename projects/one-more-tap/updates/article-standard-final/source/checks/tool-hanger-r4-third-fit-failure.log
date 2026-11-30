@@ -1,0 +1,10 @@
+00:02.625  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+TOOL_HANGER_AUDIT current False missing [] join [{'frame': 1, 'bridge_to_belt_join': True, 'bridge_to_link_join': True, 'link_to_ring_join': True}, {'frame': 280, 'bridge_to_belt_join': True, 'bridge_to_link_join': True, 'link_to_ring_join': True}, {'frame': 356, 'bridge_to_belt_join': True, 'bridge_to_link_join': True, 'link_to_ring_join': True}] gap 1.1920928955078125e-07 tool_leg 2
+Traceback (most recent call last):
+  File "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\scripts\tool_hanger_audit.py", line 23, in <module>
+    if tag=='current':assert r['passed'],dict(missing=missing,joins=rows,gap=r['maximum_stowed_head_ring_gap_m'],tool_leg=leg_errors[:20])
+                             ~^^^^^^^^^^
+AssertionError: {'missing': [], 'joins': [{'frame': 1, 'bridge_to_belt_join': True, 'bridge_to_link_join': True, 'link_to_ring_join': True}, {'frame': 280, 'bridge_to_belt_join': True, 'bridge_to_link_join': True, 'link_to_ring_join': True}, {'frame': 356, 'bridge_to_belt_join': True, 'bridge_to_link_join': True, 'link_to_ring_join': True}], 'gap': 1.1920928955078125e-07, 'tool_leg': [{'frame': 308.0, 'tool': 'Ash hammer handle', 'leg_part': 'JO thigh-1'}, {'frame': 308.0, 'tool': 'Ash hammer handle', 'leg_part': 'JO shin-1'}]}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

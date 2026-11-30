@@ -1,0 +1,98 @@
+[
+  {
+    "raw_side": -1,
+    "anatomical_side": "RIGHT",
+    "support": "rung@-0.915",
+    "frames": [
+      300.0,
+      316.0
+    ],
+    "position": [
+      1.7000000476837158,
+      0.7400000095367432,
+      -0.8149999976158142
+    ],
+    "yaw": 3.141592653589793,
+    "removed_authored_stance_slide_max_m": 0.16023815262494354
+  },
+  {
+    "raw_side": -1,
+    "anatomical_side": "RIGHT",
+    "support": "rung@-0.465",
+    "frames": [
+      320.0,
+      330.0
+    ],
+    "position": [
+      1.625925898551941,
+      0.7400000095367432,
+      -0.36500000953674316
+    ],
+    "yaw": 2.653963935569498,
+    "removed_authored_stance_slide_max_m": 0.27684383996819867
+  },
+  {
+    "raw_side": -1,
+    "anatomical_side": "RIGHT",
+    "support": "deck",
+    "frames": [
+      344.0,
+      350.0
+    ],
+    "position": [
+      0.27000001072883606,
+      0.02000001072883606,
+      0.10000000149011612
+    ],
+    "yaw": 0.0,
+    "removed_authored_stance_slide_max_m": 0.01032748818397522
+  },
+  {
+    "raw_side": 1,
+    "anatomical_side": "LEFT",
+    "support": "rung@-1.365",
+    "frames": [
+      296.0,
+      302.0
+    ],
+    "position": [
+      1.340000033378601,
+      0.8999999761581421,
+      -1.2649999856948853
+    ],
+    "yaw": 3.141592653589793,
+    "removed_authored_stance_slide_max_m": 1.1920928955078125e-07
+  },
+  {
+    "raw_side": 1,
+    "anatomical_side": "LEFT",
+    "support": "rung@-0.465",
+    "frames": [
+      310.0,
+      322.0
+    ],
+    "position": [
+      1.340000033378601,
+      0.7400000095367432,
+      -0.36500000953674316
+    ],
+    "yaw": 3.141592653589793,
+    "removed_authored_stance_slide_max_m": 0.16048978571263817
+  },
+  {
+    "raw_side": 1,
+    "anatomical_side": "LEFT",
+    "support": "deck",
+    "frames": [
+      330.0,
+      350.0
+    ],
+    "position": [
+      0.6299999952316284,
+      0.49000000953674316,
+      0.10000002384185791
+    ],
+    "yaw": 0.0,
+    "removed_authored_stance_slide_max_m": 0.09297364950180323
+  }
+]

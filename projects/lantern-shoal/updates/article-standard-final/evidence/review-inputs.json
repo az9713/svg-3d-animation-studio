@@ -1,0 +1,483 @@
+{
+  "scope": "Fresh independent review of exact complete delivered movie and supplied geometry diagnostics. No source, builder account, earlier scores, tests, logs or history supplied. Any uncovered construction stays explicitly unverified.",
+  "film": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\film.mp4",
+    "sha256": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+    "fps": 24,
+    "frames": 384,
+    "duration_s": 16.0,
+    "size": [
+      1280,
+      720
+    ]
+  },
+  "native": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\lantern-shoal.blend",
+    "sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+    "access": "Hash bytes only; do not inspect source."
+  },
+  "whole_timeline_atlases": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\half-second-sequence.jpg",
+      "sha256": "0f067afd13d50f60cb8929d7b87c3191ea2a059fc6bf003de433b4474dd436e9"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\all-frames.jpg",
+      "sha256": "8e4cf28795888b1bdab562b4bd2822492eed83e427deb29a52d7363034a8d098"
+    }
+  ],
+  "full_size_keyframes": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0001.jpg",
+      "sha256": "cc7d9dd7ec21edefa9264f2b6ecdebff47ea8bd07b655525c12ab9b7afd06d72",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0025.jpg",
+      "sha256": "435c98d9754879f6ef7fbb0c0abe91029f38c30b9e4fa735b9a5cfb82d3da19e",
+      "frame": 25,
+      "time_s": 1.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0049.jpg",
+      "sha256": "aaa91ec6d9c8a687bb5b555d2ab965110b537df7bc1f3938a5bd3642c83ef117",
+      "frame": 49,
+      "time_s": 2.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0073.jpg",
+      "sha256": "8b44536f3cc808ff8b804f666109af412a754263ab02bb2b3aa50b2176e19d47",
+      "frame": 73,
+      "time_s": 3.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0097.jpg",
+      "sha256": "fd101e6d6c6b6f9355bb6ec27cfa02a4108b1b40386f21210e8cb97310e176e1",
+      "frame": 97,
+      "time_s": 4.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0110.jpg",
+      "sha256": "439baeb2d9c5505f43a343a5e61571e3f783fec2a03b2f17b7c83cb5b1c3d86e",
+      "frame": 110,
+      "time_s": 4.541666666666667
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0121.jpg",
+      "sha256": "cff1c28f7da6d0a7cbddb8ddce91d93280983a0fee6cd07ecc28546cb2f39c30",
+      "frame": 121,
+      "time_s": 5.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0145.jpg",
+      "sha256": "47910aa4cfebd919ed6e2eb7c3b6830c834beaa4b3d368632ad2581febfa9293",
+      "frame": 145,
+      "time_s": 6.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0169.jpg",
+      "sha256": "e11d4ea7dc04bcd1cfb0841978d428a7479b6633b8484eaf186e35b31dafb873",
+      "frame": 169,
+      "time_s": 7.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0190.jpg",
+      "sha256": "f6f9d81657e7c91547fe3761ba0dac3fb36ba0eaa8588ad09a6fde9ca10dd06d",
+      "frame": 190,
+      "time_s": 7.875
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0193.jpg",
+      "sha256": "c42a220ea6af650edf38edd4e45c10e1907433519004398f852d4490c4393e2b",
+      "frame": 193,
+      "time_s": 8.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0217.jpg",
+      "sha256": "dc39890e96981c7e3618615126451b93390ba999eb71463e8cf5775680614db5",
+      "frame": 217,
+      "time_s": 9.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0241.jpg",
+      "sha256": "2c075fa939341dca367c0dadf666116bae97e9e05a10f4b1b0ae5bee04a2a2e1",
+      "frame": 241,
+      "time_s": 10.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0250.jpg",
+      "sha256": "341b59b08bea6067b412ee78b1f68f669ad24cdbf11ac869275517848526dff6",
+      "frame": 250,
+      "time_s": 10.375
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0265.jpg",
+      "sha256": "f545d9d77c1b973c1382465aea7c55a03186071d1c52845b9c2aa60a11d299fe",
+      "frame": 265,
+      "time_s": 11.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0289.jpg",
+      "sha256": "5c45102dbc2d277da9881bb7bb1ab144c5afe2b675e525d416c1116eb332d145",
+      "frame": 289,
+      "time_s": 12.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0290.jpg",
+      "sha256": "5435515db1946c56b8045ca249b96cefeaf037d7f52cea2a736ccc171946d833",
+      "frame": 290,
+      "time_s": 12.041666666666666
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0309.jpg",
+      "sha256": "224b49421027c3892e852871fe14a285474a581e28782017042fe2232d713fde",
+      "frame": 309,
+      "time_s": 12.833333333333334
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0313.jpg",
+      "sha256": "4ff2a388ddf2d7388b92d68c3dd209dca6a50a766f4390aeec74cc2ae1e81dd8",
+      "frame": 313,
+      "time_s": 13.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0326.jpg",
+      "sha256": "806e90d3a85eaeb03ad360552c32bbb4b43f53b07dcd16f42781cc09cc36f7ca",
+      "frame": 326,
+      "time_s": 13.541666666666666
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0337.jpg",
+      "sha256": "14d0212f96d2b6218d4268d384874bd7f38f50e79d6a00623b4b606d81eda621",
+      "frame": 337,
+      "time_s": 14.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0344.jpg",
+      "sha256": "d329ce3253896b3008bf0ce0fb1ebed916c58910aee1f10d4329e1d032678dee",
+      "frame": 344,
+      "time_s": 14.291666666666666
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0356.jpg",
+      "sha256": "b96f0890be84165fa1944459a795f1944b12fc0c5cfa079c3edd985a3ca8729f",
+      "frame": 356,
+      "time_s": 14.791666666666666
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0361.jpg",
+      "sha256": "115a1e1d55084bd7b9ddbeb5bb3fde041c7496f50ae71bea2a36b6c7c260231d",
+      "frame": 361,
+      "time_s": 15.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\frames\\frame-0384.jpg",
+      "sha256": "d9dd577f2819fed0597eea707270e465ffe43356adafc539857f11e5daa2cee0",
+      "frame": 384,
+      "time_s": 15.958333333333334
+    }
+  ],
+  "neutral_geometry_renders": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0001.png",
+      "sha256": "387227ecaf3495fe39263d8c06b94ad7c387244913f612ef560597f6ded3bcf8",
+      "family": "story",
+      "view": "original-camera-clay",
+      "frame": 1
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0110.png",
+      "sha256": "35deddd6debdf07e582e7007bbe3b26492a5a0b244968bb3cd65cf671dcd25e1",
+      "family": "story",
+      "view": "original-camera-clay",
+      "frame": 110
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0198.png",
+      "sha256": "441cdffad631a1e1b42fb8ce4a83eaa3185eb7a7f6adbf25d5b2d8690acdf884",
+      "family": "story",
+      "view": "original-camera-clay",
+      "frame": 198
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0290.png",
+      "sha256": "0fe223498c0dda7919d9ad76c43aab19236695389f48c935066d9c8a94d2cc96",
+      "family": "story",
+      "view": "original-camera-clay",
+      "frame": 290
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0309.png",
+      "sha256": "b87f1acb5c910fd286ecf131956a79a2d1d280e1fb7726b2beb600364479ba53",
+      "family": "story",
+      "view": "original-camera-clay",
+      "frame": 309
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0326.png",
+      "sha256": "45714b785067ee1152e50288d7849ae3d088a5a43b2b7d35e0ba52ae0809688a",
+      "family": "story",
+      "view": "original-camera-clay",
+      "frame": 326
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0345.png",
+      "sha256": "d956e60d113baf64521ac007a8ff86df9e24bf146a90dd3b21dc81df05effc1c",
+      "family": "story",
+      "view": "original-camera-clay",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0378.png",
+      "sha256": "1ebf4f042fc46699d4d93ab7f7821655ae0af7fddc9dff695ba2eb817d1dda2c",
+      "family": "story",
+      "view": "original-camera-clay",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\dad-neutral-front.png",
+      "sha256": "5c15c4c2d7f7fa4fbe571f2636d800b65f3b6d289d03adc9aadfd6270cdbecc6",
+      "family": "dad",
+      "view": "front",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\dad-neutral-second-angle.png",
+      "sha256": "55822ee0d91639389188af357ea2a50e7dc8c9c130d569d23b0680c48a5b52ee",
+      "family": "dad",
+      "view": "oblique",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\boy-neutral-front.png",
+      "sha256": "935abfc0336137cc0f87430814122c4a57d646d86b027a722979bfacbc2ea20f",
+      "family": "boy",
+      "view": "front",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\boy-neutral-second-angle.png",
+      "sha256": "a69c4b63dd3d172352f09b8ab5741c717b4aec36ed2788694e3521dbbdb96a13",
+      "family": "boy",
+      "view": "oblique",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\ferry-neutral-front.png",
+      "sha256": "c98edff8d90df339736f9b48cb27cd3a86588786e785eaafcbd9789166d3230e",
+      "family": "ferry",
+      "view": "front",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\ferry-neutral-second-angle.png",
+      "sha256": "67e5110108a26738363201687ea2683ad4eaeb1e93d8fa85509bab4baef7cec4",
+      "family": "ferry",
+      "view": "oblique",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\harbor-neutral-front.png",
+      "sha256": "aa513783366c0a89a6c62e893d96db03251bad2c9c4d550bba56895b85c3d55c",
+      "family": "harbor",
+      "view": "front",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\harbor-neutral-second-angle.png",
+      "sha256": "fcfdcadaff05a143dcea8077551f2a07d22bc1add0fff42ba560350a51780a0a",
+      "family": "harbor",
+      "view": "oblique",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\embrace-overlap-neutral.png",
+      "sha256": "3dfb3afdc9964eb5e8cdd8c49b2b448893a05a79a2ae535801edd1959cdd9316",
+      "family": "detail",
+      "view": "embrace-overlap",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\ramp-support-neutral.png",
+      "sha256": "6bc18a74b563492ca20ffc4e1ccba41d598454680b67abedd2c5f6c4444c3c77",
+      "family": "detail",
+      "view": "ramp-support",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\harbor-construction-detail-neutral.png",
+      "sha256": "ef8db4a018b73fee11241d86c09b85c62fa3d9114ef0e3707c6f65abd571a7b1",
+      "family": "detail",
+      "view": "harbor-construction-detail",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\ferry-boarding-detail-neutral.png",
+      "sha256": "dc4a1bb070663016a8e903897540cd3907eb297f18ceca1b1d454a70c59a89b6",
+      "family": "detail",
+      "view": "ferry-boarding-detail",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\quay-construction-detail-neutral.png",
+      "sha256": "2503f291d25c8ff323f29d4d21f251e9253ea4172b0a287df6aca203b41f01e5",
+      "family": "detail",
+      "view": "quay-construction-detail",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\quay-assembly-neutral.png",
+      "sha256": "b6bdf5c8826c9fb81f707696953da6408f4a71970d0ff85ab5828a96af5c579c",
+      "family": "detail",
+      "view": "quay-assembly",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\actual-upper-deck-contact-neutral.png",
+      "sha256": "fd22a7f033e5a7f63c7448a8029b3127f6f902dfac9a2885e738ff74ed23dfed",
+      "family": "detail",
+      "view": "actual-upper-deck-contact",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\stair-bearing-full-neutral.png",
+      "sha256": "4a0151885139daf452b3a8df130c485405f7fd85f541778d50dc66f46d52fd52",
+      "family": "detail",
+      "view": "stair-bearing-full-neutral",
+      "frame": 345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\far-rail-bearing-oblique-neutral.png",
+      "sha256": "17fbccf81437c3a6aa70375c25e58bb114da376759c719f1562bb6c24d514de4",
+      "family": "detail",
+      "view": "far-rail-bearing-oblique-neutral",
+      "frame": 345
+    }
+  ],
+  "construction_families": [
+    {
+      "name": "story",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0001.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0110.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0198.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0290.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0309.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0326.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0345.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\context-0378.png"
+      ]
+    },
+    {
+      "name": "dad",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\dad-neutral-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\dad-neutral-second-angle.png"
+      ]
+    },
+    {
+      "name": "boy",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\boy-neutral-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\boy-neutral-second-angle.png"
+      ]
+    },
+    {
+      "name": "ferry",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\ferry-neutral-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\ferry-neutral-second-angle.png"
+      ]
+    },
+    {
+      "name": "harbor",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\harbor-neutral-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\harbor-neutral-second-angle.png"
+      ]
+    },
+    {
+      "name": "detail",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\embrace-overlap-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\ramp-support-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\harbor-construction-detail-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\ferry-boarding-detail-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\quay-construction-detail-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\quay-assembly-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\actual-upper-deck-contact-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\stair-bearing-full-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\checks\\r6\\far-rail-bearing-oblique-neutral.png"
+      ]
+    }
+  ],
+  "scene_inventory": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\lantern-shoal\\final-r6\\root-inventory.json",
+    "sha256": "0cd8702c99b6c55930c976a4249d6d2d04ca04a773130c539b084a62d014823b"
+  },
+  "reference_images": [
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\tide-pool.webp",
+      "sha256": "1228b1b2ab45c6baddd937f10f248a5ef0181bb2ea910359245832b3447516fb"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\moth.png",
+      "sha256": "137be992a48a310acbb4ef6e1196e7ae9ba664757298a2dc8e80731c1793ff1e"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\woodland.webp",
+      "sha256": "b14740c5bd2edaa805eb1fcd709c9a09ea8d3a845cf97d9c47c6d61cb0d776b4"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\pelican.webp",
+      "sha256": "38dceaf22d882dd7e8213656cb3a4aa33971697f1a399935499b7869c752b7e8"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\museum-gallery.webp",
+      "sha256": "c4fc22dc433c20c75d5bf6fd7a22d073534ebc64096f07e2dd054ced5d95856a"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\storm-to-sunrise-v2.webp",
+      "sha256": "f26ad1300da801a8eb6725b7a7f442bd27650ae90914e63205bbedcb19c42801"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\volcano-wide-v2.webp",
+      "sha256": "d12d1f7475cc25cd761150779519bb4996e761832b6fc0a7d2ef0df3e43b85b5"
+    }
+  ],
+  "reference_authority": "Article exemplars calibrate craft and visual/temporal quality, not literal layout, counts, material identity or dimensions. Inspect RIGHT panels of woodland/pelican/tide-pool where supplied and actual timing of animated weather/volcano. Preserve the delivered medium: flat SVG/manuscript/cut-paper work need not become photoreal sculpture. Neutral/cutaway/colored diagnostic views are not production materials. Judge each medium on its coherent terms.",
+  "rubric": {
+    "path": "__WORKSPACE__\\article-art-direction\\rubric.json",
+    "sha256": "47af2f2828d114278190b9958bcd7486b1b10eca7953ea7f45f76bb3f5ee394e"
+  },
+  "axes": [
+    "Identity",
+    "Form",
+    "Composition",
+    "Surface and light",
+    "Choreography"
+  ],
+  "scale": {
+    "0": "broken",
+    "1": "generic",
+    "2": "developing",
+    "3": "resolved below strongest comparable reference",
+    "4": "matches strongest comparable article example",
+    "5": "demonstrably exceeds it with located film/reference evidence"
+  },
+  "scoring_rule": "Five independent whole-film axes, no averages or caps between axes. All-five target requires each at least5. Separately reconcile inventory and give construction appendix family scores/minimum, missing coverage and weakest3 from actual neutral renders; do not certify unseen scene construction.",
+  "stranger_questions": [
+    "What is it?",
+    "How is it built: what supports it and what joins to what?",
+    "How is it used: what does a person or organism do with it?"
+  ],
+  "review_instructions": "First record unaided visible story/payoff inference from actual movie before references. Inspect all decoded movieframes and dense every-frame proof interval(s), full-size keys, all supplied neutral views and actual references. Verify hashes, bind verdict to exact movie/native/packet, and state playback/listening and physical/anatomical coverage limits. Do not infer all-scene motion safety from visual samples or a source inventory.",
+  "proof_intervals": [
+    [
+      309,
+      356
+    ]
+  ],
+  "output": "Write only independent-review/verdict.md,verdict.json and evidence beneath this movie output directory. Do not modify source or media. Provide located evidence for each score, limitations and future discussion ideas."
+}

@@ -1,0 +1,102 @@
+{
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "native_unchanged": true,
+  "helper_sha256": "9a780f2e0269fcb57df0b24ded55aaa62bac6d71083907ade2ce1ad2daa70f3a",
+  "png_count": 9,
+  "image_files_verified": true,
+  "exit_code": 0,
+  "all_processes_collected": true,
+  "no_native_or_frozen_source_writes": true,
+  "files": [
+    {
+      "path": "CURRENT_GEOMETRY_MANIFEST.json",
+      "bytes": 421328,
+      "sha256": "8a8ef265858cba22d5427fa9bf172d3d4e4382226328f50acdef17dd4ccf6e61",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "execution.log",
+      "bytes": 2886,
+      "sha256": "bb688f6fa26623977f9340d624cd818c1e7339b46e44522abc32a91eacf1b222",
+      "privacy": "LOCAL ONLY raw log"
+    },
+    {
+      "path": "giant-hand-dorsal.png",
+      "bytes": 693416,
+      "sha256": "a11ecb1d40ca59832a3adc09f1522fc7c9cffacb7ff625dcf9711080d1853478",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "giant-hand-palm.png",
+      "bytes": 706894,
+      "sha256": "3bc8a679d37c65a2aee9dc3529e85f70eabf5a508a0ffc6155f6699ac501bee7",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "giant-hand-true-side.png",
+      "bytes": 695348,
+      "sha256": "d83c5f1540b4f8c28cf507339b812bb5a84ec89dc6753313e84ea0fc687c2582",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "globe-container-front-opaque.png",
+      "bytes": 685485,
+      "sha256": "d1a45d07d1c0f9ecd17e99044a8606193355eec6c575ea8d54fffde3e95e3f52",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "globe-house-front-shell-hidden.png",
+      "bytes": 758623,
+      "sha256": "1c0bd0c3ac9bd66ce40ed5a1db5b3accef15df71331ea5d2b56523f800601dce",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "globe-house-rear-shell-hidden.png",
+      "bytes": 725619,
+      "sha256": "fe6f11d6f06936ab7dc7899bc2d5a883df3baada65ea4687d5ce0621fc2a9edd",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "globe-house-true-side-shell-hidden.png",
+      "bytes": 750566,
+      "sha256": "f7251e9216da31ee9e13f01564693b6e238139efa1a7d3a40cfab39c441c6cd7",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3343,
+      "sha256": "43add273ded54f59f9290a3e5b66c9f02f99f822c670b44092fe4c3044a367a1",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "named-object-coverage.csv",
+      "bytes": 124660,
+      "sha256": "254e5cff6c2755bc5e41274f916ed2afb628a870bcef34f88c394df56cadf1a3",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "original-camera-context-shell-hidden.png",
+      "bytes": 899457,
+      "sha256": "f0b62efad603ff01c8074094c93f701f944944b656b255ffde5abad880dfe2ae",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "original-camera-context-shell-opaque.png",
+      "bytes": 843890,
+      "sha256": "a2fd6854473e25363665ce03b14d390257a2559f40719b1433391971153402a4",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2151,
+      "sha256": "ccbbb41a9b036cb947fc14fffa9973148cd3fc4c1b656e6d829f43aeb1aff9f0",
+      "privacy": "relative current artifact"
+    },
+    {
+      "path": "render_current_geometry.py",
+      "bytes": 8395,
+      "sha256": "9a780f2e0269fcb57df0b24ded55aaa62bac6d71083907ade2ce1ad2daa70f3a",
+      "privacy": "relative current artifact"
+    }
+  ]
+}

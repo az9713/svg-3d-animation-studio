@@ -1,0 +1,25 @@
+{
+  "native": "one-counterweight-short/scene.blend",
+  "native_sha256": "f3558616ca236c0cefb2e51a41f875a31672a60559db7306ca46bb119e92a125",
+  "audio": "one-counterweight-short/audio/mix.wav",
+  "audio_sha256": "3805f4a9fd075d534f6d30a34f837e5569832e71947bae69f6f2666a7c663f9a",
+  "output": "one-counterweight-short/final-r3",
+  "frames": 288,
+  "proof_ranges": [
+    [
+      181,
+      228
+    ]
+  ],
+  "keyframes": [
+    1,
+    39,
+    162,
+    181,
+    204,
+    228,
+    235,
+    288
+  ],
+  "scope": "Single final user-capped cycle; no creative revisions after assessment."
+}

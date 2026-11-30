@@ -1,0 +1,9 @@
+Artwork: original local procedural SVG illustration by this project; no external character cutout or generated video is used. Both dragons, knight, gatehouse, folio, props and decorative paths are editable in author.py/art/master.json/art/*.svg. Character identities and medium derive from the established project.
+
+Direction references already supplied to the project: article-art-direction/rubric.json, tide-pool.webp, moth.png, storm-to-sunrise-v2.webp and volcano-wide-v2.webp. They informed the earlier independent R2c review and current bounded brief. Third-party reference binaries are not redistributed here; their source/licensing is not reasserted by this source archive. The parent's final judge owns the actual reference comparison. The preserved earlier verdict locates its exact reference evidence.
+
+Cached audio: ElevenLabs music_v2 original score and eleven_text_to_sound_v3 Foley. audio/*.json contains the original prompts/models/request receipts/source hashes; audio/cues.json and mix-measurements.json retain timing/levels. This pass made no API calls and spent$0. Usage rights depend on the originating account/provider terms; this archive does not independently recertify those account rights.
+
+Software/workflow: Blender5.3.0, svgpathtools, Playwright/Chrome, Pillow; FFmpeg/libx264/AAC for parent media finishing. Local SVG &3D Design plugin skill and exact check_svg_budget.py helper informed the source workflow. The helper is included unchanged with its hash for reproducibility. Original helper distribution rights are not independently recertified here. The packed Georgia Regular font is the existing Windows installation font; its licensing is not expanded by packing. No standalone font file is added to the archive.
+
+This is a private reproducible source delivery, not a statement that every third-party item can be republished under a new blanket license. No reference or source privacy review is replaced by a numeric process pass.

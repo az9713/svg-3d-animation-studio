@@ -1,0 +1,1446 @@
+[
+  {
+    "stem": "score",
+    "start": 0,
+    "duration": 16.0,
+    "gain": 0.38
+  },
+  {
+    "stem": "room",
+    "start": 0,
+    "duration": 16.0,
+    "gain": 0.065
+  },
+  {
+    "stem": "guide",
+    "start": 0.95,
+    "duration": 0.851125,
+    "gain": 0.52
+  },
+  {
+    "stem": "cloth",
+    "start": 4.6,
+    "duration": 1.48,
+    "gain": 0.16
+  },
+  {
+    "stem": "direct",
+    "start": 5.25,
+    "duration": 1.1370625,
+    "gain": 0.6
+  },
+  {
+    "stem": "invite",
+    "start": 8.15,
+    "duration": 1.4239375,
+    "gain": 0.62
+  },
+  {
+    "stem": "lock",
+    "start": 7.12,
+    "duration": 0.10041666666666667,
+    "gain": 0.26
+  },
+  {
+    "stem": "whoosh",
+    "start": 12.6,
+    "duration": 1.48,
+    "gain": 0.39
+  },
+  {
+    "stem": "whoosh",
+    "start": 14.45,
+    "duration": 1.35,
+    "gain": 0.31
+  },
+  {
+    "stem": "footsteps",
+    "start": 1.0052083333333333,
+    "duration": 0.14,
+    "gain": 0.07,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 25.125,
+    "seconds": 1.0052083333333333
+  },
+  {
+    "stem": "footsteps",
+    "start": 1.609375,
+    "duration": 0.14,
+    "gain": 0.07,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 39.625,
+    "seconds": 1.609375
+  },
+  {
+    "stem": "footsteps",
+    "start": 6.59375,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 159.25,
+    "seconds": 6.59375
+  },
+  {
+    "stem": "footsteps",
+    "start": 6.94140625,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 167.59375,
+    "seconds": 6.94140625
+  },
+  {
+    "stem": "footsteps",
+    "start": 7.291666666666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 176.0,
+    "seconds": 7.291666666666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 7.641276041666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 184.390625,
+    "seconds": 7.641276041666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 7.991536458333333,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 192.796875,
+    "seconds": 7.991536458333333
+  },
+  {
+    "stem": "footsteps",
+    "start": 8.34375,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 201.25,
+    "seconds": 8.34375
+  },
+  {
+    "stem": "footsteps",
+    "start": 8.708333333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 210.0,
+    "seconds": 8.708333333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.067708333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 218.625,
+    "seconds": 9.067708333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.432291666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 227.375,
+    "seconds": 9.432291666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.791015625,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 235.984375,
+    "seconds": 9.791015625
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.153645833333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 244.6875,
+    "seconds": 10.153645833333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.520833333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 253.5,
+    "seconds": 10.520833333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.880208333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 262.125,
+    "seconds": 10.880208333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 11.244791666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 270.875,
+    "seconds": 11.244791666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 11.546875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 278.125,
+    "seconds": 11.546875
+  },
+  {
+    "stem": "footsteps",
+    "start": 11.84375,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 285.25,
+    "seconds": 11.84375
+  },
+  {
+    "stem": "footsteps",
+    "start": 12.14453125,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 292.46875,
+    "seconds": 12.14453125
+  },
+  {
+    "stem": "footsteps",
+    "start": 12.447916666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 299.75,
+    "seconds": 12.447916666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 12.75,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 307.0,
+    "seconds": 12.75
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.046223958333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 314.109375,
+    "seconds": 13.046223958333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.348958333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 321.375,
+    "seconds": 13.348958333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.651041666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 328.625,
+    "seconds": 13.651041666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.947916666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 335.75,
+    "seconds": 13.947916666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.248697916666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 342.96875,
+    "seconds": 14.248697916666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.552083333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 350.25,
+    "seconds": 14.552083333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.854166666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 357.5,
+    "seconds": 14.854166666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.005208333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 361.125,
+    "seconds": 15.005208333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.153645833333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 364.6875,
+    "seconds": 15.153645833333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.307291666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 0,
+    "native_frame": 368.375,
+    "seconds": 15.307291666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.45703125,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 1",
+    "foot": 1,
+    "native_frame": 371.96875,
+    "seconds": 15.45703125
+  },
+  {
+    "stem": "footsteps",
+    "start": 0.6875,
+    "duration": 0.14,
+    "gain": 0.07,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 17.5,
+    "seconds": 0.6875
+  },
+  {
+    "stem": "footsteps",
+    "start": 1.28515625,
+    "duration": 0.14,
+    "gain": 0.07,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 31.84375,
+    "seconds": 1.28515625
+  },
+  {
+    "stem": "footsteps",
+    "start": 1.8854166666666667,
+    "duration": 0.14,
+    "gain": 0.07,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 46.25,
+    "seconds": 1.8854166666666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 5.541666666666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 134.0,
+    "seconds": 5.541666666666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 5.891276041666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 142.390625,
+    "seconds": 5.891276041666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 6.241536458333333,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 150.796875,
+    "seconds": 6.241536458333333
+  },
+  {
+    "stem": "footsteps",
+    "start": 6.59375,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 159.25,
+    "seconds": 6.59375
+  },
+  {
+    "stem": "footsteps",
+    "start": 6.94140625,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 167.59375,
+    "seconds": 6.94140625
+  },
+  {
+    "stem": "footsteps",
+    "start": 7.291666666666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 176.0,
+    "seconds": 7.291666666666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 7.635416666666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 184.25,
+    "seconds": 7.635416666666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 7.977213541666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 192.453125,
+    "seconds": 7.977213541666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 8.3203125,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 200.6875,
+    "seconds": 8.3203125
+  },
+  {
+    "stem": "footsteps",
+    "start": 8.666666666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 209.0,
+    "seconds": 8.666666666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.005859375,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 217.140625,
+    "seconds": 9.005859375
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.348958333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 225.375,
+    "seconds": 9.348958333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.692708333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 233.625,
+    "seconds": 9.692708333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.015625,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 241.375,
+    "seconds": 10.015625
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.339192708333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 249.140625,
+    "seconds": 10.339192708333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.662760416666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 256.90625,
+    "seconds": 10.662760416666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.986328125,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 264.671875,
+    "seconds": 10.986328125
+  },
+  {
+    "stem": "footsteps",
+    "start": 11.3125,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 272.5,
+    "seconds": 11.3125
+  },
+  {
+    "stem": "footsteps",
+    "start": 11.635416666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 280.25,
+    "seconds": 11.635416666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 11.958333333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 288.0,
+    "seconds": 11.958333333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 12.28125,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 295.75,
+    "seconds": 12.28125
+  },
+  {
+    "stem": "footsteps",
+    "start": 12.604166666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 303.5,
+    "seconds": 12.604166666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 12.932291666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 311.375,
+    "seconds": 12.932291666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.255208333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 319.125,
+    "seconds": 13.255208333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.578125,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 326.875,
+    "seconds": 13.578125
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.901041666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 334.625,
+    "seconds": 13.901041666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.221354166666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 342.3125,
+    "seconds": 14.221354166666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.544921875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 350.078125,
+    "seconds": 14.544921875
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.868489583333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 357.84375,
+    "seconds": 14.868489583333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.192057291666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 365.609375,
+    "seconds": 15.192057291666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.346354166666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 369.3125,
+    "seconds": 15.346354166666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.5,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 373.0,
+    "seconds": 15.5
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.646484375,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 1,
+    "native_frame": 376.515625,
+    "seconds": 15.646484375
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.796875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 2",
+    "foot": 0,
+    "native_frame": 380.125,
+    "seconds": 15.796875
+  },
+  {
+    "stem": "footsteps",
+    "start": 0.8072916666666666,
+    "duration": 0.14,
+    "gain": 0.07,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 20.375,
+    "seconds": 0.8072916666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 1.40625,
+    "duration": 0.14,
+    "gain": 0.07,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 34.75,
+    "seconds": 1.40625
+  },
+  {
+    "stem": "footsteps",
+    "start": 5.641276041666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 136.390625,
+    "seconds": 5.641276041666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 5.991536458333333,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 144.796875,
+    "seconds": 5.991536458333333
+  },
+  {
+    "stem": "footsteps",
+    "start": 6.34375,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 153.25,
+    "seconds": 6.34375
+  },
+  {
+    "stem": "footsteps",
+    "start": 6.69140625,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 161.59375,
+    "seconds": 6.69140625
+  },
+  {
+    "stem": "footsteps",
+    "start": 7.041666666666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 170.0,
+    "seconds": 7.041666666666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 7.391276041666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 178.390625,
+    "seconds": 7.391276041666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 7.731770833333333,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 186.5625,
+    "seconds": 7.731770833333333
+  },
+  {
+    "stem": "footsteps",
+    "start": 8.071614583333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 194.71875,
+    "seconds": 8.071614583333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 8.416666666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 203.0,
+    "seconds": 8.416666666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 8.755208333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 211.125,
+    "seconds": 8.755208333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.091796875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 219.203125,
+    "seconds": 9.091796875
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.425130208333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 227.203125,
+    "seconds": 9.425130208333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.758463541666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 235.203125,
+    "seconds": 9.758463541666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.091796875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 243.203125,
+    "seconds": 10.091796875
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.425130208333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 251.203125,
+    "seconds": 10.425130208333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.758463541666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 259.203125,
+    "seconds": 10.758463541666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 11.091796875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 267.203125,
+    "seconds": 11.091796875
+  },
+  {
+    "stem": "footsteps",
+    "start": 11.425130208333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 275.203125,
+    "seconds": 11.425130208333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 11.758463541666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 283.203125,
+    "seconds": 11.758463541666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 12.091796875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 291.203125,
+    "seconds": 12.091796875
+  },
+  {
+    "stem": "footsteps",
+    "start": 12.425130208333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 299.203125,
+    "seconds": 12.425130208333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 12.758463541666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 307.203125,
+    "seconds": 12.758463541666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.091796875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 315.203125,
+    "seconds": 13.091796875
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.425130208333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 323.203125,
+    "seconds": 13.425130208333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.758463541666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 331.203125,
+    "seconds": 13.758463541666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.091796875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 339.203125,
+    "seconds": 14.091796875
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.425130208333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 347.203125,
+    "seconds": 14.425130208333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.758463541666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 355.203125,
+    "seconds": 14.758463541666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.091796875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 363.203125,
+    "seconds": 15.091796875
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.25,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 367.0,
+    "seconds": 15.25
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.396484375,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 0,
+    "native_frame": 370.515625,
+    "seconds": 15.396484375
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.546875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Child 3",
+    "foot": 1,
+    "native_frame": 374.125,
+    "seconds": 15.546875
+  },
+  {
+    "stem": "footsteps",
+    "start": 0.8854166666666666,
+    "duration": 0.14,
+    "gain": 0.07,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 22.25,
+    "seconds": 0.8854166666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 1.4850260416666667,
+    "duration": 0.14,
+    "gain": 0.07,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 36.640625,
+    "seconds": 1.4850260416666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 2.0852864583333335,
+    "duration": 0.14,
+    "gain": 0.07,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 51.046875,
+    "seconds": 2.0852864583333335
+  },
+  {
+    "stem": "footsteps",
+    "start": 2.6875,
+    "duration": 0.14,
+    "gain": 0.07,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 65.5,
+    "seconds": 2.6875
+  },
+  {
+    "stem": "footsteps",
+    "start": 6.141276041666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 148.390625,
+    "seconds": 6.141276041666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 6.491536458333333,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 156.796875,
+    "seconds": 6.491536458333333
+  },
+  {
+    "stem": "footsteps",
+    "start": 6.84375,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 165.25,
+    "seconds": 6.84375
+  },
+  {
+    "stem": "footsteps",
+    "start": 7.19140625,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 173.59375,
+    "seconds": 7.19140625
+  },
+  {
+    "stem": "footsteps",
+    "start": 7.541666666666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 182.0,
+    "seconds": 7.541666666666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 7.891276041666667,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 190.390625,
+    "seconds": 7.891276041666667
+  },
+  {
+    "stem": "footsteps",
+    "start": 8.229166666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 198.5,
+    "seconds": 8.229166666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 8.564453125,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 206.546875,
+    "seconds": 8.564453125
+  },
+  {
+    "stem": "footsteps",
+    "start": 8.901041666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 214.625,
+    "seconds": 8.901041666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.239583333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 222.75,
+    "seconds": 9.239583333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.573567708333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 230.765625,
+    "seconds": 9.573567708333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.911458333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 238.875,
+    "seconds": 9.911458333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.25,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 247.0,
+    "seconds": 10.25
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.582682291666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 254.984375,
+    "seconds": 10.582682291666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 10.921875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 263.125,
+    "seconds": 10.921875
+  },
+  {
+    "stem": "footsteps",
+    "start": 11.260416666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 271.25,
+    "seconds": 11.260416666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 11.591796875,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 279.203125,
+    "seconds": 11.591796875
+  },
+  {
+    "stem": "footsteps",
+    "start": 12.744791666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 306.875,
+    "seconds": 12.744791666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 12.994791666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 312.875,
+    "seconds": 12.994791666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.239583333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 318.75,
+    "seconds": 13.239583333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.485677083333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 324.65625,
+    "seconds": 13.485677083333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.733723958333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 330.609375,
+    "seconds": 13.733723958333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 13.981770833333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 336.5625,
+    "seconds": 13.981770833333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.229817708333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 342.515625,
+    "seconds": 14.229817708333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.477864583333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 348.46875,
+    "seconds": 14.477864583333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.729166666666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 354.5,
+    "seconds": 14.729166666666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 14.973958333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 360.375,
+    "seconds": 14.973958333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.223958333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 366.375,
+    "seconds": 15.223958333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.473958333333334,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 372.375,
+    "seconds": 15.473958333333334
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.625,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 376.0,
+    "seconds": 15.625
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.772135416666666,
+    "duration": 0.14,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 0,
+    "native_frame": 379.53125,
+    "seconds": 15.772135416666666
+  },
+  {
+    "stem": "footsteps",
+    "start": 15.921875,
+    "duration": 0.078125,
+    "gain": 0.06,
+    "actor": "Guide",
+    "foot": 1,
+    "native_frame": 383.125,
+    "seconds": 15.921875
+  }
+]

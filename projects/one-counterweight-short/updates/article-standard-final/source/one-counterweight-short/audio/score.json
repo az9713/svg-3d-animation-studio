@@ -1,0 +1,11 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "music",
+  "request": {
+    "model_id": "music_v2",
+    "prompt": "Twelve-second original comic polar marching miniature. Bass clarinet, plucked double bass, tiny muted trumpet. Hesitant oom pah, three increasingly determined phrases, stop to leave space for a winning bell at ten seconds. No voices, no bells.",
+    "music_length_ms": 12000,
+    "force_instrumental": true
+  },
+  "sha256": "e520882fbdc09cb6ea978cc8c9fd428520567b5cb59e5db4b45b1655e11dcbf0"
+}

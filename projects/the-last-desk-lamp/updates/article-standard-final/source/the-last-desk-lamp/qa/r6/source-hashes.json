@@ -1,0 +1,260 @@
+[
+  {
+    "path": "the-last-desk-lamp\\scene.blend",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\scene.blend",
+    "sha256": "c75fb6105cfdc09e8c19caefc756d177e861eb5f3032808b1c77901183220ef5",
+    "bytes": 5209926
+  },
+  {
+    "path": "the-last-desk-lamp\\r3_model.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\r3_model.py",
+    "sha256": "07fb0e227ff3861884ce8a39e52ef3810aecb3aecb0e362d5372fb771aedfe05",
+    "bytes": 150
+  },
+  {
+    "path": "the-last-desk-lamp\\r6_model.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\r6_model.py",
+    "sha256": "f37768f0d4e5c4ffca9c095554b21fe33498d4d12950e8a7b26a69a5efb7342b",
+    "bytes": 23535
+  },
+  {
+    "path": "the-last-desk-lamp\\r6_design.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\r6_design.py",
+    "sha256": "5015e2c93c3a5fdefe7281ad1c0f855c4892eea2e3207d883d0fcdda19638866",
+    "bytes": 5442
+  },
+  {
+    "path": "the-last-desk-lamp\\r5_flat_ink.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\r5_flat_ink.py",
+    "sha256": "304935bf32efedfd6e2dfd97085d00333169df8b6b3cd85e0b1112eae40a5e6d",
+    "bytes": 3077
+  },
+  {
+    "path": "the-last-desk-lamp\\design.svg",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\design.svg",
+    "sha256": "1217d80ccd430ce1ae71060a08f6d534a644ad77270926b82cea77deda80ae4d",
+    "bytes": 4784
+  },
+  {
+    "path": "the-last-desk-lamp\\curves.json",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\curves.json",
+    "sha256": "28c80231de66a33faf7a4d13de4e7cce42c9df4cf645bfdc1b2652fea7f4cdd0",
+    "bytes": 5466
+  },
+  {
+    "path": "the-last-desk-lamp\\design.png",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\design.png",
+    "sha256": "d6da77c92381eb302ad66e825f68526c0911bb07857a28a7699db00fe7d11b5b",
+    "bytes": 30504
+  },
+  {
+    "path": "the-last-desk-lamp\\svg-budget.json",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\svg-budget.json",
+    "sha256": "011d4679e1b656332f7a4e76268c6659885c6c5aff16270ad3d60b7e4c25ecd1",
+    "bytes": 130
+  },
+  {
+    "path": "the-last-desk-lamp\\SOURCE-r6.md",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\SOURCE-r6.md",
+    "sha256": "57a6c1dfad56bbfccb944dd94154c7275daa27df61ba3a36149663786133d23d",
+    "bytes": 3150
+  },
+  {
+    "path": "tools\\build.py",
+    "snapshot": "source-snapshot\\tools\\build.py",
+    "sha256": "66e52540840d5b4bd888998e590d43fb51d3606e9037f9f94a6ee9a4660a109f",
+    "bytes": 6685
+  },
+  {
+    "path": "tools\\lamp.py",
+    "snapshot": "source-snapshot\\tools\\lamp.py",
+    "sha256": "f68c096554e9e56778e250c829d76820c38da19a718b336133966a711d343cd9",
+    "bytes": 8708
+  },
+  {
+    "path": "tools\\check_scene.py",
+    "snapshot": "source-snapshot\\tools\\check_scene.py",
+    "sha256": "883b51ce76938358cf7301f7b8600142fa19ecddbac536c2f1a54307098947ed",
+    "bytes": 6591
+  },
+  {
+    "path": "the-last-desk-lamp\\audio\\mix.wav",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\audio\\mix.wav",
+    "sha256": "7f1c77b24897edb555e5eebecb5bd3ecdea18c211efa779a851c79083ce84045",
+    "bytes": 2304044
+  },
+  {
+    "path": "the-last-desk-lamp\\references\\r5\\moth-design-reference.png",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\references\\r5\\moth-design-reference.png",
+    "sha256": "9575504fe8cef7326e2e1892588ba49d08678e7139cd7cd3f0533b859ed7c970",
+    "bytes": 2148958
+  },
+  {
+    "path": "the-last-desk-lamp\\checks\\WORKORDER-r6.md",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\checks\\WORKORDER-r6.md",
+    "sha256": "d9ea9d6d7a7cf09b07c1482184cb49cbaf5ef84b40d0bcd8e55c20a5913fb9ab",
+    "bytes": 3207
+  },
+  {
+    "path": "checks\\PHYSICAL-ACCEPTANCE.md",
+    "snapshot": "source-snapshot\\checks\\PHYSICAL-ACCEPTANCE.md",
+    "sha256": "43a45a2ddc4b3dbc548d0327b4b6a609ff81b29448978df939d561cb21499069",
+    "bytes": 3807
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\book-ink-check.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\book-ink-check.py",
+    "sha256": "e42985ef24ef25861ec67257d09b3f4759ce38810ed17bcf7912fc051e2f68e1",
+    "bytes": 1060
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\contour_consumption.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\contour_consumption.py",
+    "sha256": "15fde3bea035e57b49266aebb3f02c0cd72eb8ae1dc0e6890c192f3a2da1ccef",
+    "bytes": 3011
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\diagnose.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\diagnose.py",
+    "sha256": "341f8d923153cdbdec11df39162cdcdab7fb82e93f50ec52dbe6979b43bc7dab",
+    "bytes": 4423
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\functional-parts.md",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\functional-parts.md",
+    "sha256": "97409564d7cfcf410917b4e66afa22c7be9ee3ebe041b6bda28e3bbe830c9c98",
+    "bytes": 2489
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\HANDOFF-r6.md",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\HANDOFF-r6.md",
+    "sha256": "bda38d8efbd89e73ad22926827c4f1a5a2b3174863702ff54adce1279a71b115",
+    "bytes": 4746
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\hosting.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\hosting.py",
+    "sha256": "058050ff4f39b2afc8ca51b1c03ca6b63b83f0e5f24e5fbf14ca32357279e1b8",
+    "bytes": 4366
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\joint-frames.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\joint-frames.py",
+    "sha256": "2535e928502b1592373b4488ca9088e24afdd8314f95e77a152fc104702f98f5",
+    "bytes": 3960
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\length-control.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\length-control.py",
+    "sha256": "b4dba1dd21871f75a9c194538fd00e405b9ccd43e566a9d37dc7e046178c90a1",
+    "bytes": 1031
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\macro_views.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\macro_views.py",
+    "sha256": "f2a51df8bd8d809576a1509b569e76c4f7683b43c6ff087f0fb9671913413583",
+    "bytes": 3002
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\manifest.md",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\manifest.md",
+    "sha256": "378a0fd0ce9eccae5dce71ae54b1a2d09e1638af959a1ccda003f1fc8e546fad",
+    "bytes": 2179
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\original_scene_check.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\original_scene_check.py",
+    "sha256": "f521b4cded085c47f03ab78557bd2430552f2aadc375173fb17a3a8d472a19a2",
+    "bytes": 2371
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\package_source.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\package_source.py",
+    "sha256": "324e590ed9506e4e33d8cdfc4346379daed299a28185a573199d370da188ab0d",
+    "bytes": 4008
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\physical.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\physical.py",
+    "sha256": "c64e75b4e346dc43dd74aba19e573188e6302f37961208f13d23f700c4383fbc",
+    "bytes": 7215
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\plan_veins.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\plan_veins.py",
+    "sha256": "a3d1aefaceae768d781d80518f5d8aaff69d1289548f1bbb7bc8dc415f5e25dc",
+    "bytes": 1416
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\prepare_evidence.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\prepare_evidence.py",
+    "sha256": "bef4adb9caac093c3aed28d150e22697e20609cb58505fffc6b17724c3f096f3",
+    "bytes": 1661
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\representative_edit.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\representative_edit.py",
+    "sha256": "76713e12d7dd4306ce37d918865f66476daea5e4728a7b97ffba87d40b9fb477",
+    "bytes": 2484
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\run-diagnostics.ps1",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\run-diagnostics.ps1",
+    "sha256": "ec82533f0707189427ef6abfe694bd20f5e0b4e74bf232d2115921dc46f0a54a",
+    "bytes": 792
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\run-gates.ps1",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\run-gates.ps1",
+    "sha256": "b4814550280e81cb12dfc3cbcbf704e67971165cd36401af882c257111d2207a",
+    "bytes": 1821
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\support-obstacles.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\support-obstacles.py",
+    "sha256": "01908e3e865b686dc29550900d39a8cfcad17ed30d6db6b5156fa0035bbcac1f",
+    "bytes": 5056
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\verify.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\verify.py",
+    "sha256": "1f2b4deb8d409a22b185275c9b7ce95c5b5ee85b15d411209603761479cb810b",
+    "bytes": 742
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\the-last-desk-lamp\\r3_model.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\the-last-desk-lamp\\r3_model.py",
+    "sha256": "07fb0e227ff3861884ce8a39e52ef3810aecb3aecb0e362d5372fb771aedfe05",
+    "bytes": 150
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\the-last-desk-lamp\\r5_flat_ink.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\the-last-desk-lamp\\r5_flat_ink.py",
+    "sha256": "304935bf32efedfd6e2dfd97085d00333169df8b6b3cd85e0b1112eae40a5e6d",
+    "bytes": 3077
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\the-last-desk-lamp\\r6_design.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\the-last-desk-lamp\\r6_design.py",
+    "sha256": "45ec737ad7c6495b2bda24745d40588066b323ab4d47e94cacda8d5276b7c965",
+    "bytes": 5490
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\the-last-desk-lamp\\r6_model.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\the-last-desk-lamp\\r6_model.py",
+    "sha256": "f37768f0d4e5c4ffca9c095554b21fe33498d4d12950e8a7b26a69a5efb7342b",
+    "bytes": 23535
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\tools\\build.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\tools\\build.py",
+    "sha256": "66e52540840d5b4bd888998e590d43fb51d3606e9037f9f94a6ee9a4660a109f",
+    "bytes": 6685
+  },
+  {
+    "path": "the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\tools\\lamp.py",
+    "snapshot": "source-snapshot\\the-last-desk-lamp\\qa\\r6\\source-edit-rebuild\\tools\\lamp.py",
+    "sha256": "f68c096554e9e56778e250c829d76820c38da19a718b336133966a711d343cd9",
+    "bytes": 8708
+  }
+]

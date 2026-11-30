@@ -1,0 +1,15 @@
+{
+  "source": "film-atlas\\five-films\\lantern-shoal\\textures\\dad-head.png",
+  "dimensions": [
+    400,
+    400
+  ],
+  "alpha_threshold_inclusive": 0,
+  "minimum_area_pixels": 10,
+  "connectivity": 8,
+  "bbox_coordinates": "inclusive x_min,y_min,x_max,y_max",
+  "border_connected_components_excluded": 1,
+  "enclosed_components_below_minimum_excluded": 0,
+  "review_candidates": [],
+  "note": "Candidates may be intentional openings; compare visually with the reference. No repair is performed."
+}

@@ -1,0 +1,9 @@
+from pathlib import Path
+import hashlib,json
+D=Path('.').resolve();snap=D/'checks/snapshots/r5-before-character-reconstruction'
+files=[]
+for p in sorted(snap.rglob('*')):
+ if p.is_file():files.append({'snapshot_path':str(p.relative_to(D)),'original_relative_path':str(p.relative_to(snap)) if p.relative_to(snap).parts[0] in ['scripts','svg','references','One More Tap.blend'] else str(Path('checks')/p.relative_to(snap)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
+r={'reviewed_native_sha256':'a859db29c2a91743268fdae1807e79c5ed83516e38e471565476f96e45b9880f','native_snapshot_path':str((snap/'One More Tap.blend').relative_to(D)),'frozen_sources_directory':str((snap/'scripts').relative_to(D)),'diagnostic_images_directory':str((snap/'checks/post-hook-r4').relative_to(D)) if (snap/'checks/post-hook-r4').exists() else str((snap/'post-hook-r4').relative_to(D)),'proof_snapshot_path':str((snap/'exit-native-cpu-r4-48f.mp4').relative_to(D)),'manifest_policy':'Historical manifests are unchanged. Resolve their mutable live native/source/check paths through original_relative_path under this snapshot root. The root native and scripts are now r5 working artifacts; they must not be claimed as r4 evidence.','files':files}
+(D/'checks/r5-frozen-version-index.json').write_text(json.dumps(r,indent=2))
+(D/'checks/r5-frozen-resolution-addendum.md').write_text('# Frozen r4 evidence resolution\n\nReviewed native SHA-256: `'+r['reviewed_native_sha256']+'`.\n\nExact preserved native: `'+r['native_snapshot_path']+'`. The original sources, 22 diagnostics, 48-frame MP4/source frames, receipts and independent verdict were copied before editing. Historical manifests remain unchanged; their originally live paths resolve into this versioned snapshot using `r5-frozen-version-index.json`. Live root native/source paths now refer to the r5 reconstruction. No old artistic claim is transferred to that working version.\n')

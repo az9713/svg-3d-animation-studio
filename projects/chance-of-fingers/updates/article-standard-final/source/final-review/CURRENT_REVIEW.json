@@ -1,0 +1,89 @@
+{
+  "native": "scene.blend",
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "native_unchanged": true,
+  "human_master": "Forecaster",
+  "human_parts": [
+    "head/neck rigid features",
+    "ochre coat and continuous sleeve constructions",
+    "humerus/elbow/forearm/wrist",
+    "palm/cuff/thumb/four-finger mitten compartments",
+    "pelvis/thigh/knee/shin/rigid planted boots"
+  ],
+  "views": [
+    {
+      "frame": 12.0,
+      "view": "front",
+      "path": "final-review\\renders\\forecaster-12.0-front.png",
+      "sha256": "f088305e2b1796b81a70d5146ef136baa3502e95ebfe4867c90892573e09610c"
+    },
+    {
+      "frame": 12.0,
+      "view": "side",
+      "path": "final-review\\renders\\forecaster-12.0-side.png",
+      "sha256": "6fa19df72ebf755f3811ab7cb479b55c412ea8213b1d3145d2c08a0d12279f31"
+    },
+    {
+      "frame": 12.0,
+      "view": "rear",
+      "path": "final-review\\renders\\forecaster-12.0-rear.png",
+      "sha256": "5f94cb01f93b3a7eb12fa436ba7ff844319521a935a9ea2b54b86fad770952ae"
+    },
+    {
+      "frame": 27,
+      "view": "front",
+      "path": "final-review\\renders\\forecaster-27-front.png",
+      "sha256": "5c72c9afbdf0d289d03d695b449e7b0c5124e9a22a60dc83317f18197f31dadf"
+    },
+    {
+      "frame": 27,
+      "view": "side",
+      "path": "final-review\\renders\\forecaster-27-side.png",
+      "sha256": "f6d253ea777e7ff9c2213887065971995e6506a7923a109a9216c8dd53c01a99"
+    },
+    {
+      "frame": 27,
+      "view": "rear",
+      "path": "final-review\\renders\\forecaster-27-rear.png",
+      "sha256": "ecd99bac87b983fbf481216a580462acd710653c3086ecb67370519a9a283730"
+    },
+    {
+      "frame": 42,
+      "view": "front",
+      "path": "final-review\\renders\\forecaster-42-front.png",
+      "sha256": "591968dcf52ba863a1fcbccafd29918d912f0e78f931dd379b3d6b070220912d"
+    },
+    {
+      "frame": 42,
+      "view": "side",
+      "path": "final-review\\renders\\forecaster-42-side.png",
+      "sha256": "5a9d4d0a77002d24d5e52072920f925979954927f725190eb1f76c16f7d3b2ce"
+    },
+    {
+      "frame": 42,
+      "view": "rear",
+      "path": "final-review\\renders\\forecaster-42-rear.png",
+      "sha256": "8e8cb2dc0abe34a5efe0d8556a81b9f647f89f5fd969249cf32fdaceb1b70400"
+    },
+    {
+      "frame": 88,
+      "view": "front",
+      "path": "final-review\\renders\\forecaster-88-front.png",
+      "sha256": "ac42ec5782fb7f6f8ca8085e5264715830c68a9a5236fc66df2209812fdf9d9a"
+    },
+    {
+      "frame": 88,
+      "view": "side",
+      "path": "final-review\\renders\\forecaster-88-side.png",
+      "sha256": "38c6d2f9415af82aee9eedddf677a08a774f6829d78ddd86e583659c3eef36db"
+    },
+    {
+      "frame": 88,
+      "view": "rear",
+      "path": "final-review\\renders\\forecaster-88-rear.png",
+      "sha256": "e367414f61fb632b5fbcd6eccb76f9936be1c0beceae0a8ee60f49b9b7bf6f85"
+    }
+  ],
+  "scope": "Current actual geometry only. Environment/glass/exterior giant hand hidden for inspection; actual held props, chair and porch retained. No old failed views or build history in this review input.",
+  "clinical_limits": "Individual spine/neck/digit/CMC bones and clinical forearm-neutral calibration are not modeled. Artistic scoring is separate."
+}

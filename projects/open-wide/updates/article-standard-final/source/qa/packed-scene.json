@@ -1,0 +1,16 @@
+{
+  "scenes": [
+    "Master \u2022 picture and stereo",
+    "Open Wide \u2022 editable manuscript stage"
+  ],
+  "objects": 1453,
+  "meshes": 698,
+  "curves": 705,
+  "packed_fonts": [
+    "Georgia Regular"
+  ],
+  "packed_sounds": [
+    "mix.wav"
+  ],
+  "external_images": []
+}

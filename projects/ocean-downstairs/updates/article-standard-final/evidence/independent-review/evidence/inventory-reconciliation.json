@@ -1,0 +1,2802 @@
+{
+  "object_count_claim": 798,
+  "objects_length": 798,
+  "types": {
+    "CAMERA": 4,
+    "MESH": 542,
+    "EMPTY": 145,
+    "CURVE": 97,
+    "ARMATURE": 4,
+    "LIGHT": 5,
+    "FONT": 1
+  },
+  "actor_prefix_counts": {
+    "Guide": 76,
+    "Child 1": 75,
+    "Child 2": 75,
+    "Child 3": 75,
+    "Girl red coat": 84,
+    "Cleaner": 66
+  },
+  "other_count": 347,
+  "other_entries": [
+    {
+      "name": "01 Fixed museum geography",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "02 Girl directs the mirror",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "03 Girl leads the whole flock",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Approved reference art in the actual set",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Aquarium back wall",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Arm rest support",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Arm rest support.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Blue pennant staff",
+      "type": "MESH",
+      "parent": "Guide pennant grip",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Bronze mirror panel back",
+      "type": "MESH",
+      "parent": "Mirror tilt around real trunnion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Bronze push rim",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Bronze push rim.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chair upright",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Chair upright.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Continuous museum floor",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.001",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.002",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.003",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.004",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.005",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.006",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.007",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.008",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.009",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.010",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.011",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.012",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.013",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.014",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.015",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.016",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.017",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.018",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.019",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.020",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.021",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.022",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.023",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.024",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.025",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.026",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.027",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.028",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.029",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.030",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.031",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.032",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.033",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.034",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.035",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.036",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.037",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.038",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.039",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.040",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.041",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.042",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Coral branch.043",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Crossing floor inlay",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Crossing floor inlay.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Crossing floor inlay.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Crossing floor inlay.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Crossing floor inlay.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Editable blue pennant cloth",
+      "type": "MESH",
+      "parent": "Guide pennant grip",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.006",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.007",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.008",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.009",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.010",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.011",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.012",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.013",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.014",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.015",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.016",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.017",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.018",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.019",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.020",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.021",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.022",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.023",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.024",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.025",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.026",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.027",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.028",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.029",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.030",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Fish in the upper tank.031",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Front caster fork",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Front caster fork.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Front caster tyre",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Front caster tyre.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl ivory stocking",
+      "type": "MESH",
+      "parent": "Girl red coat knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl ivory stocking.001",
+      "type": "MESH",
+      "parent": "Girl red coat knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl lower leg",
+      "type": "MESH",
+      "parent": "Girl red coat knee left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl lower leg.001",
+      "type": "MESH",
+      "parent": "Girl red coat knee right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl polished shoe",
+      "type": "MESH",
+      "parent": "Girl red coat level ankle left",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Girl polished shoe.001",
+      "type": "MESH",
+      "parent": "Girl red coat level ankle right",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Great stone pier",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Great stone pier.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Great west window",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.006",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.007",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Incised limestone block course.008",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.002",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.003",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.004",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.005",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.006",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.007",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.008",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.009",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.010",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.011",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.012",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.013",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.014",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.015",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.016",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.017",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.018",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.019",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.020",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.021",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.022",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.023",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.024",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.025",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.026",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.027",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.028",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.029",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.030",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.031",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.032",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.033",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.034",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.035",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.036",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.037",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.038",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Individual wheel spoke.039",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Inspection rear supports",
+      "type": "CAMERA",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Leather armrest",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Leather armrest.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Leather seat",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Leather wheelchair back",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror bounce fill",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror bronze crosspiece",
+      "type": "MESH",
+      "parent": "Mirror tilt around real trunnion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror bronze crosspiece.001",
+      "type": "MESH",
+      "parent": "Mirror tilt around real trunnion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror bronze upright",
+      "type": "MESH",
+      "parent": "Mirror tilt around real trunnion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror bronze upright.001",
+      "type": "MESH",
+      "parent": "Mirror tilt around real trunnion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror curved bronze brace",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror curved bronze brace.001",
+      "type": "CURVE",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror fixed bronze pedestal",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror floor foot",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror floor foot.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror grounded support",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror grounded support.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror pivot pin",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror pivot pin.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Mirror tilt around real trunnion",
+      "type": "EMPTY",
+      "parent": "Mirror fixed bronze pedestal",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Museum exhibition label",
+      "type": "FONT",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Opal wall globe",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Opal wall globe.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Opal wall globe.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Opal wall globe.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Opal wall globe.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Opal wall globe.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Parapet carved cap",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pearl ventral body",
+      "type": "MESH",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pier capital",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pier capital.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pier capital.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pier capital.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pier capital.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Pier capital.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Positive mirror locking knob",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Print bronze edging",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Print bronze edging.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Print bronze edging.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Print bronze edging.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray central body",
+      "type": "MESH",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray cream wing underside",
+      "type": "MESH",
+      "parent": "Ray left wing",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray cream wing underside.001",
+      "type": "MESH",
+      "parent": "Ray right wing",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray curled cephalic lobe",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray curled cephalic lobe.001",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray dark eye",
+      "type": "MESH",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray dark eye.001",
+      "type": "MESH",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray eye glint",
+      "type": "MESH",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray eye glint.001",
+      "type": "MESH",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray left wing",
+      "type": "EMPTY",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray path master",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray right wing",
+      "type": "EMPTY",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray sculpted dorsal wing",
+      "type": "MESH",
+      "parent": "Ray left wing",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray sculpted dorsal wing.001",
+      "type": "MESH",
+      "parent": "Ray right wing",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray slender trailing tail",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray underwater key",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.001",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.002",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.003",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.004",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.005",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.006",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.007",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.008",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Ray ventral gill.009",
+      "type": "CURVE",
+      "parent": "Ray path master",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Rear axle",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Rear axle.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Rear tyre",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Rear tyre.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Red wool skirt on lap",
+      "type": "MESH",
+      "parent": "Girl red coat locomotion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.006",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.007",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.008",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.009",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Reef stone.010",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "SVG ocean emblem in actual film",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Separate editable SVG wave one",
+      "type": "CURVE",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Separate editable SVG wave three",
+      "type": "CURVE",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Separate editable SVG wave two",
+      "type": "CURVE",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Side museum wall",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Side museum wall.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sloping bronze stair handrail",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Sloping bronze stair handrail.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 00 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 01 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 02 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 03 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 04 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 05 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 06 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 07 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 08 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 09 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 10 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 11 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 12 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 13 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 14 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 15 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 16 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 17 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 18 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair 19 grounded riser",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.006",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.007",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.008",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.009",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.010",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.011",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.012",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Stair rail post.013",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Tank bronze sill",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Tank upper arch lintel",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Tank water backdrop",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Terracotta floor inlay",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Terracotta floor inlay.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Terracotta floor inlay.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Terracotta floor inlay.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Terracotta floor inlay.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Terracotta floor inlay.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "True specular mirror surface",
+      "type": "MESH",
+      "parent": "Mirror tilt around real trunnion",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Trunnion bearing",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Trunnion bearing.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Turquoise aquarium glow",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Unbroken gallery handrail",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Upper brass baluster.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Upper brass baluster.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Upper brass baluster.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Upper gallery floor",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Upper gallery solid parapet",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.006",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.007",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.008",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.009",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.010",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.011",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.012",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.013",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.014",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.015",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.016",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.017",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.018",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.019",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.020",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.021",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.022",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.023",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.024",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.025",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.026",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.027",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.028",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.029",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.030",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Vertical limestone joint.031",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wall lamp arm",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wall lamp arm.001",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wall lamp arm.002",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wall lamp arm.003",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wall lamp arm.004",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wall lamp arm.005",
+      "type": "MESH",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Warm frontal softbox",
+      "type": "LIGHT",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair foot plate",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair foot plate.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair front frame",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair front frame.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair grounded chassis",
+      "type": "EMPTY",
+      "parent": null,
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair push handle",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "name": "Wheelchair push handle.001",
+      "type": "MESH",
+      "parent": "Wheelchair grounded chassis",
+      "collections": [
+        "Collection"
+      ]
+    }
+  ],
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "note": "Names classify packet inventory only. They do not prove physical connections or successful behavior."
+}

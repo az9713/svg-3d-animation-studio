@@ -1,0 +1,181 @@
+{
+  "utc": "2026-11-30T03:21:11.504879+00:00",
+  "scope": "Final user-capped native-film technical checks. No artistic, general anatomy, collision or perceptual-audio acceptance.",
+  "native": "ocean-downstairs/An Ocean Downstairs.blend",
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "film_sha256": "6dd9e776375d9b07b780a42b5a87d8c8154e71af8ceb1301d6dfc4641671cd77",
+  "audio_sha256": "4d522039fbfa157ee5d0d9b6ea9bfd991c7f9258daa40584d1546ead55fe1acf",
+  "configuration": {
+    "native": "ocean-downstairs/An Ocean Downstairs.blend",
+    "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+    "audio": "ocean-downstairs/audio/mix-r4.wav",
+    "audio_sha256": "4d522039fbfa157ee5d0d9b6ea9bfd991c7f9258daa40584d1546ead55fe1acf",
+    "output": "ocean-downstairs/final-r4",
+    "frames": 384,
+    "proof_ranges": [
+      [
+        205,
+        252
+      ],
+      [
+        144,
+        191
+      ],
+      [
+        286,
+        333
+      ],
+      [
+        337,
+        384
+      ]
+    ],
+    "keyframes": [
+      1,
+      84,
+      144,
+      168,
+      205,
+      229,
+      252,
+      286,
+      310,
+      333,
+      337,
+      384
+    ],
+    "scope": "Single final user-capped cycle; no creative revisions after assessment.",
+    "render_execution": "native-cycles-optix",
+    "render_note": "Saved native Cycles20 samples; only compute device changed. Prior GPU probe used12 samples and is recorded separately.",
+    "execution_flags": [
+      "--persistent",
+      "--threads4",
+      "--gpu-denoise",
+      "--animation"
+    ],
+    "denoising_execution": "Saved OPENIMAGEDENOISE HIGH/ACCURATE unchanged; execution onGPU. All final frames generated uniformly; first7 CPU-denoised drafts preserved separately."
+  },
+  "verification_helper_sha256": "ad13048060c0aa5190ae8a658adc5fd4438ba25e51f6b251644b9e0eb9e4b29c",
+  "frames": 384,
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "duration_s": 16.0,
+  "strict_decode": true,
+  "browser": {
+    "ended": true,
+    "time": 16,
+    "duration": 16,
+    "muted": false,
+    "volume": 1,
+    "audio_analyser_peak": 0.6401411890983582,
+    "presentedFrames": 384,
+    "totalVideoFrames": 384,
+    "droppedVideoFrames": 0,
+    "error": null
+  },
+  "audio_source_correlations": [
+    0.999725493935734,
+    0.9997321735600929
+  ],
+  "decoded_peak": 0.6553478240966797,
+  "decoded_rms": [
+    0.08296496421098709,
+    0.08417826145887375
+  ],
+  "adjacent_frame_mean_difference_max": 50.84891203703704,
+  "keyframe_correspondence": [
+    {
+      "frame": 1,
+      "psnr_to_native_raw_jpeg": 39.91890898037822
+    },
+    {
+      "frame": 84,
+      "psnr_to_native_raw_jpeg": 39.54208268460065
+    },
+    {
+      "frame": 144,
+      "psnr_to_native_raw_jpeg": 40.5917843883727
+    },
+    {
+      "frame": 168,
+      "psnr_to_native_raw_jpeg": 41.0686697742096
+    },
+    {
+      "frame": 205,
+      "psnr_to_native_raw_jpeg": 39.0845954333299
+    },
+    {
+      "frame": 229,
+      "psnr_to_native_raw_jpeg": 39.10180619651832
+    },
+    {
+      "frame": 252,
+      "psnr_to_native_raw_jpeg": 39.037657639685534
+    },
+    {
+      "frame": 286,
+      "psnr_to_native_raw_jpeg": 39.02745782084905
+    },
+    {
+      "frame": 310,
+      "psnr_to_native_raw_jpeg": 39.82120960942908
+    },
+    {
+      "frame": 333,
+      "psnr_to_native_raw_jpeg": 40.29289594075443
+    },
+    {
+      "frame": 337,
+      "psnr_to_native_raw_jpeg": 40.22526640176683
+    },
+    {
+      "frame": 384,
+      "psnr_to_native_raw_jpeg": 39.417070513300004
+    }
+  ],
+  "proofs": [
+    {
+      "file": "proof-205-252.mp4",
+      "sha256": "f19d5bd15734e1d2ec5dc903db1e455a128fc8407831c1c54da3cc5c238e8b43",
+      "source_frames": [
+        205,
+        252
+      ],
+      "audio_offset_s": 8.5,
+      "frames": 48
+    },
+    {
+      "file": "proof-144-191.mp4",
+      "sha256": "8a6e8824bf83631e4c2a246f83a6e3d46ee0ac634fe43cc6e45e067895a484d3",
+      "source_frames": [
+        144,
+        191
+      ],
+      "audio_offset_s": 5.958333333333333,
+      "frames": 48
+    },
+    {
+      "file": "proof-286-333.mp4",
+      "sha256": "6093a8a734bb40e10c1b5f828d609144495951fba22a49978075aa5ef7e44a24",
+      "source_frames": [
+        286,
+        333
+      ],
+      "audio_offset_s": 11.875,
+      "frames": 48
+    },
+    {
+      "file": "proof-337-384.mp4",
+      "sha256": "dc610e679eea8d43217ee750523aa087a2554fb5e2f57ce4406ac392a4b001e4",
+      "source_frames": [
+        337,
+        384
+      ],
+      "audio_offset_s": 14.0,
+      "frames": 48
+    }
+  ]
+}

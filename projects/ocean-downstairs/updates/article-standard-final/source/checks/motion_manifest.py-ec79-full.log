@@ -1,0 +1,5 @@
+00:03.671  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\ocean-downstairs\An Ocean Downstairs.blend"
+NATIVE_MOTION_DONE 0.0 [{'object': 'Guide finger.002', 'translation_m': 0.31638685729207855, 'frame': 382, 'rotation_degrees_same_frame': 35.472792360136324}, {'object': 'Guide finger.001', 'translation_m': 0.30598694533029347, 'frame': 382, 'rotation_degrees_same_frame': 35.472792360136324}, {'object': 'Guide level ankle left', 'translation_m': 0.29822664495553614, 'frame': 334, 'rotation_degrees_same_frame': 19.184123076544065}] checks/grasp-solids-r4.json
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

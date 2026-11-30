@@ -1,0 +1,11 @@
+{
+  "frame_range": [
+    326,
+    347.5
+  ],
+  "sampling_interval_frames": 0.5,
+  "samples": 44,
+  "opposite_leg_surface_intersections": [],
+  "passed": true,
+  "scope": "Evaluated opposite-leg thighs/shins/shoe uppers/heels/stitches/plates, including the closing crossing step. Not a whole-body self-contact certificate."
+}

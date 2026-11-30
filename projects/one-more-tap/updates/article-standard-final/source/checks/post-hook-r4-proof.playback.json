@@ -1,0 +1,32 @@
+{
+  "file": "post-hook-r4-proof.mp4",
+  "sha256": "80a779f41f9c9589d4890004b373eb6c070d128f6eeed6ac5a91b9c51081c318",
+  "bytes": 234962,
+  "frames": 48,
+  "fps": 24,
+  "width": 640,
+  "height": 360,
+  "duration_seconds": 2,
+  "channels": 2,
+  "sample_rate": 48000,
+  "strict_decode": "passed",
+  "decoded_rms": [
+    0.05981862545013428,
+    0.061360497027635574
+  ],
+  "decoded_peak": 0.5012873411178589,
+  "browser": {
+    "ended": true,
+    "time": 2,
+    "muted": false,
+    "volume": 1,
+    "channel_peak_rms": [
+      0.08761131420723879,
+      0.091536292751574
+    ],
+    "samples": 145,
+    "dropped": 0,
+    "total_video_frames": 48
+  },
+  "limits": "Decode, levels and actual unmuted playback; not an artistic or perceptual-audio verdict."
+}

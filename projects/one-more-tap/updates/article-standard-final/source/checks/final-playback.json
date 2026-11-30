@@ -1,0 +1,27 @@
+{
+  "actual_decoded_frames": 384,
+  "unique_small_frames": 384,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "fps": "24/1",
+  "duration": "16.000000",
+  "channels": 2,
+  "audio_RMS_LR": [
+    0.0430474653840065,
+    0.044404756277799606
+  ],
+  "stereo_difference_RMS": 0.018919412046670914,
+  "browser_playback": {
+    "ended": true,
+    "currentTime": 16,
+    "muted": false,
+    "dropped": 0,
+    "audioDecodedBytes": 388572
+  },
+  "file_bytes": 1976238,
+  "under_10_MiB": true,
+  "sha256": "6ff91c213d730cc702c04ece0459a1d3d3a69ef348d4af5b6fd59bc5121091a6",
+  "passed": true
+}

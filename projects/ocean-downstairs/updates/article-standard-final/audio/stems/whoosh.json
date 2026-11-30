@@ -1,0 +1,13 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "duration_seconds": 1.5,
+    "prompt_influence": 0.8,
+    "text": "Small happy group of children making one playful delighted breathy whooooosh sound as if pretending to fly together. Gentle intimate cheerful voices, no words or music."
+  },
+  "request_id": null,
+  "bytes": 24702,
+  "sha256": "c35d1c9b2827b3dd60aceac88d7a9b94b380397b17453af8c4be8d496f99dd6a"
+}

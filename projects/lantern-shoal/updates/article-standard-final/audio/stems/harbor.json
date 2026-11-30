@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "duration_seconds": 16,
+    "text": "Cold foggy Japanese fishing harbor, wind softly blowing and low sea waves washing against a stone pier, quiet small ferry diesel rumble, atmospheric continuous stereo ambience, no music and no voices.",
+    "prompt_influence": 0.7
+  },
+  "request_id": null,
+  "sha256": "db09aacb1cf62b1b094d1845b831c5c089654096fc49bebaad8184f5b32bbf74"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_rate": 48000,
+  "channels": 2,
+  "seconds": 16,
+  "peak": 0.6075431543820249,
+  "rms": [
+    0.06039560083781219,
+    0.06716322608615025
+  ],
+  "spoken_lines": "None. The physical joke is deliberately wordless."
+}

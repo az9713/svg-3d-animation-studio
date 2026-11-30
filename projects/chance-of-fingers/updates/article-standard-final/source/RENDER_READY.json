@@ -1,0 +1,27 @@
+{
+  "edition": "frozen final v9",
+  "approval": "UNAPPROVED; one final render/review under the user stop cap",
+  "native_relative_to_film": "checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "frames": [
+    1,
+    384
+  ],
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "cached_audio_relative_to_rebuild": "audio/mix.wav",
+  "published_native_sha256_must_remain": "9435a03fb9b634d6f3877ad6ef3e41da3d9d3060d806ffa31e9f65517b87c2e6",
+  "geometry_pose_sources_frozen": true,
+  "no_further_geometry_pose_iteration": true,
+  "audits_status": "Complete; authoritative FINAL_RESULTS.json preserves all remaining failures",
+  "engine": "CYCLES",
+  "samples": 20,
+  "cached_audio_sha256": "cebe1ea99c3eccf9364fdaf4616eeff8083d5374f73e86547ab59ee73bee407a",
+  "preferred_two_second_proof_frames": [
+    24,
+    71
+  ]
+}

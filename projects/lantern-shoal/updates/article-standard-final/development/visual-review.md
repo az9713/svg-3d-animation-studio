@@ -1,0 +1,11 @@
+# Visual self-review
+
+Reviewed the actual local Cycles samples and the 48-frame steering proof before full render. The submitted contact sheet is made from the final decoded MP4; it does not substitute concept art for rendered frames.
+
+Corrections: removed the harbor rectangle and feathered its water edge; removed cold-blue fragments between the original carp fins using an editable hue matte; shifted the carp's cropped source-tail edge beyond the launch/hero frame; corrected sprite origins so the lamp, drawing and danger rock actually follow their transforms; brought the kite mouth to Dad's lamp hand for the clip; gave the wake the ferry's actual past trajectory; moved the final camera closer; lowered the drawing below the boy's face; wrapped both arms toward the boy; enlarged the final passengers and animated their raised arms.
+
+Reference rubric: the fish retains the original eye, luminous scale regions, red/gold palette and long flowing fins. Its matte simplifies dark edge details, and its original cropped tail cannot support a fully free-standing 360-degree fish. The harbor reuses the approved painted art but rearranges its projection for a cut-paper set. The people and boat are clean vector constructions in the same palette rather than exact redraws of the source's small painted figures. Therefore this is a reference-guided adaptation, not a claimed benchmark reconstruction. The source-versus-SVG budget is a separate passing structural check.
+
+Physical review: the mooring loop visibly drops over a stationary head to the bollard neck. The boy follows the gangplank's slope before the flat pier run; the ship remains stationary during crossing. In the hero shot the entire projected moving hull remains above the rock silhouette, so there is no apparent intersection. Kite and mooring lines remain visible and connected. Water is a painted layer and is not a fluid simulation.
+
+Limitations: 2.5D articulation, no facial lip sync, repeated supporting passenger designs, self-review only. The highly textured painted environment and cleaner vector characters intentionally differ in surface detail. No independent audience screening or real marine/rope engineering validation is claimed.

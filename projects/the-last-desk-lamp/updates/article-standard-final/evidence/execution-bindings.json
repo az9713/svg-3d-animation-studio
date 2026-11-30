@@ -1,0 +1,10 @@
+{
+  "root_session": 37776,
+  "result": "exit0",
+  "scope": "Post-run binding of unchanged executed helper to final media receipt. Native and movie hashes remain those in full-film-provenance.json.",
+  "verification_helper_sha256": "071cbe81433add0a2ef8d90983c7b75ad6dff5dc3d54bcb7de1cc4561b9deaec",
+  "configuration_sha256": "0ed684f2ef4414d5c8f74302f54fce3e6fa36f145f95251bfb76e93f9d28949f",
+  "technical_receipt_sha256": "8a4f198a5f11c9d6e48db4086046fa4f32abff2361729a3290de64ede51a4174",
+  "renderer": "Original Blender factory-startup native EEVEE128, three96-frame CLI animation chunks; logs retained.",
+  "read_only_candidate": true
+}

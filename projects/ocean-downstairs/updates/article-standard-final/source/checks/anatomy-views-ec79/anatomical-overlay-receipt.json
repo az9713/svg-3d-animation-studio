@@ -1,0 +1,848 @@
+{
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "projection_manifest_sha256": "6e8c0c0465d4838c0531d719e21a18ab8efece1671311754b4d75f92c486e91a",
+  "anatomical_side_mapping": "rig left(-X)=anatomical right; rig right(+X)=anatomical left; anterior -Y; superior +Z",
+  "annotation": "Projected measured landmarks, not generated or retouched geometry. Raw pixels preserved separately.",
+  "images": [
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-25.87500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-25.87500-front.png",
+      "raw_sha256": "d38c9c82f64f265ab6d7438eab82ad5b7c68621b5480cb134c787d25b9d96507",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-25.87500-front-anatomical-overlay.png",
+      "overlay_sha256": "134fc2ad4bec6f0278c69a22b464a2bf60a051d7855c22c8f421f73c5a3e99d8",
+      "actor": "Guide",
+      "frame": 25.875,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-25.87500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-25.87500-side.png",
+      "raw_sha256": "196cdd92ef039a814c41db0a3c46199c539842b8137dcb2adb5d3042efda0545",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-25.87500-side-anatomical-overlay.png",
+      "overlay_sha256": "d47a4ba6864df1fe1db13b3e5c6d9876506b1621e349a349fe2c30d77fa43536",
+      "actor": "Guide",
+      "frame": 25.875,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-25.87500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-25.87500-rear.png",
+      "raw_sha256": "48d81a4e6039ecfbc5fdea1cc1971183b56770c92f478828b6bda29b391a831c",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-25.87500-rear-anatomical-overlay.png",
+      "overlay_sha256": "fa89c8fd5829023db7a8bf5fa8d525aa498295b15538c2b973d6da5cb836d317",
+      "actor": "Guide",
+      "frame": 25.875,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-40.37500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-40.37500-front.png",
+      "raw_sha256": "af7e03285a656e021964503b7fc779678cfe10ad4f6fb1534cb90a658c3965d5",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-40.37500-front-anatomical-overlay.png",
+      "overlay_sha256": "5d3466f197d74afc3be0f6b430c2ca39851d24c896250b23ae1c42610ada3c57",
+      "actor": "Guide",
+      "frame": 40.375,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-40.37500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-40.37500-side.png",
+      "raw_sha256": "b03b54e6785d3e01022af1a2ce8fd674e43c992937d9b9cb5126e0d08b4f5a5a",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-40.37500-side-anatomical-overlay.png",
+      "overlay_sha256": "c64cd60947147c6c5687286e1dcffe224340f5369cf30b1ced4576a1f8568748",
+      "actor": "Guide",
+      "frame": 40.375,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-40.37500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-40.37500-rear.png",
+      "raw_sha256": "1f568c889fc84a0abb471438a805e0d416237b92004d3f96bc32b522e1768ca0",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-40.37500-rear-anatomical-overlay.png",
+      "overlay_sha256": "8eb0dfa08ad760af6430bdfeb0a465ca1d29e3f322c135dcbc8da8b1336caea0",
+      "actor": "Guide",
+      "frame": 40.375,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-318.85938-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-318.85938-front.png",
+      "raw_sha256": "934fadaf5befa1de02f003b9d56db3ad9f09c8c6979b3f3f14bfdb7ff52350d5",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-318.85938-front-anatomical-overlay.png",
+      "overlay_sha256": "5d3aceea9bd3a4fd065108bea0da4bfb13981c12f5433e4cc8a4be9c99e65802",
+      "actor": "Guide",
+      "frame": 318.859375,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-318.85938-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-318.85938-side.png",
+      "raw_sha256": "9f48fc54c0063c7c51b2885484140072fc8b5036c0a4fe4aac44f2b8c2af2c6b",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-318.85938-side-anatomical-overlay.png",
+      "overlay_sha256": "3a62d3a680d0e18178d4592e9492335160ae5cc0497e72990cd230a0784e9cdd",
+      "actor": "Guide",
+      "frame": 318.859375,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-318.85938-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-318.85938-rear.png",
+      "raw_sha256": "92fdbcc902dc6343f6b6b23b237bec6d12dfdcc86078df12e6ba98235c7c5676",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-318.85938-rear-anatomical-overlay.png",
+      "overlay_sha256": "1eb440c6a88041723bb80ffcb90fba8b2fa3442a4b16adc58cb5be976187c61a",
+      "actor": "Guide",
+      "frame": 318.859375,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-336.56250-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-336.56250-front.png",
+      "raw_sha256": "2965205308feccfa28ed9db675ca1abd7423615d092e78c83760491f0421dced",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-336.56250-front-anatomical-overlay.png",
+      "overlay_sha256": "64597e9ea6df2b782b05a669992c15f57c0030ac8fed8f125cf8ac53b1de2bde",
+      "actor": "Guide",
+      "frame": 336.5625,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-336.56250-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-336.56250-side.png",
+      "raw_sha256": "6d9ed60d3f66cc5079c26bb538be4c18c66c5e7c300616f25855617c49c1b36c",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-336.56250-side-anatomical-overlay.png",
+      "overlay_sha256": "32104e0666d26399bff40c00d3e4249e5df6171bbf8cfd0677abb2d15f1424ef",
+      "actor": "Guide",
+      "frame": 336.5625,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-336.56250-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-336.56250-rear.png",
+      "raw_sha256": "76faf0105392abaa3dcca4b68293afde6e19deb52fadc7caeefed2fb0b9dc2e3",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-336.56250-rear-anatomical-overlay.png",
+      "overlay_sha256": "d7a7b4cc604d5379e00484978febf4cba57c069d149a5e604d73207b03752681",
+      "actor": "Guide",
+      "frame": 336.5625,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-383.21875-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-383.21875-front.png",
+      "raw_sha256": "afe6b75cb94635832577e4038b41a5cb4005257d901c8c1c7984695298f9423c",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-383.21875-front-anatomical-overlay.png",
+      "overlay_sha256": "002e2ac7951c10b0aa89142ced61f09a26c692731452b3edb41a807b94944c69",
+      "actor": "Guide",
+      "frame": 383.21875,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-383.21875-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-383.21875-side.png",
+      "raw_sha256": "371f638dc0a6643bcb943e1091456f6dfd247784faf7d587414747e984a575fe",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-383.21875-side-anatomical-overlay.png",
+      "overlay_sha256": "f9e67c9db0292199f7cbbe68c436ea3a584cc64d857cf76de4561a6dfe1ba60b",
+      "actor": "Guide",
+      "frame": 383.21875,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-383.21875-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-383.21875-rear.png",
+      "raw_sha256": "87e934e5b71135ee0cd2724984068e24ecb910c6ec18bc4358cb150cca8be804",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-383.21875-rear-anatomical-overlay.png",
+      "overlay_sha256": "c4535323c8b493ffad91bfa3a5b20f95b2d953134a04879043aba8a326ff3f27",
+      "actor": "Guide",
+      "frame": 383.21875,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-384.00000-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-384.00000-front.png",
+      "raw_sha256": "d401e22ecd4f888151aaac7da1f87ff48da6212913b6e3f7ebd451fc11fe52bf",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-384.00000-front-anatomical-overlay.png",
+      "overlay_sha256": "c8e03cca12b1aaee64bed6fe3c40acbad69b56828bbf69199224d62787471f0d",
+      "actor": "Guide",
+      "frame": 384.0,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-384.00000-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-384.00000-side.png",
+      "raw_sha256": "9169ff7a9b0ea54f2d7b578423b346cefc79d025128d78e7a240b93b61071b24",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-384.00000-side-anatomical-overlay.png",
+      "overlay_sha256": "f283e393b75c82247aab3f521d54a5ac60019c2f99b4468c5fe842398c2359c3",
+      "actor": "Guide",
+      "frame": 384.0,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-384.00000-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Guide-384.00000-rear.png",
+      "raw_sha256": "36efa131e84f8797e480bb8a9108e2031670773013289e336461867d0a28da50",
+      "overlay": "checks\\anatomy-views-ec79\\Guide-384.00000-rear-anatomical-overlay.png",
+      "overlay_sha256": "d21d9d4e49e9ca2bcfe4755cfb2e8b0922aded1631577ff4686ae3c8f382081c",
+      "actor": "Guide",
+      "frame": 384.0,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-231.37500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-231.37500-front.png",
+      "raw_sha256": "230a008f073fa201721375e0b1898ab711c5c12d620366a1b191c30206960d85",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-231.37500-front-anatomical-overlay.png",
+      "overlay_sha256": "c246c0782e328177918e9d179ec71fb4261346a0c37c0b966097041fe0876f0e",
+      "actor": "Child 1",
+      "frame": 231.375,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-231.37500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-231.37500-side.png",
+      "raw_sha256": "35381dbe81ad351a18b0641a051880cd8a594f6624cdab0b2903eed6608953ce",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-231.37500-side-anatomical-overlay.png",
+      "overlay_sha256": "70e59d4f1c82ad9582eee719144c6a9e512e902df743c6062817861cde59ee15",
+      "actor": "Child 1",
+      "frame": 231.375,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-231.37500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-231.37500-rear.png",
+      "raw_sha256": "63def025d28a32d6b7cd5fbcb74fe80edc64a5d40ccd3dbbac49429805dbf709",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-231.37500-rear-anatomical-overlay.png",
+      "overlay_sha256": "e2a9b0afee5ba3dbd25824b87c5550d20697909651dd8befd36c359246c9b831",
+      "actor": "Child 1",
+      "frame": 231.375,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-239.87500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-239.87500-front.png",
+      "raw_sha256": "df1687a3b9828348f3094a5bb71e4412c561cde08fb5f51eb83d3f6f8efb3732",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-239.87500-front-anatomical-overlay.png",
+      "overlay_sha256": "ffb6555fe0396fa827076bf434278b0c07b0735704c14d55c5cf2678ca368f09",
+      "actor": "Child 1",
+      "frame": 239.875,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-239.87500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-239.87500-side.png",
+      "raw_sha256": "39fdfb5900e7eb90a7239d20685ffd0e4ff9094d69c819257a44180ee73885da",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-239.87500-side-anatomical-overlay.png",
+      "overlay_sha256": "8b711fc1a147e0a0b227226129916fdb79b030eb495365827392582bfae1ed96",
+      "actor": "Child 1",
+      "frame": 239.875,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-239.87500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-239.87500-rear.png",
+      "raw_sha256": "a07ec9a1992e236e033f87c6b43bec598673a207dd7ffc92921c2212291ca604",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-239.87500-rear-anatomical-overlay.png",
+      "overlay_sha256": "7895fb1b65fef2a5c3edc07176e190c52a609a4126a567687a7674ecadc9344a",
+      "actor": "Child 1",
+      "frame": 239.875,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-263.12500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-263.12500-front.png",
+      "raw_sha256": "2511ffa4913c33367d29d5ca3e1663ee3de18ccd8549922ce2428862288451fe",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-263.12500-front-anatomical-overlay.png",
+      "overlay_sha256": "45a90456a8b8478712641c74b707bbfc26032926294d53eb615e41aee3cdc547",
+      "actor": "Child 1",
+      "frame": 263.125,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-263.12500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-263.12500-side.png",
+      "raw_sha256": "e54379754d07e8f6ee2375d7801f8402f8adf0695be18c2e0634752df4610d35",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-263.12500-side-anatomical-overlay.png",
+      "overlay_sha256": "de6cbedc0b71225fc8b0045af09b6695cdd3ced188f4333dd0ebfd214565fa30",
+      "actor": "Child 1",
+      "frame": 263.125,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-263.12500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-263.12500-rear.png",
+      "raw_sha256": "08f706a990b307be97857943525c95eaa0b4a938a3063dbb786056ebe0d4dd60",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-263.12500-rear-anatomical-overlay.png",
+      "overlay_sha256": "ec8d3344d1afea99abb9b85c363e22f87e965a1fcb16e1a7d420e99cd448f842",
+      "actor": "Child 1",
+      "frame": 263.125,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-350.25000-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-350.25000-front.png",
+      "raw_sha256": "9e5a022f5fe78c844f4cc8910ba14f89c2e8a4afff854fdb1de360c8cfe61347",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-350.25000-front-anatomical-overlay.png",
+      "overlay_sha256": "91bbf4c0c0b546608e59ddbbdc587a9923fe86821045612623fb80bd66020208",
+      "actor": "Child 1",
+      "frame": 350.25,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-350.25000-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-350.25000-side.png",
+      "raw_sha256": "a23cd66586f477703b3ad2cc6c9153d0fb5c0f908ac5ab1da52d74a7494b1c7b",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-350.25000-side-anatomical-overlay.png",
+      "overlay_sha256": "0c535f415b1e020624f5569a8ba7d64c0a7cae8f3aba8ee1d3f0ef3b0fc3753f",
+      "actor": "Child 1",
+      "frame": 350.25,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-350.25000-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-350.25000-rear.png",
+      "raw_sha256": "090c4f8bf72bfea9b368c5f3816d60b35b0f001999021915fb6bc8447e5c8b4d",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-350.25000-rear-anatomical-overlay.png",
+      "overlay_sha256": "892d3f16b46fd99df5fc8a29a26ad5f87c97cd6cb99aea8c027ad3b937ed319f",
+      "actor": "Child 1",
+      "frame": 350.25,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-379.87500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-379.87500-front.png",
+      "raw_sha256": "8097ac35cba1aa326aa53793e69032bee3b72b0c63caaf51a683bd03b5eb63e9",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-379.87500-front-anatomical-overlay.png",
+      "overlay_sha256": "f6705afb71240d5148abfbeabafbd6be9af5b765384d27d9cb1678602ef84c47",
+      "actor": "Child 1",
+      "frame": 379.875,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-379.87500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-379.87500-side.png",
+      "raw_sha256": "a81dec9aacdcaf694d3a71f4a88845796acedd777a79acdd794d93c935e7502b",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-379.87500-side-anatomical-overlay.png",
+      "overlay_sha256": "d4d42aee4cd628babd5ab81b9233a390b1e6be9dc395c922718ccca3045dc7b7",
+      "actor": "Child 1",
+      "frame": 379.875,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-379.87500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-379.87500-rear.png",
+      "raw_sha256": "a7720e4e7bf4c5ece6ee2033cbb25bda7b2b868a6a107ef69a3e2a8e28f09628",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-379.87500-rear-anatomical-overlay.png",
+      "overlay_sha256": "7e9f1398d4a469d835aeed53d5523de843a904f8ee288e8aaf8b1c460e01a38b",
+      "actor": "Child 1",
+      "frame": 379.875,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-384.00000-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-384.00000-front.png",
+      "raw_sha256": "d748b80c4a69fcb47d53d7350d26915d71e1587c2a8b1427770fee1529415882",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-384.00000-front-anatomical-overlay.png",
+      "overlay_sha256": "3c3f8a553c960c9a5eb6356e067e3b85a6530411102e689d3609ca587bca0aad",
+      "actor": "Child 1",
+      "frame": 384.0,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-384.00000-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-384.00000-side.png",
+      "raw_sha256": "fed25bbdf46c7cc7815414960bf68099288288b12b00ee3b1d194676cc707826",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-384.00000-side-anatomical-overlay.png",
+      "overlay_sha256": "1538dd4f7860df52fe4b958131593874469316ddbae50c38854619d2ffd119d7",
+      "actor": "Child 1",
+      "frame": 384.0,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-384.00000-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-1-384.00000-rear.png",
+      "raw_sha256": "44596184f81160fb22d924a5c08293a375d8862728b6776539a92326d96b9f90",
+      "overlay": "checks\\anatomy-views-ec79\\Child-1-384.00000-rear-anatomical-overlay.png",
+      "overlay_sha256": "b1d57c992ffd1d61fb737a0a7b76b4988ff5fab3d9ccc697a0aa0807318c1ffa",
+      "actor": "Child 1",
+      "frame": 384.0,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-21.12500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-21.12500-front.png",
+      "raw_sha256": "5a5c2fd5be1611398e46d13d380b26a10439a19bc55296c3bb855dfec44032ca",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-21.12500-front-anatomical-overlay.png",
+      "overlay_sha256": "54c89743d99064d9f16a963e4ecea31484e15472802aa937e19a0b0e3231a286",
+      "actor": "Child 2",
+      "frame": 21.125,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-21.12500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-21.12500-side.png",
+      "raw_sha256": "68afe96de59e22653b03add3032c82f58efe6c6a2eaf4315e7832c784766774d",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-21.12500-side-anatomical-overlay.png",
+      "overlay_sha256": "a66e0b583f03cb377b0be11bdc686eb33b4267d94b79e21448c93e3d2e263672",
+      "actor": "Child 2",
+      "frame": 21.125,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-21.12500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-21.12500-rear.png",
+      "raw_sha256": "374e9b6890b1895ad84890be7237da6b464070c3717a7c18b1f2d3e99066b448",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-21.12500-rear-anatomical-overlay.png",
+      "overlay_sha256": "fe15b0f4a434da8bbc03b703253121f93973c6e09fed18f5085b3e7d856c3ed2",
+      "actor": "Child 2",
+      "frame": 21.125,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-214.62500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-214.62500-front.png",
+      "raw_sha256": "4e01294a1b8e754e3950983a9a3db07c480e68e32a969e96a2bb6f6caea663df",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-214.62500-front-anatomical-overlay.png",
+      "overlay_sha256": "68bb82be7d31cc6c0cab7118065956829a315481c9c90adb8dee4b110e524d18",
+      "actor": "Child 2",
+      "frame": 214.625,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-214.62500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-214.62500-side.png",
+      "raw_sha256": "0d3b3653694cf592d5d94f98b0f474f62ddd3f363a0c40ae3f55eca7715aac65",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-214.62500-side-anatomical-overlay.png",
+      "overlay_sha256": "5d8b44d6d9ed4d44f1e4763474fd86bed0f58e1c246c9a8a132b694126d8ee86",
+      "actor": "Child 2",
+      "frame": 214.625,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-214.62500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-214.62500-rear.png",
+      "raw_sha256": "afd821a5917bf61063da72a3a78a63097e03097b7af0bef357cdbe45a78e7488",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-214.62500-rear-anatomical-overlay.png",
+      "overlay_sha256": "f74af36c2e127c5ffe4bdd0cefa96478d5e97b5f05e802e7b3d4867c747e4def",
+      "actor": "Child 2",
+      "frame": 214.625,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-319.12500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-319.12500-front.png",
+      "raw_sha256": "f3968a631b1a68f8401619bd2c51f221b620a01e404364f53c5da985c145f796",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-319.12500-front-anatomical-overlay.png",
+      "overlay_sha256": "78c1945b7166eb2a7b145c4bf7309f845e28040f3c3845c0a6b1e30d01cb879e",
+      "actor": "Child 2",
+      "frame": 319.125,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-319.12500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-319.12500-side.png",
+      "raw_sha256": "8d977517931e2175ef8247608b12fe08ac357dd94f4afbe98f53bf0ee36f1017",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-319.12500-side-anatomical-overlay.png",
+      "overlay_sha256": "64ac0c4b98070ba45d93aedeec5fbe33c1c2dbfb91a3c4150b88cc68436dd203",
+      "actor": "Child 2",
+      "frame": 319.125,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-319.12500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-319.12500-rear.png",
+      "raw_sha256": "fe20a1043f9e2c7f4b56c840583433c95cb31bed5496ce06887304eb01c95513",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-319.12500-rear-anatomical-overlay.png",
+      "overlay_sha256": "60fff64b3492dd843d961cf3f63a1de2bdf49937c909d8e7e9eb083913927017",
+      "actor": "Child 2",
+      "frame": 319.125,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-383.62500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-383.62500-front.png",
+      "raw_sha256": "13ce2f00eeac65ecb115880adad9adf86d07340750a3d72ad89fed87dbd4e8a8",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-383.62500-front-anatomical-overlay.png",
+      "overlay_sha256": "6a49eddda911d50b2bf1124969691d2752b247039c9bb23420a86a72890d39a5",
+      "actor": "Child 2",
+      "frame": 383.625,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-383.62500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-383.62500-side.png",
+      "raw_sha256": "d0eca971451570b24844040904b6fa2da8d1fd7896c272d6f9d475bd7ae578f0",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-383.62500-side-anatomical-overlay.png",
+      "overlay_sha256": "48907d10435a222fae9ed5d8b4b17e1f6c99d188ea60224f9b367d37212e8165",
+      "actor": "Child 2",
+      "frame": 383.625,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-383.62500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-383.62500-rear.png",
+      "raw_sha256": "483ec57f0e78bbc84b23522cd469d9b2e64c769b7579c27529b7816441a129cf",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-383.62500-rear-anatomical-overlay.png",
+      "overlay_sha256": "44829a3f31bbc4a6903f445208ae2f61ef0d00e882862da8167cbf598de8d78d",
+      "actor": "Child 2",
+      "frame": 383.625,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-384.00000-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-384.00000-front.png",
+      "raw_sha256": "0bb49d13115c91e5363ea386aa3b01bbd6904c77bc9d5ff530e87d0c0b5c966e",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-384.00000-front-anatomical-overlay.png",
+      "overlay_sha256": "3d320b65a92198565a7ca7c4fe1ebaee42d7859ab618e952bfe16ac34d07aef2",
+      "actor": "Child 2",
+      "frame": 384.0,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-384.00000-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-384.00000-side.png",
+      "raw_sha256": "5be0a99828949d0b30e310505c08a46ceb0e682b3f004b754e6918e0edcba990",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-384.00000-side-anatomical-overlay.png",
+      "overlay_sha256": "c5096d4e50d2651295b811d94f3a33c17c797abbb929099e594d2f19fbadabd2",
+      "actor": "Child 2",
+      "frame": 384.0,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-384.00000-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-2-384.00000-rear.png",
+      "raw_sha256": "90acfaf1735cc2a4f34a1c77d3967de60d9362494607dcfe84be7ae6178516ee",
+      "overlay": "checks\\anatomy-views-ec79\\Child-2-384.00000-rear-anatomical-overlay.png",
+      "overlay_sha256": "8f036a5407f2d38feb3cbcc72321a8639e527a8ad295ebfa80e54f464cd1208f",
+      "actor": "Child 2",
+      "frame": 384.0,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-190.12500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-190.12500-front.png",
+      "raw_sha256": "eaa814f54770cccba20611abe520efaddc398d84c63330710d09280d808b1336",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-190.12500-front-anatomical-overlay.png",
+      "overlay_sha256": "a64decc782afe3429d12e8424fcdf2e481e2d7e600d0b4315d4cb9c08c78b936",
+      "actor": "Child 3",
+      "frame": 190.125,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-190.12500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-190.12500-side.png",
+      "raw_sha256": "f4959fb233d22ca6a83cbab37b9d696943b94e9d9ed72ad18d2ac1f0cf24408b",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-190.12500-side-anatomical-overlay.png",
+      "overlay_sha256": "b7666c347afa221057a5227e0b22fd9395b5108ae6336136707ebd2ed2b96d4f",
+      "actor": "Child 3",
+      "frame": 190.125,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-190.12500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-190.12500-rear.png",
+      "raw_sha256": "43a3222cfc82ce913cf31930c419e9cc76fb81716bc3b250c8763c4ec7d12781",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-190.12500-rear-anatomical-overlay.png",
+      "overlay_sha256": "3179449706045ac80eac9a802aa408a9ec6ef9b0d33fa1f9fcb06a9438a55f8c",
+      "actor": "Child 3",
+      "frame": 190.125,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-197.87500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-197.87500-front.png",
+      "raw_sha256": "9f0ccace047a17638d665a42b1fbcc750cba1308a1120aa72f3c15de1314a05a",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-197.87500-front-anatomical-overlay.png",
+      "overlay_sha256": "dba802bdba98469083f76600ebc01ffb0abf596e4be54a821f2e98b5b9298c48",
+      "actor": "Child 3",
+      "frame": 197.875,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-197.87500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-197.87500-side.png",
+      "raw_sha256": "e197d788779b1cd7c98358147498b0d84d48caa173a4758da3314b3fea71dce2",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-197.87500-side-anatomical-overlay.png",
+      "overlay_sha256": "41d9a3c6a2cf81133bc275dd8ef52e33ec36b2bb62aa7159aa2dbf1ca3d0e5f5",
+      "actor": "Child 3",
+      "frame": 197.875,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-197.87500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-197.87500-rear.png",
+      "raw_sha256": "120699d3b826364d3c3b94a5cb0db97cb2e246c8d3c706817c7fd852e96faf44",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-197.87500-rear-anatomical-overlay.png",
+      "overlay_sha256": "ca82f1d9410595127c3db5b25f56912d3bc0435bf26b592995e57b20a457dc92",
+      "actor": "Child 3",
+      "frame": 197.875,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-212.12500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-212.12500-front.png",
+      "raw_sha256": "6e7690cb7e0d6aa4379bd7c2995f2d46b9272db3051a4f142db95c4921d69bbd",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-212.12500-front-anatomical-overlay.png",
+      "overlay_sha256": "d5a7f3a35763f15062a26f2455944044011e453b21c92ed2d64ff1936ddff296",
+      "actor": "Child 3",
+      "frame": 212.125,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-212.12500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-212.12500-side.png",
+      "raw_sha256": "0652cba50806713b82ee6fca76e7a9b577747807f12aabe886b01f819fe622d8",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-212.12500-side-anatomical-overlay.png",
+      "overlay_sha256": "41011e176269bc34881a3ad9c403093ce91d8219008cfa44d586e9db81d1c5c6",
+      "actor": "Child 3",
+      "frame": 212.125,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-212.12500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-212.12500-rear.png",
+      "raw_sha256": "59b8ede22c980c416400a8e80a3ad764b7a4349ac3106ee9a39eec8723c89625",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-212.12500-rear-anatomical-overlay.png",
+      "overlay_sha256": "89dbed307e85cb48012f5d119c867a280bee799cececf6b6eb0f9a5c7d173b8f",
+      "actor": "Child 3",
+      "frame": 212.125,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-347.20312-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-347.20312-front.png",
+      "raw_sha256": "57462eb88a3af14f7beed823295ab8dccbc89de6fa743314641d45bc1f4d2d8e",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-347.20312-front-anatomical-overlay.png",
+      "overlay_sha256": "50965a4874014fb1a9ba36b0572add820e8f89b2925206eb927aa088c4bea573",
+      "actor": "Child 3",
+      "frame": 347.203125,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-347.20312-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-347.20312-side.png",
+      "raw_sha256": "cceb023fab9ed928842dec9082ae62ffb410a547fff60d5294a6e4e91ff194a7",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-347.20312-side-anatomical-overlay.png",
+      "overlay_sha256": "087fd05b7526f27c40beded94f7efcd056d68c6aac859075cd03541592f2eb62",
+      "actor": "Child 3",
+      "frame": 347.203125,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-347.20312-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-347.20312-rear.png",
+      "raw_sha256": "db23fd6a50309472178b7ef187dc4212fa77fb7824ba225309a6447698be1969",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-347.20312-rear-anatomical-overlay.png",
+      "overlay_sha256": "aa8ba83915db4ac8f654cd26c6ec9a111cb4119c35e409edfb91acb945f63f03",
+      "actor": "Child 3",
+      "frame": 347.203125,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-375.37500-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-375.37500-front.png",
+      "raw_sha256": "39c02fd247537839cbc5d7122067a98b3842d42876bfe1b4005a62361b8e26d5",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-375.37500-front-anatomical-overlay.png",
+      "overlay_sha256": "9ef27c895bd137cd8860408eda5355527867620e6bccb68a09627f6c256fa143",
+      "actor": "Child 3",
+      "frame": 375.375,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-375.37500-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-375.37500-side.png",
+      "raw_sha256": "a2bd2aad3e05c533905781430f097521917c8b5027f92493dfdd1b2c3246bd13",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-375.37500-side-anatomical-overlay.png",
+      "overlay_sha256": "c3f8c596e93340e433bd51c5a05baad5738105bd7ae80e2afc9c911db98f5f18",
+      "actor": "Child 3",
+      "frame": 375.375,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-375.37500-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-375.37500-rear.png",
+      "raw_sha256": "3608941ceb70e013b729dbddabc04b4639cddf22fe25859b6decffd255f992f5",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-375.37500-rear-anatomical-overlay.png",
+      "overlay_sha256": "04bd47e18497836dc935a3fb95eb22fdfdbd7c7d57e2c6473ac53a45136e3ad9",
+      "actor": "Child 3",
+      "frame": 375.375,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-384.00000-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-384.00000-front.png",
+      "raw_sha256": "822a8f2efbe0193c2c55e8f4aeab8c229366873e4e8e22c29195631ed3d55f35",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-384.00000-front-anatomical-overlay.png",
+      "overlay_sha256": "734127879b3666cdee8310f61e02497c935f9c9a2b3d184adad7b43fdacb689f",
+      "actor": "Child 3",
+      "frame": 384.0,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-384.00000-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-384.00000-side.png",
+      "raw_sha256": "502f833f04fdffcfcd9c0f0064b1eb7b51b501d80cc1cd8e7457fafde146c503",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-384.00000-side-anatomical-overlay.png",
+      "overlay_sha256": "04cb7a28e77dff6eddcd85f3f293a82d79191f5e5c082107be6057a68ec5d9d3",
+      "actor": "Child 3",
+      "frame": 384.0,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-384.00000-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Child-3-384.00000-rear.png",
+      "raw_sha256": "bd68303411c73cd8f53c99fdcf1f8e33d5c1b497c1c82e2efb8c96c9fa67aa3c",
+      "overlay": "checks\\anatomy-views-ec79\\Child-3-384.00000-rear-anatomical-overlay.png",
+      "overlay_sha256": "1c085302f8be1c1d732d3f1cede15f2c66abd68ddbb7600c050d82448f2438a3",
+      "actor": "Child 3",
+      "frame": 384.0,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-1.00000-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Girl-red-coat-1.00000-front.png",
+      "raw_sha256": "87419ed03c7b8609be56c764bf7f8f38b6d5e364efe224982c0fd1b5cf010624",
+      "overlay": "checks\\anatomy-views-ec79\\Girl-red-coat-1.00000-front-anatomical-overlay.png",
+      "overlay_sha256": "c197c8c6118c63bfd5bba99436380f5daa4f0d00b785e525f8cb90f2d6746c6d",
+      "actor": "Girl red coat",
+      "frame": 1.0,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-1.00000-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Girl-red-coat-1.00000-side.png",
+      "raw_sha256": "af565b29f84a83bdc7a84ecf295986f6ab96d13446b1757ee6d977ddd55606c0",
+      "overlay": "checks\\anatomy-views-ec79\\Girl-red-coat-1.00000-side-anatomical-overlay.png",
+      "overlay_sha256": "e01a3b1621863d997d183e9b878b4960593625c8312f11f2e1f3ceee5639e565",
+      "actor": "Girl red coat",
+      "frame": 1.0,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-1.00000-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Girl-red-coat-1.00000-rear.png",
+      "raw_sha256": "f97e5f5219cb5af32439429d20eaf95280e559e1b3c5b0b6f8ad370db8ecd503",
+      "overlay": "checks\\anatomy-views-ec79\\Girl-red-coat-1.00000-rear-anatomical-overlay.png",
+      "overlay_sha256": "49b8811ed95e0ab67409ee1945e13b79abd1260e4649bebdeab05e051f5e1b80",
+      "actor": "Girl red coat",
+      "frame": 1.0,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-120.50000-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Girl-red-coat-120.50000-front.png",
+      "raw_sha256": "b446f4f29f750f7bf80da5cca711928fc9aca1699c7384b41bb969f265e1576f",
+      "overlay": "checks\\anatomy-views-ec79\\Girl-red-coat-120.50000-front-anatomical-overlay.png",
+      "overlay_sha256": "17c34478f71549705833bf716d5b522d49907d057e7d692f4e4e8fb2ea6c75a4",
+      "actor": "Girl red coat",
+      "frame": 120.5,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-120.50000-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Girl-red-coat-120.50000-side.png",
+      "raw_sha256": "6a90ba705e61b7b4ac42d6df91a7b199456710c50662166883204b961c01057d",
+      "overlay": "checks\\anatomy-views-ec79\\Girl-red-coat-120.50000-side-anatomical-overlay.png",
+      "overlay_sha256": "df58034b4bda5e30063d9f94f18ed7c12cf7f887f6cd3b84efb3650b1b6c1add",
+      "actor": "Girl red coat",
+      "frame": 120.5,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-120.50000-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Girl-red-coat-120.50000-rear.png",
+      "raw_sha256": "d80d7025c6e730d9b2ab9bbb621216ab2ad1d9779b9820c77cfd34abc59435fe",
+      "overlay": "checks\\anatomy-views-ec79\\Girl-red-coat-120.50000-rear-anatomical-overlay.png",
+      "overlay_sha256": "3eb51a616378279008b4bc2499341a14bd7a25792077e4eeb243cf79819d096f",
+      "actor": "Girl red coat",
+      "frame": 120.5,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-227.25000-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Girl-red-coat-227.25000-front.png",
+      "raw_sha256": "605893e09e318d4711eda8cb3042ec41d51243ddac470651b377e49216f0e612",
+      "overlay": "checks\\anatomy-views-ec79\\Girl-red-coat-227.25000-front-anatomical-overlay.png",
+      "overlay_sha256": "4c42c4ac1ee63b84411ec6f3a08cadc8f166096c5150493aeee64cce3f2ed246",
+      "actor": "Girl red coat",
+      "frame": 227.25,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-227.25000-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Girl-red-coat-227.25000-side.png",
+      "raw_sha256": "5411434deb1712788160ab4c7e4b9793c42af658038ac8e4b3e62ea8ceca9c66",
+      "overlay": "checks\\anatomy-views-ec79\\Girl-red-coat-227.25000-side-anatomical-overlay.png",
+      "overlay_sha256": "548d440b6e8eb53d07270ba70e82009ea5715ee4582c9c7d12f23dcb93c44166",
+      "actor": "Girl red coat",
+      "frame": 227.25,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-227.25000-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Girl-red-coat-227.25000-rear.png",
+      "raw_sha256": "72c6826496903d623a4f3869e899c59d779b79ecbe760f77851672b1ae1005c2",
+      "overlay": "checks\\anatomy-views-ec79\\Girl-red-coat-227.25000-rear-anatomical-overlay.png",
+      "overlay_sha256": "a031a9c05f27b27a6dda6e0b8547c1f0c90959a297a620ab792075821bc1a02c",
+      "actor": "Girl red coat",
+      "frame": 227.25,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-384.00000-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Girl-red-coat-384.00000-front.png",
+      "raw_sha256": "cbdc2c3ed648cc527ce9b031d3c88a0fc924a67608e743d7733fdc27a2f6b96d",
+      "overlay": "checks\\anatomy-views-ec79\\Girl-red-coat-384.00000-front-anatomical-overlay.png",
+      "overlay_sha256": "795c61835d0c2b6520a9663ade4ef2060f984a746e0fafa410139397e816df68",
+      "actor": "Girl red coat",
+      "frame": 384.0,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-384.00000-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Girl-red-coat-384.00000-side.png",
+      "raw_sha256": "77aa055ce9f9fede0424e96989447807be1786f5462441be3eb696bef9f6a115",
+      "overlay": "checks\\anatomy-views-ec79\\Girl-red-coat-384.00000-side-anatomical-overlay.png",
+      "overlay_sha256": "a362a011399d5e08c64a0cc3f32ec70a7783201329b52f1d76f4725913e18a99",
+      "actor": "Girl red coat",
+      "frame": 384.0,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-384.00000-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Girl-red-coat-384.00000-rear.png",
+      "raw_sha256": "f30adcfc939518ca5317871d8119f5a2e2bb6206d44181354fc636043957ebf8",
+      "overlay": "checks\\anatomy-views-ec79\\Girl-red-coat-384.00000-rear-anatomical-overlay.png",
+      "overlay_sha256": "77c88ab7b34dbfa4575714e42528b8287f7fdde0ce0a7c850d1a67a2d08103d3",
+      "actor": "Girl red coat",
+      "frame": 384.0,
+      "view": "rear"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Cleaner-1.00000-front.png",
+      "raw": "checks\\anatomy-views-ec79\\Cleaner-1.00000-front.png",
+      "raw_sha256": "a4a41d009b5b4452b67f9a4f5bcb141567652c16ed315a396864a728b1bb5443",
+      "overlay": "checks\\anatomy-views-ec79\\Cleaner-1.00000-front-anatomical-overlay.png",
+      "overlay_sha256": "25af9b72e0c1f3e4753456d13ada4b26b1530d738bc8f8b2e54fca3f85a0bfc5",
+      "actor": "Cleaner",
+      "frame": 1.0,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Cleaner-1.00000-side.png",
+      "raw": "checks\\anatomy-views-ec79\\Cleaner-1.00000-side.png",
+      "raw_sha256": "65d3928c951ad047796cb6f4355e4d0f7231b233802c54f2f88fae2ded110528",
+      "overlay": "checks\\anatomy-views-ec79\\Cleaner-1.00000-side-anatomical-overlay.png",
+      "overlay_sha256": "44e424a14500a0479e462a52537412bde1831997fa8691e77281037c67ae8402",
+      "actor": "Cleaner",
+      "frame": 1.0,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Cleaner-1.00000-rear.png",
+      "raw": "checks\\anatomy-views-ec79\\Cleaner-1.00000-rear.png",
+      "raw_sha256": "527fe3fa7c5129afecdb8cf11001d4b3724b80a9732611c9bc0b32c1c7236e7d",
+      "overlay": "checks\\anatomy-views-ec79\\Cleaner-1.00000-rear-anatomical-overlay.png",
+      "overlay_sha256": "21762abc2eb0d19637e7279ae355fd2833c7cde115c31df9bd2feddbe57a0c2c",
+      "actor": "Cleaner",
+      "frame": 1.0,
+      "view": "rear"
+    }
+  ]
+}

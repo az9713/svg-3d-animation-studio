@@ -1,0 +1,167 @@
+{
+  "sum": 4907,
+  "groups": {
+    "Rock variants": 2,
+    "Boy instances": 266,
+    "Fish lantern, bridles, kite cords": 13,
+    "Camera": 1,
+    "Dad instances": 390,
+    "Caption assemblies": 15,
+    "Ferry instances including passenger subtrees": 1820,
+    "Fish drawing props": 6,
+    "Cabin framing": 8,
+    "Wake": 1,
+    "Mooring bollards and lines": 6,
+    "Gangway assembly": 43,
+    "Harbor pier instances": 460,
+    "Painted backdrops and fog": 15,
+    "Harbor shoreline instances": 1730,
+    "Skipper and wheel": 131
+  },
+  "cycles": [],
+  "roots_by_group": {
+    "Rock variants": {
+      "BLACK ROCK / fixed seabed": 1,
+      "rock outside window": 1
+    },
+    "Boy instances": {
+      "BOY / cabin": 133,
+      "BOY / reunion": 133
+    },
+    "Fish lantern, bridles, kite cords": {
+      "CARP / finale": 2,
+      "CARP / hero": 2,
+      "CARP / launch": 2,
+      "amber lamp in carp mouth": 1,
+      "carp bridle / hero": 1,
+      "carp bridle / launch": 1,
+      "kite line / finale": 1,
+      "lamp glowing in mouth / hero": 1,
+      "unbroken kite cord / hero": 1,
+      "unbroken kite cord / launch": 1
+    },
+    "Camera": {
+      "Cinema Camera": 1
+    },
+    "Dad instances": {
+      "DAD / hero": 130,
+      "DAD / launch": 130,
+      "DAD / reunion": 130
+    },
+    "Caption assemblies": {
+      "Dad\u2019s on the pier!": 3,
+      "EVERYBODY saw it!": 3,
+      "Hold on!": 3,
+      "There!": 3,
+      "You saw my fish?": 3
+    },
+    "Ferry instances including passenger subtrees": {
+      "FERRY / moored": 910,
+      "FERRY / safe channel": 910
+    },
+    "Fish drawing props": {
+      "boy drawing": 3,
+      "drawing held in hug": 3
+    },
+    "Cabin framing": {
+      "cabin frame": 1,
+      "cabin left": 1,
+      "cabin right": 1,
+      "cabin roof": 1,
+      "cabin sill": 1,
+      "window brass mullion": 1,
+      "window brass mullion.001": 1,
+      "window brass mullion.002": 1
+    },
+    "Wake": {
+      "ferry curved wake": 1
+    },
+    "Mooring bollards and lines": {
+      "fixed bollard / rope contact": 1,
+      "launch bollard": 1,
+      "mooring line lead to ferry": 1,
+      "mooring rope loop": 1,
+      "reunion bollard": 1,
+      "taut mooring line to ship": 1
+    },
+    "Gangway assembly": {
+      "gangplank edge": 1,
+      "gangplank edge.001": 1,
+      "gangplank far broad seated bearing tongue": 1,
+      "gangplank far rail return seated shoe": 1,
+      "gangplank intentional bent rail return": 1,
+      "gangplank intentional bent rail return.001": 1,
+      "gangplank load bearing stringer": 1,
+      "gangplank load bearing stringer.001": 1,
+      "gangplank post attached to stringer": 1,
+      "gangplank post attached to stringer.001": 1,
+      "gangplank post attached to stringer.002": 1,
+      "gangplank post attached to stringer.003": 1,
+      "gangplank post attached to stringer.004": 1,
+      "gangplank post attached to stringer.005": 1,
+      "gangplank post attached to stringer.006": 1,
+      "gangplank post attached to stringer.007": 1,
+      "gangplank post attached to stringer.008": 1,
+      "gangplank post attached to stringer.009": 1,
+      "gangplank post bolt": 1,
+      "gangplank post bolt.001": 1,
+      "gangplank post bolt.002": 1,
+      "gangplank post bolt.003": 1,
+      "gangplank post bolt.004": 1,
+      "gangplank post bolt.005": 1,
+      "gangplank post bolt.006": 1,
+      "gangplank post bolt.007": 1,
+      "gangplank post bolt.008": 1,
+      "gangplank post bolt.009": 1,
+      "gangplank supported at both ends": 1,
+      "gangplank supported handrail": 1,
+      "gangplank supported handrail.001": 1,
+      "gangplank tread board joint": 1,
+      "gangplank tread board joint.001": 1,
+      "gangplank tread board joint.002": 1,
+      "gangplank tread board joint.003": 1,
+      "gangplank tread board joint.004": 1,
+      "gangplank tread board joint.005": 1,
+      "gangplank tread board joint.006": 1,
+      "gangplank tread board joint.007": 1,
+      "gangplank tread board joint.008": 1,
+      "gangplank tread board joint.009": 1,
+      "gangplank tread board joint.010": 1,
+      "gangplank tread board joint.011": 1
+    },
+    "Harbor pier instances": {
+      "hero stone pier": 115,
+      "launch pier": 115,
+      "mooring pier": 115,
+      "reunion pier": 115
+    },
+    "Painted backdrops and fog": {
+      "low fog": 1,
+      "low fog.001": 1,
+      "low fog.002": 1,
+      "low fog.003": 1,
+      "low fog.004": 1,
+      "painted ocean": 1,
+      "painted ocean.001": 1,
+      "painted ocean.002": 1,
+      "painted ocean.003": 1,
+      "painted ocean.004": 1,
+      "painted sky / mountains": 1,
+      "painted sky / mountains.001": 1,
+      "painted sky / mountains.002": 1,
+      "painted sky / mountains.003": 1,
+      "painted sky / mountains.004": 1
+    },
+    "Harbor shoreline instances": {
+      "shaped painted shoreline": 346,
+      "shaped painted shoreline.001": 346,
+      "shaped painted shoreline.002": 346,
+      "shaped painted shoreline.003": 346,
+      "shaped painted shoreline.004": 346
+    },
+    "Skipper and wheel": {
+      "skipper": 130,
+      "skipper wheel": 1
+    }
+  }
+}

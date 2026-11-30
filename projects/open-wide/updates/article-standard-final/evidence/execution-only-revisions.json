@@ -1,0 +1,16 @@
+{
+  "no_art_or_pose_source_revisions_after_freeze": true,
+  "changes": [
+    {
+      "path": "render.py",
+      "before_sha256": "66daf8b1f8a45978d5ffe5f52a378afe86ec03bbbecfea1f1098c1796ecbabe4",
+      "after_sha256": "fc2e20a5819010427abd5269255b6d4c5773fff1d720f64900a7e138912aa776"
+    },
+    {
+      "path": "validation-tools/final_diagnostics.py",
+      "before_sha256": "10cfd89475d7d1e2bff34702ddd2d45d2740fdceccbb5b819d19cc510294c45c",
+      "after_sha256": "3127933797c9f0890a41020cf0d44b9a6f984c10d9dc880cbdceb7ef076daefa"
+    }
+  ],
+  "reason": "render helper threads3 to2; diagnostic camera fixed explicit Euler basis to avoid off-axis track-quaternion roll. Rejected diagnostic images retained. Native/source art unchanged."
+}

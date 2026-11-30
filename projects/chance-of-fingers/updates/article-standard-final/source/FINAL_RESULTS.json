@@ -1,0 +1,286 @@
+{
+  "edition": "FINAL v9; no further geometry/pose iteration",
+  "approval": "UNAPPROVED; retained physical failures",
+  "native_relative": "scene.blend",
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "cost_usd": 0,
+  "original_source_pipeline_completed": true,
+  "execution_steps": [
+    {
+      "step": "build.py",
+      "exit_code": 0
+    },
+    {
+      "step": "finalize.py",
+      "exit_code": 0
+    },
+    {
+      "step": "polish.py",
+      "exit_code": 0
+    },
+    {
+      "step": "sleeve.py",
+      "exit_code": 0
+    },
+    {
+      "step": "scene_qa.py",
+      "exit_code": 0
+    },
+    {
+      "step": "actual-joints-767",
+      "exit_code": 0
+    },
+    {
+      "step": "actual-support-767",
+      "exit_code": 0
+    },
+    {
+      "step": "actual-inner-wall-767",
+      "exit_code": 0
+    },
+    {
+      "step": "actual-body-contacts-767",
+      "exit_code": 0
+    },
+    {
+      "step": "actual-grasp-instrument-controls",
+      "exit_code": 0
+    },
+    {
+      "step": "closed-solid-instrument-controls",
+      "exit_code": 0
+    },
+    {
+      "step": "open-sheet-instrument-controls",
+      "exit_code": 0
+    }
+  ],
+  "published_files_unchanged": true,
+  "sample_count": 767,
+  "sample_scope": "Frames1..384 inclusive, integer and half-frame767; finite sampling, not all-time continuous proof",
+  "modeled_joint_violations": 0,
+  "temporal_violations": 0,
+  "joint_bounds": {
+    "anatomical_right_actor_x": {
+      "min": -1.0000000847503543,
+      "max": -0.9999999161809683
+    },
+    "knee_signed_flex_deg": {
+      "min": 6.027892382348321,
+      "max": 75.06607984772765
+    },
+    "knee_plane_axis_dot": {
+      "min": 0.99999990593642,
+      "max": 1.000000125844963
+    },
+    "elbow_signed_flex_deg": {
+      "min": 33.64556405429133,
+      "max": 136.1705934596313
+    },
+    "elbow_off_hinge_quaternion_residual": {
+      "min": 0.0,
+      "max": 6.671969184424479e-08
+    },
+    "forearm_axial_node_twist_deg": {
+      "min": -14.089602059277444,
+      "max": 210.57254597851
+    },
+    "thigh_length": {
+      "min": 0.1824826619034733,
+      "max": 0.18248305193143854
+    },
+    "shin_length": {
+      "min": 0.25044929747590283,
+      "max": 0.2504500518000589
+    },
+    "humerus_length": {
+      "min": 0.29291624393433763,
+      "max": 0.29291651498524174
+    },
+    "forearm_length": {
+      "min": 0.20155598718633802,
+      "max": 0.20155690207581284
+    },
+    "hand_segment": {
+      "min": 0.0799998891224782,
+      "max": 0.08000015906042439
+    },
+    "thigh_length_error": {
+      "min": 0.0,
+      "max": 2.72884098456716e-07
+    },
+    "shin_length_error": {
+      "min": 0.0,
+      "max": 4.5334956222387035e-07
+    },
+    "humerus_length_error": {
+      "min": 0.0,
+      "max": 1.6096134425325204e-07
+    },
+    "forearm_length_error": {
+      "min": 0.0,
+      "max": 5.082724783833648e-07
+    },
+    "hand_length_error": {
+      "min": 0.0,
+      "max": 1.586157178656844e-07
+    },
+    "thigh_cap_knee_gap": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "shin_cap_ankle_gap": {
+      "min": 0.0,
+      "max": 4.805480091749757e-07
+    },
+    "forearm_cap_true_wrist_gap": {
+      "min": 0.0,
+      "max": 9.5367431640625e-07
+    },
+    "wrist_flex_extension_deg": {
+      "min": -1.8046730053287598,
+      "max": 10.695552160445777
+    },
+    "wrist_radial_ulnar_deviation_deg": {
+      "min": -0.022561824489178588,
+      "max": 5.602383744511727
+    },
+    "wrist_total_bend_deg": {
+      "min": 0.0,
+      "max": 12.058851805140192
+    },
+    "wrist_axial_residual_deg": {
+      "min": -2.9926047564630895e-05,
+      "max": 3.8685499536328324e-05
+    },
+    "thumb_compartment_radial_projection": {
+      "min": 0.017998429740470057,
+      "max": 0.04876484046690166
+    },
+    "actual_boot_heel_to_toe_anterior_dot": {
+      "min": 1.0,
+      "max": 1.0
+    },
+    "boot_up_dot": {
+      "min": 0.9999998807907104,
+      "max": 1.000000092346454
+    }
+  },
+  "remote_or_prop_failure_rows": 13,
+  "remaining_contact_groups": [
+    {
+      "a": "Wool mitten",
+      "b": "Placard wooden handle",
+      "class": "independent prop or chair obstacle",
+      "frames": [
+        42.0
+      ],
+      "maximum_sampled_depth_scene_units": 0.002055579563602805
+    },
+    {
+      "a": "Moustache swept tip -1",
+      "b": "Sun ray.010",
+      "class": "independent prop or chair obstacle",
+      "frames": [
+        189.0,
+        189.5,
+        190.0,
+        190.5,
+        192.5,
+        193.0,
+        193.5,
+        194.0,
+        194.5
+      ],
+      "maximum_sampled_depth_scene_units": 0.004797462839633226
+    },
+    {
+      "a": "Walrus moustache",
+      "b": "Sun ray.010",
+      "class": "independent prop or chair obstacle",
+      "frames": [
+        192.5,
+        193.0,
+        193.5
+      ],
+      "maximum_sampled_depth_scene_units": 0.0005185597110539675
+    }
+  ],
+  "hand_topology_or_landmark_failures": 0,
+  "shoulder_detachments": 0,
+  "grasp_contact_band_failures": 0,
+  "inner_wall_failure_rows": 0,
+  "support_intersection_pairs": 0,
+  "boot_actual_support_gap_range": [
+    -2.384185791015625e-07,
+    2.384185791015625e-07
+  ],
+  "chair_actual_support_gap_range": [
+    -1.1920928955078125e-07,
+    0.0030655860900878906
+  ],
+  "seat_full_seated_samples": 129,
+  "seat_actual_triangle_gap_range_scene_units": [
+    0.002237403952977113,
+    0.0022376423715562144
+  ],
+  "seat_support_verdict": "FAIL: positive exact projected triangle/canvas gap remains; no contact relabeling",
+  "instrument_controls": {
+    "actual-grasp-channel-controls.json": true,
+    "nonconvex-controls.json": true,
+    "open-sheet-controls.json": true
+  },
+  "garment_scope": "Only explicitly authored continuous garment joins; nonadjacent body parts and independent props remain hard gates. No all-skin/disjoint internal triangle claim.",
+  "coverage": "MODELED_JOINT_COVERAGE.json",
+  "current_views": "final-review/CURRENT_REVIEW.json",
+  "native_render_settings": "final-review/native-render-settings.json",
+  "full_film_owner": "Parent renders exact frozen scene once; original published film unchanged",
+  "full_film_rendered_by_this_agent": false,
+  "live_owned_processes": 0,
+  "privacy": "Raw execution logs and receipts may contain local paths and are LOCAL ONLY. Public inventory uses relative paths. No publication is performed by this task.",
+  "bounded_to_original_source_comparison": {
+    "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+    "source_comparison_native_sha256": "880885f41262488c2623efa42850d0265cd2e306d33a4161b65ffadd84ae75d6",
+    "overlapping_side_rows": 182,
+    "maximum_numeric_difference_by_field": {
+      "frame": 0,
+      "raw_side": 0,
+      "anatomical_right_actor_x": 0,
+      "knee_signed_flex_deg": 0,
+      "knee_plane_axis_dot": 0,
+      "elbow_signed_flex_deg": 14.416816352857865,
+      "elbow_off_hinge_quaternion_residual": 5.922555576296215e-08,
+      "forearm_axial_node_twist_deg": 16.10474346340162,
+      "thigh_length": 0,
+      "shin_length": 0,
+      "humerus_length": 1.5897415223120603e-07,
+      "forearm_length": 2.3103246593603188e-07,
+      "hand_segment": 1.5061219781065116e-07,
+      "thigh_length_error": 0,
+      "shin_length_error": 0,
+      "humerus_length_error": 1.2678189253989558e-07,
+      "forearm_length_error": 2.6417124782129875e-07,
+      "hand_length_error": 1.3096710994864313e-07,
+      "thigh_cap_knee_gap": 0,
+      "shin_cap_ankle_gap": 0,
+      "forearm_cap_true_wrist_gap": 3.1260029354918174e-07,
+      "wrist_flex_extension_deg": 20.282074017115445,
+      "wrist_radial_ulnar_deviation_deg": 18.345113866573804,
+      "wrist_total_bend_deg": 26.808520666830375,
+      "wrist_axial_residual_deg": 2.8677538574408964e-05,
+      "thumb_compartment_radial_projection": 1.9656946477208947e-06,
+      "actual_boot_heel_to_toe_anterior_dot": 0,
+      "boot_up_dot": 0
+    },
+    "actual_full_sample_count": 767,
+    "modeled_kinematic_gate_retained": true,
+    "numeric_bounds_identical_to_bounded_candidate": false,
+    "difference_cause": "Whole-motion arm branch optimization uses the full767 sampling grid in the original-source install; the focused bounded candidate solved its91-pose grid. Arm poses and numeric bounds consequently differ. This is not a byte-identical or identical-pose assertion.",
+    "meaning": "Original complete source pipeline reopened-native result, including final polish/sleeve/sceneQA. Comparison covers every available bounded candidate row; full audit is authoritative. Clinical/unmodeled scopes remain excluded."
+  },
+  "chair_each_foot_minimum_witness_gap_range": [
+    -1.1920928955078125e-07,
+    2.384185791015625e-07
+  ],
+  "chair_support_scope": "Each actual foot has a support witness within native precision. The listed full patch gap range includes slightly unsupported bevel/plank-edge vertices; no full-foot-area support claim."
+}

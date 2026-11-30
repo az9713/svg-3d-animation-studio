@@ -1,0 +1,44 @@
+00:06.218  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+CONTACT_PROGRESS 248.0
+CONTACT_PROGRESS 252.0
+CONTACT_PROGRESS 256.0
+CONTACT_PROGRESS 260.0
+CONTACT_PROGRESS 264.0
+CONTACT_PROGRESS 268.0
+CONTACT_PROGRESS 272.0
+CONTACT_PROGRESS 276.0
+CONTACT_PROGRESS 280.0
+CONTACT_PROGRESS 284.0
+CONTACT_PROGRESS 288.0
+CONTACT_PROGRESS 292.0
+CONTACT_PROGRESS 296.0
+CONTACT_PROGRESS 300.0
+CONTACT_PROGRESS 304.0
+CONTACT_PROGRESS 308.0
+CONTACT_PROGRESS 312.0
+CONTACT_PROGRESS 316.0
+CONTACT_PROGRESS 320.0
+CONTACT_PROGRESS 324.0
+CONTACT_PROGRESS 328.0
+CONTACT_PROGRESS 332.0
+CONTACT_PROGRESS 336.0
+CONTACT_PROGRESS 340.0
+CONTACT_AUDIT {"passed": false, "errors": 999, "hammer": 0, "worst": {"from_frame": 324.0, "to_frame": 324.5, "side": -1, "distance_m": 0.12335056858974838, "elapsed_s": 0.020833333333333332, "speed_m_per_s": 5.920827292307923, "contact": []}}
+Traceback (most recent call last):
+  File "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\scripts\scene_qa.py", line 4, in <module>
+    runpy.run_path(str(Path(__file__).with_name('contact_audit.py')),run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\scripts\contact_audit.py", line 96, in <module>
+    assert report['passed'],report['errors'][:30]
+           ~~~~~~^^^^^^^^^^
+AssertionError: [{'frame': 255.5, 'actor_part': 'JO forearm1', 'obstacle': 'Hatch ladder rail.001'}, {'frame': 255.5, 'actor_part': 'JO upperarm1', 'obstacle': 'Hatch ladder rail.001'}, {'frame': 256.0, 'actor_part': 'JO forearm1', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 256.5, 'actor_part': 'JO forearm1', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 256.5, 'actor_part': 'JO wrist cuff.001', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 257.0, 'actor_part': 'JO forearm1', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 257.0, 'actor_part': 'JO wrist cuff.001', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 257.5, 'actor_part': 'JO forearm1', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 257.5, 'actor_part': 'JO wrist cuff.001', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 258.0, 'actor_part': 'JO forearm1', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 258.0, 'actor_part': 'JO wrist cuff.001', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 258.5, 'actor_part': 'JO shin-1', 'obstacle': 'Hatch ladder rail.001'}, {'frame': 258.5, 'actor_part': 'JO shin-1', 'obstacle': 'Hatch ladder rung'}, {'frame': 258.5, 'actor_part': 'JO wrist cuff.001', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 259.0, 'actor_part': 'JO forearm1', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 259.5, 'actor_part': 'JO forearm1', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 259.5, 'actor_part': 'JO upperarm1', 'obstacle': 'Hatch ladder rail'}, {'frame': 260.0, 'actor_part': 'JO forearm1', 'obstacle': 'Hatch ladder rail'}, {'frame': 260.0, 'actor_part': 'JO forearm1', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 260.0, 'actor_part': 'JO shin-1', 'obstacle': 'Hatch ladder rail.001'}, {'frame': 260.0, 'actor_part': 'JO shin-1', 'obstacle': 'Hatch ladder rung'}, {'frame': 260.0, 'actor_part': 'JO thigh-1', 'obstacle': 'Hatch ladder rail.001'}, {'frame': 260.0, 'actor_part': 'JO thigh1', 'obstacle': 'Hatch ladder rung.001'}, {'frame': 260.0, 'actor_part': 'JO upperarm1', 'obstacle': 'Hatch ladder rail'}, {'frame': 260.0, 'actor_part': 'JO upperarm1', 'obstacle': 'Hatch ladder rung.003'}, {'frame': 260.5, 'actor_part': 'JO forearm1', 'obstacle': 'Hatch ladder rail'}, {'frame': 260.5, 'actor_part': 'JO shin-1', 'obstacle': 'Hatch ladder rail.001'}, {'frame': 260.5, 'actor_part': 'JO shin-1', 'obstacle': 'Hatch ladder rung'}, {'frame': 260.5, 'actor_part': 'JO thigh-1', 'obstacle': 'Hatch ladder rail.001'}, {'frame': 260.5, 'actor_part': 'JO thigh-1', 'obstacle': 'Hatch ladder rung.001'}]
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

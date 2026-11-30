@@ -1,0 +1,274 @@
+{
+  "native_sha256": "95e35c351c7a1bc11fb412f765375d76e5890c95da3958ae7ff3eabbf49ce464",
+  "sample_times": 1,
+  "per_shoulder": {
+    "Guide left": {
+      "actor": "Guide",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "closed_garment_mesh": true,
+      "minimum_cap_boundary_coverage_margin_world_m": 0.011648475086550064,
+      "maximum_cap_center_joint_residual_world_m": 2.384185791015625e-07,
+      "samples": 1
+    },
+    "Guide right": {
+      "actor": "Guide",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "closed_garment_mesh": true,
+      "minimum_cap_boundary_coverage_margin_world_m": 0.011648330155333148,
+      "maximum_cap_center_joint_residual_world_m": 5.331201499700045e-07,
+      "samples": 1
+    },
+    "Child 1 left": {
+      "actor": "Child 1",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "closed_garment_mesh": true,
+      "minimum_cap_boundary_coverage_margin_world_m": 0.008991004424732996,
+      "maximum_cap_center_joint_residual_world_m": 0.0,
+      "samples": 1
+    },
+    "Child 1 right": {
+      "actor": "Child 1",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "closed_garment_mesh": true,
+      "minimum_cap_boundary_coverage_margin_world_m": 0.00899172200433375,
+      "maximum_cap_center_joint_residual_world_m": 4.76837158203125e-07,
+      "samples": 1
+    },
+    "Child 2 left": {
+      "actor": "Child 2",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "closed_garment_mesh": true,
+      "minimum_cap_boundary_coverage_margin_world_m": 0.009348835169549138,
+      "maximum_cap_center_joint_residual_world_m": 5.333283593706274e-07,
+      "samples": 1
+    },
+    "Child 2 right": {
+      "actor": "Child 2",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "closed_garment_mesh": true,
+      "minimum_cap_boundary_coverage_margin_world_m": 0.009349176033619441,
+      "maximum_cap_center_joint_residual_world_m": 5.331722099427833e-07,
+      "samples": 1
+    },
+    "Child 3 left": {
+      "actor": "Child 3",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "closed_garment_mesh": true,
+      "minimum_cap_boundary_coverage_margin_world_m": 0.00970658737591916,
+      "maximum_cap_center_joint_residual_world_m": 4.777675730550706e-07,
+      "samples": 1
+    },
+    "Child 3 right": {
+      "actor": "Child 3",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "closed_garment_mesh": true,
+      "minimum_cap_boundary_coverage_margin_world_m": 0.009706564514355462,
+      "maximum_cap_center_joint_residual_world_m": 2.384185791015625e-07,
+      "samples": 1
+    },
+    "Girl red coat left": {
+      "actor": "Girl red coat",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "closed_garment_mesh": true,
+      "minimum_cap_boundary_coverage_margin_world_m": 0.013757632711656254,
+      "maximum_cap_center_joint_residual_world_m": 1.6858739404357614e-07,
+      "samples": 1
+    },
+    "Girl red coat right": {
+      "actor": "Girl red coat",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "closed_garment_mesh": true,
+      "minimum_cap_boundary_coverage_margin_world_m": 0.01375764794269295,
+      "maximum_cap_center_joint_residual_world_m": 2.0647654623614278e-07,
+      "samples": 1
+    },
+    "Cleaner left": {
+      "actor": "Cleaner",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "closed_garment_mesh": true,
+      "minimum_cap_boundary_coverage_margin_world_m": 0.01307893041022365,
+      "maximum_cap_center_joint_residual_world_m": 3.371747880871523e-07,
+      "samples": 1
+    },
+    "Cleaner right": {
+      "actor": "Cleaner",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "closed_garment_mesh": true,
+      "minimum_cap_boundary_coverage_margin_world_m": 0.013078865965585537,
+      "maximum_cap_center_joint_residual_world_m": 1.3328003749250113e-07,
+      "samples": 1
+    }
+  },
+  "failures": [
+    {
+      "actor": "Guide",
+      "side": "left",
+      "frame": 1,
+      "closed": true,
+      "uniform_parent_scale": true,
+      "garment_transform_static_in_parent": true,
+      "shoulder_point_inside_closed_garment": false,
+      "actual_cap_radius_world_m": 0.08550016817152409,
+      "actual_closed_boundary_distance_world_m": 0.09714864325807415,
+      "coverage_margin_world_m": 0.011648475086550064,
+      "actual_cap_center_joint_residual_world_m": 2.384185791015625e-07
+    },
+    {
+      "actor": "Guide",
+      "side": "right",
+      "frame": 1,
+      "closed": true,
+      "uniform_parent_scale": true,
+      "garment_transform_static_in_parent": true,
+      "shoulder_point_inside_closed_garment": false,
+      "actual_cap_radius_world_m": 0.08550022816612327,
+      "actual_closed_boundary_distance_world_m": 0.09714855832145641,
+      "coverage_margin_world_m": 0.011648330155333148,
+      "actual_cap_center_joint_residual_world_m": 5.331201499700045e-07
+    },
+    {
+      "actor": "Child 1",
+      "side": "left",
+      "frame": 1,
+      "closed": true,
+      "uniform_parent_scale": true,
+      "garment_transform_static_in_parent": true,
+      "shoulder_point_inside_closed_garment": false,
+      "actual_cap_radius_world_m": 0.06600051163982679,
+      "actual_closed_boundary_distance_world_m": 0.07499151606455978,
+      "coverage_margin_world_m": 0.008991004424732996,
+      "actual_cap_center_joint_residual_world_m": 0.0
+    },
+    {
+      "actor": "Child 1",
+      "side": "right",
+      "frame": 1,
+      "closed": true,
+      "uniform_parent_scale": true,
+      "garment_transform_static_in_parent": true,
+      "shoulder_point_inside_closed_garment": false,
+      "actual_cap_radius_world_m": 0.06600019400739031,
+      "actual_closed_boundary_distance_world_m": 0.07499191601172406,
+      "coverage_margin_world_m": 0.00899172200433375,
+      "actual_cap_center_joint_residual_world_m": 4.76837158203125e-07
+    },
+    {
+      "actor": "Child 2",
+      "side": "left",
+      "frame": 1,
+      "closed": true,
+      "uniform_parent_scale": true,
+      "garment_transform_static_in_parent": true,
+      "shoulder_point_inside_closed_garment": false,
+      "actual_cap_radius_world_m": 0.0686253002622977,
+      "actual_closed_boundary_distance_world_m": 0.07797413543184684,
+      "coverage_margin_world_m": 0.009348835169549138,
+      "actual_cap_center_joint_residual_world_m": 5.333283593706274e-07
+    },
+    {
+      "actor": "Child 2",
+      "side": "right",
+      "frame": 1,
+      "closed": true,
+      "uniform_parent_scale": true,
+      "garment_transform_static_in_parent": true,
+      "shoulder_point_inside_closed_garment": false,
+      "actual_cap_radius_world_m": 0.0686253002622977,
+      "actual_closed_boundary_distance_world_m": 0.07797447629591714,
+      "coverage_margin_world_m": 0.009349176033619441,
+      "actual_cap_center_joint_residual_world_m": 5.331722099427833e-07
+    },
+    {
+      "actor": "Child 3",
+      "side": "left",
+      "frame": 1,
+      "closed": true,
+      "uniform_parent_scale": true,
+      "garment_transform_static_in_parent": true,
+      "shoulder_point_inside_closed_garment": false,
+      "actual_cap_radius_world_m": 0.07125017649995098,
+      "actual_closed_boundary_distance_world_m": 0.08095676387587014,
+      "coverage_margin_world_m": 0.00970658737591916,
+      "actual_cap_center_joint_residual_world_m": 4.777675730550706e-07
+    },
+    {
+      "actor": "Child 3",
+      "side": "right",
+      "frame": 1,
+      "closed": true,
+      "uniform_parent_scale": true,
+      "garment_transform_static_in_parent": true,
+      "shoulder_point_inside_closed_garment": false,
+      "actual_cap_radius_world_m": 0.07125015689320581,
+      "actual_closed_boundary_distance_world_m": 0.08095672140756127,
+      "coverage_margin_world_m": 0.009706564514355462,
+      "actual_cap_center_joint_residual_world_m": 2.384185791015625e-07
+    },
+    {
+      "actor": "Girl red coat",
+      "side": "left",
+      "frame": 1,
+      "closed": true,
+      "uniform_parent_scale": true,
+      "garment_transform_static_in_parent": true,
+      "shoulder_point_inside_closed_garment": false,
+      "actual_cap_radius_world_m": 0.07500009830879434,
+      "actual_closed_boundary_distance_world_m": 0.08875773102045059,
+      "coverage_margin_world_m": 0.013757632711656254,
+      "actual_cap_center_joint_residual_world_m": 1.6858739404357614e-07
+    },
+    {
+      "actor": "Girl red coat",
+      "side": "right",
+      "frame": 1,
+      "closed": true,
+      "uniform_parent_scale": true,
+      "garment_transform_static_in_parent": true,
+      "shoulder_point_inside_closed_garment": false,
+      "actual_cap_radius_world_m": 0.07500012033066063,
+      "actual_closed_boundary_distance_world_m": 0.08875776827335358,
+      "coverage_margin_world_m": 0.01375764794269295,
+      "actual_cap_center_joint_residual_world_m": 2.0647654623614278e-07
+    },
+    {
+      "actor": "Cleaner",
+      "side": "left",
+      "frame": 1,
+      "closed": true,
+      "uniform_parent_scale": true,
+      "garment_transform_static_in_parent": true,
+      "shoulder_point_inside_closed_garment": false,
+      "actual_cap_radius_world_m": 0.09600010386431637,
+      "actual_closed_boundary_distance_world_m": 0.10907903427454002,
+      "coverage_margin_world_m": 0.01307893041022365,
+      "actual_cap_center_joint_residual_world_m": 3.371747880871523e-07
+    },
+    {
+      "actor": "Cleaner",
+      "side": "right",
+      "frame": 1,
+      "closed": true,
+      "uniform_parent_scale": true,
+      "garment_transform_static_in_parent": true,
+      "shoulder_point_inside_closed_garment": false,
+      "actual_cap_radius_world_m": 0.09600007294152497,
+      "actual_closed_boundary_distance_world_m": 0.10907893890711051,
+      "coverage_margin_world_m": 0.013078865965585537,
+      "actual_cap_center_joint_residual_world_m": 1.3328003749250113e-07
+    }
+  ],
+  "passed": false,
+  "scope": "Actual evaluated closed garment triangulation and actual proximal sleeve cap vertices. A joint-center inside a closed mesh with actual nearest-boundary distance greater than the entire actual cap circumradius proves that cap disk is enclosed by garment, at every sampled pose. The cached garment is rigid in its uniformly scaled parent; relative matrix stability and uniform scale are checked at every time. World cap positions/radii and cap-center alignment are reread every time. This certifies proximal sleeve coverage only, not all biology or continuous swept contacts. Arm-self audit independently retains its unchanged145mm bounded exact sleeve/torso construction union; every distal/nonadjacent contact still fails. No liveBoolean or contact-eraser."
+}

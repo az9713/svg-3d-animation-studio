@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "music",
+  "body": {
+    "model_id": "music_v2",
+    "prompt": "Sixteen-second original miniature medieval chamber comedy: courtly plucked lute and recorder duet, warm viol drone, tiny tabor pulse. A stately brave entrance, then delicate comic effort, a small resolving pluck around nine seconds, airy pause for a dragon sigh at eleven, a wry unanswered recorder question in the final three seconds. Elegant illuminated manuscript come alive. Instrumental, no vocals, no modern synths or drums.",
+    "music_length_ms": 16000,
+    "force_instrumental": true
+  },
+  "request_id": null,
+  "sha256": "d837d6c50458ba0e4e3e05f7ca722628674c93675d8606bf6e729fc456dd9d10"
+}

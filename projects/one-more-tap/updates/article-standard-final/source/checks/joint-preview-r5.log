@@ -1,0 +1,10 @@
+00:03.172  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\scripts\joint_evidence_r5.py:6: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  clay=bpy.data.materials.new('Actual joint proof clay');clay.use_nodes=True;p=clay.node_tree.nodes.get('Principled BSDF');p.inputs['Base Color'].default_value=(.55,.55,.55,1);p.inputs['Roughness'].default_value=.7;S.view_layers[0].material_override=clay;S.timeline_markers.clear();rows=[]
+00:24.187  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\joint-extremes-r5\ada-joint-108-side.png'
+00:40.078  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\joint-extremes-r5\ada-joint-254-side.png'
+01:02.297  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\joint-extremes-r5\jo-joint-338-side.png'
+R5_JOINT_EXTREMES_OK 3
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

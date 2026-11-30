@@ -1,0 +1,131 @@
+00:02.781  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+00:02.937  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\snapshots\r4-frozen-interim\One More Tap.blend"
+00:03.359  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+{
+  "Hatch ladder rail": {
+    "old_count": 222,
+    "new_count": 222,
+    "old_first": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.258819043636322,
+        0.9659258127212524
+      ],
+      [
+        0.0,
+        0.5,
+        0.8660253882408142
+      ]
+    ],
+    "new_first": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.258819043636322,
+        0.9659258127212524
+      ],
+      [
+        0.0,
+        0.5,
+        0.8660253882408142
+      ]
+    ],
+    "sorted_max_difference": 0.0,
+    "faces_equal": false,
+    "smooth_equal": true
+  },
+  "ADA palm": {
+    "old_count": 222,
+    "new_count": 222,
+    "old_first": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.258819043636322,
+        0.9659258127212524
+      ],
+      [
+        0.0,
+        0.5,
+        0.8660253882408142
+      ]
+    ],
+    "new_first": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.258819043636322,
+        0.9659258127212524
+      ],
+      [
+        0.0,
+        0.5,
+        0.8660253882408142
+      ]
+    ],
+    "sorted_max_difference": 0.0,
+    "faces_equal": false,
+    "smooth_equal": true
+  },
+  "JO face": {
+    "old_count": 6530,
+    "new_count": 6530,
+    "old_first": [
+      [
+        0.06478612124919891,
+        0.0047499993816018105,
+        -0.32874953746795654
+      ],
+      [
+        0.06423186510801315,
+        0.014344201423227787,
+        -0.3287499248981476
+      ],
+      [
+        0.06257858872413635,
+        0.023774243891239166,
+        -0.3287499248981476
+      ]
+    ],
+    "new_first": [
+      [
+        0.06478612124919891,
+        0.0047499993816018105,
+        -0.32874953746795654
+      ],
+      [
+        0.06423186510801315,
+        0.014344201423227787,
+        -0.3287499248981476
+      ],
+      [
+        0.06257858872413635,
+        0.023774243891239166,
+        -0.3287499248981476
+      ]
+    ],
+    "sorted_max_difference": 0.0,
+    "faces_equal": true,
+    "smooth_equal": true
+  }
+}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

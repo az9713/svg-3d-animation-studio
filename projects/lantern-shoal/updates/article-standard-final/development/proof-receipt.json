@@ -1,0 +1,18 @@
+{
+  "source_frames": [
+    313,
+    360
+  ],
+  "duration": 2,
+  "resolution": [
+    1280,
+    720
+  ],
+  "frames": 48,
+  "audio": "cached ElevenLabs stereo master excerpt 13-15 seconds",
+  "strict_decode": "passed",
+  "sha256": "b04c940ad61fdfedcee9e3b74dc25e921d25e0ce3f04cd64c0bd06b220ed6034",
+  "native_scene_sha256": "aa74569c8a51169b5fc2e8a1008c40e11bc9a7454572b485ab7f06efdbce8241",
+  "source_svg_sha256": "10af10e8790079daa1a183cc2986c6efa1224ab1aad8c1d562c3d259979182aa",
+  "artistic_status": "motion study, no final rubric score"
+}

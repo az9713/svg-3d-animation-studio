@@ -1,0 +1,23 @@
+{
+  "actor": "Forecaster",
+  "side_frame": "Actual rest face/toes anterior -Y, up +Z, anatomical right=forward cross up=-X. Raw side -1=RIGHT, +1=LEFT.",
+  "joint_inventory": [
+    {"region":"shoulders","modeled":"3D humerus orientation and authored seated left shoulder elevation","verification":"Actual humerus hinge frames, positive elbow flex, constant segment lengths, continuous quaternion path, actual sleeve-to-coat attachments and remote surface contacts","limits":"Scapula/clavicle bones and clinical shoulder ROM are not modeled."},
+    {"region":"elbows","modeled":"One positive flexion hinge per arm plus a constant rest-frame correction","verification":"Signed angle and actual quaternion hinge residual relative to humerus; independent forearm axial node","limits":"Adjacent parts of one ochre sleeve are garment construction unions. Raw internal cone disjointness is not claimed; exact overlap witnesses and outer views remain review inputs."},
+    {"region":"forearm rotation","modeled":"Independent axial roll along actual elbow-to-wrist segment","verification":"Native axial node, temporal steps and transported actual palm frame","limits":"Radius/ulna bones, tendon routing and clinical pronation/supination neutral calibration are not modeled."},
+    {"region":"wrists and palm","modeled":"True forearm-end wrist, rigid palm longitudinal segment and actual palmar/radial basis","verification":"Native forearm distal cap coincides with wrist, wrist and palm datum inside rendered mitten, constant palm segment, separate flexion/deviation/axial residual","limits":"The legacy native empty named BODY middle MCP is a rigid palm longitudinal datum; individual anatomical MCP joints are not separately modeled."},
+    {"region":"Forecaster digits","modeled":"One continuous mitten with editable palm/cuff, opposing thumb and four-finger compartments; authored approach/open/close/release","verification":"Actual evaluated thumb compartment side, closed connected surface, real prop contact patches and nonpenetration","limits":"Individual phalanges, thumb CMC opposition and clinical finger ROM are not modeled or certified."},
+    {"region":"hips","modeled":"Pelvis-following hip orientations from fixed-length two-link IK to planted ankles","verification":"Actual hip/knee/ankle centers and thigh/shin cap joins; actor-frame knee pole; seated actual pants/canvas support","limits":"Authored motion is predominantly sagittal. No universal clinical hip ROM claim."},
+    {"region":"knees","modeled":"Positive sagittal flexion in the actor frame","verification":"Heel posterior relative to thigh, actual signed flex, no reverse branch, no pole flip and constant native segment lengths","limits":"Patella, ligaments and soft-tissue joint mechanics are not modeled."},
+    {"region":"ankles and feet","modeled":"Rigid planted boots; no separately animated ankle joint","verification":"Actual boot heel-to-toe direction/up, evaluated sole support on visible porch through sampled motion","limits":"Toe joints, articulated heel strike and ankle inversion/eversion are not modeled."},
+    {"region":"neck/head","modeled":"One head-look pivot with authored three-axis rotations","verification":"Actual native relative motion and temporal steps; head features included as real contact obstacles","limits":"Individual cervical joints are not modeled."},
+    {"region":"jaw/face","modeled":"Rigid head-attached mouth/moustache/lip forms plus eye gaze and blink animation","verification":"Actual native feature geometry and unchanged local expression curves","limits":"No separately articulated jaw or TMJ; blinking is a stylized geometry deformation."},
+    {"region":"spine/trunk","modeled":"One rigid pelvis/coat body transform and an authored seated coat-hem fold","verification":"Actual saved transforms, coat/chair clearance and visible continuous garment construction","limits":"No individual spine joints, internal skeleton or clinical trunk ROM."}
+  ],
+  "separate_scope": [
+    "Giant CHILD R4 hand/glass controls are separate from Forecaster hands and body. R4/R5 thumb CMC opposition remains UNVERIFIED.",
+    "Soft safety cords retain authored deformation and updated endpoint transforms; dynamic cord tension/rest length is not a body-joint certificate.",
+    "A finite integer/half-frame audit and native motion proof do not establish an all-time or universal biological certificate."
+  ],
+  "acceptance_scope": "Modeled orientation, reach, lengths, real grasp/independent contacts, support and visible garment boundaries. No five-axis artistic score follows from these checks."
+}

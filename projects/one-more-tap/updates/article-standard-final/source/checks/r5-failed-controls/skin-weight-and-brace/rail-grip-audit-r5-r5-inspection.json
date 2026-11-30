@@ -1,0 +1,2061 @@
+{
+  "native_sha256": "3069b2fea8261af0a5c1e8a9305bac23604e027158e1264e9e97d3d5cb6cac1c",
+  "contact_band_m": 0.002,
+  "penetration_tolerance_m": 0.0001,
+  "proximity": [
+    {
+      "frame": 258.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.8232790231704712
+    },
+    {
+      "frame": 258.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.17452123761177063
+    },
+    {
+      "frame": 258.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.6688194870948792
+    },
+    {
+      "frame": 258.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0804818794131279
+    },
+    {
+      "frame": 259.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.5404829978942871
+    },
+    {
+      "frame": 259.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.02415124513208866
+    },
+    {
+      "frame": 259.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.3614789545536041
+    },
+    {
+      "frame": 259.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009876579279080033
+    },
+    {
+      "frame": 260.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.2798275649547577
+    },
+    {
+      "frame": 260.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.019344426691532135
+    },
+    {
+      "frame": 260.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.11180340498685837
+    },
+    {
+      "frame": 260.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 261.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.08756563067436218
+    },
+    {
+      "frame": 261.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0007069780258461833
+    },
+    {
+      "frame": 261.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.009768632240593433
+    },
+    {
+      "frame": 261.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009883829625323415
+    },
+    {
+      "frame": 262.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0008917311206459999
+    },
+    {
+      "frame": 262.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009291052701883018
+    },
+    {
+      "frame": 262.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0007071465952321887
+    },
+    {
+      "frame": 262.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0008911980548873544
+    },
+    {
+      "frame": 263.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000707062310539186
+    },
+    {
+      "frame": 263.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009875401156023145
+    },
+    {
+      "frame": 263.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0008914645877666771
+    },
+    {
+      "frame": 263.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009875401156023145
+    },
+    {
+      "frame": 264.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0007073995075188577
+    },
+    {
+      "frame": 264.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009878934361040592
+    },
+    {
+      "frame": 264.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.5595016520819627e-05
+    },
+    {
+      "frame": 264.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.6656007889869215e-07
+    },
+    {
+      "frame": 265.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 265.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 265.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 265.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 266.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 266.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 266.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 266.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 267.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 267.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 267.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 267.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 268.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 268.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 268.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 268.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 269.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 269.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 269.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 269.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 270.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 270.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 270.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 270.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 271.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 271.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 271.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 271.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 272.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 272.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 272.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 2.916269477282185e-05
+    },
+    {
+      "frame": 272.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 3.540335228535696e-06
+    },
+    {
+      "frame": 273.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.8882165022660047e-05
+    },
+    {
+      "frame": 273.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 3.625608997026575e-06
+    },
+    {
+      "frame": 273.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.8553040717961267e-05
+    },
+    {
+      "frame": 273.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.7380452845827676e-05
+    },
+    {
+      "frame": 274.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 3.2621988793835044e-05
+    },
+    {
+      "frame": 274.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 7.784284207446035e-06
+    },
+    {
+      "frame": 274.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 3.1020310416352004e-05
+    },
+    {
+      "frame": 274.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 7.976339475135319e-06
+    },
+    {
+      "frame": 275.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 4.046097274112981e-06
+    },
+    {
+      "frame": 275.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.6973982585332124e-06
+    },
+    {
+      "frame": 275.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 5.731971214117948e-06
+    },
+    {
+      "frame": 275.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 3.385753734619357e-05
+    },
+    {
+      "frame": 276.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 3.8921421037230175e-06
+    },
+    {
+      "frame": 276.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.0662403155947686e-06
+    },
+    {
+      "frame": 276.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 4.720823199022561e-06
+    },
+    {
+      "frame": 276.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 9.223903361998964e-06
+    },
+    {
+      "frame": 277.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 5.5980790421017446e-06
+    },
+    {
+      "frame": 277.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.2743829756800551e-05
+    },
+    {
+      "frame": 277.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 5.480063009599689e-06
+    },
+    {
+      "frame": 277.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.922192041092785e-06
+    },
+    {
+      "frame": 278.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.2316834727243986e-05
+    },
+    {
+      "frame": 278.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.0717737495724577e-05
+    },
+    {
+      "frame": 278.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.4936881598259788e-06
+    },
+    {
+      "frame": 278.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 3.283107071183622e-05
+    },
+    {
+      "frame": 279.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 8.009232260519639e-06
+    },
+    {
+      "frame": 279.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.0662403155947686e-06
+    },
+    {
+      "frame": 279.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.066306958819041e-05
+    },
+    {
+      "frame": 279.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 3.156419188599102e-05
+    },
+    {
+      "frame": 280.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 2.2086958779254928e-05
+    },
+    {
+      "frame": 280.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.998000698222313e-05
+    },
+    {
+      "frame": 280.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 4.63730248156935e-06
+    },
+    {
+      "frame": 280.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.9520851967390627e-06
+    },
+    {
+      "frame": 281.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.879919545899611e-05
+    },
+    {
+      "frame": 281.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 9.526306712359656e-06
+    },
+    {
+      "frame": 281.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 2.815365223796107e-05
+    },
+    {
+      "frame": 281.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.2234129573917016e-05
+    },
+    {
+      "frame": 282.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 7.358216862485278e-06
+    },
+    {
+      "frame": 282.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.4821915101492777e-05
+    },
+    {
+      "frame": 282.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0
+    },
+    {
+      "frame": 282.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.1677795555442572e-05
+    },
+    {
+      "frame": 283.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 2.6470635930309072e-05
+    },
+    {
+      "frame": 283.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.052174932032358e-05
+    },
+    {
+      "frame": 283.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 2.553946069383528e-05
+    },
+    {
+      "frame": 283.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 5.801280622108607e-06
+    },
+    {
+      "frame": 284.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.5184568837867118e-06
+    },
+    {
+      "frame": 284.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 3.7108379729033913e-06
+    },
+    {
+      "frame": 284.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 9.120094546233304e-06
+    },
+    {
+      "frame": 284.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 6.763748388038948e-06
+    },
+    {
+      "frame": 285.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.0679050319595262e-06
+    },
+    {
+      "frame": 285.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.0793708497658372e-05
+    },
+    {
+      "frame": 285.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.8550743334344588e-05
+    },
+    {
+      "frame": 285.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0001418631582055241
+    },
+    {
+      "frame": 286.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 5.5401065765181556e-05
+    },
+    {
+      "frame": 286.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 6.745865903212689e-06
+    },
+    {
+      "frame": 286.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.43462821142748e-05
+    },
+    {
+      "frame": 286.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.172091651824303e-05
+    },
+    {
+      "frame": 287.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.1946680388064124e-05
+    },
+    {
+      "frame": 287.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 7.843391358619556e-06
+    },
+    {
+      "frame": 287.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 4.384735075291246e-05
+    },
+    {
+      "frame": 287.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 5.362908632378094e-05
+    },
+    {
+      "frame": 288.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 2.085217238345649e-05
+    },
+    {
+      "frame": 288.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.1431827917695045e-05
+    },
+    {
+      "frame": 288.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 3.878540610458003e-06
+    },
+    {
+      "frame": 288.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.9575225451262668e-05
+    },
+    {
+      "frame": 289.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0002204190386692062
+    },
+    {
+      "frame": 289.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.887136133722379e-06
+    },
+    {
+      "frame": 289.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 4.685289241024293e-05
+    },
+    {
+      "frame": 289.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.0811303354785196e-06
+    },
+    {
+      "frame": 290.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0015296123456209898
+    },
+    {
+      "frame": 290.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 3.0382295790332137e-06
+    },
+    {
+      "frame": 290.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 2.6239924409310333e-05
+    },
+    {
+      "frame": 290.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 3.3192896808031946e-05
+    },
+    {
+      "frame": 291.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0030936591792851686
+    },
+    {
+      "frame": 291.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.688243060016248e-06
+    },
+    {
+      "frame": 291.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 7.172955520218238e-06
+    },
+    {
+      "frame": 291.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 5.069571216154145e-06
+    },
+    {
+      "frame": 292.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0036965233739465475
+    },
+    {
+      "frame": 292.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 4.826228177989833e-06
+    },
+    {
+      "frame": 292.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.0884663424803875e-05
+    },
+    {
+      "frame": 292.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 3.068488877033815e-05
+    },
+    {
+      "frame": 293.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.004299445077776909
+    },
+    {
+      "frame": 293.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.6682650968723465e-06
+    },
+    {
+      "frame": 293.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 9.23256538953865e-06
+    },
+    {
+      "frame": 293.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.9859799067489803e-05
+    },
+    {
+      "frame": 294.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.005939063616096973
+    },
+    {
+      "frame": 294.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 3.2648167689330876e-06
+    },
+    {
+      "frame": 294.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 8.490491018164903e-05
+    },
+    {
+      "frame": 294.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 6.548106739501236e-06
+    },
+    {
+      "frame": 295.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.008358011953532696
+    },
+    {
+      "frame": 295.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 2.0587343897204846e-05
+    },
+    {
+      "frame": 295.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 1.6490361304022372e-05
+    },
+    {
+      "frame": 295.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 6.734541238984093e-05
+    },
+    {
+      "frame": 296.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.012966778129339218
+    },
+    {
+      "frame": 296.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 1.561378849146422e-05
+    },
+    {
+      "frame": 296.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.024387698620557785
+    },
+    {
+      "frame": 296.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0008629598887637258
+    },
+    {
+      "frame": 297.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0262184776365757
+    },
+    {
+      "frame": 297.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.018925637006759644
+    },
+    {
+      "frame": 297.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.023020757362246513
+    },
+    {
+      "frame": 297.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.024177107959985733
+    },
+    {
+      "frame": 298.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.014054316096007824
+    },
+    {
+      "frame": 298.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.00022941792849451303
+    },
+    {
+      "frame": 298.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.014783261343836784
+    },
+    {
+      "frame": 298.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.015163754113018513
+    },
+    {
+      "frame": 299.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000984290847554803
+    },
+    {
+      "frame": 299.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009840363636612892
+    },
+    {
+      "frame": 299.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.000991935608908534
+    },
+    {
+      "frame": 299.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.0009862359147518873
+    },
+    {
+      "frame": 300.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.033708103001117706
+    },
+    {
+      "frame": 300.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.003613303182646632
+    },
+    {
+      "frame": 300.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.02055334858596325
+    },
+    {
+      "frame": 300.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.01322205550968647
+    },
+    {
+      "frame": 301.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0859157145023346
+    },
+    {
+      "frame": 301.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.05439575016498566
+    },
+    {
+      "frame": 301.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.0749802365899086
+    },
+    {
+      "frame": 301.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.06642848253250122
+    },
+    {
+      "frame": 302.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.12568911910057068
+    },
+    {
+      "frame": 302.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.1175234243273735
+    },
+    {
+      "frame": 302.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.12026707828044891
+    },
+    {
+      "frame": 302.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.11266648024320602
+    },
+    {
+      "frame": 303.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.15583497285842896
+    },
+    {
+      "frame": 303.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.18501101434230804
+    },
+    {
+      "frame": 303.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.16168592870235443
+    },
+    {
+      "frame": 303.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.18922391533851624
+    },
+    {
+      "frame": 304.0,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.20015397667884827
+    },
+    {
+      "frame": 304.0,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.2118237316608429
+    },
+    {
+      "frame": 304.5,
+      "side": -1,
+      "minimum_assigned_rail_gap_m": 0.20214541256427765
+    },
+    {
+      "frame": 304.5,
+      "side": 1,
+      "minimum_assigned_rail_gap_m": 0.21293893456459045
+    }
+  ],
+  "method": "Evaluated mesh/curve vertices; closed-rail BVH ray parity with exact AABB exterior rejection for interior vertices and nearest-surface distances; explicit hand/assigned-rail surface intersections. This replaces the broad center-distance exemption for judging rail grips.",
+  "sample_range_frames": [
+    258,
+    304.5
+  ],
+  "rows": [
+    {
+      "frame": 264.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 545,
+      "maximum_penetration_m": 0.02069401927292347,
+      "minimum_surface_gap_m": 1.5595016520819627e-05
+    },
+    {
+      "frame": 264.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 704,
+      "maximum_penetration_m": 0.03214026987552643,
+      "minimum_surface_gap_m": 2.6656007889869215e-07
+    },
+    {
+      "frame": 265.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 334,
+      "maximum_penetration_m": 0.012651856988668442,
+      "minimum_surface_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 265.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1177,
+      "maximum_penetration_m": 0.04169723391532898,
+      "minimum_surface_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 265.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 346,
+      "maximum_penetration_m": 0.013331095688045025,
+      "minimum_surface_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 265.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 709,
+      "maximum_penetration_m": 0.042500462383031845,
+      "minimum_surface_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 266.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 334,
+      "maximum_penetration_m": 0.012651856988668442,
+      "minimum_surface_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 266.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1177,
+      "maximum_penetration_m": 0.04169723391532898,
+      "minimum_surface_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 266.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 346,
+      "maximum_penetration_m": 0.013331095688045025,
+      "minimum_surface_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 266.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 709,
+      "maximum_penetration_m": 0.042500462383031845,
+      "minimum_surface_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 267.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 334,
+      "maximum_penetration_m": 0.012651856988668442,
+      "minimum_surface_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 267.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1177,
+      "maximum_penetration_m": 0.04169723391532898,
+      "minimum_surface_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 267.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 346,
+      "maximum_penetration_m": 0.013331095688045025,
+      "minimum_surface_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 267.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 709,
+      "maximum_penetration_m": 0.042500462383031845,
+      "minimum_surface_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 268.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 334,
+      "maximum_penetration_m": 0.012651856988668442,
+      "minimum_surface_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 268.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1177,
+      "maximum_penetration_m": 0.04169723391532898,
+      "minimum_surface_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 268.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 346,
+      "maximum_penetration_m": 0.013331095688045025,
+      "minimum_surface_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 268.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 709,
+      "maximum_penetration_m": 0.042500462383031845,
+      "minimum_surface_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 269.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 334,
+      "maximum_penetration_m": 0.012651856988668442,
+      "minimum_surface_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 269.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1177,
+      "maximum_penetration_m": 0.04169723391532898,
+      "minimum_surface_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 269.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 346,
+      "maximum_penetration_m": 0.013331095688045025,
+      "minimum_surface_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 269.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 709,
+      "maximum_penetration_m": 0.042500462383031845,
+      "minimum_surface_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 270.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 334,
+      "maximum_penetration_m": 0.012651856988668442,
+      "minimum_surface_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 270.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1177,
+      "maximum_penetration_m": 0.04169723391532898,
+      "minimum_surface_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 270.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 346,
+      "maximum_penetration_m": 0.013331095688045025,
+      "minimum_surface_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 270.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 709,
+      "maximum_penetration_m": 0.042500462383031845,
+      "minimum_surface_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 271.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 334,
+      "maximum_penetration_m": 0.012651856988668442,
+      "minimum_surface_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 271.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1177,
+      "maximum_penetration_m": 0.04169723391532898,
+      "minimum_surface_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 271.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 346,
+      "maximum_penetration_m": 0.013331095688045025,
+      "minimum_surface_gap_m": 1.8340417227591388e-05
+    },
+    {
+      "frame": 271.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 709,
+      "maximum_penetration_m": 0.042500462383031845,
+      "minimum_surface_gap_m": 2.495121952961199e-05
+    },
+    {
+      "frame": 272.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 334,
+      "maximum_penetration_m": 0.012651856988668442,
+      "minimum_surface_gap_m": 6.676156772300601e-05
+    },
+    {
+      "frame": 272.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1177,
+      "maximum_penetration_m": 0.04169723391532898,
+      "minimum_surface_gap_m": 5.064641300123185e-06
+    },
+    {
+      "frame": 272.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 346,
+      "maximum_penetration_m": 0.013306481763720512,
+      "minimum_surface_gap_m": 2.916269477282185e-05
+    },
+    {
+      "frame": 272.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 709,
+      "maximum_penetration_m": 0.042477868497371674,
+      "minimum_surface_gap_m": 3.540335228535696e-06
+    },
+    {
+      "frame": 273.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 334,
+      "maximum_penetration_m": 0.012603982351720333,
+      "minimum_surface_gap_m": 1.8882165022660047e-05
+    },
+    {
+      "frame": 273.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1175,
+      "maximum_penetration_m": 0.041649434715509415,
+      "minimum_surface_gap_m": 3.625608997026575e-06
+    },
+    {
+      "frame": 273.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 343,
+      "maximum_penetration_m": 0.013233819976449013,
+      "minimum_surface_gap_m": 1.8553040717961267e-05
+    },
+    {
+      "frame": 273.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 706,
+      "maximum_penetration_m": 0.04241001233458519,
+      "minimum_surface_gap_m": 1.7380452845827676e-05
+    },
+    {
+      "frame": 274.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 329,
+      "maximum_penetration_m": 0.012472989037632942,
+      "minimum_surface_gap_m": 3.2621988793835044e-05
+    },
+    {
+      "frame": 274.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1168,
+      "maximum_penetration_m": 0.041519708931446075,
+      "minimum_surface_gap_m": 7.784284207446035e-06
+    },
+    {
+      "frame": 274.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 338,
+      "maximum_penetration_m": 0.013119854032993317,
+      "minimum_surface_gap_m": 3.1020310416352004e-05
+    },
+    {
+      "frame": 274.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 697,
+      "maximum_penetration_m": 0.042302705347537994,
+      "minimum_surface_gap_m": 7.976339475135319e-06
+    },
+    {
+      "frame": 275.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 324,
+      "maximum_penetration_m": 0.012279991060495377,
+      "minimum_surface_gap_m": 4.046097274112981e-06
+    },
+    {
+      "frame": 275.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1163,
+      "maximum_penetration_m": 0.04131815955042839,
+      "minimum_surface_gap_m": 2.6973982585332124e-06
+    },
+    {
+      "frame": 275.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 336,
+      "maximum_penetration_m": 0.013020218349993229,
+      "minimum_surface_gap_m": 5.731971214117948e-06
+    },
+    {
+      "frame": 275.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 689,
+      "maximum_penetration_m": 0.041892677545547485,
+      "minimum_surface_gap_m": 3.385753734619357e-05
+    },
+    {
+      "frame": 276.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 303,
+      "maximum_penetration_m": 0.012036453932523727,
+      "minimum_surface_gap_m": 3.8921421037230175e-06
+    },
+    {
+      "frame": 276.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1138,
+      "maximum_penetration_m": 0.040604427456855774,
+      "minimum_surface_gap_m": 1.0662403155947686e-06
+    },
+    {
+      "frame": 276.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 327,
+      "maximum_penetration_m": 0.012986921705305576,
+      "minimum_surface_gap_m": 4.720823199022561e-06
+    },
+    {
+      "frame": 276.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 677,
+      "maximum_penetration_m": 0.04119563475251198,
+      "minimum_surface_gap_m": 9.223903361998964e-06
+    },
+    {
+      "frame": 277.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 281,
+      "maximum_penetration_m": 0.011429041624069214,
+      "minimum_surface_gap_m": 5.5980790421017446e-06
+    },
+    {
+      "frame": 277.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1108,
+      "maximum_penetration_m": 0.03996709734201431,
+      "minimum_surface_gap_m": 1.2743829756800551e-05
+    },
+    {
+      "frame": 277.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 314,
+      "maximum_penetration_m": 0.012560909613966942,
+      "minimum_surface_gap_m": 5.480063009599689e-06
+    },
+    {
+      "frame": 277.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 653,
+      "maximum_penetration_m": 0.04024525731801987,
+      "minimum_surface_gap_m": 1.922192041092785e-06
+    },
+    {
+      "frame": 278.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 263,
+      "maximum_penetration_m": 0.010626701638102531,
+      "minimum_surface_gap_m": 1.2316834727243986e-05
+    },
+    {
+      "frame": 278.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1079,
+      "maximum_penetration_m": 0.039169929921627045,
+      "minimum_surface_gap_m": 1.0717737495724577e-05
+    },
+    {
+      "frame": 278.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 305,
+      "maximum_penetration_m": 0.012090842239558697,
+      "minimum_surface_gap_m": 1.4936881598259788e-06
+    },
+    {
+      "frame": 278.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 634,
+      "maximum_penetration_m": 0.03905242308974266,
+      "minimum_surface_gap_m": 3.283107071183622e-05
+    },
+    {
+      "frame": 279.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 247,
+      "maximum_penetration_m": 0.009889675304293633,
+      "minimum_surface_gap_m": 8.009232260519639e-06
+    },
+    {
+      "frame": 279.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1049,
+      "maximum_penetration_m": 0.038436323404312134,
+      "minimum_surface_gap_m": 1.0662403155947686e-06
+    },
+    {
+      "frame": 279.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 292,
+      "maximum_penetration_m": 0.011693358421325684,
+      "minimum_surface_gap_m": 1.066306958819041e-05
+    },
+    {
+      "frame": 279.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 619,
+      "maximum_penetration_m": 0.037943605333566666,
+      "minimum_surface_gap_m": 3.156419188599102e-05
+    },
+    {
+      "frame": 280.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 229,
+      "maximum_penetration_m": 0.00928232166916132,
+      "minimum_surface_gap_m": 2.2086958779254928e-05
+    },
+    {
+      "frame": 280.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1023,
+      "maximum_penetration_m": 0.037833746522665024,
+      "minimum_surface_gap_m": 1.998000698222313e-05
+    },
+    {
+      "frame": 280.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 283,
+      "maximum_penetration_m": 0.011411873623728752,
+      "minimum_surface_gap_m": 4.63730248156935e-06
+    },
+    {
+      "frame": 280.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 606,
+      "maximum_penetration_m": 0.03776289150118828,
+      "minimum_surface_gap_m": 2.9520851967390627e-06
+    },
+    {
+      "frame": 281.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 214,
+      "maximum_penetration_m": 0.008870060555636883,
+      "minimum_surface_gap_m": 1.879919545899611e-05
+    },
+    {
+      "frame": 281.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1005,
+      "maximum_penetration_m": 0.03742431104183197,
+      "minimum_surface_gap_m": 9.526306712359656e-06
+    },
+    {
+      "frame": 281.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 280,
+      "maximum_penetration_m": 0.011286265216767788,
+      "minimum_surface_gap_m": 2.815365223796107e-05
+    },
+    {
+      "frame": 281.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 600,
+      "maximum_penetration_m": 0.03780863806605339,
+      "minimum_surface_gap_m": 2.2234129573917016e-05
+    },
+    {
+      "frame": 282.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 209,
+      "maximum_penetration_m": 0.008718314580619335,
+      "minimum_surface_gap_m": 7.358216862485278e-06
+    },
+    {
+      "frame": 282.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 999,
+      "maximum_penetration_m": 0.03727305680513382,
+      "minimum_surface_gap_m": 1.4821915101492777e-05
+    },
+    {
+      "frame": 282.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 273,
+      "maximum_penetration_m": 0.011177429929375648,
+      "minimum_surface_gap_m": 0.0
+    },
+    {
+      "frame": 282.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 594,
+      "maximum_penetration_m": 0.03778776526451111,
+      "minimum_surface_gap_m": 1.1677795555442572e-05
+    },
+    {
+      "frame": 283.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 199,
+      "maximum_penetration_m": 0.008540657348930836,
+      "minimum_surface_gap_m": 2.6470635930309072e-05
+    },
+    {
+      "frame": 283.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 995,
+      "maximum_penetration_m": 0.037097688764333725,
+      "minimum_surface_gap_m": 2.052174932032358e-05
+    },
+    {
+      "frame": 283.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 257,
+      "maximum_penetration_m": 0.01091053057461977,
+      "minimum_surface_gap_m": 2.553946069383528e-05
+    },
+    {
+      "frame": 283.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 578,
+      "maximum_penetration_m": 0.03750968724489212,
+      "minimum_surface_gap_m": 5.801280622108607e-06
+    },
+    {
+      "frame": 284.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 176,
+      "maximum_penetration_m": 0.00805902760475874,
+      "minimum_surface_gap_m": 1.5184568837867118e-06
+    },
+    {
+      "frame": 284.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 969,
+      "maximum_penetration_m": 0.036221906542778015,
+      "minimum_surface_gap_m": 3.7108379729033913e-06
+    },
+    {
+      "frame": 284.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 240,
+      "maximum_penetration_m": 0.010685275308787823,
+      "minimum_surface_gap_m": 9.120094546233304e-06
+    },
+    {
+      "frame": 284.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 557,
+      "maximum_penetration_m": 0.03692077100276947,
+      "minimum_surface_gap_m": 6.763748388038948e-06
+    },
+    {
+      "frame": 285.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 132,
+      "maximum_penetration_m": 0.007233514450490475,
+      "minimum_surface_gap_m": 1.0679050319595262e-06
+    },
+    {
+      "frame": 285.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 924,
+      "maximum_penetration_m": 0.03511366620659828,
+      "minimum_surface_gap_m": 1.0793708497658372e-05
+    },
+    {
+      "frame": 285.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 212,
+      "maximum_penetration_m": 0.010089140385389328,
+      "minimum_surface_gap_m": 1.8550743334344588e-05
+    },
+    {
+      "frame": 285.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 525,
+      "maximum_penetration_m": 0.03455742821097374,
+      "minimum_surface_gap_m": 0.0001418631582055241
+    },
+    {
+      "frame": 286.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 95,
+      "maximum_penetration_m": 0.0056357551366090775,
+      "minimum_surface_gap_m": 5.5401065765181556e-05
+    },
+    {
+      "frame": 286.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 865,
+      "maximum_penetration_m": 0.0335281603038311,
+      "minimum_surface_gap_m": 6.745865903212689e-06
+    },
+    {
+      "frame": 286.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 179,
+      "maximum_penetration_m": 0.009014285169541836,
+      "minimum_surface_gap_m": 1.43462821142748e-05
+    },
+    {
+      "frame": 286.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 503,
+      "maximum_penetration_m": 0.03310089558362961,
+      "minimum_surface_gap_m": 1.172091651824303e-05
+    },
+    {
+      "frame": 287.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 55,
+      "maximum_penetration_m": 0.0038966136053204536,
+      "minimum_surface_gap_m": 1.1946680388064124e-05
+    },
+    {
+      "frame": 287.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 802,
+      "maximum_penetration_m": 0.03180279582738876,
+      "minimum_surface_gap_m": 7.843391358619556e-06
+    },
+    {
+      "frame": 287.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 152,
+      "maximum_penetration_m": 0.00792248360812664,
+      "minimum_surface_gap_m": 4.384735075291246e-05
+    },
+    {
+      "frame": 287.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 472,
+      "maximum_penetration_m": 0.03099169209599495,
+      "minimum_surface_gap_m": 5.362908632378094e-05
+    },
+    {
+      "frame": 288.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 19,
+      "maximum_penetration_m": 0.002157046925276518,
+      "minimum_surface_gap_m": 2.085217238345649e-05
+    },
+    {
+      "frame": 288.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 728,
+      "maximum_penetration_m": 0.0299630556255579,
+      "minimum_surface_gap_m": 2.1431827917695045e-05
+    },
+    {
+      "frame": 288.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 124,
+      "maximum_penetration_m": 0.007051267195492983,
+      "minimum_surface_gap_m": 3.878540610458003e-06
+    },
+    {
+      "frame": 288.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 435,
+      "maximum_penetration_m": 0.02854166552424431,
+      "minimum_surface_gap_m": 1.9575225451262668e-05
+    },
+    {
+      "frame": 289.0,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 1,
+      "maximum_penetration_m": 0.00047982402611523867,
+      "minimum_surface_gap_m": 0.0002204190386692062
+    },
+    {
+      "frame": 289.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 642,
+      "maximum_penetration_m": 0.02743699960410595,
+      "minimum_surface_gap_m": 2.887136133722379e-06
+    },
+    {
+      "frame": 289.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 94,
+      "maximum_penetration_m": 0.0062940712086856365,
+      "minimum_surface_gap_m": 4.685289241024293e-05
+    },
+    {
+      "frame": 289.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 385,
+      "maximum_penetration_m": 0.026533421128988266,
+      "minimum_surface_gap_m": 1.0811303354785196e-06
+    },
+    {
+      "frame": 290.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 571,
+      "maximum_penetration_m": 0.02528177574276924,
+      "minimum_surface_gap_m": 3.0382295790332137e-06
+    },
+    {
+      "frame": 290.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 72,
+      "maximum_penetration_m": 0.005216195248067379,
+      "minimum_surface_gap_m": 2.6239924409310333e-05
+    },
+    {
+      "frame": 290.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 342,
+      "maximum_penetration_m": 0.024451280012726784,
+      "minimum_surface_gap_m": 3.3192896808031946e-05
+    },
+    {
+      "frame": 291.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 498,
+      "maximum_penetration_m": 0.02381759323179722,
+      "minimum_surface_gap_m": 1.688243060016248e-06
+    },
+    {
+      "frame": 291.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 56,
+      "maximum_penetration_m": 0.004560284316539764,
+      "minimum_surface_gap_m": 7.172955520218238e-06
+    },
+    {
+      "frame": 291.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 313,
+      "maximum_penetration_m": 0.022848540917038918,
+      "minimum_surface_gap_m": 5.069571216154145e-06
+    },
+    {
+      "frame": 292.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 453,
+      "maximum_penetration_m": 0.023321544751524925,
+      "minimum_surface_gap_m": 4.826228177989833e-06
+    },
+    {
+      "frame": 292.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 50,
+      "maximum_penetration_m": 0.004141525365412235,
+      "minimum_surface_gap_m": 1.0884663424803875e-05
+    },
+    {
+      "frame": 292.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 301,
+      "maximum_penetration_m": 0.0224402267485857,
+      "minimum_surface_gap_m": 3.068488877033815e-05
+    },
+    {
+      "frame": 293.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 424,
+      "maximum_penetration_m": 0.02282463200390339,
+      "minimum_surface_gap_m": 2.6682650968723465e-06
+    },
+    {
+      "frame": 293.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 32,
+      "maximum_penetration_m": 0.0032047496642917395,
+      "minimum_surface_gap_m": 9.23256538953865e-06
+    },
+    {
+      "frame": 293.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 268,
+      "maximum_penetration_m": 0.02134842984378338,
+      "minimum_surface_gap_m": 1.9859799067489803e-05
+    },
+    {
+      "frame": 294.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 330,
+      "maximum_penetration_m": 0.021362431347370148,
+      "minimum_surface_gap_m": 3.2648167689330876e-06
+    },
+    {
+      "frame": 294.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 16,
+      "maximum_penetration_m": 0.0018057775450870395,
+      "minimum_surface_gap_m": 8.490491018164903e-05
+    },
+    {
+      "frame": 294.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 205,
+      "maximum_penetration_m": 0.01877426914870739,
+      "minimum_surface_gap_m": 6.548106739501236e-06
+    },
+    {
+      "frame": 295.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 195,
+      "maximum_penetration_m": 0.017491431906819344,
+      "minimum_surface_gap_m": 2.0587343897204846e-05
+    },
+    {
+      "frame": 295.5,
+      "hand_part": "JO continuous sculpted glove-1",
+      "rail": "Hatch ladder rail.001",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 3,
+      "maximum_penetration_m": 0.00044793522101826966,
+      "minimum_surface_gap_m": 1.6490361304022372e-05
+    },
+    {
+      "frame": 295.5,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 104,
+      "maximum_penetration_m": 0.013909728266298771,
+      "minimum_surface_gap_m": 6.734541238984093e-05
+    },
+    {
+      "frame": 296.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 71,
+      "maximum_penetration_m": 0.012278624810278416,
+      "minimum_surface_gap_m": 1.561378849146422e-05
+    },
+    {
+      "frame": 298.0,
+      "hand_part": "JO continuous sculpted glove1",
+      "rail": "Hatch ladder rail",
+      "mesh_surface_intersection": true,
+      "embedded_vertices": 65,
+      "maximum_penetration_m": 0.00863516703248024,
+      "minimum_surface_gap_m": 0.00022941792849451303
+    }
+  ],
+  "maximum_penetration_m": 0.042500462383031845,
+  "surface_intersection_pairs": 122,
+  "active_brace_range_frames": [
+    264,
+    296
+  ],
+  "minimum_active_contact_gap_m": 0.0,
+  "maximum_active_contact_gap_m": 0.012966778129339218,
+  "passed": false
+}

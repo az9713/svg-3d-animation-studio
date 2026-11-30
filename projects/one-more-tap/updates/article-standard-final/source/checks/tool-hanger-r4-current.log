@@ -1,0 +1,5 @@
+00:02.437  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+TOOL_HANGER_AUDIT current True missing [] join [{'frame': 1, 'bridge_to_belt_join': True, 'bridge_to_link_join': True, 'link_to_ring_join': True}, {'frame': 280, 'bridge_to_belt_join': True, 'bridge_to_link_join': True, 'link_to_ring_join': True}, {'frame': 356, 'bridge_to_belt_join': True, 'bridge_to_link_join': True, 'link_to_ring_join': True}] gap 1.3677447441295953e-07 tool_leg 0
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

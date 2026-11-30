@@ -1,0 +1,7 @@
+This is the ONE final OpenWide R3 source pass. No second creative pass follows assessment. Original329ab source/native/evidence are preserved; published movies remain unchanged.
+
+Functional families and authored work: Knight's assembled plate/lame/collar links, shaped thumb/finger grip and articulated sabaton; red/blue dragon's horn roots, dorsal spines, shoulder/wing socket, tail socket, curved scale fields and separate neck/belly mark systems; lance/shaft/ferrule/pennant and shield retain their actual locked contact artwork; castle gate leaf/iron straps/arch masonry, ground support, folio/border/flowers, sword/scabbard and smoke remain the manuscript stage.
+
+Coordinated effort is one load curve driving the knight's preparatory lean and fist compression, dragon shoulder-rooted wing, tail, free foreclaw and neck strain lines. Jaw/tooth/boot brace contacts and knee branches stay unchanged. The red exit gains appendage response; a physically solved walk or force simulation is not claimed. The blue patient's original curled horn/rosette identity gains a distinct cheek/brow contour and restrained wing/tail posture.
+
+This remains intentionally layered, flat manuscript artwork. No volumetric joint/palm certificate or self artistic score is implied. The parent owns the one full film and independent final assessment. Failed tests stay in the final candidate, UNAPPROVED, under the user cap.

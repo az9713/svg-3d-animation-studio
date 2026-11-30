@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "original_native_sha256": "c75fb6105cfdc09e8c19caefc756d177e861eb5f3032808b1c77901183220ef5",
+  "public_native_sha256": "43b147dfeb2dde18759b4b3e2a14b84a2089bbc642b90af5cdc79bb5d9ca44b1",
+  "original": {
+    "signature": "70d6bf9d2491b0840c9ce6cacd44cec8f87f94ae09af477008cfac107ad46c83",
+    "objects": 562,
+    "materials": 34,
+    "images": 0,
+    "sample_frames": [
+      1,
+      36.875,
+      72.75,
+      144.5,
+      180.375,
+      252.125,
+      288
+    ],
+    "components": {
+      "objects": "b8e5aa1ce1624ba35fde87fcfa0ae3959998d986de7589474a7a84742e992303",
+      "materials": "db3aea2cc297c71457e901a6f662c2cd5438b8544248e851b1c1836d44a1d6a6",
+      "poses": "9c76865030e698bec72ee4bc4e4c312c29b956b974deb3b33adba301623b757f",
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "sounds": "4fa4ba185cb1bae685528296826aea0f47e1248def19ee389e6cf18f7db74189",
+      "render": "c705f62249742b9681d024892ba6a6a402d392e3a609589ebd96ac4520f19e29",
+      "frames": "b450e82fc98e4812f8d1d75a824bc6bc58c37945989787af1c0ab61cbf05f23d",
+      "camera": "c137098d7e110404511c42f76fc382ab78eedf21fd302845da2424a484da51d4"
+    }
+  },
+  "public": {
+    "signature": "70d6bf9d2491b0840c9ce6cacd44cec8f87f94ae09af477008cfac107ad46c83",
+    "objects": 562,
+    "materials": 34,
+    "images": 0,
+    "sample_frames": [
+      1,
+      36.875,
+      72.75,
+      144.5,
+      180.375,
+      252.125,
+      288
+    ],
+    "components": {
+      "objects": "b8e5aa1ce1624ba35fde87fcfa0ae3959998d986de7589474a7a84742e992303",
+      "materials": "db3aea2cc297c71457e901a6f662c2cd5438b8544248e851b1c1836d44a1d6a6",
+      "poses": "9c76865030e698bec72ee4bc4e4c312c29b956b974deb3b33adba301623b757f",
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "sounds": "4fa4ba185cb1bae685528296826aea0f47e1248def19ee389e6cf18f7db74189",
+      "render": "c705f62249742b9681d024892ba6a6a402d392e3a609589ebd96ac4520f19e29",
+      "frames": "b450e82fc98e4812f8d1d75a824bc6bc58c37945989787af1c0ab61cbf05f23d",
+      "camera": "c137098d7e110404511c42f76fc382ab78eedf21fd302845da2424a484da51d4"
+    }
+  },
+  "scope": "Read-only reopening; exact mesh topology, materials, packed image/audio bytes, render/camera configuration and evaluated transforms/mesh vertices at seven times. Not a complete render, source rebuild, continuous-time or physics certification."
+}

@@ -1,0 +1,1568 @@
+{
+  "storm-to-sunrise-v2.webp": {
+    "frame_count": 150,
+    "duration_ms": 15000,
+    "entries": [
+      {
+        "frame_index": 0,
+        "start_ms": 0,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 1,
+        "start_ms": 100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 2,
+        "start_ms": 200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 3,
+        "start_ms": 300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 4,
+        "start_ms": 400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 5,
+        "start_ms": 500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 6,
+        "start_ms": 600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 7,
+        "start_ms": 700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 8,
+        "start_ms": 800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 9,
+        "start_ms": 900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 10,
+        "start_ms": 1000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 11,
+        "start_ms": 1100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 12,
+        "start_ms": 1200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 13,
+        "start_ms": 1300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 14,
+        "start_ms": 1400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 15,
+        "start_ms": 1500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 16,
+        "start_ms": 1600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 17,
+        "start_ms": 1700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 18,
+        "start_ms": 1800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 19,
+        "start_ms": 1900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 20,
+        "start_ms": 2000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 21,
+        "start_ms": 2100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 22,
+        "start_ms": 2200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 23,
+        "start_ms": 2300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 24,
+        "start_ms": 2400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 25,
+        "start_ms": 2500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 26,
+        "start_ms": 2600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 27,
+        "start_ms": 2700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 28,
+        "start_ms": 2800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 29,
+        "start_ms": 2900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 30,
+        "start_ms": 3000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 31,
+        "start_ms": 3100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 32,
+        "start_ms": 3200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 33,
+        "start_ms": 3300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 34,
+        "start_ms": 3400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 35,
+        "start_ms": 3500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 36,
+        "start_ms": 3600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 37,
+        "start_ms": 3700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 38,
+        "start_ms": 3800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 39,
+        "start_ms": 3900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 40,
+        "start_ms": 4000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 41,
+        "start_ms": 4100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 42,
+        "start_ms": 4200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 43,
+        "start_ms": 4300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 44,
+        "start_ms": 4400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 45,
+        "start_ms": 4500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 46,
+        "start_ms": 4600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 47,
+        "start_ms": 4700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 48,
+        "start_ms": 4800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 49,
+        "start_ms": 4900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 50,
+        "start_ms": 5000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 51,
+        "start_ms": 5100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 52,
+        "start_ms": 5200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 53,
+        "start_ms": 5300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 54,
+        "start_ms": 5400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 55,
+        "start_ms": 5500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 56,
+        "start_ms": 5600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 57,
+        "start_ms": 5700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 58,
+        "start_ms": 5800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 59,
+        "start_ms": 5900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 60,
+        "start_ms": 6000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 61,
+        "start_ms": 6100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 62,
+        "start_ms": 6200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 63,
+        "start_ms": 6300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 64,
+        "start_ms": 6400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 65,
+        "start_ms": 6500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 66,
+        "start_ms": 6600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 67,
+        "start_ms": 6700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 68,
+        "start_ms": 6800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 69,
+        "start_ms": 6900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 70,
+        "start_ms": 7000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 71,
+        "start_ms": 7100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 72,
+        "start_ms": 7200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 73,
+        "start_ms": 7300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 74,
+        "start_ms": 7400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 75,
+        "start_ms": 7500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 76,
+        "start_ms": 7600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 77,
+        "start_ms": 7700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 78,
+        "start_ms": 7800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 79,
+        "start_ms": 7900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 80,
+        "start_ms": 8000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 81,
+        "start_ms": 8100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 82,
+        "start_ms": 8200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 83,
+        "start_ms": 8300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 84,
+        "start_ms": 8400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 85,
+        "start_ms": 8500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 86,
+        "start_ms": 8600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 87,
+        "start_ms": 8700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 88,
+        "start_ms": 8800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 89,
+        "start_ms": 8900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 90,
+        "start_ms": 9000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 91,
+        "start_ms": 9100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 92,
+        "start_ms": 9200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 93,
+        "start_ms": 9300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 94,
+        "start_ms": 9400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 95,
+        "start_ms": 9500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 96,
+        "start_ms": 9600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 97,
+        "start_ms": 9700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 98,
+        "start_ms": 9800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 99,
+        "start_ms": 9900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 100,
+        "start_ms": 10000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 101,
+        "start_ms": 10100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 102,
+        "start_ms": 10200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 103,
+        "start_ms": 10300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 104,
+        "start_ms": 10400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 105,
+        "start_ms": 10500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 106,
+        "start_ms": 10600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 107,
+        "start_ms": 10700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 108,
+        "start_ms": 10800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 109,
+        "start_ms": 10900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 110,
+        "start_ms": 11000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 111,
+        "start_ms": 11100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 112,
+        "start_ms": 11200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 113,
+        "start_ms": 11300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 114,
+        "start_ms": 11400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 115,
+        "start_ms": 11500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 116,
+        "start_ms": 11600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 117,
+        "start_ms": 11700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 118,
+        "start_ms": 11800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 119,
+        "start_ms": 11900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 120,
+        "start_ms": 12000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 121,
+        "start_ms": 12100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 122,
+        "start_ms": 12200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 123,
+        "start_ms": 12300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 124,
+        "start_ms": 12400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 125,
+        "start_ms": 12500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 126,
+        "start_ms": 12600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 127,
+        "start_ms": 12700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 128,
+        "start_ms": 12800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 129,
+        "start_ms": 12900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 130,
+        "start_ms": 13000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 131,
+        "start_ms": 13100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 132,
+        "start_ms": 13200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 133,
+        "start_ms": 13300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 134,
+        "start_ms": 13400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 135,
+        "start_ms": 13500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 136,
+        "start_ms": 13600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 137,
+        "start_ms": 13700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 138,
+        "start_ms": 13800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 139,
+        "start_ms": 13900,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 140,
+        "start_ms": 14000,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 141,
+        "start_ms": 14100,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 142,
+        "start_ms": 14200,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 143,
+        "start_ms": 14300,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 144,
+        "start_ms": 14400,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 145,
+        "start_ms": 14500,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 146,
+        "start_ms": 14600,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 147,
+        "start_ms": 14700,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 148,
+        "start_ms": 14800,
+        "duration_ms": 100
+      },
+      {
+        "frame_index": 149,
+        "start_ms": 14900,
+        "duration_ms": 100
+      }
+    ],
+    "inspected_timeline_frames": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100,
+      105,
+      110,
+      115,
+      120,
+      125,
+      130,
+      135,
+      140,
+      145,
+      149
+    ]
+  },
+  "volcano-wide-v2.webp": {
+    "frame_count": 151,
+    "duration_ms": 6291,
+    "entries": [
+      {
+        "frame_index": 0,
+        "start_ms": 0,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 1,
+        "start_ms": 41,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 2,
+        "start_ms": 83,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 3,
+        "start_ms": 125,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 4,
+        "start_ms": 166,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 5,
+        "start_ms": 208,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 6,
+        "start_ms": 250,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 7,
+        "start_ms": 291,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 8,
+        "start_ms": 333,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 9,
+        "start_ms": 375,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 10,
+        "start_ms": 416,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 11,
+        "start_ms": 458,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 12,
+        "start_ms": 500,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 13,
+        "start_ms": 541,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 14,
+        "start_ms": 583,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 15,
+        "start_ms": 625,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 16,
+        "start_ms": 666,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 17,
+        "start_ms": 708,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 18,
+        "start_ms": 750,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 19,
+        "start_ms": 791,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 20,
+        "start_ms": 833,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 21,
+        "start_ms": 875,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 22,
+        "start_ms": 916,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 23,
+        "start_ms": 958,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 24,
+        "start_ms": 1000,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 25,
+        "start_ms": 1041,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 26,
+        "start_ms": 1083,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 27,
+        "start_ms": 1125,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 28,
+        "start_ms": 1166,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 29,
+        "start_ms": 1208,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 30,
+        "start_ms": 1250,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 31,
+        "start_ms": 1291,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 32,
+        "start_ms": 1333,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 33,
+        "start_ms": 1375,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 34,
+        "start_ms": 1416,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 35,
+        "start_ms": 1458,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 36,
+        "start_ms": 1500,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 37,
+        "start_ms": 1541,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 38,
+        "start_ms": 1583,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 39,
+        "start_ms": 1625,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 40,
+        "start_ms": 1666,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 41,
+        "start_ms": 1708,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 42,
+        "start_ms": 1750,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 43,
+        "start_ms": 1791,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 44,
+        "start_ms": 1833,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 45,
+        "start_ms": 1875,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 46,
+        "start_ms": 1916,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 47,
+        "start_ms": 1958,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 48,
+        "start_ms": 2000,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 49,
+        "start_ms": 2041,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 50,
+        "start_ms": 2083,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 51,
+        "start_ms": 2125,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 52,
+        "start_ms": 2166,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 53,
+        "start_ms": 2208,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 54,
+        "start_ms": 2250,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 55,
+        "start_ms": 2291,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 56,
+        "start_ms": 2333,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 57,
+        "start_ms": 2375,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 58,
+        "start_ms": 2416,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 59,
+        "start_ms": 2458,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 60,
+        "start_ms": 2500,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 61,
+        "start_ms": 2541,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 62,
+        "start_ms": 2583,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 63,
+        "start_ms": 2625,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 64,
+        "start_ms": 2666,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 65,
+        "start_ms": 2708,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 66,
+        "start_ms": 2750,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 67,
+        "start_ms": 2791,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 68,
+        "start_ms": 2833,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 69,
+        "start_ms": 2875,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 70,
+        "start_ms": 2916,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 71,
+        "start_ms": 2958,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 72,
+        "start_ms": 3000,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 73,
+        "start_ms": 3041,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 74,
+        "start_ms": 3083,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 75,
+        "start_ms": 3125,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 76,
+        "start_ms": 3166,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 77,
+        "start_ms": 3208,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 78,
+        "start_ms": 3250,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 79,
+        "start_ms": 3291,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 80,
+        "start_ms": 3333,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 81,
+        "start_ms": 3375,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 82,
+        "start_ms": 3416,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 83,
+        "start_ms": 3458,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 84,
+        "start_ms": 3500,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 85,
+        "start_ms": 3541,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 86,
+        "start_ms": 3583,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 87,
+        "start_ms": 3625,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 88,
+        "start_ms": 3666,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 89,
+        "start_ms": 3708,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 90,
+        "start_ms": 3750,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 91,
+        "start_ms": 3791,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 92,
+        "start_ms": 3833,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 93,
+        "start_ms": 3875,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 94,
+        "start_ms": 3916,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 95,
+        "start_ms": 3958,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 96,
+        "start_ms": 4000,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 97,
+        "start_ms": 4041,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 98,
+        "start_ms": 4083,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 99,
+        "start_ms": 4125,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 100,
+        "start_ms": 4166,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 101,
+        "start_ms": 4208,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 102,
+        "start_ms": 4250,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 103,
+        "start_ms": 4291,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 104,
+        "start_ms": 4333,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 105,
+        "start_ms": 4375,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 106,
+        "start_ms": 4416,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 107,
+        "start_ms": 4458,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 108,
+        "start_ms": 4500,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 109,
+        "start_ms": 4541,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 110,
+        "start_ms": 4583,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 111,
+        "start_ms": 4625,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 112,
+        "start_ms": 4666,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 113,
+        "start_ms": 4708,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 114,
+        "start_ms": 4750,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 115,
+        "start_ms": 4791,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 116,
+        "start_ms": 4833,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 117,
+        "start_ms": 4875,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 118,
+        "start_ms": 4916,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 119,
+        "start_ms": 4958,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 120,
+        "start_ms": 5000,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 121,
+        "start_ms": 5041,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 122,
+        "start_ms": 5083,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 123,
+        "start_ms": 5125,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 124,
+        "start_ms": 5166,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 125,
+        "start_ms": 5208,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 126,
+        "start_ms": 5250,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 127,
+        "start_ms": 5291,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 128,
+        "start_ms": 5333,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 129,
+        "start_ms": 5375,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 130,
+        "start_ms": 5416,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 131,
+        "start_ms": 5458,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 132,
+        "start_ms": 5500,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 133,
+        "start_ms": 5541,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 134,
+        "start_ms": 5583,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 135,
+        "start_ms": 5625,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 136,
+        "start_ms": 5666,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 137,
+        "start_ms": 5708,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 138,
+        "start_ms": 5750,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 139,
+        "start_ms": 5791,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 140,
+        "start_ms": 5833,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 141,
+        "start_ms": 5875,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 142,
+        "start_ms": 5916,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 143,
+        "start_ms": 5958,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 144,
+        "start_ms": 6000,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 145,
+        "start_ms": 6041,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 146,
+        "start_ms": 6083,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 147,
+        "start_ms": 6125,
+        "duration_ms": 41
+      },
+      {
+        "frame_index": 148,
+        "start_ms": 6166,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 149,
+        "start_ms": 6208,
+        "duration_ms": 42
+      },
+      {
+        "frame_index": 150,
+        "start_ms": 6250,
+        "duration_ms": 41
+      }
+    ],
+    "inspected_timeline_frames": [
+      0,
+      12,
+      24,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96,
+      108,
+      120,
+      132,
+      144,
+      150
+    ]
+  }
+}

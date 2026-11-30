@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "body": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "A large friendly creature makes three slow heavy soft padded footfalls on earth, soft leather and light grit, no roar, no voices, no music.",
+    "duration_seconds": 2.0,
+    "prompt_influence": 0.65
+  },
+  "request_id": null,
+  "sha256": "1f5d1049cf2afa050dc33bf45e42f6ea1b646766720a581112503b8f8efe0320"
+}

@@ -1,0 +1,92 @@
+{
+  "utc": "2026-11-29T23:51:47.587052+00:00",
+  "scope": "Read-only numerical checkpoint diagnosis, not native geometry or adopted animation.",
+  "solver_source_sha256": "bd8ab8c2239f83cd141960fd711a6d633309390a88601e1843510e2b3197c249",
+  "checkpoint_sha256": "b349d5ab77b6fc89185915b29647f794a2cded64626a89413dfb3a2724fe9a9d",
+  "worst_local_constraints": [
+    {
+      "frame": 330.0,
+      "constraint": "RIGHT:reach_max",
+      "value": -0.17214540174406956
+    },
+    {
+      "frame": 330.0,
+      "constraint": "RIGHT:inversion_positive",
+      "value": -0.06516157119806609
+    },
+    {
+      "frame": 330.5,
+      "constraint": "RIGHT:reach_max",
+      "value": -0.0026031229618150853
+    },
+    {
+      "frame": 349.0,
+      "constraint": "RIGHT:reach_max",
+      "value": 0.0035982500309010845
+    },
+    {
+      "frame": 334.0,
+      "constraint": "RIGHT:reach_max",
+      "value": 0.0037436396130401395
+    },
+    {
+      "frame": 333.5,
+      "constraint": "RIGHT:reach_max",
+      "value": 0.0038290289666866872
+    },
+    {
+      "frame": 329.5,
+      "constraint": "RIGHT:reach_max",
+      "value": 0.003889366869052724
+    },
+    {
+      "frame": 302.0,
+      "constraint": "LEFT:reach_max",
+      "value": 0.003905307941476366
+    },
+    {
+      "frame": 329.5,
+      "constraint": "LEFT:provisional_floor",
+      "value": 0.003999999905556967
+    },
+    {
+      "frame": 336.5,
+      "constraint": "RIGHT:provisional_floor",
+      "value": 0.003999999988493597
+    },
+    {
+      "frame": 342.0,
+      "constraint": "RIGHT:provisional_floor",
+      "value": 0.004000000004725918
+    },
+    {
+      "frame": 328.0,
+      "constraint": "LEFT:provisional_floor",
+      "value": 0.004000000005157045
+    }
+  ],
+  "translation_speed": {
+    "root": {
+      "max_m_s": 10.355315431048844,
+      "interval": [
+        329.5,
+        330.0
+      ]
+    },
+    "RIGHT_foot": {
+      "max_m_s": 9.456655073931572,
+      "interval": [
+        330.0,
+        330.5
+      ]
+    },
+    "LEFT_foot": {
+      "max_m_s": 5.00326795066053,
+      "interval": [
+        329.5,
+        330.0
+      ]
+    }
+  },
+  "minimum_all_physical_constraints": -0.21071369769041004
+}

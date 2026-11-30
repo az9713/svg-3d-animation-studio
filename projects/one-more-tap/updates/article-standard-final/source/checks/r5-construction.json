@@ -1,0 +1,46 @@
+{
+  "assemblies": [
+    {
+      "actor": "ADA",
+      "upper_mesh": "ADA continuous shoulder elbow anatomy",
+      "lower_mesh": "ADA continuous pelvis articulated legs",
+      "rig": "ADA anatomical deformation",
+      "vertices": [
+        14118,
+        12548
+      ],
+      "functional_parts": [
+        "continuous torso/deltoid/upper arm",
+        "shared elbow and knee deformation",
+        "continuous pelvis/seat/crotch",
+        "tapered wrist and shaped palm",
+        "offset articulated finger roots",
+        "opposing thumb saddle",
+        "fitted sleeveless bodice over continuous shoulder skin"
+      ]
+    },
+    {
+      "actor": "JO",
+      "upper_mesh": "JO continuous shoulder elbow anatomy",
+      "lower_mesh": "JO continuous pelvis articulated legs",
+      "rig": "JO anatomical deformation",
+      "vertices": [
+        15576,
+        15088
+      ],
+      "functional_parts": [
+        "continuous torso/deltoid/upper arm",
+        "shared elbow and knee deformation",
+        "continuous pelvis/seat/crotch",
+        "tapered wrist and shaped palm",
+        "offset articulated finger roots",
+        "opposing thumb saddle",
+        "folded collar leaves with physical thickness"
+      ]
+    }
+  ],
+  "design_reference": "references/r5/character-design-reference.png",
+  "design_reference_sha256": "08ee2c12357ec1d63d7b436ea76c845236824729d5ea79f5d503615f8e839610",
+  "scope": "Connected mesh reconstruction. Form acceptance deferred to fresh independent judge. Original head identities, master poses, tool hanger, strike envelopes and audio authority retained.",
+  "pipeline": "SVG master -> original build.py -> native Blender meshes/armatures -> local CPU proof -> cached mix"
+}

@@ -1,0 +1,8 @@
+{
+  "format": "gzip JSON Lines",
+  "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\complete-contacts\\metrics-full.jsonl.gz",
+  "rows": 4415619,
+  "sha256": "d5055bf210b94f9400c499fb05f95a2ee6e7026b58fb32cf04619aa3c6afe666",
+  "csv_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\complete-contacts\\metrics.csv.gz",
+  "csv_sha256": "d3f949533b06a7276c56089ba1ecac3aa3e0d946e6888a383859a5696fbf44d1"
+}

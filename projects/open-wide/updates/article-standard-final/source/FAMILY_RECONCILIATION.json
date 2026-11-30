@@ -1,0 +1,511 @@
+{
+  "native_sha256": "e59e2e0c4b8ac71773eb1d396203416db7e9c2bc760954f3e328fca6bdf40fef",
+  "root_families": 49,
+  "rows": [
+    {
+      "root_family": "blue.body",
+      "actual_entries": 71,
+      "evidence": [
+        "diagnostics/blue-365-angle0-neutral.png",
+        "diagnostics/blue-365-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "blue.claw",
+      "actual_entries": 9,
+      "evidence": [
+        "diagnostics/blue-365-angle0-neutral.png",
+        "diagnostics/blue-365-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "blue.head",
+      "actual_entries": 41,
+      "evidence": [
+        "diagnostics/blue-365-angle0-neutral.png",
+        "diagnostics/blue-365-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "blue.jaw",
+      "actual_entries": 14,
+      "evidence": [
+        "diagnostics/blue-365-angle0-neutral.png",
+        "diagnostics/blue-365-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "blue.leg.far",
+      "actual_entries": 3,
+      "evidence": [
+        "diagnostics/blue-365-angle0-neutral.png",
+        "diagnostics/blue-365-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "blue.leg.near",
+      "actual_entries": 9,
+      "evidence": [
+        "diagnostics/blue-365-angle0-neutral.png",
+        "diagnostics/blue-365-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "blue.lid",
+      "actual_entries": 3,
+      "evidence": [
+        "diagnostics/blue-365-angle0-neutral.png",
+        "diagnostics/blue-365-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "blue.mouth",
+      "actual_entries": 4,
+      "evidence": [
+        "diagnostics/blue-365-angle0-neutral.png",
+        "diagnostics/blue-365-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "blue.strain",
+      "actual_entries": 2,
+      "evidence": [
+        "diagnostics/blue-365-angle0-neutral.png",
+        "diagnostics/blue-365-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Intentionally inactive strain group for blue patient"
+    },
+    {
+      "root_family": "blue.tail",
+      "actual_entries": 5,
+      "evidence": [
+        "diagnostics/blue-365-angle0-neutral.png",
+        "diagnostics/blue-365-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "blue.wing",
+      "actual_entries": 12,
+      "evidence": [
+        "diagnostics/blue-365-angle0-neutral.png",
+        "diagnostics/blue-365-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "frame",
+      "actual_entries": 149,
+      "evidence": [
+        "01-the-inconvenience.png",
+        "diagnostics/gate-and-ground-64-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "ground.flowers",
+      "actual_entries": 142,
+      "evidence": [
+        "01-the-inconvenience.png",
+        "diagnostics/gate-and-ground-64-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.arm.far.lower",
+      "actual_entries": 8,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.arm.far.upper",
+      "actual_entries": 8,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.arm.near.lower",
+      "actual_entries": 8,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.arm.near.upper",
+      "actual_entries": 8,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.boot.far",
+      "actual_entries": 4,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.boot.near",
+      "actual_entries": 4,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.face",
+      "actual_entries": 8,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.hand.far",
+      "actual_entries": 5,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.hand.near",
+      "actual_entries": 5,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.helmet",
+      "actual_entries": 21,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.leg.far.lower",
+      "actual_entries": 8,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.leg.far.upper",
+      "actual_entries": 8,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.leg.near.lower",
+      "actual_entries": 8,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.leg.near.upper",
+      "actual_entries": 8,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "knight.torso",
+      "actual_entries": 52,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "lance",
+      "actual_entries": 15,
+      "evidence": [
+        "diagnostics/grips-and-brace-181-angle0-neutral.png",
+        "02-the-heave.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "marginalia",
+      "actual_entries": 364,
+      "evidence": [
+        "01-the-inconvenience.png",
+        "diagnostics/gate-and-ground-64-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "page",
+      "actual_entries": 244,
+      "evidence": [
+        "01-the-inconvenience.png",
+        "diagnostics/gate-and-ground-64-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "red.body",
+      "actual_entries": 71,
+      "evidence": [
+        "diagnostics/red-181-angle0-neutral.png",
+        "diagnostics/red-181-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "red.claw",
+      "actual_entries": 9,
+      "evidence": [
+        "diagnostics/red-181-angle0-neutral.png",
+        "diagnostics/red-181-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "red.head",
+      "actual_entries": 28,
+      "evidence": [
+        "diagnostics/red-181-angle0-neutral.png",
+        "diagnostics/red-181-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "red.jaw",
+      "actual_entries": 14,
+      "evidence": [
+        "diagnostics/red-181-angle0-neutral.png",
+        "diagnostics/red-181-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "red.leg.far",
+      "actual_entries": 3,
+      "evidence": [
+        "diagnostics/red-181-angle0-neutral.png",
+        "diagnostics/red-181-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "red.leg.near",
+      "actual_entries": 9,
+      "evidence": [
+        "diagnostics/red-181-angle0-neutral.png",
+        "diagnostics/red-181-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "red.lid",
+      "actual_entries": 3,
+      "evidence": [
+        "diagnostics/red-181-angle0-neutral.png",
+        "diagnostics/red-181-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "red.mouth",
+      "actual_entries": 4,
+      "evidence": [
+        "diagnostics/red-181-angle0-neutral.png",
+        "diagnostics/red-181-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "red.strain",
+      "actual_entries": 2,
+      "evidence": [
+        "diagnostics/red-181-angle0-neutral.png",
+        "diagnostics/red-181-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "red.tail",
+      "actual_entries": 5,
+      "evidence": [
+        "diagnostics/red-181-angle0-neutral.png",
+        "diagnostics/red-181-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "red.wing",
+      "actual_entries": 12,
+      "evidence": [
+        "diagnostics/red-181-angle0-neutral.png",
+        "diagnostics/red-181-angle2-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "scabbard",
+      "actual_entries": 4,
+      "evidence": [
+        "diagnostics/sword-and-scabbard-64-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "shield",
+      "actual_entries": 13,
+      "evidence": [
+        "diagnostics/blue-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "sleeve.far",
+      "actual_entries": 4,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "sleeve.near",
+      "actual_entries": 4,
+      "evidence": [
+        "diagnostics/knight-181-angle0-neutral.png",
+        "diagnostics/knight-181-angle2-neutral.png",
+        "diagnostics/knight-final-365-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "smoke",
+      "actual_entries": 3,
+      "evidence": [
+        "diagnostics/breath-278-angle0-neutral.png",
+        "diagnostics/story-278.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "smoke.small",
+      "actual_entries": 2,
+      "evidence": [
+        "diagnostics/breath-278-angle0-neutral.png",
+        "diagnostics/story-278.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    },
+    {
+      "root_family": "sword",
+      "actual_entries": 10,
+      "evidence": [
+        "diagnostics/sword-and-scabbard-64-angle0-neutral.png"
+      ],
+      "scope": "Current actual family views, no selfscore; hidden/subpixel/overlapped subparts individually unverified",
+      "visibility_limit": "Blink/sliding paper occlusion can hide individual outlines"
+    }
+  ],
+  "same_bar": "All source families inventoried with current diagnostic/story evidence. No hero/background exemption or automatic pass."
+}

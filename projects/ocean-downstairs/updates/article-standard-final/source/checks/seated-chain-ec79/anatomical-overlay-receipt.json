@@ -1,0 +1,38 @@
+{
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "projection_manifest_sha256": "3981b8a7e6a7356c7b2c5a1d5f4dfc3dbd15e3d68ceacb34147d14b929699447",
+  "anatomical_side_mapping": "rig left(-X)=anatomical right; rig right(+X)=anatomical left; anterior -Y; superior +Z",
+  "annotation": "Projected measured landmarks, not generated or retouched geometry. Raw pixels preserved separately.",
+  "images": [
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\seated-chain-ec79\\Girl-red-coat-1.00000-front.png",
+      "raw": "checks\\seated-chain-ec79\\Girl-red-coat-1.00000-front.png",
+      "raw_sha256": "988a83f85f7f60f8f38b3755f59e6e66f70e5f9844e2fbb0b9b6faa4cdce39f4",
+      "overlay": "checks\\seated-chain-ec79\\Girl-red-coat-1.00000-front-anatomical-overlay.png",
+      "overlay_sha256": "213514999608aaf9dbd6aaec18f6540bed310181b43edb40937b31d858211c45",
+      "actor": "Girl red coat",
+      "frame": 1,
+      "view": "front"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\seated-chain-ec79\\Girl-red-coat-1.00000-side.png",
+      "raw": "checks\\seated-chain-ec79\\Girl-red-coat-1.00000-side.png",
+      "raw_sha256": "225aff16c84bfb093f35955cbeea32eab1026c4bd2e958bce52dd28561a61a6a",
+      "overlay": "checks\\seated-chain-ec79\\Girl-red-coat-1.00000-side-anatomical-overlay.png",
+      "overlay_sha256": "65deb686cf93ddfabd74c2dc3cdd81d51c928025f3fd6b5b20c08fd0bc8faa79",
+      "actor": "Girl red coat",
+      "frame": 1,
+      "view": "side"
+    },
+    {
+      "original_render_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\seated-chain-ec79\\Girl-red-coat-1.00000-rear.png",
+      "raw": "checks\\seated-chain-ec79\\Girl-red-coat-1.00000-rear.png",
+      "raw_sha256": "497ba992ab6d2ab3ac5f7e7e8823bf2fcbdcae6b8640611ad88f602a7d3c08d6",
+      "overlay": "checks\\seated-chain-ec79\\Girl-red-coat-1.00000-rear-anatomical-overlay.png",
+      "overlay_sha256": "e82a1eb06d98df7000e6c5deaf288da0566da105663e1d20c882cb5874c83b9d",
+      "actor": "Girl red coat",
+      "frame": 1,
+      "view": "rear"
+    }
+  ]
+}

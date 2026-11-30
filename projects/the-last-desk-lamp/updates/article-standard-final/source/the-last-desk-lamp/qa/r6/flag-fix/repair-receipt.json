@@ -1,0 +1,55 @@
+{
+  "scope": "QA custom flag only; no render launched",
+  "old_custom_flag": "--cycles",
+  "new_custom_flag": "--moth-diagnostic-cpu",
+  "source_rows_before": 43,
+  "source_rows_after": 43,
+  "exact_changed_source_rows": [
+    {
+      "path": "the-last-desk-lamp\\qa\\r6\\diagnose.py",
+      "before_sha256": "f3094b7affb7642c633849e7d413b0165c34b2f534114e1f0764bf0225904f32",
+      "after_sha256": "341f8d923153cdbdec11df39162cdcdab7fb82e93f50ec52dbe6979b43bc7dab"
+    },
+    {
+      "path": "the-last-desk-lamp\\qa\\r6\\macro_views.py",
+      "before_sha256": "8f3dbd27fa21f3eca49009a1520f6c8ee178c22f0ac598c9ac7e0515769534a3",
+      "after_sha256": "f2a51df8bd8d809576a1509b569e76c4f7683b43c6ff087f0fb9671913413583"
+    },
+    {
+      "path": "the-last-desk-lamp\\qa\\r6\\run-diagnostics.ps1",
+      "before_sha256": "54dbaadf2624e11e79c1514a6e6fc46fee14349ff3bc3f3521da1955824fddea",
+      "after_sha256": "ec82533f0707189427ef6abfe694bd20f5e0b4e74bf232d2115921dc46f0a54a"
+    }
+  ],
+  "native_sha256": "c75fb6105cfdc09e8c19caefc756d177e861eb5f3032808b1c77901183220ef5",
+  "native_unchanged": true,
+  "physics_files_unchanged": [
+    "physical-measurements.json",
+    "joint-frames.json",
+    "support-obstacles.json",
+    "vein-hosting.json",
+    "scene-checks.json",
+    "book-ink-check.json",
+    "contour-consumption.json",
+    "known-bad-length-control.json",
+    "known-bad-joint-control.json",
+    "known-bad-vein-control.json",
+    "known-bad-support-control.json",
+    "known-bad-suspended-vein-control.json",
+    "known-bad-mesh-sole-control.json"
+  ],
+  "actual_factory_blender_smoke_exit": 0,
+  "actual_factory_blender_smoke_marker": "MOTH_QA_FLAG_SMOKE_OK",
+  "smoke_log": "blender-smoke.log",
+  "preserved_failed_log": "diagnostic-render.log.before",
+  "refreshed_archive_receipt": {
+    "archive": "__WORKSPACE__\\film-atlas\\article-standard-r2\\the-last-desk-lamp\\editable-source-r6.zip",
+    "sha256": "1d8cd3ca13c69b2916aae2dd94c2c40d44d27139aaccd6e5ba9d7436a6a94172",
+    "bytes": 8943550,
+    "source_entries": 43,
+    "every_new_private_helper_included": true,
+    "native_sha256": "c75fb6105cfdc09e8c19caefc756d177e861eb5f3032808b1c77901183220ef5",
+    "frozen_r5_files_verified": 344,
+    "archive_crc_and_every_source_sha_verified": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "native": "the-last-desk-lamp/scene.blend",
+  "native_sha256": "c75fb6105cfdc09e8c19caefc756d177e861eb5f3032808b1c77901183220ef5",
+  "audio": "the-last-desk-lamp/audio/mix.wav",
+  "audio_sha256": "7f1c77b24897edb555e5eebecb5bd3ecdea18c211efa779a851c79083ce84045",
+  "output": "the-last-desk-lamp/final-cycle-r6",
+  "frames": 288,
+  "proof_ranges": [
+    [
+      141,
+      188
+    ]
+  ],
+  "keyframes": [
+    1,
+    55,
+    100,
+    130,
+    141,
+    164,
+    188,
+    201,
+    222,
+    288
+  ],
+  "scope": "Single final user-capped cycle; no creative revisions after assessment."
+}

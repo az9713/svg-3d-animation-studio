@@ -1,0 +1,68 @@
+[
+  {
+    "stem": "score",
+    "start": 0,
+    "duration": 16.0,
+    "gain": 0.38
+  },
+  {
+    "stem": "room",
+    "start": 0,
+    "duration": 16.0,
+    "gain": 0.065
+  },
+  {
+    "stem": "guide",
+    "start": 0.95,
+    "duration": 0.851125,
+    "gain": 0.52
+  },
+  {
+    "stem": "footsteps",
+    "start": 1.6,
+    "duration": 2.4,
+    "gain": 0.22
+  },
+  {
+    "stem": "cloth",
+    "start": 4.6,
+    "duration": 1.48,
+    "gain": 0.16
+  },
+  {
+    "stem": "direct",
+    "start": 5.25,
+    "duration": 1.1370625,
+    "gain": 0.6
+  },
+  {
+    "stem": "invite",
+    "start": 8.15,
+    "duration": 1.4239375,
+    "gain": 0.62
+  },
+  {
+    "stem": "lock",
+    "start": 7.12,
+    "duration": 0.10041666666666667,
+    "gain": 0.26
+  },
+  {
+    "stem": "footsteps",
+    "start": 9.8,
+    "duration": 2.2,
+    "gain": 0.25
+  },
+  {
+    "stem": "whoosh",
+    "start": 12.6,
+    "duration": 1.48,
+    "gain": 0.39
+  },
+  {
+    "stem": "whoosh",
+    "start": 14.45,
+    "duration": 1.35,
+    "gain": 0.31
+  }
+]

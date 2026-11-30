@@ -1,0 +1,23 @@
+{
+  "all_processes_collected": true,
+  "steps": [
+    {
+      "name": "diagnostic-roll-correction.log",
+      "exit_code": 0,
+      "log_sha256": "c65c52af29c6af0063764e616df334064fb8dc0ddd1daec1924cab4df7406a4b"
+    },
+    {
+      "name": "temporal-wrap-witness.log",
+      "exit_code": 0,
+      "log_sha256": "f700b7cf029c8ed33e65f05d025a64797250dc8869a749830ae87b7bbb7892ec"
+    },
+    {
+      "name": "source-native-receipt.log",
+      "exit_code": 0,
+      "log_sha256": "69d89bc2e44602b6dc39f2f9bec11927763db60cda53d92f6a7c2fda49fa9851"
+    }
+  ],
+  "known_failure": true,
+  "source_geometry_and_pose_unchanged_after_freeze": true,
+  "native_sha256": "e59e2e0c4b8ac71773eb1d396203416db7e9c2bc760954f3e328fca6bdf40fef"
+}

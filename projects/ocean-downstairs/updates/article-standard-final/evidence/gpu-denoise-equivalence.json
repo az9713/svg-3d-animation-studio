@@ -1,0 +1,33 @@
+{
+  "scope": "Same frozen scene/frame7/samples20/OIDN HIGH ACCURATE; CPU vsGPU denoise execution, not new creative candidates.",
+  "pixel_rmse": 0.7900057961724781,
+  "pixel_difference_max": 11.0,
+  "psnr_db": 50.17819805536423,
+  "fraction_channels_difference_over4": 0.002269603587962963,
+  "cpu_cache_times_s": [
+    23.212799,
+    22.430266
+  ],
+  "gpu_cache_times_s": [
+    2.81819,
+    1.831929
+  ],
+  "parameters_unchanged": [
+    "native bytes",
+    "geometry",
+    "animation",
+    "camera",
+    "20samples",
+    "OPENIMAGEDENOISE",
+    "quality HIGH",
+    "prefilter ACCURATE",
+    "1280x720",
+    "24fps"
+  ],
+  "execution_changes": [
+    "GPU denoise device",
+    "persistent render-data cache",
+    "4render threads"
+  ],
+  "final_plan": "Preserve first7 CPU-denoised frames and abortedlog; produce one uniform complete GPU-denoised final movie; no new art or pose iteration."
+}

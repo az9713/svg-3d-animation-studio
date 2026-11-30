@@ -1,0 +1,92 @@
+{
+  "utc": "2026-11-30T02:43:37.358669+00:00",
+  "scope": "Final user-capped native-film technical checks. No artistic, general anatomy, collision or perceptual-audio acceptance.",
+  "native": "the-last-desk-lamp/scene.blend",
+  "native_sha256": "c75fb6105cfdc09e8c19caefc756d177e861eb5f3032808b1c77901183220ef5",
+  "film_sha256": "1934b4630e09781c7c9032c307e38197eb8587c8c4d2e2281ee714840408be86",
+  "audio_sha256": "7f1c77b24897edb555e5eebecb5bd3ecdea18c211efa779a851c79083ce84045",
+  "frames": 288,
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "duration_s": 12.0,
+  "strict_decode": true,
+  "browser": {
+    "ended": true,
+    "time": 12,
+    "duration": 12,
+    "muted": false,
+    "volume": 1,
+    "audio_analyser_peak": 0.49165451526641846,
+    "presentedFrames": 288,
+    "totalVideoFrames": 288,
+    "droppedVideoFrames": 0,
+    "error": null
+  },
+  "audio_source_correlations": [
+    0.999300397815313,
+    0.9993298845343762
+  ],
+  "decoded_peak": 0.5001323819160461,
+  "decoded_rms": [
+    0.02868947945535183,
+    0.02991560660302639
+  ],
+  "adjacent_frame_mean_difference_max": 0.9835416666666666,
+  "keyframe_correspondence": [
+    {
+      "frame": 1,
+      "psnr_to_native_raw_jpeg": 43.75311052056388
+    },
+    {
+      "frame": 55,
+      "psnr_to_native_raw_jpeg": 43.525465633363545
+    },
+    {
+      "frame": 100,
+      "psnr_to_native_raw_jpeg": 42.66424766277553
+    },
+    {
+      "frame": 130,
+      "psnr_to_native_raw_jpeg": 43.185263534276146
+    },
+    {
+      "frame": 141,
+      "psnr_to_native_raw_jpeg": 43.295539398471654
+    },
+    {
+      "frame": 164,
+      "psnr_to_native_raw_jpeg": 42.66474111464112
+    },
+    {
+      "frame": 188,
+      "psnr_to_native_raw_jpeg": 42.71586210197954
+    },
+    {
+      "frame": 201,
+      "psnr_to_native_raw_jpeg": 42.90530146745943
+    },
+    {
+      "frame": 222,
+      "psnr_to_native_raw_jpeg": 43.335443406655294
+    },
+    {
+      "frame": 288,
+      "psnr_to_native_raw_jpeg": 44.07990197384409
+    }
+  ],
+  "proofs": [
+    {
+      "file": "proof-141-188.mp4",
+      "sha256": "f7c8dbdb94aa47634d6fb9637c1985a04d7288a7770012c18a0c89c3138ba717",
+      "source_frames": [
+        141,
+        188
+      ],
+      "audio_offset_s": 5.833333333333333,
+      "frames": 48
+    }
+  ]
+}

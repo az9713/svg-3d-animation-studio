@@ -1,0 +1,646 @@
+{
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "files": [
+    {
+      "path": "all_human_support_r4.py",
+      "bytes": 5025,
+      "sha256": "f4d9baa1ea930a372a12ccf8dcdab196a041b5ccdbc03ddebecad2c2c539efb1"
+    },
+    {
+      "path": "An Ocean Downstairs.blend",
+      "bytes": 15631745,
+      "sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542"
+    },
+    {
+      "path": "anatomy_audit_r4.py",
+      "bytes": 10193,
+      "sha256": "8c087759789e0f218e33bbce9ffbc985b8de8e7ddc35788305b2707a8f55e8e3"
+    },
+    {
+      "path": "anatomy_views_r4.py",
+      "bytes": 8072,
+      "sha256": "0f074db20c6317f5873f8da32ad7863cb2cafb14b63f4475628d1849ec284bf3"
+    },
+    {
+      "path": "annotate_anatomy_r4.py",
+      "bytes": 3014,
+      "sha256": "f95695b77597422ca322312a6721d490c69a34ed0d48bdb91f4cd2b8d47694ff"
+    },
+    {
+      "path": "arm_ik_r4.py",
+      "bytes": 7575,
+      "sha256": "205e532f41ed6805a5140794058a17c913d442839891edf692cb8192d29bba2d"
+    },
+    {
+      "path": "arm_self_contacts_r4.py",
+      "bytes": 6294,
+      "sha256": "b28ea90d29ad7aa18508f2d1dfe7334ee83be9414ec8e226412e860a0b1ec5e7"
+    },
+    {
+      "path": "audio/cloth.json",
+      "bytes": 480,
+      "sha256": "6e1057e7298502edd291fd8fd36a53b9e5bab24116aa9fa66a5309acbf73a67e"
+    },
+    {
+      "path": "audio/cloth.mp3",
+      "bytes": 24702,
+      "sha256": "7b46e78514f0a778e3cc05272deae9c908e55e781ecec1c5f4feedeaae0483ba"
+    },
+    {
+      "path": "audio/cues-r4.json",
+      "bytes": 30450,
+      "sha256": "d40b77431e0d41fe1ae8ea660af28f259d42b56eb1285e1bf7d9697d7817a162"
+    },
+    {
+      "path": "audio/cues.json",
+      "bytes": 1066,
+      "sha256": "f61074c903de1a9ba854678c23242eb41e4afd250c8e7595b4593a16ecc6bece"
+    },
+    {
+      "path": "audio/direct.json",
+      "bytes": 437,
+      "sha256": "fd51bb0b09b9969c1f6240b67d90af938632d2b286699b1367c7f76c6a952066"
+    },
+    {
+      "path": "audio/direct.mp3",
+      "bytes": 21776,
+      "sha256": "eceb4a0277824a02f81d496a6e4b02149d5bed600ff1b9f538c7eb316850b905"
+    },
+    {
+      "path": "audio/footsteps.json",
+      "bytes": 508,
+      "sha256": "30ff08d44025bac58808bc07f56a15dde36e2cfcee695e301b11072f1b182faa"
+    },
+    {
+      "path": "audio/footsteps.mp3",
+      "bytes": 40585,
+      "sha256": "d9838b077dc5ed632ec71c91e90171146c6ce5f3814541b37529fb7fe142c82b"
+    },
+    {
+      "path": "audio/guide.json",
+      "bytes": 437,
+      "sha256": "bbe76e7bd0cbb61e9e8d68fcf3c5f7b34cbf0f6da3d32ff0092c78074d9604b7"
+    },
+    {
+      "path": "audio/guide.mp3",
+      "bytes": 20523,
+      "sha256": "8ecf7bce783b28fe491e3792fd76f8c8c2446aa8b8b4ad438b1949bba972b98f"
+    },
+    {
+      "path": "audio/invite.json",
+      "bytes": 450,
+      "sha256": "9b872f0b5f5ffda20da88c6113b19a15b5e73095a0c21bb2dc79b054712a86a0"
+    },
+    {
+      "path": "audio/invite.mp3",
+      "bytes": 26374,
+      "sha256": "302736e90021665a86505b9122db0c6d80e7b4c1af5f1516ddc6f2cc5e3d17c9"
+    },
+    {
+      "path": "audio/lock.json",
+      "bytes": 453,
+      "sha256": "2f0d87d2e576b559d7b89b0de9ad6efa72f42f34a5f56e00aee281c6d08bc73e"
+    },
+    {
+      "path": "audio/lock.mp3",
+      "bytes": 12163,
+      "sha256": "64a4bb0369fc9636f7599fd2fdaf7f2fe533278b1ec9544626c90a97118f921e"
+    },
+    {
+      "path": "audio/mix-r4.wav",
+      "bytes": 3072044,
+      "sha256": "4d522039fbfa157ee5d0d9b6ea9bfd991c7f9258daa40584d1546ead55fe1acf"
+    },
+    {
+      "path": "audio/mix.wav",
+      "bytes": 3072044,
+      "sha256": "3895f991b9f169b953de95ed45fdbb667ac2f51150326755244463554bddcfac"
+    },
+    {
+      "path": "audio/receipt-r4.json",
+      "bytes": 2364,
+      "sha256": "04118d62a2512b956396406541b4d47ba63a373ac5cfc58718d4fba6b8c1ebe9"
+    },
+    {
+      "path": "audio/room.json",
+      "bytes": 465,
+      "sha256": "ecba098b6671555867e507ed5b48a6348970837d542d714b48e8a3511ca19b5f"
+    },
+    {
+      "path": "audio/room.mp3",
+      "bytes": 257087,
+      "sha256": "c82f8d57476eedc8909561a8d361d5d8bb565b8fdb73e5753328b9862e68e6ee"
+    },
+    {
+      "path": "audio/score.json",
+      "bytes": 773,
+      "sha256": "9ee2ca73e5e663a47c47c0aafb0a5af631851b3c492312d35f814c5eec54ceae"
+    },
+    {
+      "path": "audio/score.mp3",
+      "bytes": 384812,
+      "sha256": "0934a1531b3aa5d192046ac48eeb6171064212be42dcc4c761f7f98c5204e8a9"
+    },
+    {
+      "path": "audio/whoosh.json",
+      "bytes": 500,
+      "sha256": "c4a3c40cffd4f6a960575f5a1668c394236f13f9075256a1b83df5f4919c6291"
+    },
+    {
+      "path": "audio/whoosh.mp3",
+      "bytes": 24702,
+      "sha256": "c35d1c9b2827b3dd60aceac88d7a9b94b380397b17453af8c4be8d496f99dd6a"
+    },
+    {
+      "path": "audio.py",
+      "bytes": 5189,
+      "sha256": "7ef4a258c98d397ab1dd6e10cc7e1a47d830075572524899a2e329ff2ad0f715"
+    },
+    {
+      "path": "audio_contacts_r4.py",
+      "bytes": 4935,
+      "sha256": "4e0c07bb62cae4fcc3a3ff7fe7c4900aa80654dddc529ce72222080e7c8c0901"
+    },
+    {
+      "path": "bank_fix.py",
+      "bytes": 2072,
+      "sha256": "0afff383646ccb8210c25b8c50d108cf92f11ffc92f921456ca8451b156c0e7f"
+    },
+    {
+      "path": "bone_lengths_r4.py",
+      "bytes": 7018,
+      "sha256": "ee64edbbadda2675818834df00fca748bbda95844f00588d6974c8ed50f619a6"
+    },
+    {
+      "path": "build.py",
+      "bytes": 32421,
+      "sha256": "ceccef67406c9275fbd3e738fa8b8cfc8b241fc3e4fdf8edb23e5bfa5c4142c0"
+    },
+    {
+      "path": "checks/actor-contact-r4.json",
+      "bytes": 18195,
+      "sha256": "373d0693da2155e690cb334d9bdaa01550fd488c026d6bd1cd80ffecdf68a137"
+    },
+    {
+      "path": "checks/all-human-support-r4.json",
+      "bytes": 4604,
+      "sha256": "942a5df7645d4c8ff26bf90defa89e22117eff5a3150786d731b2095a5f12f8c"
+    },
+    {
+      "path": "checks/all_human_support_r4.py-ec79-full.log",
+      "bytes": 477,
+      "sha256": "4d953a64b1ab8cb0615486dfd16acfccdd0beb115a7ad144ebee8300527fd920"
+    },
+    {
+      "path": "checks/anatomy-r4.json",
+      "bytes": 146989818,
+      "sha256": "4c0bbdb2bc21be8b34943c9e2a110eceaa3645134866bb8269c539185817a83a"
+    },
+    {
+      "path": "checks/anatomy-views-ec79/anatomical-overlay-receipt.json",
+      "bytes": 54105,
+      "sha256": "5dc370ebab2987c26c3b61c5ca9ca56c3095975a74348de28be77ca015a55e3f"
+    },
+    {
+      "path": "checks/anatomy-views-ec79/manifest.json",
+      "bytes": 612101,
+      "sha256": "6e8c0c0465d4838c0531d719e21a18ab8efece1671311754b4d75f92c486e91a"
+    },
+    {
+      "path": "checks/anatomy_audit_r4.py-ec79-full.log",
+      "bytes": 560,
+      "sha256": "3a4f204c3b3705c9ead0a8350c80d1f28aae78ce56de65ded658924c1070245d"
+    },
+    {
+      "path": "checks/arm-self-r4.json",
+      "bytes": 16871611,
+      "sha256": "33080dcec26bf0f05b7856a41621ca1d4945290c2655e82180c59f74cf1649cd"
+    },
+    {
+      "path": "checks/arm_self_contacts_r4.py-ec79-full.log",
+      "bytes": 509,
+      "sha256": "76182d8f493556e879ec826b4f49ae4d7650c86174e2364cd80c554f29a92c2f"
+    },
+    {
+      "path": "checks/bank_fix.py-r4.log",
+      "bytes": 561,
+      "sha256": "ebb5d33386596a20a3c594be97304ecc3f4d4d337eaffa939b721927f5476e50"
+    },
+    {
+      "path": "checks/blender-runtime-ec79.log",
+      "bytes": 229,
+      "sha256": "8dc4379abc90d1cc382b4b19017c39326206d71afe2d7948b385f7255283b923"
+    },
+    {
+      "path": "checks/bone-lengths-r4.json",
+      "bytes": 32765,
+      "sha256": "fd22002f9770c05f481e91308230a4d1eb4f21ddb86a281d3363d9a44334dccc"
+    },
+    {
+      "path": "checks/bone_lengths_r4.py-ec79-full.log",
+      "bytes": 431,
+      "sha256": "2686c7e0934676ee2d44ff65689868b632e172420bb5059408b3780bac7850e7"
+    },
+    {
+      "path": "checks/build.py-r4.log",
+      "bytes": 605,
+      "sha256": "013b6ba484c6ecb28c74b43f0b9c2fd7f243b095e8cbfa592b61a854df2b0618"
+    },
+    {
+      "path": "checks/cleaner-float-control-r4.json",
+      "bytes": 4460,
+      "sha256": "046b1ccf8870967dd0ec5fd1240959996b311234080d06816b0a14fb1fe370f4"
+    },
+    {
+      "path": "checks/contact_audit.py-ec79-full.log",
+      "bytes": 749,
+      "sha256": "0af91637a8ee883b5c27b30402870a4ae3a3188fcff48131d0a68a2d99ede8cc"
+    },
+    {
+      "path": "checks/containment-instrument-control-497b.json",
+      "bytes": 2300,
+      "sha256": "572cff120add97e8506bef7ffc284ebf661cf95a62c43e07d0348f4f2650c3a2"
+    },
+    {
+      "path": "checks/evidence-ec79/manifest.json",
+      "bytes": 3477,
+      "sha256": "57bc74af366b5e63f9ecbbc841e3ac919774bb466c9f7ff3ca555d3ae374167d"
+    },
+    {
+      "path": "checks/FINAL-CHECKS-ec79.json",
+      "bytes": 18135,
+      "sha256": "0552892e9a7468f04087537a7aff67f3114d20ee5f36f7735ed2a555b5fc6011"
+    },
+    {
+      "path": "checks/final-native-inventory-ec79.json",
+      "bytes": 346896,
+      "sha256": "665ea2fe22f7df4fe9d8dd2296c58c54bd9036b60de7de295d29465c6e32d7a2"
+    },
+    {
+      "path": "checks/final_pose.py-r4.log",
+      "bytes": 348,
+      "sha256": "ddd7c95d5b96b095a4d6ea218efdfd6e0933dac1f8a66459ba7ecb8412d5c708"
+    },
+    {
+      "path": "checks/gait-phases-r4.json",
+      "bytes": 3271,
+      "sha256": "acfb2a1c21ed8f7770ffb30456ec00e9b7d4daef026197b480a124de5d3b86ef"
+    },
+    {
+      "path": "checks/grasp-solids-r4.json",
+      "bytes": 2722,
+      "sha256": "eaf57ed78707bec9ace54f18aa8e059a3eca7acaab1d71e0deee209a9f320549"
+    },
+    {
+      "path": "checks/grasp-views-ec79/manifest.json",
+      "bytes": 7586,
+      "sha256": "c0896ce359c4d4d56ccee8b08f7d08f9b483b218455ea4948e0ee80bccea0aaf"
+    },
+    {
+      "path": "checks/grasp_solids_r4.py-ec79-full.log",
+      "bytes": 503,
+      "sha256": "d490b4e19e7e491f040d788a4b6512f76311d51350ff2762c6f9d69033ac28fc"
+    },
+    {
+      "path": "checks/joint-contacts-r4.json",
+      "bytes": 1030,
+      "sha256": "10b24882a94f78066b79b867d8cce72bb923745da56a9ad26e5409536a2e9ed0"
+    },
+    {
+      "path": "checks/joint_contacts_r4.py-ec79-full.log",
+      "bytes": 520,
+      "sha256": "1a19be829da245b6a23ef88380b4dc0f169e4322113cc8a8fa824d444289427a"
+    },
+    {
+      "path": "checks/joint_unions_r4.py-ec79-full.log",
+      "bytes": 530,
+      "sha256": "6cea0b716c2081f386226d72768e6069734ccb756b7485417a6dec90d1a77bb8"
+    },
+    {
+      "path": "checks/motion_manifest.py-ec79-full.log",
+      "bytes": 714,
+      "sha256": "ea5ffd3172fd9813d91438377b7633b447f4cbfeb9b45441b463ba81aa9d55df"
+    },
+    {
+      "path": "checks/native-motion-r4.json",
+      "bytes": 86861,
+      "sha256": "b45c1cfa68cf474176f051e77044db29537e202a8c82a0c616bbe764ef37ca48"
+    },
+    {
+      "path": "checks/native-source-receipt-r4.json",
+      "bytes": 5437,
+      "sha256": "b8f4f5a230e22dbfb6644555df39944ba364e3521a3199b81ec2dedd085f5b6c"
+    },
+    {
+      "path": "checks/native-support-install-r4.json",
+      "bytes": 2379,
+      "sha256": "891b97c4cb82bb9cf606a988e56e10ad28eaccf7182c5888c2df88f1fba96090"
+    },
+    {
+      "path": "checks/own-props-r4.json",
+      "bytes": 2602287,
+      "sha256": "3cbb37e13e2df6d115ad5b75f19ab8f36fcce62122aa3f4814cd42bc48829690"
+    },
+    {
+      "path": "checks/own_props_r4.py-ec79-full.log",
+      "bytes": 458,
+      "sha256": "f54c2bda8dbb68eb65e4ea1a9978e6338ff4c57a0a5110d4a0043ee46c8b82ba"
+    },
+    {
+      "path": "checks/physical.json",
+      "bytes": 5324,
+      "sha256": "30b5b57adf2b67d84ccacbefbfa6fca7a60b0cf6e3887593a8a9b36905967cb8"
+    },
+    {
+      "path": "checks/physical.py-ec79-full.log",
+      "bytes": 5541,
+      "sha256": "8cdf62cb239be3bad441810570d35d7bb7ce4b6e8c9397cb981207c6dd7c1098"
+    },
+    {
+      "path": "checks/planted-gait-plan.json",
+      "bytes": 5247630,
+      "sha256": "b46b7c6e9e40eb042e79bf2ec0bffe035d89270e658dc8d87adcc0fbc7a6f78b"
+    },
+    {
+      "path": "checks/planted-gait-qa.json",
+      "bytes": 1124,
+      "sha256": "b2b41c337fb2e5a44a7b0db131760872a4d6aad6aeaf610c1ef8e4a815a23032"
+    },
+    {
+      "path": "checks/polish.py-r4.log",
+      "bytes": 344,
+      "sha256": "5f941ff97ebc5531ae90ae7659f5207e980a39f36dba9bcbcc81fcd1eb23187a"
+    },
+    {
+      "path": "checks/preserved-original-media-ec79.json",
+      "bytes": 195,
+      "sha256": "2857610b88dd818729528a25e003221b8c8c3ae319421d4bfa0eec80274c6aac"
+    },
+    {
+      "path": "checks/qa-frozen-r4.json",
+      "bytes": 1958,
+      "sha256": "07c23024c7238a8e7ac181944329498c22cf85e4c45a09d17d0c2fd601b5f96c"
+    },
+    {
+      "path": "checks/quarter-motion-r4.json",
+      "bytes": 20813,
+      "sha256": "6e8693ec028a9377432966bd008d9a310e06cb7f0ec1a1bea0787faf5d444df6"
+    },
+    {
+      "path": "checks/quarter_motion_r4.py-ec79-full.log",
+      "bytes": 16066,
+      "sha256": "6b0e060d09f50aeecc163848be57eb678d2a1061eda3acf9e2704da41d72b36e"
+    },
+    {
+      "path": "checks/ray_pose.py-r4.log",
+      "bytes": 317,
+      "sha256": "61833ef09bbc9ff20e5938bbfc60480f58d3283c6a0eddd0b88aebc496271795"
+    },
+    {
+      "path": "checks/refine.py-r4.log",
+      "bytes": 348,
+      "sha256": "dcae061f8061fc59393ab20af751a5edeca2f5565a833028c6a6116c21d26d29"
+    },
+    {
+      "path": "checks/seated-chain-ec79/anatomical-overlay-receipt.json",
+      "bytes": 2394,
+      "sha256": "ab571b168e61a64c72bb6acb230da6bdd7ddffcf3fe5696164f1c6bd78a7c9d3"
+    },
+    {
+      "path": "checks/seated-chain-ec79/manifest.json",
+      "bytes": 22650,
+      "sha256": "3981b8a7e6a7356c7b2c5a1d5f4dfc3dbd15e3d68ceacb34147d14b929699447"
+    },
+    {
+      "path": "checks/seated-contacts-r4.json",
+      "bytes": 892970,
+      "sha256": "0c2b3362a76724a04b31034c6c8c7553461b4d69223e67d37d8290416cd8dec1"
+    },
+    {
+      "path": "checks/seated_contacts_r4.py-ec79-full.log",
+      "bytes": 675,
+      "sha256": "8ca69c076acccac4919645793f8948dc7f8bae8bafb378e37c74c4fd5c6b0dd0"
+    },
+    {
+      "path": "checks/shoulder-union-control-95e3.json",
+      "bytes": 10955,
+      "sha256": "13ee7e6831c3362a6f9704b43fbfe8c94fa1c7343176a16be9ff2df43f3d41ac"
+    },
+    {
+      "path": "checks/shoulder-union-direct-witness-ec79.json",
+      "bytes": 301464,
+      "sha256": "67c3b5fd81b723db6fa24245ef35d83590bdeba0f87926243da88dc9f0f2a4ed"
+    },
+    {
+      "path": "checks/shoulder-union-r4.json",
+      "bytes": 115992,
+      "sha256": "3dcf8db4a4ed4bb4fa51412c69cc7cf1e1364025b55f7e6927d79a3737ff41f7"
+    },
+    {
+      "path": "checks/source-frozen-r4.json",
+      "bytes": 696,
+      "sha256": "7a05914f8f93cbb3d514e83a1c5a9141e435665d0d98f06833cc540df8faa986"
+    },
+    {
+      "path": "contact_audit.py",
+      "bytes": 8827,
+      "sha256": "0b8b8e9af476b60293b7af31e147ee54f5be00759392a3e5bcd3c2b49a4e451d"
+    },
+    {
+      "path": "cycles_r4.py",
+      "bytes": 1318,
+      "sha256": "0032aabb2c8d97d95223151619006b72d908d412cc09430a4bd6f3c2258063d1"
+    },
+    {
+      "path": "evidence_r4.py",
+      "bytes": 9430,
+      "sha256": "0434b909da5f6ac557bed0cc914fc7c193f818e0d66f0fc4df539f08b4bc6e46"
+    },
+    {
+      "path": "FINAL-ASSET-MANIFEST.json",
+      "bytes": 34637,
+      "sha256": "36c16fa63fd5a497bb467ca431d0d6388cedddb5e2ee9648956698ab4a45e788"
+    },
+    {
+      "path": "FINAL-CHANGELOG.md",
+      "bytes": 5275,
+      "sha256": "0587dda5331acf4b3ed4d86db1ebd52692b091aece9479c6f9ae4aa95c8c47ee"
+    },
+    {
+      "path": "FINAL-COMMANDS.md",
+      "bytes": 6736,
+      "sha256": "6edb6b653c1ffe889b5c8087e376c834428fae32503b75a7b813654dec9e364a"
+    },
+    {
+      "path": "FINAL-LIMITS.md",
+      "bytes": 6856,
+      "sha256": "296374c7dcd5245b9f9ea3b18ac0a231fcb61a3e144f2ec2667e0427e5421fe0"
+    },
+    {
+      "path": "final-r4/media-config.json",
+      "bytes": 939,
+      "sha256": "7580c038bd7e9f2daccb0915e1e450f6737d51e8da96d9c47366c828d4716e42"
+    },
+    {
+      "path": "final_pose.py",
+      "bytes": 2404,
+      "sha256": "58b955df65f554b675779cc9886af90883ba841701fa4d28da9f3b764ff20975"
+    },
+    {
+      "path": "grasp_solids_r4.py",
+      "bytes": 6735,
+      "sha256": "498589045538787c19c537778536216b655b6c98ffcf221fdf964f1deb41eb3a"
+    },
+    {
+      "path": "grasp_views_r4.py",
+      "bytes": 2503,
+      "sha256": "5a372927928dd92de989f0643ec8eb351a0df18c7be04dd7cf2c99c678c5db0f"
+    },
+    {
+      "path": "joint_contacts_r4.py",
+      "bytes": 4870,
+      "sha256": "659d7fcea4b3fb5d895e4e9c2c1aabd11bd70899c51957eb5dc574fd97ca9629"
+    },
+    {
+      "path": "joint_unions_r4.py",
+      "bytes": 4690,
+      "sha256": "3ab70d7bdef7f4acff152422e4eefb8c1a37cdd53c462055f518acc721d895c0"
+    },
+    {
+      "path": "motion_manifest.py",
+      "bytes": 2562,
+      "sha256": "0f2f400756f9646e807b675fcdb6553d2a9d74074be6571f5a361d3f70a4927c"
+    },
+    {
+      "path": "native_asset_inventory_r4.py",
+      "bytes": 4054,
+      "sha256": "1e2c0cfe25e85830b332cd42d03bf11a07327b8a48671bff97cad31ab212ee4d"
+    },
+    {
+      "path": "native_support_r4.py",
+      "bytes": 5711,
+      "sha256": "7d961d13168e067384bd3a6ae1bddbb989887cce371deca512d2f4f95becb658"
+    },
+    {
+      "path": "own_props_r4.py",
+      "bytes": 6241,
+      "sha256": "a7f9b9a26eff666f07a4f932a913056735e94ebe46c2674aa93ea55b22a9c214"
+    },
+    {
+      "path": "package_final_r4.py",
+      "bytes": 10850,
+      "sha256": "96f0cb6685e5e573f08b125886d28c4e672371bc76e50d8f3ab09379880865a4"
+    },
+    {
+      "path": "physical.py",
+      "bytes": 8159,
+      "sha256": "3eb6a2440db0cefeb7105c1aeace5bdd73ec8ad6ebe5cff8801a80d5383a45af"
+    },
+    {
+      "path": "polish.py",
+      "bytes": 1817,
+      "sha256": "6baa2275acc98a519fb2a043bfc11e9b52826d7d7929590003d6daff9620e93a"
+    },
+    {
+      "path": "quarter_motion_r4.py",
+      "bytes": 5493,
+      "sha256": "70f42d9a5554b88aee7a90fff1e19bec1b76f342311c023d85629b5345826355"
+    },
+    {
+      "path": "ray_pose.py",
+      "bytes": 1451,
+      "sha256": "df6d5f36a3fa9838fddea65bace883d0eb7e5deabbc5a429902a116be70349d6"
+    },
+    {
+      "path": "README-FINAL.md",
+      "bytes": 564,
+      "sha256": "e7d49bc87437dfd2a5322845e813a700db9ec22b4512c6ef10559fd208802111"
+    },
+    {
+      "path": "rebuild-r4.ps1",
+      "bytes": 615,
+      "sha256": "986aebc82fb0014b168a236e0f989ec0a63bf3a30590b7df1fea18b7e89324e5"
+    },
+    {
+      "path": "reference.png",
+      "bytes": 3151814,
+      "sha256": "8d0c3e77fe59d52840f9e56aaa038af8debd5d275c303d54f8ef5caa4c50af82"
+    },
+    {
+      "path": "refine.py",
+      "bytes": 18805,
+      "sha256": "0faac1d9fe19718d81f805c688bd1592b6a9f4eecc73da5e01564a7e2d111afe"
+    },
+    {
+      "path": "render_r4_cpu.py",
+      "bytes": 1562,
+      "sha256": "39d8c1d988e1cf2f7e64aa0de93eead3d48ab8fd4fad1a06ee76b81093212ba5"
+    },
+    {
+      "path": "requirements-external-r4.txt",
+      "bytes": 63,
+      "sha256": "2e32b4ca889050305b311fd39befb11f584da4602880e2503c1f69c404263330"
+    },
+    {
+      "path": "RETAINED-CONTROLS.json",
+      "bytes": 6822,
+      "sha256": "2e0ac12c4ca04bab98d5e374ba53ee38f266ebd3e15245a91cb7e04fd0f48c1c"
+    },
+    {
+      "path": "seated_contacts_r4.py",
+      "bytes": 4710,
+      "sha256": "586a669de6ccf57e04fab9a1eb5315ace537ff2fb6f64d67f7748a3d3c8af57a"
+    },
+    {
+      "path": "shoulder_union_direct_witness_r4.py",
+      "bytes": 3739,
+      "sha256": "702beb2ce82f4844bea24bc62354d1d687e7677b1d66c9e7006184211c578f1a"
+    },
+    {
+      "path": "surface_solids_r4.py",
+      "bytes": 1675,
+      "sha256": "2b9c7eca109ec69eb801c929bb8747daa2da597c38f91a5e7f4049bc4f19bfda"
+    },
+    {
+      "path": "svg/ray-insignia.png",
+      "bytes": 12749,
+      "sha256": "fe13c47627d7075fe64b7980d049288ac4fabc798339e21edf4b456df984801b"
+    },
+    {
+      "path": "svg/ray-insignia.svg",
+      "bytes": 539,
+      "sha256": "8f8e726cc750b3622fb8043bc547ad17d188cfc8dea057fd06f6cb8af801e5d8"
+    },
+    {
+      "path": "svg/wave-emblem.png",
+      "bytes": 23783,
+      "sha256": "404b244bb38a12151ebbbbbe1c85498f9f233b73328db2036ffbe8451d81f87d"
+    },
+    {
+      "path": "svg/wave-emblem.svg",
+      "bytes": 627,
+      "sha256": "fd22718ce267df6addae7b64d08811a54540ca45bd582dc3d6b7ac7152f072b3"
+    },
+    {
+      "path": "svg/wheelchair-inlay.png",
+      "bytes": 9050,
+      "sha256": "5e2c20198686711722dbedb96e3bf91beddb17d47d71d32222797d3ca30622ad"
+    },
+    {
+      "path": "svg/wheelchair-inlay.svg",
+      "bytes": 1479,
+      "sha256": "8e96ff1e29f3bf8a59d18296bca14a2ce20d4f39e657e4cc4ec6c2b79e4ca642"
+    },
+    {
+      "path": "verify_encoded_audio_r4.py",
+      "bytes": 3658,
+      "sha256": "dde9a6c69183ccad28582e5a0504bb43726d4953a7a76a9603100c4dc92f9adc"
+    }
+  ],
+  "exclusions": [
+    ".env and credentials",
+    "historical native binaries (retained locally)",
+    "full-film render frames/movie (parent-owned)",
+    "diagnostic raw/overlay PNGs (retained in named checks folders)"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "recorded_utc": "2026-11-30T03:52:14.384673+00:00",
+  "all_seven_original_local_movies_unchanged": true,
+  "files": [
+    {
+      "slug": "lantern-shoal",
+      "original": "film-atlas/five-films/lantern-shoal/film.mp4",
+      "expected_sha256": "4e0fe208c0f79dba1360c0e93fc881ebd9b53b1905667bfe3ce87487206a60ce",
+      "actual_sha256": "4e0fe208c0f79dba1360c0e93fc881ebd9b53b1905667bfe3ce87487206a60ce",
+      "unchanged": true
+    },
+    {
+      "slug": "ocean-downstairs",
+      "original": "film-atlas/five-films/ocean-downstairs/film.mp4",
+      "expected_sha256": "08c2061743999d636a2d2a1372a821f365048dbc5f478109137473e9233a456f",
+      "actual_sha256": "08c2061743999d636a2d2a1372a821f365048dbc5f478109137473e9233a456f",
+      "unchanged": true
+    },
+    {
+      "slug": "open-wide",
+      "original": "film-atlas/five-films/open-wide/film.mp4",
+      "expected_sha256": "904467bc58a9478e18cc788b17b00f8f6ff43bd5fef8284c790ad0735d2c94ba",
+      "actual_sha256": "904467bc58a9478e18cc788b17b00f8f6ff43bd5fef8284c790ad0735d2c94ba",
+      "unchanged": true
+    },
+    {
+      "slug": "one-more-tap",
+      "original": "film-atlas/five-films/one-more-tap/film.mp4",
+      "expected_sha256": "6ff91c213d730cc702c04ece0459a1d3d3a69ef348d4af5b6fd59bc5121091a6",
+      "actual_sha256": "6ff91c213d730cc702c04ece0459a1d3d3a69ef348d4af5b6fd59bc5121091a6",
+      "unchanged": true
+    },
+    {
+      "slug": "chance-of-fingers",
+      "original": "film-atlas/five-films/chance-of-fingers/film.mp4",
+      "expected_sha256": "a45cb81e03592693fd97f8315c3e4fb45e5c221fad9f42ba7a0368efe3ecc625",
+      "actual_sha256": "a45cb81e03592693fd97f8315c3e4fb45e5c221fad9f42ba7a0368efe3ecc625",
+      "unchanged": true
+    },
+    {
+      "slug": "the-last-desk-lamp",
+      "original": "film-atlas/double-feature/the-last-desk-lamp/film.mp4",
+      "expected_sha256": "eb342cdae097bd795518a5a0d3791fb55cce6362ff2c607b4450e16514444856",
+      "actual_sha256": "eb342cdae097bd795518a5a0d3791fb55cce6362ff2c607b4450e16514444856",
+      "unchanged": true
+    },
+    {
+      "slug": "one-counterweight-short",
+      "original": "film-atlas/double-feature/one-counterweight-short/film.mp4",
+      "expected_sha256": "542846d6797b9b47feb2b5e19920f9d2756e25473dad1e95cb49aa12cea565ae",
+      "actual_sha256": "542846d6797b9b47feb2b5e19920f9d2756e25473dad1e95cb49aa12cea565ae",
+      "unchanged": true
+    }
+  ]
+}

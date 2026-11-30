@@ -1,0 +1,48 @@
+{
+  "stems_unchanged": true,
+  "stem_sha256": {
+    "hinge.mp3": "0b67c0e8b2ee2791387a007e3624f600625e7203d28ca1bf5d0388eb2906ac0f",
+    "rustle.mp3": "323bea1a01883066c521d271c702575c40e7fd3046651f11e8720f91232c047f",
+    "score.mp3": "511f6a17f9c795040ef16e9f3cf1b7da8efa11ac72944cc3af8ddb63d85949e1"
+  },
+  "mix_sha256": "7f1c77b24897edb555e5eebecb5bd3ecdea18c211efa779a851c79083ce84045",
+  "cues": [
+    [
+      "score",
+      0,
+      12,
+      0.33,
+      0
+    ],
+    [
+      "hinge",
+      0.875,
+      1.35,
+      0.4,
+      -0.3
+    ],
+    [
+      "hinge",
+      3.4166666666666665,
+      1.35,
+      0.42,
+      0
+    ],
+    [
+      "rustle",
+      5.833333333333333,
+      1.4,
+      0.58,
+      0.2
+    ],
+    [
+      "hinge",
+      7.458333333333333,
+      0.85,
+      0.14,
+      0.1
+    ]
+  ],
+  "api_fetch_called": false,
+  "mix_function": "tools.sound.mix(LAMP)"
+}

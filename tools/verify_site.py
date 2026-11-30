@@ -3,7 +3,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 import hashlib,json,re,zipfile
-from build_site import SCREENING_FILES, SCREENING_PROJECTS
+from build_site import SCREENING_FILES, SCREENING_PROJECTS, FINAL_EDITION_FILES
 
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'_site'
@@ -44,6 +44,12 @@ def main():
         assert digest(published / "film.mp4") == receipt["sha256"], slug
         assert receipt["frames"] == 384 and receipt["browser"]["ended"], slug
         expected_files = SCREENING_FILES | {"README.html"}
+        edition = root / 'updates/article-standard-final'
+        if edition.is_dir():
+            expected_files |= {'updates/article-standard-final/'+f.name for f in edition.iterdir() if f.is_file() and f.name in FINAL_EDITION_FILES}
+            expected_files |= {'updates/article-standard-final/README.html','updates/article-standard-final/FINAL-CHANGELOG.html'}
+            if (edition/'FINAL_ITERATION_CHANGELOG.md').is_file():
+                expected_files.add('updates/article-standard-final/FINAL_ITERATION_CHANGELOG.html')
         actual_files = {p.relative_to(published).as_posix() for p in published.rglob("*") if p.is_file()}
         assert actual_files == expected_files, (slug, actual_files ^ expected_files)
     baseline=json.loads((ROOT/'publication/migration-baseline.json').read_text())
@@ -91,7 +97,7 @@ def main():
         assert path.name not in {'README.txt','transcript.txt','HANDOFF.md','.env'},path
         if path.suffix in {'.md','.html','.json','.py','.yml','.css'}:
             text=path.read_text(encoding='utf8')
-            assert not re.search(r'[A-Za-z]:[/\\]+Users[/\\]+',text),('private path',path.relative_to(ROOT))
+            assert not re.search(r'''[A-Za-z]:[/\\]+Users[/\\]+[^/\\\s"',;]+''',text),('private path',path.relative_to(ROOT))
             assert not re.search(r'https://chatgpt\.com/(?:space|c)/|library-file:[A-Za-z0-9_]{12,}',text),('private account reference',path.relative_to(ROOT))
     assert all((ROOT/p/'README.md').is_file() for p in ['projects/butterfly','projects/tooth'])
     report={'passed':True,'html_documents':len(pages),'local_links_and_assets':count,

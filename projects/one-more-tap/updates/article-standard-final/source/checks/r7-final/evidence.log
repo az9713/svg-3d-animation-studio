@@ -1,0 +1,57 @@
+00:02.672  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\One More Tap-r7-final.blend"
+R6_CHECK_PROGRESS 0 1016
+R6_CHECK_PROGRESS 150 1016
+R6_CHECK_PROGRESS 300 1016
+R6_CHECK_PROGRESS 450 1016
+R6_CHECK_PROGRESS 600 1016
+R6_CHECK_PROGRESS 750 1016
+R6_CHECK_PROGRESS 900 1016
+R6_CONTACT_CHECK True failures 0 ankle (0.00033981757507559843, (261.665, 1)) length (3.5709088097579667e-07, (265.445, -1, 'shin', 0.5399996429091191))
+R7_DIAGNOSTICS 66 28
+01:00.453  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\ada-family-front.png'
+01:07.234  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\ada-family-side.png'
+01:14.422  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\ada-family-rear.png'
+01:20.203  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\ada-family-three-quarter.png'
+01:26.000  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\ada-shoulder-join.png'
+01:32.094  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\ada-pelvis-join.png'
+01:39.984  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\jo-family-front.png'
+01:49.265  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\jo-family-side.png'
+01:57.781  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\jo-family-rear.png'
+02:06.797  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\jo-family-three-quarter.png'
+02:15.219  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\jo-shoulder-join.png'
+02:23.469  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\jo-pelvis-join.png'
+02:31.312  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-306-front.png'
+02:39.390  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-306-side.png'
+02:47.187  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-306-rear.png'
+02:55.625  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-316-front.png'
+03:04.578  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-316-side.png'
+03:12.609  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-316-rear.png'
+03:21.328  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-323-front.png'
+03:34.062  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-323-side.png'
+03:45.625  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-323-rear.png'
+03:57.703  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-330-front.png'
+04:14.672  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-330-side.png'
+04:25.187  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-330-rear.png'
+04:33.906  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-337-front.png'
+04:42.984  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-337-side.png'
+04:51.703  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-337-rear.png'
+05:00.047  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-344-front.png'
+05:09.187  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-344-side.png'
+05:18.156  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-344-rear.png'
+05:27.359  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-356-front.png'
+05:37.000  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-356-side.png'
+05:46.140  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\transfer-356-rear.png'
+05:48.000  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\ladder-join-detail.png'
+06:00.953  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\story-024.png'
+06:13.172  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\story-108.png'
+06:27.765  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\story-154.png'
+06:39.922  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\story-223.png'
+06:54.547  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\story-254.png'
+07:06.750  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\story-316.png'
+07:19.547  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\story-344.png'
+07:33.156  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\story-370.png'
+07:45.140  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-final\story-378.png'
+R7_EVIDENCE_COMPLETE 43
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

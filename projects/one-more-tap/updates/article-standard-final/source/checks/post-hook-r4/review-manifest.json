@@ -1,0 +1,366 @@
+{
+  "scope": "Two actor assemblies with attached garments, hand/tool interfaces and visible support context. No full-film/whole-scene or unrelated-axis score. Stage/stool/hatch/ladder context unscored.",
+  "native": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\One More Tap.blend",
+  "native_sha256": "a859db29c2a91743268fdae1807e79c5ed83516e38e471565476f96e45b9880f",
+  "parent_inventory": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\root-inventory.json",
+  "families": [
+    {
+      "name": "ADA",
+      "clay": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\ada-clay-face.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\ada-clay-hand-detail.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\ada-clay-join-detail.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\ada-clay-three-quarter.png"
+      ]
+    },
+    {
+      "name": "JO",
+      "clay": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-face.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-hand-detail.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-join-detail.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-ladder-brace-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-ladder-brace-side.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-three-quarter.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-turn-rear-support.png"
+      ]
+    }
+  ],
+  "additional_diagnostics": [
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-tool-hanger-color.png",
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-tool-hanger-front.png",
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-tool-hanger-side.png"
+  ],
+  "context": [
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-154.png",
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-254.png",
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-280.png",
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-299.png",
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-318.png",
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-326.png",
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-338.png",
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-356.png"
+  ],
+  "proof": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4-proof.mp4",
+  "proof_native_frames": [
+    300,
+    347
+  ],
+  "cached_excerpt_start_s": 12.458333333333334,
+  "sources": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\actor_evidence.py",
+      "sha256": "018e0610e46490d48b70c7d2cf82885de0f77557995c46f3281239dc12a50c9e",
+      "mtime": 1795984681.3774524
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\audio.py",
+      "sha256": "b8a3815657086601fb81895d26d54e8b67d1a6fa63baf4d13c5698c02d6e366f",
+      "mtime": 1795915148.2962093
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\audio_contact_audit.py",
+      "sha256": "0692f16a5713255844c4307fe780d8370a1e9847053cf78919ce4e8b49558e4f",
+      "mtime": 1795981441.7036111
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\brace_evidence.py",
+      "sha256": "87e7cacd557ce47c9f035729799a84bb714ca98961b9e83eeed6b46b5739a87b",
+      "mtime": 1795983350.287616
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\build.py",
+      "sha256": "2c0191883cc6b4dfffc7d7efd324b43851c602ce0569303db59ec2defe5049e2",
+      "mtime": 1795984681.3749447
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\check_svg_budget.py",
+      "sha256": "6d19088f78e55c0336591a9941ad442bb57a9fd2ab4ae0ed259a6b42a76bbf16",
+      "mtime": 1.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\contact_audit.py",
+      "sha256": "da544be06850107d474157e00ec41f2580fb8eb21a0487ca9aaee576a40c45eb",
+      "mtime": 1795984413.9525473
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\debug_brace.py",
+      "sha256": "4b88b2a9400100649684508b911d5131691e0f91e69a1233953e157f6e8c564c",
+      "mtime": 1795982454.345236
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\debug_geometry_equivalence.py",
+      "sha256": "3d1420b3906ede8cf77076b12e77e952df948bebafdce6266370c27fb2457605",
+      "mtime": 1795982621.2949986
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\deliver.py",
+      "sha256": "41f2b8b6850e1d8eb497f494d364f60353172b00083b3a28aed146db39ef7793",
+      "mtime": 1795915869.2363465
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\eevee_test.py",
+      "sha256": "20838daec1560a48be05ff7642da9f0f44f470b7e682d7b4da0e85555acccd34",
+      "mtime": 1795914246.070902
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\encode_exit_proof.py",
+      "sha256": "5a2c548b655581be8e564f2814257d84761c08ec930340906fc45c9cd4b0f11d",
+      "mtime": 1795981818.578916
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\encode_exit_proof_48.py",
+      "sha256": "5fab1c17e561e01c599a93211b69b2ecaec73d0893fdaf35056bafb4d43b78a5",
+      "mtime": 1795984681.3786702
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\exit_proof.py",
+      "sha256": "a0f39078bd882c128077ffb575957f7d158784cfba89d838286725b2eb5b96f2",
+      "mtime": 1795981419.1143968
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\exit_proof_extend.py",
+      "sha256": "492a3b3306da18c690867a3e4411f7f37dacb60f7ab7cdcff24667af5fdec13d",
+      "mtime": 1795982094.9301274
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\final_proof_render.py",
+      "sha256": "c87b8cccf6f1aec383caee4dbb45cb95618df2d86321f1ee4ed0d402670a0d92",
+      "mtime": 1795984681.375929
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\grip_audit.py",
+      "sha256": "8e8e929619747fb4debb6603d1767f2151707a6b3f5ff285dfea964b677f84e7",
+      "mtime": 1795982769.3805335
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\hanger_evidence.py",
+      "sha256": "aef283a248044ddd1ace8973e0da2757af78e60c861d442d647c17f3f0ec0f6f",
+      "mtime": 1795984747.1816049
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\hem_audit.py",
+      "sha256": "5c83627135aaf1dff109593fa389aee76944c536522e15f978415880f3cd577a",
+      "mtime": 1795983446.0498385
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\late_leg_proof.py",
+      "sha256": "6d63eda45ce818f2b4d49040173f87ea559e17459eb35991b5d1fb07f4e5cd56",
+      "mtime": 1795983270.2174857
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\motion_audit.py",
+      "sha256": "68759018825e97bc95f4f547b04a922a8a2ca57fbfc9aaf8a2651bad11be117b",
+      "mtime": 1795980987.7906756
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\proof.py",
+      "sha256": "c56fff15058c003b4820169c865e04707c41de3cf25f71925b19439305ab21e8",
+      "mtime": 1795915083.2093015
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\rebuild_verify.py",
+      "sha256": "9e09308750434aec69487694c754a6f32fd27544a131d706dc17d42d3c7f0cd9",
+      "mtime": 1795915539.9400082
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\render.py",
+      "sha256": "40c4f39a47759eb35f924073a612edc9ea0af57bbecf012e4f5a78b0145aff00",
+      "mtime": 1795914306.4010167
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\render_state_audit.py",
+      "sha256": "a7144b9fb5fb950715589042d5703f21926b59f706b23508a68cdc1b3aec4f41",
+      "mtime": 1795983270.2165842
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\scene_qa.py",
+      "sha256": "0ed7ca6cf98bbcdda88f3b19d5c0435171433f57935de5da22d152f5d2923420",
+      "mtime": 1795984413.9535384
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\self_contact_audit.py",
+      "sha256": "46e7c3aa8bc5e683561f73c38e73daa9fd82060656af6a3cfeb45e1fa66eb314",
+      "mtime": 1795983055.5096953
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\tool_hanger_audit.py",
+      "sha256": "72eec629aeece3a12992a57f1fd392a2ee0579d6a91ad920ae1e0c93f5968aed",
+      "mtime": 1795984263.0994685
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\scripts\\vector_export.py",
+      "sha256": "86aa4a4dc693101e0726929b1a8bef11baabef5e01507624ed460b6f0f9eda60",
+      "mtime": 1795915233.8830335
+    }
+  ],
+  "files": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\One More Tap.blend",
+      "sha256": "a859db29c2a91743268fdae1807e79c5ed83516e38e471565476f96e45b9880f",
+      "bytes": 1039916,
+      "mtime": 1795984695.4522812
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4-proof.mp4",
+      "sha256": "80a779f41f9c9589d4890004b373eb6c070d128f6eeed6ac5a91b9c51081c318",
+      "bytes": 234962,
+      "mtime": 1795986592.426356
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4-proof.playback.json",
+      "sha256": "b3ceabbd70082f615f5afcabd55adf0db2eb5ec00a896b3d1de5fb3f53cb2da0",
+      "bytes": 785,
+      "mtime": 1795986647.4607272
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4-proof.audio-match.json",
+      "sha256": "7f88ef430f4d493044487dded704016d1ce4628ec177fa78ee43569be93f962e",
+      "bytes": 499,
+      "mtime": 1795986683.841166
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\ada-clay-face.png",
+      "sha256": "63e104bdd88d9583a5cf58513a6717500a656275b263d00a29c564fe01375dae",
+      "bytes": 407638,
+      "mtime": 1795985944.5853345
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\ada-clay-hand-detail.png",
+      "sha256": "78507ff428cc873b65c0d4b332410ff3f331d036998a4fc7f732d97713499d7e",
+      "bytes": 391847,
+      "mtime": 1795986005.4891245
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\ada-clay-join-detail.png",
+      "sha256": "9d777198bb8d1b78a05786552db55eaa40caa297ebd9cb3a1816b81f650caf8a",
+      "bytes": 460075,
+      "mtime": 1795985968.3382103
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\ada-clay-three-quarter.png",
+      "sha256": "2f66be265697e3340d35a547c81e18d0b7241efde785db769835aa8adec1795a",
+      "bytes": 406051,
+      "mtime": 1795985954.8404083
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-154.png",
+      "sha256": "3646bdbf8997a8035d596ee894df5dccb3771129ac15536abf1c1466a63c20f8",
+      "bytes": 473167,
+      "mtime": 1795985715.6594605
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-254.png",
+      "sha256": "3f8cdbcd3d66d91b6d0a1e4f31aa01968b2438839cc4640ebf4e2fea262d820b",
+      "bytes": 483631,
+      "mtime": 1795985745.6755831
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-280.png",
+      "sha256": "e424ba68f5d6a9ad782270e8cfe5659b116b4fd40305149290bfe6c7316ae692",
+      "bytes": 513161,
+      "mtime": 1795985780.4226706
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-299.png",
+      "sha256": "26ffaa8988302e6f3510e34e942aa9cf1585d37212a29a974f880997838ef4d0",
+      "bytes": 525416,
+      "mtime": 1795985812.3466508
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-318.png",
+      "sha256": "d4d3aabd9c4756e7a7da06f52b38d69e558a401b5ba7e4b6a3ab9713c762d017",
+      "bytes": 534952,
+      "mtime": 1795985843.3485713
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-326.png",
+      "sha256": "0471f1e56666296ffe3ac6eca4a1535dc02123cbd47130ace531b4df2b240795",
+      "bytes": 538288,
+      "mtime": 1795985877.3227084
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-338.png",
+      "sha256": "17e7b3dfcaa0ead19ebc67c6f08dad154d45d1ce70c96946015c2cf10dd5bf35",
+      "bytes": 548030,
+      "mtime": 1795985903.319327
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\film-356.png",
+      "sha256": "d18355f018eb59f01d1f905eb77adba19bd939bb722c0ae58e0afa5914273723",
+      "bytes": 536561,
+      "mtime": 1795985930.1014159
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-face.png",
+      "sha256": "6def85abe0c1c4f8e1e491650d7fc52b24ac91369a8d14f5b99291d30c36c25f",
+      "bytes": 410185,
+      "mtime": 1795985977.5106447
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-hand-detail.png",
+      "sha256": "ad50ebf28ef3ecdb04b33bf28cdcfea1bd952ceb33153f960a228a78b74c1af9",
+      "bytes": 427169,
+      "mtime": 1795986015.330915
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-join-detail.png",
+      "sha256": "9910f21ca4d9e85b209307f790b27e7beae719fa1b98c40ab7dc30d75d89c5db",
+      "bytes": 461857,
+      "mtime": 1795985995.8091278
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-ladder-brace-front.png",
+      "sha256": "234d9e988682d7bbc85676673a780f37096d733f7b9100024740c39e4666be1c",
+      "bytes": 406711,
+      "mtime": 1795986076.3903298
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-ladder-brace-side.png",
+      "sha256": "e113fb761f556f932d342cf782b3b0097b0f1ef06ef2c0a52bcfefc18d2556d9",
+      "bytes": 442850,
+      "mtime": 1795986089.0281124
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-three-quarter.png",
+      "sha256": "197dfc2eb8ba087a349ffbc40be95e6dda0b7f50d804f4dec3dfa8c77fe2baff",
+      "bytes": 403958,
+      "mtime": 1795985984.6065805
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-clay-turn-rear-support.png",
+      "sha256": "ea945c3ef81fbec547da163388c9100533bcb4d11ea4b1ac95fb639722f1168c",
+      "bytes": 450420,
+      "mtime": 1795986102.491497
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-tool-hanger-color.png",
+      "sha256": "b526225c70f2b5e1e787f0f0188b6d3758e5cc563bd8d45336b225f9278c272b",
+      "bytes": 462717,
+      "mtime": 1795986062.778044
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-tool-hanger-front.png",
+      "sha256": "15ffa275fd5b5adf12f228c7f0dc58529e9a819ab0738842f7f6d2205b488744",
+      "bytes": 457157,
+      "mtime": 1795986032.5961902
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\jo-tool-hanger-side.png",
+      "sha256": "7009bd39a8250e9f423d87f5bcd6665aed865996281f63462ef61eae100d3962",
+      "bytes": 430198,
+      "mtime": 1795986046.9607084
+    }
+  ],
+  "references": [
+    "__WORKSPACE__\\article-art-direction\\pelican.webp",
+    "__WORKSPACE__\\article-art-direction\\museum-gallery.webp"
+  ],
+  "rubric": "__WORKSPACE__\\article-art-direction\\rubric.json",
+  "limits": "Fresh CPU Cycles diagnostics and low-sample640x360 proof; not final1280x720movie. Hidden contacts, complete self-collision and force balance unverified. Scoped current audits are separate evidence, not art scores.",
+  "root_render_metadata_receipts": [
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-r4\\render-ledger.json",
+    "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\post-hook-proof-render-receipt-r4.json"
+  ],
+  "metadata_addendum": "Receipt links supplied during fresh review; native, source/render bytes unchanged. Binding is not independent replay."
+}

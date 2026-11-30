@@ -1,0 +1,37 @@
+{
+  "native": "chance-of-fingers/checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/scene.blend",
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "audio": "chance-of-fingers/audio/mix.wav",
+  "audio_sha256": "cebe1ea99c3eccf9364fdaf4616eeff8083d5374f73e86547ab59ee73bee407a",
+  "output": "chance-of-fingers/final-cycle-v9",
+  "frames": 384,
+  "proof_ranges": [
+    [
+      24,
+      71
+    ]
+  ],
+  "keyframes": [
+    1,
+    12,
+    27,
+    42,
+    54,
+    71,
+    88,
+    189,
+    192,
+    195,
+    276,
+    384
+  ],
+  "render_execution": "native-cycles-optix",
+  "scope": "Single final capped cycle. Known contact failures retained. Saved Cycles20 samples unchanged; execution device only.",
+  "execution_flags": [
+    "--persistent",
+    "--threads4",
+    "--gpu-denoise",
+    "--animation"
+  ],
+  "denoising_execution": "Same saved denoiser/quality/prefilter, GPU execution only. Native sample count retained."
+}

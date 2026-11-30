@@ -1,0 +1,187 @@
+[
+  {
+    "path": "one-counterweight-short/FINAL-CHANGELOG.md",
+    "bytes": 11862,
+    "sha256": "dad2a391a740fd678ffad596d1740595ca1084b325f3b14e8366c7187f227217"
+  },
+  {
+    "path": "one-counterweight-short/audio/bell.json",
+    "bytes": 385,
+    "sha256": "b738de8f0bd3da56070907efef10f0529fea28f7bcde6e47ed36df3b15c7fd99"
+  },
+  {
+    "path": "one-counterweight-short/audio/bell.mp3",
+    "bytes": 34315,
+    "sha256": "44ee8e97d899d04835e75e6997d189f02bc1feffbb36b894f6daaf29fcb50886"
+  },
+  {
+    "path": "one-counterweight-short/audio/creak.json",
+    "bytes": 384,
+    "sha256": "df335113d20dfaf42446d1b0eeadac399573a114e1a8033144686f079286ef66"
+  },
+  {
+    "path": "one-counterweight-short/audio/creak.mp3",
+    "bytes": 28046,
+    "sha256": "c1e87bdba294d2ebdb2761dca0b97e04714a86d2b32ad51d4e626c3943149b2c"
+  },
+  {
+    "path": "one-counterweight-short/audio/cues.json",
+    "bytes": 2129,
+    "sha256": "41b47ec19b3520b1cc7c0bb70f55d4e9d7ade342ed816f5aa384d96cab0b5677"
+  },
+  {
+    "path": "one-counterweight-short/audio/mix.wav",
+    "bytes": 2304044,
+    "sha256": "3805f4a9fd075d534f6d30a34f837e5569832e71947bae69f6f2666a7c663f9a"
+  },
+  {
+    "path": "one-counterweight-short/audio/score.json",
+    "bytes": 513,
+    "sha256": "0bf8bd0d83273cd7d98da7651a8bb1732c6ef83ee481fcd0e4e06008b6282724"
+  },
+  {
+    "path": "one-counterweight-short/audio/score.mp3",
+    "bytes": 288620,
+    "sha256": "e520882fbdc09cb6ea978cc8c9fd428520567b5cb59e5db4b45b1655e11dcbf0"
+  },
+  {
+    "path": "one-counterweight-short/audio/step.json",
+    "bytes": 408,
+    "sha256": "bfa2af1bca5ea99c81b1d929114d124fdb63021bf34d518d6009dc4672c56cd8"
+  },
+  {
+    "path": "one-counterweight-short/audio/step.mp3",
+    "bytes": 10492,
+    "sha256": "3c186f3024a2b42980018ed4699c522c0b05fab8a366d59235d8fce3a9e11331"
+  },
+  {
+    "path": "one-counterweight-short/curves.json",
+    "bytes": 1888,
+    "sha256": "3a7b16c72ed4d79791d3cd0a235d095230da659379309cda9e34d30d91d4efd1"
+  },
+  {
+    "path": "one-counterweight-short/design.png",
+    "bytes": 8139,
+    "sha256": "1297a22942864c3e56fe7c8a1a3267a578aeca8f8d62e597a8cf584203a96167"
+  },
+  {
+    "path": "one-counterweight-short/design.svg",
+    "bytes": 689,
+    "sha256": "7337e2797cdb2d875110f908b3c584886098e7a88ff867dfe4428747bac8c423"
+  },
+  {
+    "path": "one-counterweight-short/motion.json",
+    "bytes": 3718,
+    "sha256": "aa6a38447f67d285028f662b1ae46e26c3d96ab9991c4c07cf097211e5c7d4e1"
+  },
+  {
+    "path": "one-counterweight-short/references/construction-design-reference.png",
+    "bytes": 2162543,
+    "sha256": "078afed12d0627d2bf08587b9e0a4967033d7f5de2add09c19ade11d4a4b1d8b"
+  },
+  {
+    "path": "one-counterweight-short/scene.blend",
+    "bytes": 3445507,
+    "sha256": "13fff1a2b01dbc1b09662fe21659c4a8d1dba1400b3d8ccb3a4d9b4d06aa5101"
+  },
+  {
+    "path": "one-counterweight-short/source-r3/diagnostic_views.py",
+    "bytes": 4957,
+    "sha256": "6a734e47e2d6433d4b7534daccf8628cb0f843562d5520ba62b84c3feec4a7e7"
+  },
+  {
+    "path": "one-counterweight-short/source-r3/final_geometry.py",
+    "bytes": 11951,
+    "sha256": "6d8266a9c75d8e284e225dc141efc881cfa0555ffea3564523cd0cee99418b41"
+  },
+  {
+    "path": "one-counterweight-short/source-r3/native_probe.py",
+    "bytes": 1107,
+    "sha256": "010f017fa3255144dcb97f9b978dd2a5d1db3c0c2bdfab03edb45e8a7cc26e80"
+  },
+  {
+    "path": "one-counterweight-short/source-r3/package_final.py",
+    "bytes": 2822,
+    "sha256": "856b79929fa1d5f02b90da113cb5a6e2f0c70eece814d05e142ca5499753150f"
+  },
+  {
+    "path": "one-counterweight-short/source-r3/physical_checks.py",
+    "bytes": 5510,
+    "sha256": "695b08548a6bed2466c9e15ed39c1c96cb9c3257e11e316b7215413c96588eb0"
+  },
+  {
+    "path": "one-counterweight-short/source-r3/rebuild.py",
+    "bytes": 1555,
+    "sha256": "0e9053a4071cd033437647807835b4fd7f0bec2cb6b6eb6a7823d39eb21a1954"
+  },
+  {
+    "path": "one-counterweight-short/source-r3/source_edit_control.py",
+    "bytes": 2214,
+    "sha256": "b04d199c404f20264b275a768dc41f0084fabe9a49e4ee544f1ecdb3e4608c18"
+  },
+  {
+    "path": "one-counterweight-short/source-r3/support_control.py",
+    "bytes": 1442,
+    "sha256": "0e0952a028d08058a629004f8f97fa7d902634fb5a474b4cb639246a8dd673a1"
+  },
+  {
+    "path": "one-counterweight-short/svg-budget.json",
+    "bytes": 249,
+    "sha256": "2a7d4a99bb3d6e1e0348f9020ceaed0843f960c609ab727c7ae2a8c3bb316681"
+  },
+  {
+    "path": "tools/REBUILD.md",
+    "bytes": 2814,
+    "sha256": "754b3af65960ee61afa69e7e30f8eeff7be33f4da82d0a6b5f68945010f23e84"
+  },
+  {
+    "path": "tools/build.py",
+    "bytes": 6685,
+    "sha256": "66e52540840d5b4bd888998e590d43fb51d3606e9037f9f94a6ee9a4660a109f"
+  },
+  {
+    "path": "tools/check_scene.py",
+    "bytes": 6591,
+    "sha256": "883b51ce76938358cf7301f7b8600142fa19ecddbac536c2f1a54307098947ed"
+  },
+  {
+    "path": "tools/check_svg_budget.py",
+    "bytes": 2504,
+    "sha256": "6d19088f78e55c0336591a9941ad442bb57a9fd2ab4ae0ed259a6b42a76bbf16"
+  },
+  {
+    "path": "tools/finish.py",
+    "bytes": 7885,
+    "sha256": "5f697cb2368dbd74a6069245b98c5110383c831a65ba18bd478b9def138d1d10"
+  },
+  {
+    "path": "tools/ice.py",
+    "bytes": 15640,
+    "sha256": "d31798a621f3a1954312c577dc0535373dee4188daf5738515ecec58b6fed7fb"
+  },
+  {
+    "path": "tools/public_scene.py",
+    "bytes": 2641,
+    "sha256": "bd491b1b5eefca51a2d498763566e76fdd457c74e1ad9942dd37198986f27996"
+  },
+  {
+    "path": "tools/second_angle.py",
+    "bytes": 547,
+    "sha256": "599c78f9555d6b17066ab96df3d9611a9c7248d50950cfe6e9b2732a3232544c"
+  },
+  {
+    "path": "tools/sound.py",
+    "bytes": 4865,
+    "sha256": "36072cd61e1c72014aee5fc64bc7bc6e4111e16670db25b10a2faf03e8914f60"
+  },
+  {
+    "path": "tools/vectors.py",
+    "bytes": 3667,
+    "sha256": "83af506574d60682f810aa9979d842abb02ffdab770c5a96474463343736b382"
+  },
+  {
+    "path": "tools/verify_proof.py",
+    "bytes": 4432,
+    "sha256": "598c2980430fde2daa4e1f4bea8e8a761933960052f63a0e8bd2b65a9ea329c9"
+  }
+]

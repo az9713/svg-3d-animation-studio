@@ -1,0 +1,6140 @@
+{
+  "native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+  "object_count": 352,
+  "meshes": 257,
+  "objects": [
+    {
+      "name": "01 Proscenium",
+      "family": "original story cameras",
+      "type": "CAMERA",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "02 The floor answers",
+      "family": "original story cameras",
+      "type": "CAMERA",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "03 Honest underside",
+      "family": "original story cameras",
+      "type": "CAMERA",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "04 Trading rhythm",
+      "family": "original story cameras",
+      "type": "CAMERA",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "05 A first curtain call",
+      "family": "original story cameras",
+      "type": "CAMERA",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA MASTER",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA R7 plate fixing screw",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA R7 plate fixing screw.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA R7 plate fixing screw.002",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA R7 plate fixing screw.003",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA R7 plate fixing screw.004",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA R7 plate fixing screw.005",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA R7 plate fixing screw.006",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA R7 plate fixing screw.007",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA anatomical deformation",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "ARMATURE",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA bob hair",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 240,
+      "mesh_faces": 194,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA bob rear shell",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 125,
+      "mesh_faces": 96,
+      "modifiers": [
+        {
+          "name": "Swept contour",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Cut bob thickness",
+          "type": "SOLIDIFY",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA bodice princess seam",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA bodice princess seam.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA bound neckline",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA bound neckline.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA catchlight",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Ivory porcelain"
+      ]
+    },
+    {
+      "name": "ADA catchlight.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Ivory porcelain"
+      ]
+    },
+    {
+      "name": "ADA cheek",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Muted rose"
+      ]
+    },
+    {
+      "name": "ADA cheek.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Muted rose"
+      ]
+    },
+    {
+      "name": "ADA combed bob groove",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA combed bob groove.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA combed bob groove.002",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA combed bob groove.003",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA combed bob groove.004",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA combed bob groove.005",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA combed bob groove.006",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA continuous pelvis articulated legs",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 12548,
+      "mesh_faces": 12546,
+      "modifiers": [
+        {
+          "name": "Continuous native anatomical deformation",
+          "type": "ARMATURE",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Sculpt surface refinement",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Ivory porcelain"
+      ]
+    },
+    {
+      "name": "ADA continuous sculpted glove-1",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA glove-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8800,
+      "mesh_faces": 8798,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA continuous sculpted glove1",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA glove1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8804,
+      "mesh_faces": 8802,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA continuous shoulder elbow anatomy",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 14118,
+      "mesh_faces": 14116,
+      "modifiers": [
+        {
+          "name": "Continuous native anatomical deformation",
+          "type": "ARMATURE",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Sculpt surface refinement",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Ivory porcelain"
+      ]
+    },
+    {
+      "name": "ADA ear",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Ivory porcelain"
+      ]
+    },
+    {
+      "name": "ADA ear.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Ivory porcelain"
+      ]
+    },
+    {
+      "name": "ADA expressive head",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA eyebrow",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA eyebrow.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA eyelid",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA eyelid.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA face",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 432,
+      "mesh_faces": 386,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Ivory porcelain"
+      ]
+    },
+    {
+      "name": "ADA fan feather",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA fan feather.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA fan feather.002",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA feather rib",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "ADA feather rib.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "ADA feather rib.002",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "ADA fitted wrist cuff-1",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA glove-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 96,
+      "mesh_faces": 66,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA fitted wrist cuff1",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA glove1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 96,
+      "mesh_faces": 66,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA fluted silver skirt",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 240,
+      "mesh_faces": 193,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Silver crepe underside and turned hem",
+          "type": "SOLIDIFY",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Silver beaded crepe"
+      ]
+    },
+    {
+      "name": "ADA forearm-1 endpoint control",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA forearm1 endpoint control",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA glove-1",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA glove1",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA hip",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA hip beaded chevron",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "ADA hip beaded chevron.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "ADA neck",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 144,
+      "mesh_faces": 98,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Ivory porcelain"
+      ]
+    },
+    {
+      "name": "ADA neckline pearl",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA neckline pearl.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA neckline pearl.002",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA neckline pearl.003",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA neckline pearl.004",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA neckline pearl.005",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA neckline pearl.006",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA neckline pearl.007",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA neckline pearl.008",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA neckline pearl.009",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA neckline pearl.010",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA neutral mouth",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "ADA nose",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Ivory porcelain"
+      ]
+    },
+    {
+      "name": "ADA nose bridge",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 72,
+      "mesh_faces": 50,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Ivory porcelain"
+      ]
+    },
+    {
+      "name": "ADA pupil",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Midnight eyes"
+      ]
+    },
+    {
+      "name": "ADA pupil.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Midnight eyes"
+      ]
+    },
+    {
+      "name": "ADA sclera",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sclera.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.002",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.003",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.004",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.005",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.006",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.007",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.008",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.009",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.010",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.011",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.012",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.013",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.014",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.015",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.016",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.017",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.018",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.019",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.020",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.021",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.022",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.023",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.024",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.025",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.026",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.027",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.028",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.029",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.030",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.031",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.032",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.033",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.034",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA sewn pearl hem.035",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "ADA shaped leather upper",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 240,
+      "mesh_faces": 194,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "ADA shaped leather upper.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 240,
+      "mesh_faces": 194,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "ADA shin-1 endpoint control",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA shin1 endpoint control",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA shoe heel",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "ADA shoe heel.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "ADA silver headband",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA silver tap plate-1",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA silver tap plate1",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA smile stroke 0",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "ADA smile stroke 1",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "ADA smile stroke 2",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "ADA smile stroke 3",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "ADA smile stroke 4",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "ADA smile stroke 5",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "ADA stitched vamp",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA stitched vamp.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "ADA swept bob lock",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA swept bob lock.001",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "ADA tailored torso",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 336,
+      "mesh_faces": 290,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Silver beaded crepe"
+      ]
+    },
+    {
+      "name": "ADA tap shoe-1",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA tap shoe1",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA thigh-1 endpoint control",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA thigh1 endpoint control",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA torso",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA upperarm-1 endpoint control",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "ADA upperarm1 endpoint control",
+      "family": "ADA character/costume/footwear/controllers",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Ash hammer handle",
+      "family": "hammer assembly",
+      "type": "MESH",
+      "parent": "HAMMER grip",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Ash hammer seated tenon",
+      "family": "hammer assembly",
+      "type": "MESH",
+      "parent": "HAMMER grip",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Construction grip aperture JO-1",
+      "family": "hidden construction apertures",
+      "type": "MESH",
+      "parent": "JO glove-1",
+      "hide_render": true,
+      "construction_helper": true,
+      "mesh_vertices": 96,
+      "mesh_faces": 50,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Construction grip aperture JO1",
+      "family": "hidden construction apertures",
+      "type": "MESH",
+      "parent": "JO glove1",
+      "hide_render": true,
+      "construction_helper": true,
+      "mesh_vertices": 96,
+      "mesh_faces": 50,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Fascia silver trim",
+      "family": "other retained scene object \u2014 explicit inventory",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Fascia silver trim.001",
+      "family": "other retained scene object \u2014 explicit inventory",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Fixed stage plank",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Fixed stage plank.001",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Fixed stage plank.002",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Fixed stage plank.003",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Fixed stage plank.004",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Fixed stage plank.005",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Fixed stage plank.006",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Fixed stage plank.007",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Fixed stage plank.008",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Fixed stage plank.009",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Fixed stage plank.010",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Fixed stage plank.011",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Front fascia",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "Front softbox",
+      "family": "original lighting",
+      "type": "LIGHT",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "HAMMER grip",
+      "family": "hammer assembly",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "HATCH hinge",
+      "family": "hinged hatch assembly",
+      "type": "EMPTY",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Hammer retention wedge",
+      "family": "hammer assembly",
+      "type": "MESH",
+      "parent": "HAMMER grip",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "Hatch ladder rail",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Hatch ladder rail.001",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Hatch lid",
+      "family": "hinged hatch assembly",
+      "type": "MESH",
+      "parent": "HATCH hinge",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Hatch pull knob",
+      "family": "hinged hatch assembly",
+      "type": "MESH",
+      "parent": "HATCH hinge",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Hatch spring housing",
+      "family": "hinged hatch assembly",
+      "type": "MESH",
+      "parent": "HATCH hinge",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO MASTER",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO R7 plate fixing screw",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO R7 plate fixing screw.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO R7 plate fixing screw.002",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO R7 plate fixing screw.003",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO R7 plate fixing screw.004",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO R7 plate fixing screw.005",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO R7 plate fixing screw.006",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO R7 plate fixing screw.007",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO anatomical deformation",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "ARMATURE",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO belt buckle",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO bob hair",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 240,
+      "mesh_faces": 194,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO bob rear shell",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 125,
+      "mesh_faces": 96,
+      "modifiers": [
+        {
+          "name": "Swept contour",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Cut bob thickness",
+          "type": "SOLIDIFY",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO brass button",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "JO brass button.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "JO cap band",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "JO cap visor",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "JO catchlight",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Ivory porcelain"
+      ]
+    },
+    {
+      "name": "JO catchlight.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Ivory porcelain"
+      ]
+    },
+    {
+      "name": "JO cheek",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Muted rose"
+      ]
+    },
+    {
+      "name": "JO cheek.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Muted rose"
+      ]
+    },
+    {
+      "name": "JO combed bob groove",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO combed bob groove.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO combed bob groove.002",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO combed bob groove.003",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO combed bob groove.004",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO combed bob groove.005",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO combed bob groove.006",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO continuous pelvis articulated legs",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 15088,
+      "mesh_faces": 15086,
+      "modifiers": [
+        {
+          "name": "Continuous native anatomical deformation",
+          "type": "ARMATURE",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Sculpt surface refinement",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Storm blue workwear"
+      ]
+    },
+    {
+      "name": "JO continuous sculpted glove-1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO glove-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 10490,
+      "mesh_faces": 10490,
+      "modifiers": [
+        {
+          "name": "Fitted opposing grip aperture",
+          "type": "BOOLEAN",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Pearl warm complexion"
+      ]
+    },
+    {
+      "name": "JO continuous sculpted glove1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO glove1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 10694,
+      "mesh_faces": 10692,
+      "modifiers": [
+        {
+          "name": "Fitted opposing grip aperture",
+          "type": "BOOLEAN",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Pearl warm complexion"
+      ]
+    },
+    {
+      "name": "JO continuous shoulder elbow anatomy",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 15576,
+      "mesh_faces": 15574,
+      "modifiers": [
+        {
+          "name": "Continuous native anatomical deformation",
+          "type": "ARMATURE",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Sculpt surface refinement",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Storm blue workwear"
+      ]
+    },
+    {
+      "name": "JO ear",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Pearl warm complexion"
+      ]
+    },
+    {
+      "name": "JO ear.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Pearl warm complexion"
+      ]
+    },
+    {
+      "name": "JO expressive head",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO eyebrow",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO eyebrow.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO eyelid",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO eyelid.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO face",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 432,
+      "mesh_faces": 386,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Pearl warm complexion"
+      ]
+    },
+    {
+      "name": "JO fitted wrist cuff-1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO glove-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 96,
+      "mesh_faces": 66,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Storm blue workwear"
+      ]
+    },
+    {
+      "name": "JO fitted wrist cuff1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO glove1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 96,
+      "mesh_faces": 66,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Storm blue workwear"
+      ]
+    },
+    {
+      "name": "JO folded collar leaf-1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 6,
+      "mesh_faces": 5,
+      "modifiers": [
+        {
+          "name": "Actual folded cloth edge thickness",
+          "type": "SOLIDIFY",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Soft pressed collar edge",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Storm blue workwear"
+      ]
+    },
+    {
+      "name": "JO folded collar leaf1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 6,
+      "mesh_faces": 5,
+      "modifiers": [
+        {
+          "name": "Actual folded cloth edge thickness",
+          "type": "SOLIDIFY",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Soft pressed collar edge",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Storm blue workwear"
+      ]
+    },
+    {
+      "name": "JO forearm-1 endpoint control",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO forearm1 endpoint control",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO glove-1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO glove1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO hammer belt loop",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO hanger fixing rivet",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO hanger fixing rivet.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO hip",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO neck",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 144,
+      "mesh_faces": 98,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Pearl warm complexion"
+      ]
+    },
+    {
+      "name": "JO neutral mouth",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "JO nose",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Pearl warm complexion"
+      ]
+    },
+    {
+      "name": "JO nose bridge",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 72,
+      "mesh_faces": 50,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Pearl warm complexion"
+      ]
+    },
+    {
+      "name": "JO overall bib",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Storm blue workwear"
+      ]
+    },
+    {
+      "name": "JO overall strap",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "JO overall strap.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "JO patch pocket",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Storm blue workwear"
+      ]
+    },
+    {
+      "name": "JO pinned bob curl",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO pinned bob curl.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO pocket stitched U",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "JO pocket welt",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO pupil",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Midnight eyes"
+      ]
+    },
+    {
+      "name": "JO pupil.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Midnight eyes"
+      ]
+    },
+    {
+      "name": "JO sclera",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "JO sclera.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "JO seated collar band",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 96,
+      "mesh_faces": 66,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Storm blue workwear"
+      ]
+    },
+    {
+      "name": "JO shaped leather upper",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 240,
+      "mesh_faces": 194,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "JO shaped leather upper.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 240,
+      "mesh_faces": 194,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "JO shin-1 endpoint control",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO shin1 endpoint control",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO shoe heel",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "JO shoe heel.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "JO silver tap plate-1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO silver tap plate1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO smile stroke 0",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "JO smile stroke 1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "JO smile stroke 2",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "JO smile stroke 3",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "JO smile stroke 4",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "JO smile stroke 5",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Vermilion"
+      ]
+    },
+    {
+      "name": "JO stitched vamp",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO tap shoe-1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO stitched vamp.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO tap shoe1",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO swept bob lock",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO swept bob lock.001",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Ink bob"
+      ]
+    },
+    {
+      "name": "JO tap shoe-1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO tap shoe1",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO thigh-1 endpoint control",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO thigh1 endpoint control",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO tool hanger bridge",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Blackened steel hanger bracket"
+      ]
+    },
+    {
+      "name": "JO tool hanger mounting link",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "JO torso",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO upperarm-1 endpoint control",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO upperarm1 endpoint control",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "JO waistband",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO torso",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 192,
+      "mesh_faces": 146,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "JO work cap",
+      "family": "JO character/costume/footwear/hanger/controllers",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 240,
+      "mesh_faces": 194,
+      "modifiers": [
+        {
+          "name": "Contour subdivision",
+          "type": "SUBSURF",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Storm blue workwear"
+      ]
+    },
+    {
+      "name": "Pearl theatre lamp",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "Pearl theatre lamp.001",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "Pearl theatre lamp.002",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "Pearl theatre lamp.003",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "Pearl theatre lamp.004",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "Pearl theatre lamp.005",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "R6 rung 00",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 64,
+      "mesh_faces": 34,
+      "modifiers": [
+        {
+          "name": "Welded tread arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R6 rung 01",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 64,
+      "mesh_faces": 34,
+      "modifiers": [
+        {
+          "name": "Welded tread arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R6 rung 02",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 64,
+      "mesh_faces": 34,
+      "modifiers": [
+        {
+          "name": "Welded tread arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R6 rung 03",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 64,
+      "mesh_faces": 34,
+      "modifiers": [
+        {
+          "name": "Welded tread arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R6 rung 04",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 64,
+      "mesh_faces": 34,
+      "modifiers": [
+        {
+          "name": "Welded tread arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R6 rung 05",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 64,
+      "mesh_faces": 34,
+      "modifiers": [
+        {
+          "name": "Welded tread arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R6 rung 06",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 64,
+      "mesh_faces": 34,
+      "modifiers": [
+        {
+          "name": "Welded tread arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R6 rung 07",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 64,
+      "mesh_faces": 34,
+      "modifiers": [
+        {
+          "name": "Welded tread arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 rail bolted foot",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 rail bolted foot.001",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 rail foot anchor",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "R7 rail foot anchor.001",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "R7 rail foot anchor.002",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "R7 rail foot anchor.003",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.001",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.002",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.003",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.004",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.005",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.006",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.007",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.008",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.009",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.010",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.011",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.012",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.013",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.014",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "R7 welded tread socket.015",
+      "family": "ladder and fixed mountings",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 22,
+      "modifiers": [
+        {
+          "name": "Actual edge arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Rear lacquer wall",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "STOOL",
+      "family": "stool assembly",
+      "type": "EMPTY",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "SVG marquee",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "FONT",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Warm light"
+      ]
+    },
+    {
+      "name": "SVG proscenium 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "SVG proscenium 1",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "SVG proscenium 2",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "SVG proscenium 3",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "SVG proscenium 4",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Champagne light"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-00 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-01 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-02 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-03 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-04 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-05 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-06 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-07 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-08 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-09 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-10 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-11 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "SVG silver-ray-12 0",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Silver hammer head",
+      "family": "hammer assembly",
+      "type": "MESH",
+      "parent": "HAMMER grip",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 40,
+      "mesh_faces": 24,
+      "modifiers": [
+        {
+          "name": "Machined head arris",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Hammer face normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver",
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "Silver rim",
+      "family": "original lighting",
+      "type": "LIGHT",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Stage joists",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Stage joists.001",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Stage joists.002",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Stage timber"
+      ]
+    },
+    {
+      "name": "Stage side supports",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "Stage side supports.001",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "Stepped Deco column",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Stepped Deco column.001",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "Stepped Deco column.002",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Stepped Deco column.003",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "Stepped Deco column.004",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Stepped Deco column.005",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Stepped Deco column.006",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "Stepped Deco column.007",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Stepped Deco column.008",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "Stepped Deco column.009",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Stool crossbar",
+      "family": "stool assembly",
+      "type": "MESH",
+      "parent": "STOOL",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Stool leg",
+      "family": "stool assembly",
+      "type": "MESH",
+      "parent": "STOOL",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Stool leg.001",
+      "family": "stool assembly",
+      "type": "MESH",
+      "parent": "STOOL",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Stool leg.002",
+      "family": "stool assembly",
+      "type": "MESH",
+      "parent": "STOOL",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Stool leg.003",
+      "family": "stool assembly",
+      "type": "MESH",
+      "parent": "STOOL",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 222,
+      "mesh_faces": 240,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Stool upholstered seat",
+      "family": "stool assembly",
+      "type": "MESH",
+      "parent": "STOOL",
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 96,
+      "mesh_faces": 50,
+      "modifiers": [
+        {
+          "name": "Hem bevel",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "Theatre subtitle",
+      "family": "SVG-derived theatre and set dressing",
+      "type": "FONT",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": [
+        "Brushed silver"
+      ]
+    },
+    {
+      "name": "Understage floor",
+      "family": "stage, deck and underfloor",
+      "type": "MESH",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "modifiers": [
+        {
+          "name": "Soft crafted edges",
+          "type": "BEVEL",
+          "show_viewport": true,
+          "show_render": true
+        },
+        {
+          "name": "Weighted normals",
+          "type": "WEIGHTED_NORMAL",
+          "show_viewport": true,
+          "show_render": true
+        }
+      ],
+      "materials": [
+        "Black lacquer"
+      ]
+    },
+    {
+      "name": "Understage practical",
+      "family": "stage, deck and underfloor",
+      "type": "LIGHT",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    },
+    {
+      "name": "Warm key",
+      "family": "original lighting",
+      "type": "LIGHT",
+      "parent": null,
+      "hide_render": false,
+      "construction_helper": false,
+      "mesh_vertices": null,
+      "mesh_faces": null,
+      "modifiers": [],
+      "materials": []
+    }
+  ],
+  "saved_settings": {
+    "engine": "BLENDER_EEVEE",
+    "samples": 64,
+    "raytracing": true,
+    "resolution": [
+      1280,
+      720,
+      100
+    ],
+    "fps": 24,
+    "frames": [
+      1,
+      384
+    ],
+    "threads": 2,
+    "frame": 1,
+    "markers": [
+      {
+        "frame": 1,
+        "name": "01 Proscenium",
+        "camera": "01 Proscenium"
+      },
+      {
+        "frame": 37,
+        "name": "02 The floor answers",
+        "camera": "02 The floor answers"
+      },
+      {
+        "frame": 133,
+        "name": "03 Honest underside",
+        "camera": "03 Honest underside"
+      },
+      {
+        "frame": 181,
+        "name": "04 Trading rhythm",
+        "camera": "04 Trading rhythm"
+      },
+      {
+        "frame": 253,
+        "name": "05 A first curtain call",
+        "camera": "05 A first curtain call"
+      }
+    ]
+  },
+  "images": [
+    {
+      "name": "Render Result",
+      "packed": false,
+      "filepath": ""
+    },
+    {
+      "name": "Viewer Node",
+      "packed": false,
+      "filepath": ""
+    }
+  ],
+  "privacy": "Local-only inventory; public-scene sanitation unverified"
+}

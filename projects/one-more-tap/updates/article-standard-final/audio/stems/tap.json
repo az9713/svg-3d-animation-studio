@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "Exactly one isolated short dry tap dance shoe heel striking a wooden theatre stage, a crisp sharp click with a short wooden resonance, immediate attack then silence, no extra taps, no music.",
+    "duration_seconds": 0.7,
+    "prompt_influence": 0.9
+  },
+  "request_id": null,
+  "sha256": "b8d6683494f6fd40125cca0738767a2647677181c8ed86fb399d1eb3599da70c"
+}

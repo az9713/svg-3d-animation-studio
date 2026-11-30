@@ -1,0 +1,35 @@
+{
+  "native_sha256": "b24889b86893f62990fc0f404d5453650d72cfd1943220911340b71d2cea6aed",
+  "source_native_sha256": "f1abf6ef34a50c0de8e54e694eb99de2068207fb1127bc2a90f9fc2393984e9e",
+  "settings": [
+    {
+      "object": "ADA continuous pelvis articulated legs",
+      "type": "CORRECTIVE_SMOOTH",
+      "factor": 1.0,
+      "iterations": 10,
+      "rest_source": "ORCO"
+    },
+    {
+      "object": "ADA continuous shoulder elbow anatomy",
+      "type": "CORRECTIVE_SMOOTH",
+      "factor": 1.0,
+      "iterations": 10,
+      "rest_source": "ORCO"
+    },
+    {
+      "object": "JO continuous pelvis articulated legs",
+      "type": "CORRECTIVE_SMOOTH",
+      "factor": 1.0,
+      "iterations": 10,
+      "rest_source": "ORCO"
+    },
+    {
+      "object": "JO continuous shoulder elbow anatomy",
+      "type": "CORRECTIVE_SMOOTH",
+      "factor": 1.0,
+      "iterations": 10,
+      "rest_source": "ORCO"
+    }
+  ],
+  "status": "EXPERIMENT - not adopted or accepted"
+}

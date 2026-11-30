@@ -1,0 +1,286 @@
+{
+  "alpha-review.json": {
+    "bytes": 515,
+    "sha256": "b71a406c146828f11679164dd03f125f032ab56a0e1ded36d6bae104d6dae21d"
+  },
+  "audio/boots.json": {
+    "bytes": 435,
+    "sha256": "9f36678bb31c107684f8e40f94cb65f3455bce8315bb20773cb9e31743b7982c"
+  },
+  "audio/boots.mp3": {
+    "bytes": 24702,
+    "sha256": "88e235796ea3f1dc057b4a2e0159147e4ab92eeb68828808a007f9a054d289f1"
+  },
+  "audio/clip.json": {
+    "bytes": 403,
+    "sha256": "92490b1d1b97b71d3b97d8faf2e759c204891e9696e1880368eb961ebff0da1b"
+  },
+  "audio/clip.mp3": {
+    "bytes": 17179,
+    "sha256": "aa828e3ec1f478b16a2f2210cbb5ebecd95bd7e151786aef6ccb0488cf55bfab"
+  },
+  "audio/cues.json": {
+    "bytes": 1260,
+    "sha256": "31bba49cda03f31c744ae05d9e300b1b050947ab4e34c9e2c0d56c4214f60e7d"
+  },
+  "audio/dad-pier.json": {
+    "bytes": 446,
+    "sha256": "90dd3592eaf41a65fc3ac11c471e7d8dccae99dc7d0294b35d6549e01e3c1816"
+  },
+  "audio/dad-pier.mp3": {
+    "bytes": 20523,
+    "sha256": "a35ea46712da0f1fc434d8d8ca10caf15c881d4d1c6c74eee26367cdc2a7da48"
+  },
+  "audio/everybody.json": {
+    "bytes": 440,
+    "sha256": "8cf28d3fc0540e5382389cf7011dfe3cb3b36b9b44417b0c62a536232d05ad1a"
+  },
+  "audio/everybody.mp3": {
+    "bytes": 20523,
+    "sha256": "639da8803f7b44c12065142e08ec71ba90502a460fce8d7511f2f217af74467b"
+  },
+  "audio/fish.json": {
+    "bytes": 439,
+    "sha256": "ca780b2bf5a553f8c1d8214930ca88e0d9b254b67fee6c572ba6713b77327a81"
+  },
+  "audio/fish.mp3": {
+    "bytes": 19687,
+    "sha256": "9c1fabbd22b3357b712e15baafa532c8e99807951617b47df3e7d1afdcbebf10"
+  },
+  "audio/harbor.json": {
+    "bytes": 512,
+    "sha256": "bd30274d20e2c92718f8eb9795b5e2619fb6fc3a7b0204efc52420b16c4226d9"
+  },
+  "audio/harbor.mp3": {
+    "bytes": 257087,
+    "sha256": "db09aacb1cf62b1b094d1845b831c5c089654096fc49bebaad8184f5b32bbf74"
+  },
+  "audio/hold.json": {
+    "bytes": 431,
+    "sha256": "0a029073cde3a0efdc4e5c30f2f899fd0ab4a7d4d56cd45707cf6c2696df0d51"
+  },
+  "audio/hold.mp3": {
+    "bytes": 13835,
+    "sha256": "4062dba21c4cee7da7148df990dc4947b2914c2690c1d08914d20fdb18f73ede"
+  },
+  "audio/reel.json": {
+    "bytes": 452,
+    "sha256": "f444852bbd3f06e67dcf5e7753ec794268be8dd6768c6037d26c98a600019a50"
+  },
+  "audio/reel.mp3": {
+    "bytes": 33061,
+    "sha256": "81cb4bd1f2dad78e82886c060115594470f0e553c1ed297cab3304b024b0b429"
+  },
+  "audio/rope.json": {
+    "bytes": 445,
+    "sha256": "3cb86e52b9886762c64e181bc4c62c538d013b1d89cfc39fbe29d1ff0ae8c4f7"
+  },
+  "audio/rope.mp3": {
+    "bytes": 21358,
+    "sha256": "3354408041b1015e01dfe808e759c6d2feba83fd8131791d151dcb96a290dbf4"
+  },
+  "audio/score.json": {
+    "bytes": 685,
+    "sha256": "0675aa157480b5d5285cbf68b7323e5aa1314d6155dccfab1235d73821c11fd9"
+  },
+  "audio/score.mp3": {
+    "bytes": 384812,
+    "sha256": "79b50a3e1c0439153485bd1d5efdc04bb6a1d16247f2f30643b118e42decbcfc"
+  },
+  "audio/there.json": {
+    "bytes": 429,
+    "sha256": "d380995aa7c080c0b8879ec7f75102c5dd888f76a280a555e1280d604d41dbcb"
+  },
+  "audio/there.mp3": {
+    "bytes": 10910,
+    "sha256": "dac15cf004e5a8cc471e2536245468084a03157f1254c407627e019a0411926a"
+  },
+  "audio_build.py": {
+    "bytes": 4807,
+    "sha256": "678e129c7dbaac8ec75927f7518e3231a263e375fa777dc95039f76eb93df4ec"
+  },
+  "build_scene.py": {
+    "bytes": 19416,
+    "sha256": "24eefb3ef4e81284e317b106f3ba1d4df74ed2555853a93698c588144004ea28"
+  },
+  "contact-sheet.jpg": {
+    "bytes": 402759,
+    "sha256": "28fae66a27fa948236d12a8e393f94aa73b5ec141c46db97396ad89b592776ae"
+  },
+  "finish.py": {
+    "bytes": 6014,
+    "sha256": "63ff83933bb199f747675c77f0c9e40304c27b665b2d671c78bf2252f84cc594"
+  },
+  "fix_shoreline.py": {
+    "bytes": 1284,
+    "sha256": "87c414d2d464bbd3583c14258d36855fc3cb138cb308c599df166434adc7fbef"
+  },
+  "fix_upperdeck.py": {
+    "bytes": 1257,
+    "sha256": "e0bd3a0e4f994700bd22825529f4b48a510d77df293063e25da7fdd3aa06307d"
+  },
+  "inspect_scene.py": {
+    "bytes": 2080,
+    "sha256": "4862e60a87c64b1604e05828765850189994c9c317f31de707500bd71d803f45"
+  },
+  "keyframe-01-the-drawing.jpg": {
+    "bytes": 194563,
+    "sha256": "54eec1ad496d0d2979b1954675de58e291a3e58649813c68c894a1bcca41ccf1"
+  },
+  "keyframe-02-lantern-over-safe-channel.jpg": {
+    "bytes": 350371,
+    "sha256": "4e0c2063bac7fb73d404ac977339214a0d020e9094b90298f93bd849f39567b5"
+  },
+  "keyframe-03-everybody-saw-it.jpg": {
+    "bytes": 281146,
+    "sha256": "19f2a3d96a48d9b7e6a6b8c519bd8a0e9ba8ea34e1972048ea204d7cf7a4fb88"
+  },
+  "lantern-shoal.blend": {
+    "bytes": 5418013,
+    "sha256": "fcce6acc35e91c8ef9aa355dd3185fc7ede818525075e7a3a9caf979fb5df84c"
+  },
+  "make_assets.py": {
+    "bytes": 8916,
+    "sha256": "8a84a5ea511af3d91d4adad54e371f6e0821b7a22b7773d9ef5e241459bfb692"
+  },
+  "media-qa.json": {
+    "bytes": 5743,
+    "sha256": "387151c02e99c2d38e52a4c310c777a88d8c0cf58316f0d521366dd9434295d5"
+  },
+  "package_receipts.py": {
+    "bytes": 1496,
+    "sha256": "83e7214f6dd5d09aa62fc41ace6f32194f8cc3f780e39f8d9124613b80afdce0"
+  },
+  "physical-samples.json": {
+    "bytes": 15547,
+    "sha256": "44d369007e02bad964f942d321374214aabda7c481c7c639654ed0bb4c881232"
+  },
+  "playback-qa.json": {
+    "bytes": 308,
+    "sha256": "fa386697d542fb5d18744a5dd44f5b7c3e39771b9e370c08d87b1727c35de69c"
+  },
+  "production-provenance.json": {
+    "bytes": 586,
+    "sha256": "71f13de80c3df06c1bb7a6cb965d33a96149fa5fe6fcf5bad9758393797fca44"
+  },
+  "proof.mp4": {
+    "bytes": 650087,
+    "sha256": "7f48d198bd3af91c97993f3e04f174ff2c23887f35ccc8721795546ef45db569"
+  },
+  "QA.md": {
+    "bytes": 1303,
+    "sha256": "490a6899827a897849e70f2f1bd96d17ed6157f09cb798870b6956eca2540adf"
+  },
+  "README.md": {
+    "bytes": 7612,
+    "sha256": "80c5bf12a6ba92a74a119dee93b3e9050033ba16e4aa22285311d844cb528714"
+  },
+  "render_existing.py": {
+    "bytes": 687,
+    "sha256": "b24c0c1e73fac5c313f46e509fe2fd436ef038574638ac9bc49a80758a06521b"
+  },
+  "requirements.txt": {
+    "bytes": 80,
+    "sha256": "d84125af4b0e3ab4469e930a648da481445f4ea2a217541d2aaad9627b5193cb"
+  },
+  "scene-qa.json": {
+    "bytes": 21292,
+    "sha256": "612a8e3340c02f03314debd570b11cfe24afe20269143d165082f7317875a243"
+  },
+  "story.json": {
+    "bytes": 1789,
+    "sha256": "761ea226a96eb34b55cd0ee02eb2ad8d07fcfbf38e204c74ecabd79d0601491f"
+  },
+  "svg/boat.svg": {
+    "bytes": 2258,
+    "sha256": "859e4b44efd9cd7b4cf37af5664c579206f7cae3912ee8eb897f7a1aa5c15553"
+  },
+  "svg/bollard.svg": {
+    "bytes": 1301,
+    "sha256": "c0fec046d918b7188a25e872eb940038cd0282b7e66a938fea14c122c09fb9dc"
+  },
+  "svg/boy-arm.svg": {
+    "bytes": 1488,
+    "sha256": "9091e7f76a57fabd0f51503ce17c8433c8e5df8ef1b5f17075a741cab303a34f"
+  },
+  "svg/boy-body.svg": {
+    "bytes": 1501,
+    "sha256": "31f29a67beda88e5b4fa4be9503bd8a5fd9a769f2e19596bc93ff656788d937a"
+  },
+  "svg/boy-head.svg": {
+    "bytes": 2038,
+    "sha256": "60ddb7d09fb1b3b1dfcf4afb0cec6e6818c14605e8d8992030b32a08859b402f"
+  },
+  "svg/boy-leg.svg": {
+    "bytes": 1376,
+    "sha256": "d74f69737a76c36551fc1fe6999928522b64a9611b728cc4a637763518b7292a"
+  },
+  "svg/dad-arm.svg": {
+    "bytes": 1489,
+    "sha256": "99d20a6396e5d56baa83aaedcb35dd319f9e9d934353bd5746c09f9a2defc281"
+  },
+  "svg/dad-body.svg": {
+    "bytes": 1502,
+    "sha256": "6ca336fc11265d878119f5649092eef8951b1adcdd37bc019f06defce74537aa"
+  },
+  "svg/dad-head.svg": {
+    "bytes": 2237,
+    "sha256": "387a8c6a4a9f566d8527d8dc625f41c97ca2e8e16c19c2ed34602f4976cf5349"
+  },
+  "svg/dad-leg.svg": {
+    "bytes": 1376,
+    "sha256": "d74f69737a76c36551fc1fe6999928522b64a9611b728cc4a637763518b7292a"
+  },
+  "svg/drawing.svg": {
+    "bytes": 1392,
+    "sha256": "ebd535723c005787e91606dbb5e072622dada7e9048aa22bb3d768ddf1b58ff2"
+  },
+  "svg/fish-emblem.svg": {
+    "bytes": 1442,
+    "sha256": "0764f3db7539e6031c5adff87ccf0bb9f6ce9ed531235d0bc97fff1143c3a0b1"
+  },
+  "svg/fog.svg": {
+    "bytes": 1245,
+    "sha256": "0068036403a5688b373e1a267de77f491d606bf08225d8adffa0dbe4105b6527"
+  },
+  "svg/lamp.svg": {
+    "bytes": 1483,
+    "sha256": "0daaf01db5e3f1239341be13ec7c4a8e766e5a8f887d403a4822fb221abbac02"
+  },
+  "svg/pier.svg": {
+    "bytes": 1560,
+    "sha256": "5187e1350f34dd1137976bf02bf2c427e00ef8d75230fa4f225954a7f98343fa"
+  },
+  "svg/rock.svg": {
+    "bytes": 1452,
+    "sha256": "c2031197a59cf1fb5a35276fe3b9603e4a9df8c40cb495b8c4dae8af382e24a9"
+  },
+  "svg/subtitle-bg.svg": {
+    "bytes": 1231,
+    "sha256": "4e4fc29ece4f61be84008ca37526704ca05963ebd909a73f6b05cc6b3d9fc0c2"
+  },
+  "svg-structure-qa.json": {
+    "bytes": 2485,
+    "sha256": "fa84f8812bff6095544ac3425af31f157daff93fcc6f860028dbf1a44445171e"
+  },
+  "svg-validation.json": {
+    "bytes": 5299,
+    "sha256": "026558c6f39a625b6196a91d6be02263de0cfc1f21eff8b175a6dff6fbd33c68"
+  },
+  "unpack_textures.py": {
+    "bytes": 326,
+    "sha256": "65e4613829cb75c2736d15ec70b37499f33d39eb844b77da549add152667f400"
+  },
+  "validate_assets.py": {
+    "bytes": 1063,
+    "sha256": "6cf185c98e588cca80dda3335fdd7ccca6120dd5ad684dfb0e8cc7dc156ab1f4"
+  },
+  "verify_playback.py": {
+    "bytes": 1102,
+    "sha256": "767766a4ad3948974a0f1dd55c43fc6a43c8e3e0ef958bfcf169f91be5cc8e25"
+  },
+  "visual-review.md": {
+    "bytes": 2214,
+    "sha256": "c30fa1c1c96499934914ad250b86f873e43d7e3964d652e5a6695435d87b3aa8"
+  }
+}

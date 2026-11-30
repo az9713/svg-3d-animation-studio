@@ -1,0 +1,380 @@
+[
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\film.mp4",
+    "expected": "c6544cfeb9b4f8495a13dc68bf72c2e29fd47e593ae7e41db6e8f0ddd83e4d69",
+    "actual": "c6544cfeb9b4f8495a13dc68bf72c2e29fd47e593ae7e41db6e8f0ddd83e4d69",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\scene.blend",
+    "expected": "f3558616ca236c0cefb2e51a41f875a31672a60559db7306ca46bb119e92a125",
+    "actual": "f3558616ca236c0cefb2e51a41f875a31672a60559db7306ca46bb119e92a125",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\half-second-sequence.jpg",
+    "expected": "d43fb1a5c1636a6f2214ffe404f3a8e3bc296647458ea6687ceee55f0bdfbf86",
+    "actual": "d43fb1a5c1636a6f2214ffe404f3a8e3bc296647458ea6687ceee55f0bdfbf86",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\all-frames.jpg",
+    "expected": "56d01c8566e8fcb7ff846128db51c37ca7cb12e73b0447eaf5ab16eea8860512",
+    "actual": "56d01c8566e8fcb7ff846128db51c37ca7cb12e73b0447eaf5ab16eea8860512",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0001.jpg",
+    "expected": "335bb829ab867be79882346d562a5a0d584b4b96620d6e5d80b1cd5c66d461b9",
+    "actual": "335bb829ab867be79882346d562a5a0d584b4b96620d6e5d80b1cd5c66d461b9",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0025.jpg",
+    "expected": "1c484edbe5a2291698d80ef13478bca3b639f567cb0f5687250f40a151e0d568",
+    "actual": "1c484edbe5a2291698d80ef13478bca3b639f567cb0f5687250f40a151e0d568",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0039.jpg",
+    "expected": "3d22705093fb6e45ac388b06b2c9806fa1bdc01b298ee5a65f2755d7ba849c3d",
+    "actual": "3d22705093fb6e45ac388b06b2c9806fa1bdc01b298ee5a65f2755d7ba849c3d",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0049.jpg",
+    "expected": "7f1ee5138921145115b7fe4cba4b6d9ada1ff70db1ac3fd2e9a33d743b38d650",
+    "actual": "7f1ee5138921145115b7fe4cba4b6d9ada1ff70db1ac3fd2e9a33d743b38d650",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0073.jpg",
+    "expected": "405ccfd717ca16f804cee3ddf8fad40c1b98bb056977e1808b56fcc15e6014a6",
+    "actual": "405ccfd717ca16f804cee3ddf8fad40c1b98bb056977e1808b56fcc15e6014a6",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0097.jpg",
+    "expected": "a465131586479f202ba579f105aa21e8ab97c43d0b07789e5c48c5b2d177e8ba",
+    "actual": "a465131586479f202ba579f105aa21e8ab97c43d0b07789e5c48c5b2d177e8ba",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0121.jpg",
+    "expected": "0c6e010d65ab015fa50b9476341614a2f380b1eca3fe09124147c4abcb3682cb",
+    "actual": "0c6e010d65ab015fa50b9476341614a2f380b1eca3fe09124147c4abcb3682cb",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0145.jpg",
+    "expected": "923e8b0f472f0703277d1f1f2b63175e1176f3b162864f026be6e28d6ad7dfe3",
+    "actual": "923e8b0f472f0703277d1f1f2b63175e1176f3b162864f026be6e28d6ad7dfe3",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0162.jpg",
+    "expected": "ee89fb29db1e254a20bc12569c48f8995c1eb18ffe6f89195bafe9182c3bc7a9",
+    "actual": "ee89fb29db1e254a20bc12569c48f8995c1eb18ffe6f89195bafe9182c3bc7a9",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0169.jpg",
+    "expected": "95d71f16864333a53100ae93101a874b5ec089c64cc0907851e05271067bcbc0",
+    "actual": "95d71f16864333a53100ae93101a874b5ec089c64cc0907851e05271067bcbc0",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0181.jpg",
+    "expected": "5088ae32cffe5e234ad79fe07419beb557b6887759f1ef30128496975b55521d",
+    "actual": "5088ae32cffe5e234ad79fe07419beb557b6887759f1ef30128496975b55521d",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0193.jpg",
+    "expected": "a1f97ee3cc17435e584d25a5717136b367f447cd6fbfd8946235dd6b8ccc803f",
+    "actual": "a1f97ee3cc17435e584d25a5717136b367f447cd6fbfd8946235dd6b8ccc803f",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0204.jpg",
+    "expected": "a09b2a1d163d270416210c66b51c0e8050a3b3de5cb5d728043438980510b27c",
+    "actual": "a09b2a1d163d270416210c66b51c0e8050a3b3de5cb5d728043438980510b27c",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0217.jpg",
+    "expected": "9cc37f960774ddbd352c7975597e175be86ff68216c5e28c20855f3f2758cd52",
+    "actual": "9cc37f960774ddbd352c7975597e175be86ff68216c5e28c20855f3f2758cd52",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0228.jpg",
+    "expected": "abff1813f25c904e0ed5d97f3ac5ed21e1862a05f9763b364fabce7e85d651d6",
+    "actual": "abff1813f25c904e0ed5d97f3ac5ed21e1862a05f9763b364fabce7e85d651d6",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0235.jpg",
+    "expected": "ad762508daf2f26ea56b9c3fc5fd796cf129548a921fd3f1ad8552ff87a8c54f",
+    "actual": "ad762508daf2f26ea56b9c3fc5fd796cf129548a921fd3f1ad8552ff87a8c54f",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0241.jpg",
+    "expected": "5c0be29d7604062e656c841889371111f800369fa710b2a7ef0a65e12e2c691d",
+    "actual": "5c0be29d7604062e656c841889371111f800369fa710b2a7ef0a65e12e2c691d",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0265.jpg",
+    "expected": "5b728abc0e6c93cb3d761f91816d15cc6be7ba05b98287e822aede566b6bf29f",
+    "actual": "5b728abc0e6c93cb3d761f91816d15cc6be7ba05b98287e822aede566b6bf29f",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0288.jpg",
+    "expected": "42cc399b2da44d2d2e3a176d6b9b5bfd201a8973a90d0ec3d25ebf67e3ea4aac",
+    "actual": "42cc399b2da44d2d2e3a176d6b9b5bfd201a8973a90d0ec3d25ebf67e3ea4aac",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Pip-front.png",
+    "expected": "3836bd34c2765e4e6128f0b76e8fafa398f77626dccc447443669496863f0b5e",
+    "actual": "3836bd34c2765e4e6128f0b76e8fafa398f77626dccc447443669496863f0b5e",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Pip-oblique.png",
+    "expected": "1e8a7596e17d163c9cf74a3a99772d433bb1d8f0f1971809b772aeac8a722baa",
+    "actual": "1e8a7596e17d163c9cf74a3a99772d433bb1d8f0f1971809b772aeac8a722baa",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Pip-support-detail.png",
+    "expected": "8d5dac69b05a5aad608fc3eb795b3c60aa6a988c840dc97f05da710e2eb38ccd",
+    "actual": "8d5dac69b05a5aad608fc3eb795b3c60aa6a988c840dc97f05da710e2eb38ccd",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Pip-underside.png",
+    "expected": "5651e3f3e0198c9889bf9a74c84954fab3aad88c31290b2085970a5cc4558bf9",
+    "actual": "5651e3f3e0198c9889bf9a74c84954fab3aad88c31290b2085970a5cc4558bf9",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Dot-front.png",
+    "expected": "19b06eb908f8036bf76bf1e63b8532ee1e27783cd4ad4a6daa04df9c46465962",
+    "actual": "19b06eb908f8036bf76bf1e63b8532ee1e27783cd4ad4a6daa04df9c46465962",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Dot-oblique.png",
+    "expected": "d4c204adcffcab13161a1d2eb550a30d69a43decc5455d88f6a8d1447b767ccc",
+    "actual": "d4c204adcffcab13161a1d2eb550a30d69a43decc5455d88f6a8d1447b767ccc",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Dot-support-detail.png",
+    "expected": "b71a379c8b88aa57cfa9a5cadeeb6cc28bf276b8bde5affe5115392fc337093a",
+    "actual": "b71a379c8b88aa57cfa9a5cadeeb6cc28bf276b8bde5affe5115392fc337093a",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Dot-underside.png",
+    "expected": "162006a6c3ee7f8eb15567c32ab09efcb3f3e211687e50193c49f13c9fb89f0d",
+    "actual": "162006a6c3ee7f8eb15567c32ab09efcb3f3e211687e50193c49f13c9fb89f0d",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Kit-front.png",
+    "expected": "ddfc8d527bcdf672857ca2dac3462e97836e53ea86264947d89f804727cde696",
+    "actual": "ddfc8d527bcdf672857ca2dac3462e97836e53ea86264947d89f804727cde696",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Kit-oblique.png",
+    "expected": "8c56669a1eda8f49945b1f26202ac07bbb6ff5868a8573cbe37ff4d56c25d131",
+    "actual": "8c56669a1eda8f49945b1f26202ac07bbb6ff5868a8573cbe37ff4d56c25d131",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Kit-support-detail.png",
+    "expected": "851f1a9210e59c82657ff7acc3d46e448e3e8b05b978ec85d50c5fa647118e82",
+    "actual": "851f1a9210e59c82657ff7acc3d46e448e3e8b05b978ec85d50c5fa647118e82",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Kit-underside.png",
+    "expected": "567effd0a93f84aef579496b4627f3a38b45eae2ec9207fbb1e4dead72c79919",
+    "actual": "567effd0a93f84aef579496b4627f3a38b45eae2ec9207fbb1e4dead72c79919",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Captain-front.png",
+    "expected": "e693a1666b6c83c6be1ef9e34bd1d7ab637d0415443989c364cf451b3f289376",
+    "actual": "e693a1666b6c83c6be1ef9e34bd1d7ab637d0415443989c364cf451b3f289376",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Captain-oblique.png",
+    "expected": "b018b98a0bba3df6a974c2da167154ee55f86679b29d9856ddb562b5d6f143a4",
+    "actual": "b018b98a0bba3df6a974c2da167154ee55f86679b29d9856ddb562b5d6f143a4",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Captain-support-detail.png",
+    "expected": "8f200128877e57e4e4f36097a43296605c530cb4f0994dc649a773fc9d2343a5",
+    "actual": "8f200128877e57e4e4f36097a43296605c530cb4f0994dc649a773fc9d2343a5",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Captain-underside.png",
+    "expected": "c6296f5604bb5d07b3e71618afa49cb0ff57b36ac74360d40091dc288e99dc98",
+    "actual": "c6296f5604bb5d07b3e71618afa49cb0ff57b36ac74360d40091dc288e99dc98",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\bell-front.png",
+    "expected": "2a8931fba5539b159dec029586373a4ce1532e6e590423ba862f255d13554a78",
+    "actual": "2a8931fba5539b159dec029586373a4ce1532e6e590423ba862f255d13554a78",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\bell-oblique.png",
+    "expected": "68239331346df1b14a77cc81c888aa740931cc2aa32624eb41eab5aafcdc87bc",
+    "actual": "68239331346df1b14a77cc81c888aa740931cc2aa32624eb41eab5aafcdc87bc",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\bell-support-detail.png",
+    "expected": "291573fee1cc784381541f6e33412369448c208909685df3c46e6721e2bf451e",
+    "actual": "291573fee1cc784381541f6e33412369448c208909685df3c46e6721e2bf451e",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\bell-underside.png",
+    "expected": "e78b4344d18c0f8ed7a06d6089d8b28327f07e91ad348f7e8f80a7a606e36e89",
+    "actual": "e78b4344d18c0f8ed7a06d6089d8b28327f07e91ad348f7e8f80a7a606e36e89",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\polar-stage-front.png",
+    "expected": "70fa74f902a473baed12025582fa0cf9b58a2ae3c897bead5a9191e509c0dc57",
+    "actual": "70fa74f902a473baed12025582fa0cf9b58a2ae3c897bead5a9191e509c0dc57",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\polar-stage-oblique.png",
+    "expected": "637005b936484d5929c0714ceb348595c283ec531b8909420f962ee922bbb832",
+    "actual": "637005b936484d5929c0714ceb348595c283ec531b8909420f962ee922bbb832",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\polar-stage-support-detail.png",
+    "expected": "a761faf441ea74253b16fedae733beb1a1cf72e3b6a17370bf9e84fce7667668",
+    "actual": "a761faf441ea74253b16fedae733beb1a1cf72e3b6a17370bf9e84fce7667668",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\polar-stage-underside.png",
+    "expected": "61bf4404e0c46ac0a35f78328495679e0d8f5ea268aaa6a32016c612e02e023d",
+    "actual": "61bf4404e0c46ac0a35f78328495679e0d8f5ea268aaa6a32016c612e02e023d",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\seesaw-retained-front.png",
+    "expected": "2920dadb47462f797723a238022ac927e21a17a8139f8b96dcfe80c625c7df32",
+    "actual": "2920dadb47462f797723a238022ac927e21a17a8139f8b96dcfe80c625c7df32",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\seesaw-retained-oblique.png",
+    "expected": "d31426e3fa110a5490459b726ad81d52e56946749bc004aa580d8fe215766a82",
+    "actual": "d31426e3fa110a5490459b726ad81d52e56946749bc004aa580d8fe215766a82",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\seesaw-retained-support-detail.png",
+    "expected": "dc7b750413ee0c93949ca2f5602ae9784e9d74e9290346f22eaaa215ddf3bf5e",
+    "actual": "dc7b750413ee0c93949ca2f5602ae9784e9d74e9290346f22eaaa215ddf3bf5e",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\seesaw-retained-underside.png",
+    "expected": "ce6c5514630ac241b31f97bc93177751b7909242f7a52a6a2a21e1483f37c333",
+    "actual": "ce6c5514630ac241b31f97bc93177751b7909242f7a52a6a2a21e1483f37c333",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\film-039.png",
+    "expected": "0435e85e0ab780156c0473d1dd3a6408024334377adbe2ef65cb6e4448680184",
+    "actual": "0435e85e0ab780156c0473d1dd3a6408024334377adbe2ef65cb6e4448680184",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\film-162.png",
+    "expected": "547ed69e5baf4f5699c504583b7f9af418a22c2c553abb9de917b6f80840a993",
+    "actual": "547ed69e5baf4f5699c504583b7f9af418a22c2c553abb9de917b6f80840a993",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\film-204.png",
+    "expected": "0b325242105005aa67e048f7a91cd064d5bdbb5f6e3a232ad8ab100dcb16b9a1",
+    "actual": "0b325242105005aa67e048f7a91cd064d5bdbb5f6e3a232ad8ab100dcb16b9a1",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\film-235.png",
+    "expected": "8fca1993ab36daece45a8d0d53165f52a7d0e3cf19e7eb38b61b6e03bf808488",
+    "actual": "8fca1993ab36daece45a8d0d53165f52a7d0e3cf19e7eb38b61b6e03bf808488",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\root-inventory.json",
+    "expected": "6f6d2ca74f26d93041b4700fca5b5fa6b54ae9589e140025d3e122cd143f6402",
+    "actual": "6f6d2ca74f26d93041b4700fca5b5fa6b54ae9589e140025d3e122cd143f6402",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\article-art-direction\\woodland.webp",
+    "expected": "b14740c5bd2edaa805eb1fcd709c9a09ea8d3a845cf97d9c47c6d61cb0d776b4",
+    "actual": "b14740c5bd2edaa805eb1fcd709c9a09ea8d3a845cf97d9c47c6d61cb0d776b4",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\article-art-direction\\pelican.webp",
+    "expected": "38dceaf22d882dd7e8213656cb3a4aa33971697f1a399935499b7869c752b7e8",
+    "actual": "38dceaf22d882dd7e8213656cb3a4aa33971697f1a399935499b7869c752b7e8",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\article-art-direction\\museum-gallery.webp",
+    "expected": "c4fc22dc433c20c75d5bf6fd7a22d073534ebc64096f07e2dd054ced5d95856a",
+    "actual": "c4fc22dc433c20c75d5bf6fd7a22d073534ebc64096f07e2dd054ced5d95856a",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\article-art-direction\\storm-to-sunrise-v2.webp",
+    "expected": "f26ad1300da801a8eb6725b7a7f442bd27650ae90914e63205bbedcb19c42801",
+    "actual": "f26ad1300da801a8eb6725b7a7f442bd27650ae90914e63205bbedcb19c42801",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\article-art-direction\\volcano-wide-v2.webp",
+    "expected": "d12d1f7475cc25cd761150779519bb4996e761832b6fc0a7d2ef0df3e43b85b5",
+    "actual": "d12d1f7475cc25cd761150779519bb4996e761832b6fc0a7d2ef0df3e43b85b5",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\article-art-direction\\rubric.json",
+    "expected": "47af2f2828d114278190b9958bcd7486b1b10eca7953ea7f45f76bb3f5ee394e",
+    "actual": "47af2f2828d114278190b9958bcd7486b1b10eca7953ea7f45f76bb3f5ee394e",
+    "match": true
+  },
+  {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\review-inputs.json",
+    "expected": "20d5a6c8c127158e656d9ffe3587e34c672aefe056bf80e31dc008efe4eec995",
+    "actual": "20d5a6c8c127158e656d9ffe3587e34c672aefe056bf80e31dc008efe4eec995",
+    "match": true
+  }
+]

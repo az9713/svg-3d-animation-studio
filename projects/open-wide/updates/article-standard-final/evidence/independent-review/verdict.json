@@ -1,0 +1,580 @@
+{
+  "artifact_identity": {
+    "mp4_sha256": "fb0b60e3cd391f3168ceab66b87e837ae65e42823eb1fe724a56114cc37ca3b1",
+    "native_sha256": "e59e2e0c4b8ac71773eb1d396203416db7e9c2bc760954f3e328fca6bdf40fef",
+    "manifest_sha256": "61a3f5a0ff3e5623205b033a433c07c43fc72a7e2d57ecf3c3bb377ae68424ac"
+  },
+  "artifact_paths": {
+    "mp4": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\film.mp4",
+    "native": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\Open Wide, Your Majesty.blend",
+    "manifest": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\review-inputs.json"
+  },
+  "medium": "Intentional flat illustrated manuscript SVG / native layered geometry, original Workbench FLAT palette. Diagnostic neutral or highlight colors are not production materials.",
+  "unaided_story_record": "unaided-visible-story.txt",
+  "axes": [
+    {
+      "axis": "Identity",
+      "score": 4,
+      "evidence": [
+        {
+          "movie": "f1, f145, f337, f365",
+          "observation": "Gold and blue manuscript border, marginal leaf motifs, heraldic colors, pin-jointed knight and toothy dragons remain one comic folio language. A royal second patient reuses the mouth-obstruction idea with a shield and gold head ornament."
+        },
+        {
+          "reference": "moth.png, both themed panels: scalloped wings, eyespots and repeated bands; tide-pool.webp RIGHT: curling octopus and directional kelp",
+          "observation": "Comparable specificity and consistency of motif; the film adds a narrative identity but does not demonstrate superior motif refinement."
+        }
+      ],
+      "reason": "Matches the strongest comparable graphic identity; an extra story is not by itself evidence of exceeding that craft."
+    },
+    {
+      "axis": "Form",
+      "score": 3,
+      "evidence": [
+        {
+          "movie": "f145-f193 mouth/boot/hands; f212-f250 arms, scabbard and thighs; f365 helmet-holding hand",
+          "observation": "Primary silhouettes and articulation are readable. Secondary joins compress into the same thick contour: C-shaped hands, shaft, boot and lower lip have less clear shape hierarchy, and the pulled lance/scabbard/leg crossing is crowded in the follow-through."
+        },
+        {
+          "reference": "tide-pool.webp RIGHT: curling arm contours, suckers and negative spaces; moth.png wing scallops and tapering antenna branches; pelican.webp RIGHT handlebar/foot contacts",
+          "observation": "These use more differentiated secondary contours and cleaner explanations of attachment/contact at close range. Pelican supplies a contact-design comparison, not a demand for sculptural realism."
+        }
+      ],
+      "reason": "Resolved flat illustrated forms, below the strongest comparable contour and contact design. This is the visible delivered-art score, not the minimum construction score."
+    },
+    {
+      "axis": "Composition",
+      "score": 4,
+      "evidence": [
+        {
+          "movie": "f49 opposition; f145 brace; f220 release; f313 empty arrival space; f337/f365 blue dragon payoff",
+          "observation": "The mouth, shaft and hands form a clear horizontal action axis. The quiet gold field protects that action. Castle anchors the left; the vacant right half makes the second arrival legible. Border and flowers retain supporting rank."
+        },
+        {
+          "reference": "tide-pool.webp RIGHT central octopus and quieter water; museum-gallery.webp central suspended object and repeated roof arches",
+          "observation": "Comparable focal hierarchy and framing rhythm through different spatial means. Flatness is intentional. The nearly fixed folio layout and crowded central contact do not establish a higher compositional achievement."
+        }
+      ],
+      "reason": "Matches a strong reference level of visual hierarchy; no located basis for 5."
+    },
+    {
+      "axis": "Surface and light",
+      "score": 3,
+      "evidence": [
+        {
+          "movie": "f25/f145 red dragon scales and neck bands; f337/f365 blue body, armor and gold ornament; f1 page and castle",
+          "observation": "Reserved gold, blue and red fields, dark outlines, metal edge marks and small mail loops form a deliberate flat print language. Yet the scale rows and long body fields are rather uniform, while castle and armor marks use a similar broad stroke scale; local tonal/mark variation does less work explaining surfaces."
+        },
+        {
+          "reference": "tide-pool.webp RIGHT: ochre rock cuts, dark mussel ridges, pale suckers and translucent-looking water bands; moth.png both panels contrast redistribution at scalloped edges",
+          "observation": "The strongest graphic examples differentiate marks and tonal edges more precisely. The comparison does not require PBR, cast shadows, grain, or photoreal texture."
+        }
+      ],
+      "reason": "Coherent intentional flat palette, below the strongest article example in contour-following mark placement and tonal-edge craft."
+    },
+    {
+      "axis": "Choreography",
+      "score": 4,
+      "evidence": [
+        {
+          "movie": "f1-f73 sword preparation; f74-f109 setting sword down; f121-f180 approach and brace; f181-f229 pull and release; f241-f289 recovery/breath; f290-f336 exit and replacement; f337-f365 helmet removal",
+          "observation": "The delivered frames connect preparation, tool change, load, release, recovery and a second-customer payoff. The dense f133-f180 sequence shows a continuous leg lift into the mouth brace rather than an unexplained pose cut. Changes belong to the same event."
+        },
+        {
+          "reference": "storm-to-sunrise-v2.webp 0-3.5s calm-to-storm, 4-8s coordinated storm, 9.5-14.9s return; volcano-wide-v2.webp ~1-3s eruption/cooling and ~3.5-6.25s quiet return",
+          "observation": "The film matches these examples in readable buildup and resolution. It has more story beats, but the long near-held pull around f145-f180, sliding dragon entrances/exits and crowded release contacts do not demonstrate superior temporal refinement."
+        }
+      ],
+      "reason": "Matches the strongest supplied temporal event design on frame-based evidence. Full-rate playback and sound were not perceptually accepted; this score does not certify continuous-time geometry."
+    }
+  ],
+  "target_met": false,
+  "target_rule": "Each of five independent axes must score5; no average and no cross-axis caps.",
+  "coverage": {
+    "hash_verification": {
+      "listed_artifacts": 57,
+      "matches": 57,
+      "mismatches": 0,
+      "record": "hash-verification.json"
+    },
+    "movie": {
+      "decoded_frames": 384,
+      "fps": 24,
+      "duration_s": 16,
+      "size": [
+        1280,
+        720
+      ],
+      "all_frames_inspected": "decoded-contact-01.jpg through decoded-contact-16.jpg, each containing 24 consecutive independently decoded movie frames",
+      "dense_interval": [
+        133,
+        180
+      ],
+      "dense_evidence": [
+        "dense-133-156.jpg",
+        "dense-157-180.jpg"
+      ],
+      "full_size_keys": [
+        1,
+        25,
+        49,
+        73,
+        97,
+        121,
+        133,
+        145,
+        157,
+        169,
+        180,
+        181,
+        193,
+        212,
+        217,
+        220,
+        241,
+        249,
+        250,
+        265,
+        289,
+        313,
+        337,
+        361,
+        365,
+        384
+      ]
+    },
+    "native_views": {
+      "count": 18,
+      "family_views": 11,
+      "story_context_views": 6,
+      "fractional_witness_views": 1,
+      "all_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-133.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-151.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-169.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-212.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-220.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-278.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\knight-181-angle0-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\knight-181-angle2-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\knight-final-365-angle0-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\red-181-angle0-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\red-181-angle2-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\blue-365-angle0-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\blue-365-angle2-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\grips-and-brace-181-angle0-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\gate-and-ground-64-angle0-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\sword-and-scabbard-64-angle0-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\breath-278-angle0-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\retained-failure-249.75.png"
+      ],
+      "not_geometry_evidence": "The three excluded source-input story design images were not supplied or consulted. The six native story/context views are contextual, not seven additional construction assets."
+    },
+    "inventory": {
+      "object_count": 1453,
+      "type_counts": {
+        "MESH": 698,
+        "CURVE": 703,
+        "FONT": 2,
+        "CAMERA": 1,
+        "EMPTY": 49
+      },
+      "empty_roots": 49,
+      "root_parent_counts": {
+        "None": 49
+      },
+      "reconciliation": "1453 = 698 mesh + 703 curve + 49 empty + 2 font + 1 camera. The 49 named empty groups are native grouping units, not 49 independently demonstrated assets. Seven grouped construction subjects are scored below; story/context is not an eighth asset family. Object presence and declared engine/sample settings prove no visual or motion quality.",
+      "root_coverage": [
+        {
+          "native_root": "blue.body",
+          "diagnostic_group": "blue",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "blue.claw",
+          "diagnostic_group": "blue",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "blue.head",
+          "diagnostic_group": "blue",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "blue.jaw",
+          "diagnostic_group": "blue",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "blue.leg.far",
+          "diagnostic_group": "blue",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "blue.leg.near",
+          "diagnostic_group": "blue",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "blue.lid",
+          "diagnostic_group": "blue",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "blue.mouth",
+          "diagnostic_group": "blue",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "blue.strain",
+          "diagnostic_group": "blue",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "blue.tail",
+          "diagnostic_group": "blue",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "blue.wing",
+          "diagnostic_group": "blue",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "frame",
+          "diagnostic_group": "gate-and-ground",
+          "status": "partial contextual/cropped exposure only; complete isolated construction unverified"
+        },
+        {
+          "native_root": "ground.flowers",
+          "diagnostic_group": "gate-and-ground",
+          "status": "partial contextual/cropped exposure only; complete isolated construction unverified"
+        },
+        {
+          "native_root": "knight.arm.far.lower",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.arm.far.upper",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.arm.near.lower",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.arm.near.upper",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.boot.far",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.boot.near",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.face",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.hand.far",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.hand.near",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.helmet",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.leg.far.lower",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.leg.far.upper",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.leg.near.lower",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.leg.near.upper",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "knight.torso",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "lance",
+          "diagnostic_group": "grips-and-brace",
+          "status": "partial shaft/contact crop; complete isolated lance/pennant construction unverified"
+        },
+        {
+          "native_root": "marginalia",
+          "diagnostic_group": null,
+          "status": "no dedicated native construction view; production context only"
+        },
+        {
+          "native_root": "page",
+          "diagnostic_group": null,
+          "status": "no dedicated native construction view; production context only"
+        },
+        {
+          "native_root": "red.body",
+          "diagnostic_group": "red",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "red.claw",
+          "diagnostic_group": "red",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "red.head",
+          "diagnostic_group": "red",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "red.jaw",
+          "diagnostic_group": "red",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "red.leg.far",
+          "diagnostic_group": "red",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "red.leg.near",
+          "diagnostic_group": "red",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "red.lid",
+          "diagnostic_group": "red",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "red.mouth",
+          "diagnostic_group": "red",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "red.strain",
+          "diagnostic_group": "red",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "red.tail",
+          "diagnostic_group": "red",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "red.wing",
+          "diagnostic_group": "red",
+          "status": "partial grouped near-frontal pose; hidden anatomy and individual isolation unverified"
+        },
+        {
+          "native_root": "scabbard",
+          "diagnostic_group": "sword-and-scabbard",
+          "status": "partial isolated crop at f64; suspension and use trajectory unverified"
+        },
+        {
+          "native_root": "shield",
+          "diagnostic_group": "blue",
+          "status": "partly visible in mouth; no isolated construction, rear surface or hidden contacts"
+        },
+        {
+          "native_root": "sleeve.far",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "sleeve.near",
+          "diagnostic_group": "knight",
+          "status": "partial grouped views; occluded portions and individual isolation unverified"
+        },
+        {
+          "native_root": "smoke",
+          "diagnostic_group": "breath",
+          "status": "one isolated curl at f278; full evolution unverified"
+        },
+        {
+          "native_root": "smoke.small",
+          "diagnostic_group": null,
+          "status": "no dedicated isolated native view; presence only, unverified construction"
+        },
+        {
+          "native_root": "sword",
+          "diagnostic_group": "sword-and-scabbard",
+          "status": "partial isolated crop at f64; suspension and use trajectory unverified"
+        }
+      ]
+    },
+    "references": {
+      "all_seven_supplied_assets_inspected": true,
+      "primary_graphic_calibration": [
+        "tide-pool.webp RIGHT",
+        "moth.png both themes"
+      ],
+      "additional": [
+        "woodland.webp RIGHT",
+        "pelican.webp RIGHT",
+        "museum-gallery.webp",
+        "storm-to-sunrise-v2.webp",
+        "volcano-wide-v2.webp"
+      ],
+      "timing_record": "reference-timing.json",
+      "storm": {
+        "frames": 150,
+        "duration_s": 15,
+        "timed_samples": 31
+      },
+      "volcano": {
+        "frames": 151,
+        "duration_s": 6.291,
+        "timed_samples": 14
+      }
+    },
+    "playback": {
+      "helper_attempts": 0,
+      "realtime_movie_playback": false,
+      "method": "frame-based inspection and timestamp/duration decoding; known invalid-CWD helper not invoked",
+      "audio_stream": "ffprobe reports stereo AAC at 48000Hz, duration16s",
+      "perceptual_listening": false,
+      "audio_accepted": false
+    },
+    "native_access": "hash bytes only; no source opening, builder account, logs/tests, old reviews or grades consulted"
+  },
+  "construction_appendix": {
+    "basis": "visible flat-geometry construction in supplied diagnostic views only; distinct from whole-film Form",
+    "families": [
+      {
+        "family": "knight",
+        "score": 3,
+        "views": [
+          "knight-181-angle0-neutral.png",
+          "knight-181-angle2-neutral.png",
+          "knight-final-365-angle0-neutral.png"
+        ],
+        "what": "Articulated armored knight, later bareheaded.",
+        "support_join": "Circular pivots explain upper/lower limbs; boots terminate the legs; mail and chest sit beneath helmet. The layered grip and helmet-holding hand remain compressed.",
+        "use": "Pulls with both hands, braces one boot, removes helmet.",
+        "limit": "Two near-frontal views of one pull pose plus one final pose; no reverse body, concealed shoulder/hip construction or full limb trajectories."
+      },
+      {
+        "family": "red",
+        "score": 4,
+        "views": [
+          "red-181-angle0-neutral.png",
+          "red-181-angle2-neutral.png"
+        ],
+        "what": "Winged dragon with hinged lower jaw.",
+        "support_join": "Neck flows into torso, wings and legs have readable attachments, teeth follow mouth edges.",
+        "use": "Opens mouth and supplies the opposing surface for the knight brace.",
+        "limit": "Near-frontal pair at one pose; far-side anatomy, jaw hinge depth and loaded brace contacts remain unverified."
+      },
+      {
+        "family": "blue",
+        "score": 4,
+        "views": [
+          "blue-365-angle0-neutral.png",
+          "blue-365-angle2-neutral.png"
+        ],
+        "what": "Second dragon with gold curl/crown-like ornament and shield in its mouth.",
+        "support_join": "Same coherent head-neck-body-wing system; shield is visibly between jaw edges.",
+        "use": "Arrives and presents the mouth obstruction.",
+        "limit": "One late pose; no isolated shield backing/grip, concealed mouth interior or entrance motion proof."
+      },
+      {
+        "family": "grips-and-brace",
+        "score": 3,
+        "views": [
+          "grips-and-brace-181-angle0-neutral.png"
+        ],
+        "what": "Two graphic hands around a shaft, boot against lower mouth.",
+        "support_join": "C-shaped palms give a wrap cue; the boot/lip meeting reads as the brace. Thick contours and overlapped limb strips compress finger/shaft and sole/lip separation.",
+        "use": "Hand pull against a foot brace.",
+        "limit": "Single angle and instant; contact pressure, hidden fingers, exact nonintersection and sliding over time are not established."
+      },
+      {
+        "family": "gate-and-ground",
+        "score": 3,
+        "views": [
+          "gate-and-ground-64-angle0-neutral.png"
+        ],
+        "what": "Castle gateway, narrow ground line and flowers.",
+        "support_join": "Tower walls meet the ground; arch and horizontal gate fittings explain the opening in this graphic medium.",
+        "use": "Environmental anchoring and scale.",
+        "limit": "Partial environment close view, no rear structure; this is not the entire page/frame/marginalia assembly."
+      },
+      {
+        "family": "sword-and-scabbard",
+        "score": 3,
+        "views": [
+          "sword-and-scabbard-64-angle0-neutral.png"
+        ],
+        "what": "Sword with crossguard/pommel and a separate tapering scabbard.",
+        "support_join": "Guard crosses the grip and blade; scabbard outline explains a container.",
+        "use": "Drawn and then set down, freeing the hands.",
+        "limit": "Diagnostic crop truncates blade; no isolated suspension, blade seating or handoff trajectory."
+      },
+      {
+        "family": "breath",
+        "score": 3,
+        "views": [
+          "breath-278-angle0-neutral.png"
+        ],
+        "what": "A curled breath/smoke stroke.",
+        "support_join": "One continuous curved graphic path; slight angular turns are visible at this enlarged diagnostic scale.",
+        "use": "Drifts from dragon toward the knight as a release/reaction cue.",
+        "limit": "Single isolated state; attachment/emission timing comes only from movie frames, not this image; not evidence for both smoke roots in every state."
+      }
+    ],
+    "minimum_among_scored_groups": 3,
+    "whole_scene_minimum": null,
+    "weakest3": [
+      "knight",
+      "grips-and-brace",
+      "sword-and-scabbard"
+    ],
+    "weakest3_tie_note": "All scored3; gate-and-ground and breath also score3. Selected three are most relevant to the story contact/equipment action, not uniquely lowest numerical values."
+  },
+  "remaining_gaps": [
+    "No demonstrated basis for 5 on any axis; all-five target is not met. No average or cross-axis cap was used.",
+    "Visible contour/contact hierarchy around hands, shaft, boot/lip and equipment/leg crossings remains below the strongest graphic exemplars.",
+    "The supplied fractional f249.75 witness (10.364583s under the packet frame convention) retains crowded lance/forearm/scabbard/thigh layering. It is not one of the 384 integer movie frames and cannot be dismissed by clean integer samples. The image establishes a local overlap ambiguity, not an independently measured penetration depth or a diagnosis of its source.",
+    "All 49 native root groups have at most partial grouped or contextual coverage; none receives hidden-anatomy or continuous-motion certification. No all-scene minimum is inferable from the seven scored diagnostic subjects.",
+    "All384 movie frames were inspected in contact sheets, with 26 full-resolution key images and 48 enlarged dense frames. Other frames were not all individually opened at native resolution. Occluded geometry and subframe intervals outside the single witness remain unverified.",
+    "No full-rate perceptual playback or listening acceptance. Audio presence/format is verified, not loudness, intelligibility, synchronization or dramatic effectiveness.",
+    "References were inspected as actual images and timestamped animated-frame timelines, not full-rate perceptual browser playback. Temporal comparative findings are correspondingly frame-based."
+  ],
+  "future_discussion": [
+    "Discuss whether the final patient reads immediately as royal and whether the shield obstruction needs a stronger visual setup; the dental/customer joke is already inferable without a title.",
+    "Discuss a contour hierarchy pass for contacts while retaining flat manuscript geometry: separate sole/lip, fingers/shaft and equipment/limb crossings rather than adding realism.",
+    "Discuss whether varied scale marks and edge accents could increase surface specificity while preserving the original Workbench FLAT palette.",
+    "For a future construction audit, obtain isolated views for currently unexposed roots and poses around changes of contact, including fractional times. Keep that audit separate from the visible-film score.",
+    "If a later playback/listening review is commissioned, use a working explicit directory and review rhythm, sound and sync directly. No repairs are commissioned by this verdict."
+  ]
+}

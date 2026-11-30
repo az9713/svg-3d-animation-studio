@@ -1,0 +1,70 @@
+{
+  "native_sha256": "497ba8a62b2d7ce03f8670743c6fa37bbf64e061b4db375d7bf2001464348301",
+  "actual_grazing_controls": [
+    {
+      "frame": 135,
+      "source_actual_mesh": "Cleaner coat button.001",
+      "target_actual_mesh": "Mirror bronze upright.001",
+      "source_evaluated_vertex_index": 0,
+      "actual_world_vertex_m": [
+        0.6697149276733398,
+        -2.026069164276123,
+        1.269760012626648
+      ],
+      "old_single_ray_parity_inside": true,
+      "old_ray_hits_world_m": [
+        [
+          1.1433515548706055,
+          -1.8759263753890991,
+          1.5600992441177368
+        ],
+        [
+          1.1433583498001099,
+          -1.8759242296218872,
+          1.5601032972335815
+        ],
+        [
+          1.1534464359283447,
+          -1.872726321220398,
+          1.5662871599197388
+        ]
+      ],
+      "new_double_precision_winding_number": 1.4908850069360234e-17,
+      "new_inside": false
+    },
+    {
+      "frame": 136,
+      "source_actual_mesh": "Cleaner cap visor",
+      "target_actual_mesh": "Mirror bronze upright.001",
+      "source_evaluated_vertex_index": 0,
+      "actual_world_vertex_m": [
+        0.6849275827407837,
+        -2.1217164993286133,
+        2.3244800567626953
+      ],
+      "old_single_ray_parity_inside": true,
+      "old_ray_hits_world_m": [
+        [
+          1.4875973463058472,
+          -1.8672702312469482,
+          2.816516637802124
+        ],
+        [
+          1.5146377086639404,
+          -1.8586984872817993,
+          2.833092212677002
+        ],
+        [
+          1.5146459341049194,
+          -1.8586958646774292,
+          2.833097219467163
+        ]
+      ],
+      "new_double_precision_winding_number": 2.3467634368437407e-18,
+      "new_inside": false
+    }
+  ],
+  "closed_cube_center_inside": true,
+  "closed_cube_exterior_outside": true,
+  "scope": "Same actual evaluated mesh vertices that the497b full instrument misclassified. No geometry was moved or hidden. BVH triangle crossing remains unchanged; only the unreliable single stepped-ray containment is replaced by a signed solid-angle winding integral over actual triangles. Existing2micrometre boundary precision is retained; no physical clearance threshold is loosened."
+}

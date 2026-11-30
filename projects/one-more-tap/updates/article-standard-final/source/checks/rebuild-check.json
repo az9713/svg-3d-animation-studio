@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "isolated_rebuild": true,
+  "comparison": "Mesh coordinates and oriented face cycles canonicalized independently of polygon enumeration; positions rounded to one micrometre. Material assignments and values, hierarchy, nine sampled world poses, camera scale, rendering engine, samples and dimensions.",
+  "scenes": [
+    {
+      "file": "One More Tap.blend",
+      "semantic_sha256": "d22cbf65fdc27da863157dc2941946e6dc79d677d8b574e6c573e8c13ab0c17c",
+      "objects": 197
+    },
+    {
+      "file": "One More Tap.blend",
+      "semantic_sha256": "d22cbf65fdc27da863157dc2941946e6dc79d677d8b574e6c573e8c13ab0c17c",
+      "objects": 197
+    }
+  ]
+}

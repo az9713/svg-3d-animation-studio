@@ -1,0 +1,2512 @@
+{
+  "total": 269,
+  "summary": {
+    "stage-context-sky-sun": {
+      "count": 2,
+      "types": {
+        "MESH": 2
+      }
+    },
+    "bell": {
+      "count": 26,
+      "types": {
+        "MESH": 25,
+        "EMPTY": 1
+      }
+    },
+    "Pip": {
+      "count": 38,
+      "types": {
+        "CURVE": 3,
+        "MESH": 29,
+        "EMPTY": 6
+      }
+    },
+    "Dot": {
+      "count": 38,
+      "types": {
+        "CURVE": 3,
+        "MESH": 29,
+        "EMPTY": 6
+      }
+    },
+    "Kit": {
+      "count": 38,
+      "types": {
+        "CURVE": 3,
+        "MESH": 29,
+        "EMPTY": 6
+      }
+    },
+    "Captain": {
+      "count": 38,
+      "types": {
+        "CURVE": 3,
+        "MESH": 29,
+        "EMPTY": 6
+      }
+    },
+    "seesaw-retained": {
+      "count": 33,
+      "types": {
+        "MESH": 32,
+        "EMPTY": 1
+      }
+    },
+    "nonphysical-camera-light": {
+      "count": 4,
+      "types": {
+        "LIGHT": 3,
+        "CAMERA": 1
+      }
+    },
+    "polar-stage": {
+      "count": 52,
+      "types": {
+        "MESH": 52
+      }
+    }
+  },
+  "families": {
+    "stage-context-sky-sun": [
+      {
+        "inventory_index": 1,
+        "name": "Apricot sky",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 135,
+        "name": "Low winter sun",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      }
+    ],
+    "bell": [
+      {
+        "inventory_index": 2,
+        "name": "Bell mast",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 17,
+        "name": "Brass clapper",
+        "type": "MESH",
+        "parent": "Hinged bell striker",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 20,
+        "name": "Cantilever",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 95,
+        "name": "Hanger link",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 96,
+        "name": "Harbor bell",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 97,
+        "name": "Hinged bell striker",
+        "type": "EMPTY",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 136,
+        "name": "Mast brace",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 137,
+        "name": "Painted signal stripe",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 138,
+        "name": "Painted signal stripe.001",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 139,
+        "name": "Painted signal stripe.002",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 140,
+        "name": "Painted signal stripe.003",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 141,
+        "name": "Painted signal stripe.004",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 178,
+        "name": "R3 bell crown eye",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 179,
+        "name": "R3 crown clevis cross-pin",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 200,
+        "name": "R3 hanger clevis cheek",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 201,
+        "name": "R3 hanger clevis cheek.001",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 202,
+        "name": "R3 independent clapper pivot",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 203,
+        "name": "R3 internal clapper bearing ear",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 204,
+        "name": "R3 internal clapper bearing ear.001",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 211,
+        "name": "R3 mast anchor pin",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 212,
+        "name": "R3 mast anchor pin.001",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 213,
+        "name": "R3 mast anchor pin.002",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 214,
+        "name": "R3 mast anchor pin.003",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 215,
+        "name": "R3 mast load socket",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 261,
+        "name": "Signal finial",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 263,
+        "name": "Striker stem",
+        "type": "MESH",
+        "parent": "Hinged bell striker",
+        "collections": [
+          "Scene Collection"
+        ]
+      }
+    ],
+    "Pip": [
+      {
+        "inventory_index": 3,
+        "name": "Bill parting line",
+        "type": "CURVE",
+        "parent": "Pip hesitant head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 7,
+        "name": "Black bead eye",
+        "type": "MESH",
+        "parent": "Pip hesitant head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 8,
+        "name": "Black bead eye.001",
+        "type": "MESH",
+        "parent": "Pip hesitant head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 48,
+        "name": "Carved brow 0",
+        "type": "CURVE",
+        "parent": "Pip hesitant head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 49,
+        "name": "Carved brow 0.001",
+        "type": "CURVE",
+        "parent": "Pip hesitant head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 56,
+        "name": "Catchlight",
+        "type": "MESH",
+        "parent": "Pip hesitant head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 57,
+        "name": "Catchlight.001",
+        "type": "MESH",
+        "parent": "Pip hesitant head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 98,
+        "name": "Ivory face patch",
+        "type": "MESH",
+        "parent": "Pip hesitant head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 99,
+        "name": "Ivory face patch.001",
+        "type": "MESH",
+        "parent": "Pip hesitant head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 143,
+        "name": "Pip / apron",
+        "type": "MESH",
+        "parent": "Pip painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 144,
+        "name": "Pip / collar",
+        "type": "MESH",
+        "parent": "Pip painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 145,
+        "name": "Pip / scarf",
+        "type": "MESH",
+        "parent": "Pip painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 146,
+        "name": "Pip / star",
+        "type": "MESH",
+        "parent": "Pip painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 147,
+        "name": "Pip / tail",
+        "type": "MESH",
+        "parent": "Pip painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 148,
+        "name": "Pip R3 continuous shoulder paddle -1",
+        "type": "MESH",
+        "parent": "Pip flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 149,
+        "name": "Pip R3 continuous shoulder paddle 1",
+        "type": "MESH",
+        "parent": "Pip flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 150,
+        "name": "Pip R3 flipper edge lobe -1 0",
+        "type": "MESH",
+        "parent": "Pip flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 151,
+        "name": "Pip R3 flipper edge lobe -1 1",
+        "type": "MESH",
+        "parent": "Pip flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 152,
+        "name": "Pip R3 flipper edge lobe -1 2",
+        "type": "MESH",
+        "parent": "Pip flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 153,
+        "name": "Pip R3 flipper edge lobe 1 0",
+        "type": "MESH",
+        "parent": "Pip flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 154,
+        "name": "Pip R3 flipper edge lobe 1 1",
+        "type": "MESH",
+        "parent": "Pip flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 155,
+        "name": "Pip R3 flipper edge lobe 1 2",
+        "type": "MESH",
+        "parent": "Pip flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 156,
+        "name": "Pip R3 rooted bill bridge",
+        "type": "MESH",
+        "parent": "Pip hesitant head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 157,
+        "name": "Pip R3 rump tail saddle",
+        "type": "MESH",
+        "parent": "Pip torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 158,
+        "name": "Pip R3 tail fan -1",
+        "type": "MESH",
+        "parent": "Pip torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 159,
+        "name": "Pip R3 tail fan 0",
+        "type": "MESH",
+        "parent": "Pip torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 160,
+        "name": "Pip R3 tail fan 1",
+        "type": "MESH",
+        "parent": "Pip torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 161,
+        "name": "Pip carved mandarin bill",
+        "type": "MESH",
+        "parent": "Pip hesitant head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 162,
+        "name": "Pip flipper shoulder",
+        "type": "EMPTY",
+        "parent": "Pip torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 163,
+        "name": "Pip flipper shoulder.001",
+        "type": "EMPTY",
+        "parent": "Pip torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 164,
+        "name": "Pip hesitant head",
+        "type": "EMPTY",
+        "parent": "Pip torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 165,
+        "name": "Pip painted bib",
+        "type": "EMPTY",
+        "parent": "Pip torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 166,
+        "name": "Pip round head",
+        "type": "MESH",
+        "parent": "Pip hesitant head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 167,
+        "name": "Pip silhouette",
+        "type": "MESH",
+        "parent": "Pip torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 168,
+        "name": "Pip support",
+        "type": "EMPTY",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 169,
+        "name": "Pip torso",
+        "type": "EMPTY",
+        "parent": "Pip support",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 170,
+        "name": "Planted webbed foot",
+        "type": "MESH",
+        "parent": "Pip support",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 171,
+        "name": "Planted webbed foot.001",
+        "type": "MESH",
+        "parent": "Pip support",
+        "collections": [
+          "Scene Collection"
+        ]
+      }
+    ],
+    "Dot": [
+      {
+        "inventory_index": 4,
+        "name": "Bill parting line.001",
+        "type": "CURVE",
+        "parent": "Dot watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 9,
+        "name": "Black bead eye.002",
+        "type": "MESH",
+        "parent": "Dot watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 10,
+        "name": "Black bead eye.003",
+        "type": "MESH",
+        "parent": "Dot watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 50,
+        "name": "Carved brow 1",
+        "type": "CURVE",
+        "parent": "Dot watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 51,
+        "name": "Carved brow 1.001",
+        "type": "CURVE",
+        "parent": "Dot watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 58,
+        "name": "Catchlight.002",
+        "type": "MESH",
+        "parent": "Dot watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 59,
+        "name": "Catchlight.003",
+        "type": "MESH",
+        "parent": "Dot watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 64,
+        "name": "Dot / apron",
+        "type": "MESH",
+        "parent": "Dot painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 65,
+        "name": "Dot / collar",
+        "type": "MESH",
+        "parent": "Dot painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 66,
+        "name": "Dot / scarf",
+        "type": "MESH",
+        "parent": "Dot painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 67,
+        "name": "Dot / star",
+        "type": "MESH",
+        "parent": "Dot painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 68,
+        "name": "Dot / tail",
+        "type": "MESH",
+        "parent": "Dot painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 69,
+        "name": "Dot R3 continuous shoulder paddle -1",
+        "type": "MESH",
+        "parent": "Dot flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 70,
+        "name": "Dot R3 continuous shoulder paddle 1",
+        "type": "MESH",
+        "parent": "Dot flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 71,
+        "name": "Dot R3 flipper edge lobe -1 0",
+        "type": "MESH",
+        "parent": "Dot flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 72,
+        "name": "Dot R3 flipper edge lobe -1 1",
+        "type": "MESH",
+        "parent": "Dot flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 73,
+        "name": "Dot R3 flipper edge lobe -1 2",
+        "type": "MESH",
+        "parent": "Dot flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 74,
+        "name": "Dot R3 flipper edge lobe 1 0",
+        "type": "MESH",
+        "parent": "Dot flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 75,
+        "name": "Dot R3 flipper edge lobe 1 1",
+        "type": "MESH",
+        "parent": "Dot flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 76,
+        "name": "Dot R3 flipper edge lobe 1 2",
+        "type": "MESH",
+        "parent": "Dot flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 77,
+        "name": "Dot R3 rooted bill bridge",
+        "type": "MESH",
+        "parent": "Dot watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 78,
+        "name": "Dot R3 rump tail saddle",
+        "type": "MESH",
+        "parent": "Dot torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 79,
+        "name": "Dot R3 tail fan -1",
+        "type": "MESH",
+        "parent": "Dot torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 80,
+        "name": "Dot R3 tail fan 0",
+        "type": "MESH",
+        "parent": "Dot torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 81,
+        "name": "Dot R3 tail fan 1",
+        "type": "MESH",
+        "parent": "Dot torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 82,
+        "name": "Dot carved mandarin bill",
+        "type": "MESH",
+        "parent": "Dot watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 83,
+        "name": "Dot flipper shoulder",
+        "type": "EMPTY",
+        "parent": "Dot torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 84,
+        "name": "Dot flipper shoulder.001",
+        "type": "EMPTY",
+        "parent": "Dot torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 85,
+        "name": "Dot painted bib",
+        "type": "EMPTY",
+        "parent": "Dot torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 86,
+        "name": "Dot round head",
+        "type": "MESH",
+        "parent": "Dot watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 87,
+        "name": "Dot silhouette",
+        "type": "MESH",
+        "parent": "Dot torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 88,
+        "name": "Dot support",
+        "type": "EMPTY",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 89,
+        "name": "Dot torso",
+        "type": "EMPTY",
+        "parent": "Dot support",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 90,
+        "name": "Dot watchful head",
+        "type": "EMPTY",
+        "parent": "Dot torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 100,
+        "name": "Ivory face patch.002",
+        "type": "MESH",
+        "parent": "Dot watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 101,
+        "name": "Ivory face patch.003",
+        "type": "MESH",
+        "parent": "Dot watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 172,
+        "name": "Planted webbed foot.002",
+        "type": "MESH",
+        "parent": "Dot support",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 173,
+        "name": "Planted webbed foot.003",
+        "type": "MESH",
+        "parent": "Dot support",
+        "collections": [
+          "Scene Collection"
+        ]
+      }
+    ],
+    "Kit": [
+      {
+        "inventory_index": 5,
+        "name": "Bill parting line.002",
+        "type": "CURVE",
+        "parent": "Kit determined head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 11,
+        "name": "Black bead eye.004",
+        "type": "MESH",
+        "parent": "Kit determined head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 12,
+        "name": "Black bead eye.005",
+        "type": "MESH",
+        "parent": "Kit determined head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 52,
+        "name": "Carved brow 2",
+        "type": "CURVE",
+        "parent": "Kit determined head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 53,
+        "name": "Carved brow 2.001",
+        "type": "CURVE",
+        "parent": "Kit determined head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 60,
+        "name": "Catchlight.004",
+        "type": "MESH",
+        "parent": "Kit determined head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 61,
+        "name": "Catchlight.005",
+        "type": "MESH",
+        "parent": "Kit determined head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 102,
+        "name": "Ivory face patch.004",
+        "type": "MESH",
+        "parent": "Kit determined head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 103,
+        "name": "Ivory face patch.005",
+        "type": "MESH",
+        "parent": "Kit determined head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 106,
+        "name": "Kit / apron",
+        "type": "MESH",
+        "parent": "Kit painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 107,
+        "name": "Kit / collar",
+        "type": "MESH",
+        "parent": "Kit painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 108,
+        "name": "Kit / scarf",
+        "type": "MESH",
+        "parent": "Kit painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 109,
+        "name": "Kit / star",
+        "type": "MESH",
+        "parent": "Kit painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 110,
+        "name": "Kit / tail",
+        "type": "MESH",
+        "parent": "Kit painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 111,
+        "name": "Kit R3 continuous shoulder paddle -1",
+        "type": "MESH",
+        "parent": "Kit flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 112,
+        "name": "Kit R3 continuous shoulder paddle 1",
+        "type": "MESH",
+        "parent": "Kit flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 113,
+        "name": "Kit R3 flipper edge lobe -1 0",
+        "type": "MESH",
+        "parent": "Kit flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 114,
+        "name": "Kit R3 flipper edge lobe -1 1",
+        "type": "MESH",
+        "parent": "Kit flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 115,
+        "name": "Kit R3 flipper edge lobe -1 2",
+        "type": "MESH",
+        "parent": "Kit flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 116,
+        "name": "Kit R3 flipper edge lobe 1 0",
+        "type": "MESH",
+        "parent": "Kit flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 117,
+        "name": "Kit R3 flipper edge lobe 1 1",
+        "type": "MESH",
+        "parent": "Kit flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 118,
+        "name": "Kit R3 flipper edge lobe 1 2",
+        "type": "MESH",
+        "parent": "Kit flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 119,
+        "name": "Kit R3 rooted bill bridge",
+        "type": "MESH",
+        "parent": "Kit determined head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 120,
+        "name": "Kit R3 rump tail saddle",
+        "type": "MESH",
+        "parent": "Kit torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 121,
+        "name": "Kit R3 tail fan -1",
+        "type": "MESH",
+        "parent": "Kit torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 122,
+        "name": "Kit R3 tail fan 0",
+        "type": "MESH",
+        "parent": "Kit torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 123,
+        "name": "Kit R3 tail fan 1",
+        "type": "MESH",
+        "parent": "Kit torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 124,
+        "name": "Kit carved mandarin bill",
+        "type": "MESH",
+        "parent": "Kit determined head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 125,
+        "name": "Kit determined head",
+        "type": "EMPTY",
+        "parent": "Kit torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 126,
+        "name": "Kit flipper shoulder",
+        "type": "EMPTY",
+        "parent": "Kit torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 127,
+        "name": "Kit flipper shoulder.001",
+        "type": "EMPTY",
+        "parent": "Kit torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 128,
+        "name": "Kit painted bib",
+        "type": "EMPTY",
+        "parent": "Kit torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 129,
+        "name": "Kit round head",
+        "type": "MESH",
+        "parent": "Kit determined head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 130,
+        "name": "Kit silhouette",
+        "type": "MESH",
+        "parent": "Kit torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 131,
+        "name": "Kit support",
+        "type": "EMPTY",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 132,
+        "name": "Kit torso",
+        "type": "EMPTY",
+        "parent": "Kit support",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 174,
+        "name": "Planted webbed foot.004",
+        "type": "MESH",
+        "parent": "Kit support",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 175,
+        "name": "Planted webbed foot.005",
+        "type": "MESH",
+        "parent": "Kit support",
+        "collections": [
+          "Scene Collection"
+        ]
+      }
+    ],
+    "Captain": [
+      {
+        "inventory_index": 6,
+        "name": "Bill parting line.003",
+        "type": "CURVE",
+        "parent": "Captain watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 13,
+        "name": "Black bead eye.006",
+        "type": "MESH",
+        "parent": "Captain watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 14,
+        "name": "Black bead eye.007",
+        "type": "MESH",
+        "parent": "Captain watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 21,
+        "name": "Captain / apron",
+        "type": "MESH",
+        "parent": "Captain painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 22,
+        "name": "Captain / collar",
+        "type": "MESH",
+        "parent": "Captain painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 23,
+        "name": "Captain / scarf",
+        "type": "MESH",
+        "parent": "Captain painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 24,
+        "name": "Captain / star",
+        "type": "MESH",
+        "parent": "Captain painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 25,
+        "name": "Captain / tail",
+        "type": "MESH",
+        "parent": "Captain painted bib",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 26,
+        "name": "Captain R3 continuous shoulder paddle -1",
+        "type": "MESH",
+        "parent": "Captain flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 27,
+        "name": "Captain R3 continuous shoulder paddle 1",
+        "type": "MESH",
+        "parent": "Captain flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 28,
+        "name": "Captain R3 flipper edge lobe -1 0",
+        "type": "MESH",
+        "parent": "Captain flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 29,
+        "name": "Captain R3 flipper edge lobe -1 1",
+        "type": "MESH",
+        "parent": "Captain flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 30,
+        "name": "Captain R3 flipper edge lobe -1 2",
+        "type": "MESH",
+        "parent": "Captain flipper shoulder",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 31,
+        "name": "Captain R3 flipper edge lobe 1 0",
+        "type": "MESH",
+        "parent": "Captain flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 32,
+        "name": "Captain R3 flipper edge lobe 1 1",
+        "type": "MESH",
+        "parent": "Captain flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 33,
+        "name": "Captain R3 flipper edge lobe 1 2",
+        "type": "MESH",
+        "parent": "Captain flipper shoulder.001",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 34,
+        "name": "Captain R3 rooted bill bridge",
+        "type": "MESH",
+        "parent": "Captain watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 35,
+        "name": "Captain R3 rump tail saddle",
+        "type": "MESH",
+        "parent": "Captain torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 36,
+        "name": "Captain R3 tail fan -1",
+        "type": "MESH",
+        "parent": "Captain torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 37,
+        "name": "Captain R3 tail fan 0",
+        "type": "MESH",
+        "parent": "Captain torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 38,
+        "name": "Captain R3 tail fan 1",
+        "type": "MESH",
+        "parent": "Captain torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 39,
+        "name": "Captain carved mandarin bill",
+        "type": "MESH",
+        "parent": "Captain watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 40,
+        "name": "Captain flipper shoulder",
+        "type": "EMPTY",
+        "parent": "Captain torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 41,
+        "name": "Captain flipper shoulder.001",
+        "type": "EMPTY",
+        "parent": "Captain torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 42,
+        "name": "Captain painted bib",
+        "type": "EMPTY",
+        "parent": "Captain torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 43,
+        "name": "Captain round head",
+        "type": "MESH",
+        "parent": "Captain watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 44,
+        "name": "Captain silhouette",
+        "type": "MESH",
+        "parent": "Captain torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 45,
+        "name": "Captain support",
+        "type": "EMPTY",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 46,
+        "name": "Captain torso",
+        "type": "EMPTY",
+        "parent": "Captain support",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 47,
+        "name": "Captain watchful head",
+        "type": "EMPTY",
+        "parent": "Captain torso",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 54,
+        "name": "Carved brow 3",
+        "type": "CURVE",
+        "parent": "Captain watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 55,
+        "name": "Carved brow 3.001",
+        "type": "CURVE",
+        "parent": "Captain watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 62,
+        "name": "Catchlight.006",
+        "type": "MESH",
+        "parent": "Captain watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 63,
+        "name": "Catchlight.007",
+        "type": "MESH",
+        "parent": "Captain watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 104,
+        "name": "Ivory face patch.006",
+        "type": "MESH",
+        "parent": "Captain watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 105,
+        "name": "Ivory face patch.007",
+        "type": "MESH",
+        "parent": "Captain watchful head",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 176,
+        "name": "Planted webbed foot.006",
+        "type": "MESH",
+        "parent": "Captain support",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 177,
+        "name": "Planted webbed foot.007",
+        "type": "MESH",
+        "parent": "Captain support",
+        "collections": [
+          "Scene Collection"
+        ]
+      }
+    ],
+    "seesaw-retained": [
+      {
+        "inventory_index": 15,
+        "name": "Brass axle cap",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 16,
+        "name": "Brass axle cap.001",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 18,
+        "name": "Brass edge binding",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 19,
+        "name": "Brass edge binding.001",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 91,
+        "name": "Fixed stop block",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 92,
+        "name": "Fixed stop block.001",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 241,
+        "name": "Recessed deck rivet",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 242,
+        "name": "Recessed deck rivet.001",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 243,
+        "name": "Recessed deck rivet.002",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 244,
+        "name": "Recessed deck rivet.003",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 245,
+        "name": "Recessed deck rivet.004",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 246,
+        "name": "Recessed deck rivet.005",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 247,
+        "name": "Recessed deck rivet.006",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 248,
+        "name": "Recessed deck rivet.007",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 249,
+        "name": "Recessed deck rivet.008",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 250,
+        "name": "Recessed deck rivet.009",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 251,
+        "name": "Recessed deck rivet.010",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 252,
+        "name": "Recessed deck rivet.011",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 253,
+        "name": "Recessed deck rivet.012",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 254,
+        "name": "Recessed deck rivet.013",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 255,
+        "name": "Recessed deck rivet.014",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 256,
+        "name": "Recessed deck rivet.015",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 257,
+        "name": "Rigid cedar balance plank",
+        "type": "MESH",
+        "parent": "Seesaw axle",
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 258,
+        "name": "Rubber end cushion",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 259,
+        "name": "Rubber end cushion.001",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 260,
+        "name": "Seesaw axle",
+        "type": "EMPTY",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 262,
+        "name": "Steel axle",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 264,
+        "name": "Trestle foot",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 265,
+        "name": "Trestle foot.001",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 266,
+        "name": "Trestle leg",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 267,
+        "name": "Trestle leg.001",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 268,
+        "name": "Trestle leg.002",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 269,
+        "name": "Trestle leg.003",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      }
+    ],
+    "nonphysical-camera-light": [
+      {
+        "inventory_index": 93,
+        "name": "Glacier fill",
+        "type": "LIGHT",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 133,
+        "name": "Locked story camera",
+        "type": "CAMERA",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 134,
+        "name": "Low polar sun",
+        "type": "LIGHT",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 142,
+        "name": "Pink rim on feathers",
+        "type": "LIGHT",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      }
+    ],
+    "polar-stage": [
+      {
+        "inventory_index": 94,
+        "name": "Glacier inlet",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 180,
+        "name": "R3 distant saddle",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 181,
+        "name": "R3 distant saddle continuous snow cornice",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 182,
+        "name": "R3 distant saddle structural ice fold 1",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 183,
+        "name": "R3 distant saddle structural ice fold 10",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 184,
+        "name": "R3 distant saddle structural ice fold 4",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 185,
+        "name": "R3 distant saddle structural ice fold 7",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 186,
+        "name": "R3 drift snow cap 0",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 187,
+        "name": "R3 drift snow cap 1",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 188,
+        "name": "R3 drift snow cap 2",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 189,
+        "name": "R3 drift snow cap 3",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 190,
+        "name": "R3 drift snow cap 4",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 191,
+        "name": "R3 drift snow cap 5",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 192,
+        "name": "R3 drift snow cap 6",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 193,
+        "name": "R3 eastern glacier tongue",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 194,
+        "name": "R3 eastern glacier tongue continuous snow cornice",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 195,
+        "name": "R3 eastern glacier tongue structural ice fold 1",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 196,
+        "name": "R3 eastern glacier tongue structural ice fold 10",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 197,
+        "name": "R3 eastern glacier tongue structural ice fold 4",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 198,
+        "name": "R3 eastern glacier tongue structural ice fold 7",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 199,
+        "name": "R3 glacier shelf with carved inlet perimeter",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 205,
+        "name": "R3 left carved polar escarpment",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 206,
+        "name": "R3 left carved polar escarpment continuous snow cornice",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 207,
+        "name": "R3 left carved polar escarpment structural ice fold 1",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 208,
+        "name": "R3 left carved polar escarpment structural ice fold 10",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 209,
+        "name": "R3 left carved polar escarpment structural ice fold 4",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 210,
+        "name": "R3 left carved polar escarpment structural ice fold 7",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 216,
+        "name": "R3 right shouldered ice divide",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 217,
+        "name": "R3 right shouldered ice divide continuous snow cornice",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 218,
+        "name": "R3 right shouldered ice divide structural ice fold 1",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 219,
+        "name": "R3 right shouldered ice divide structural ice fold 10",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 220,
+        "name": "R3 right shouldered ice divide structural ice fold 13",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 221,
+        "name": "R3 right shouldered ice divide structural ice fold 4",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 222,
+        "name": "R3 right shouldered ice divide structural ice fold 7",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 223,
+        "name": "R3 separated drift plate 0",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 224,
+        "name": "R3 separated drift plate 1",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 225,
+        "name": "R3 separated drift plate 2",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 226,
+        "name": "R3 separated drift plate 3",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 227,
+        "name": "R3 separated drift plate 4",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 228,
+        "name": "R3 separated drift plate 5",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 229,
+        "name": "R3 separated drift plate 6",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 230,
+        "name": "R3 supported snow crust",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 231,
+        "name": "R3 western basal ice ledge",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 232,
+        "name": "R3 western basal ice ledge continuous snow cornice",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 233,
+        "name": "R3 western basal ice ledge structural ice fold 1",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 234,
+        "name": "R3 western basal ice ledge structural ice fold 4",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 235,
+        "name": "R3 western basal ice ledge structural ice fold 7",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 236,
+        "name": "R3 western glacier tongue",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 237,
+        "name": "R3 western glacier tongue continuous snow cornice",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 238,
+        "name": "R3 western glacier tongue structural ice fold 1",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 239,
+        "name": "R3 western glacier tongue structural ice fold 4",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      },
+      {
+        "inventory_index": 240,
+        "name": "R3 western glacier tongue structural ice fold 7",
+        "type": "MESH",
+        "parent": null,
+        "collections": [
+          "Scene Collection"
+        ]
+      }
+    ]
+  },
+  "warning": "Name/parent classification organizes image coverage; it is not source inspection, geometry verification or proof each entry is separately visible."
+}

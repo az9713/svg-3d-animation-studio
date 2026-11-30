@@ -1,0 +1,7 @@
+{
+  "control": "Only silver-ray-00 stroke width 3 -> 6 in isolated actual SVG; full build.py --r7-final",
+  "original_svg_sha256": "4be507bbf9997d4374a031f9253ddce51a1775a398692c2a755d03b0b819ed7c",
+  "edited_svg_sha256": "1868a5492067b585d63b7ad65a256d22ca949af4ca04ff2d0e1133263ba07982",
+  "build_exit_code": 0,
+  "candidate_unchanged_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e"
+}

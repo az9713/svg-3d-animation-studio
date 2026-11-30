@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "duration_seconds": 1.3,
+    "text": "A thick coiled marine rope thrown onto a wooden pier bollard, gentle whirling swish then soft heavy rope thump, one action isolated.",
+    "prompt_influence": 0.8
+  },
+  "request_id": null,
+  "sha256": "3354408041b1015e01dfe808e759c6d2feba83fd8131791d151dcb96a290dbf4"
+}

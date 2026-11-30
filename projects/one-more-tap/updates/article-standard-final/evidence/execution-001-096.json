@@ -1,0 +1,23 @@
+{
+  "native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+  "engine": "BLENDER_EEVEE",
+  "cycles_samples": 4096,
+  "eevee_samples": 64,
+  "device": "native EEVEE",
+  "denoiser": "OPENIMAGEDENOISE",
+  "denoising_gpu": false,
+  "denoising_quality": "HIGH",
+  "denoising_prefilter": "ACCURATE",
+  "threads": 4,
+  "persistent_data": false,
+  "animation_operator": true,
+  "size": [
+    1280,
+    720
+  ],
+  "frames": [
+    1,
+    96
+  ],
+  "scope": "Read-only execution of frozen candidate; no saving, model, pose, camera or timing edit."
+}

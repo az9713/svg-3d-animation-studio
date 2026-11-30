@@ -1,0 +1,203 @@
+{
+  "scope": "Failure states remain in the original local workspace; this portable package reproduces the final candidate, not every historical native. Selected negative-control receipts are included.",
+  "controls": [
+    {
+      "retained_folder": "checks/control-028b-native-ik",
+      "natives": [
+        {
+          "path": "checks/control-028b-native-ik/An Ocean Downstairs.blend",
+          "sha256": "028b1614081a8c4ac005a4ad940b4d2f71de3084eff319dd9b392d44334a2b21",
+          "bytes": 15371018
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-497b-full",
+      "natives": [
+        {
+          "path": "checks/control-497b-full/An Ocean Downstairs.blend",
+          "sha256": "497ba8a62b2d7ce03f8670743c6fa37bbf64e061b4db375d7bf2001464348301",
+          "bytes": 9430705
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-520f-expanded",
+      "natives": [
+        {
+          "path": "checks/control-520f-expanded/An Ocean Downstairs.blend",
+          "sha256": "520f5377dbfc3fd7d0f3d8ffdec9af4f922dba59db0dfbcfa2a75157a2c862cf",
+          "bytes": 14493923
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-95e3-restaging",
+      "natives": [
+        {
+          "path": "checks/control-95e3-restaging/An Ocean Downstairs.blend",
+          "sha256": "95e35c351c7a1bc11fb412f765375d76e5890c95da3958ae7ff3eabbf49ce464",
+          "bytes": 15443811
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-anatomy-2e40",
+      "natives": [
+        {
+          "path": "checks/control-anatomy-2e40/An Ocean Downstairs.blend",
+          "sha256": "2e407e08fbba1fdfcc23f3ecc65685ba081020ff963a0bc5e596d542deed6c69",
+          "bytes": 7302354
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-anatomy-4ee2",
+      "natives": [
+        {
+          "path": "checks/control-anatomy-4ee2/An Ocean Downstairs.blend",
+          "sha256": "4ee2c5eaf451bd0db486a29fcce7f3ea0b709fd66107e6d6fa6ddb871653a42e",
+          "bytes": 9152317
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-anatomy-5e27",
+      "natives": [
+        {
+          "path": "checks/control-anatomy-5e27/An Ocean Downstairs.blend",
+          "sha256": "5e27533f78c2e4161507c5db5619a03565980e96883c58cb4ae2d67cc9c05444",
+          "bytes": 7272686
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-anatomy-6990",
+      "natives": [
+        {
+          "path": "checks/control-anatomy-6990/An Ocean Downstairs.blend",
+          "sha256": "6990fb186fc74b638593b38ee9fcb6a830e5bb613ad8ac559052151658a3e371",
+          "bytes": 6997881
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-anatomy-77b9",
+      "natives": [
+        {
+          "path": "checks/control-anatomy-77b9/An Ocean Downstairs.blend",
+          "sha256": "77b90d423f4e7bc143c07e1addd444bd7063d7ffcfd688250cd2eba10334859c",
+          "bytes": 9275001
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-anatomy-7b4b",
+      "natives": [
+        {
+          "path": "checks/control-anatomy-7b4b/An Ocean Downstairs.blend",
+          "sha256": "7b4ba45dd7fe0035654e227dfccde1b912b5e1ecd3ff237610aa89e44199bf64",
+          "bytes": 7046244
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-anatomy-88f8",
+      "natives": [
+        {
+          "path": "checks/control-anatomy-88f8/An Ocean Downstairs.blend",
+          "sha256": "88f8350ef2a130604b51b22b68a766c3771966faeea84a1f1b3fc9da5d419f2f",
+          "bytes": 7243415
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-anatomy-910b",
+      "natives": [
+        {
+          "path": "checks/control-anatomy-910b/An Ocean Downstairs.blend",
+          "sha256": "910b75220a811178012eefd240507a5974c17102b34df1b90c6a386c1ba8cfff",
+          "bytes": 6965095
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-anatomy-c12",
+      "natives": [
+        {
+          "path": "checks/control-anatomy-c12/An Ocean Downstairs.blend",
+          "sha256": "c12e97df9f469ef825ebb2b6609ff834d4c22f06f8025cf58ab141e5db70b17f",
+          "bytes": 6806349
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-grasp-0af1",
+      "natives": [
+        {
+          "path": "checks/control-grasp-0af1/An Ocean Downstairs.blend",
+          "sha256": "0af1dc3ef4c3d3aa0bb784a55a4afeb3bf82d3e5dbc3becd1209913f9fcf42bc",
+          "bytes": 7482244
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-grasp-ab8a",
+      "natives": [
+        {
+          "path": "checks/control-grasp-ab8a/An Ocean Downstairs.blend",
+          "sha256": "ab8a48917d87bdfd48c26c3d5fb41d91aab7996d17590cf5da5a832f545bcc97",
+          "bytes": 9025068
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-grasp-bde0",
+      "natives": [
+        {
+          "path": "checks/control-grasp-bde0/An Ocean Downstairs.blend",
+          "sha256": "bde0e7de3958506d5e6669ee03aa3e4bc200b6c2439ceb6abdef4289511c8d87",
+          "bytes": 7486502
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-grasp-f4e2",
+      "natives": [
+        {
+          "path": "checks/control-grasp-f4e2/An Ocean Downstairs.blend",
+          "sha256": "f4e26561f99dec5c3af2552cd1dfed49b8d6df1a3ad3e618582458cdfa9a1ed5",
+          "bytes": 9118673
+        }
+      ],
+      "included_in_current_repro_package": false
+    },
+    {
+      "retained_folder": "checks/control-r3-before-r4",
+      "natives": [
+        {
+          "path": "checks/control-r3-before-r4/An Ocean Downstairs.blend",
+          "sha256": "29334ea38f31b04bea6d1bf2dffa8bf2e027ef9d7aafb112309a780c307d10d1",
+          "bytes": 4758644
+        }
+      ],
+      "included_in_current_repro_package": false
+    }
+  ]
+}

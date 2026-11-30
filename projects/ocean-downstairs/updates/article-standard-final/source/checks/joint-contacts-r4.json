@@ -1,0 +1,16 @@
+{
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "sample_times": 3441,
+  "actors": [
+    "Guide",
+    "Child 1",
+    "Child 2",
+    "Child 3",
+    "Cleaner",
+    "Girl red coat"
+  ],
+  "scope": "Evaluated actual mesh triangles including modifiers. All left-leg vs right-leg part pairs: thigh/shin/kneecap/shoe; no contralateral exclusions. Thigh/shin/kneecap vs each actual stair, floor and upper-gallery mesh. Shoes additionally test exact triangles against every actual rail post and sloping handrail. Shoe-ground uses the separate all-vertex planted/contact clearance audit to distinguish intended floor support. Intentional same-leg cap/kneecap/ankle/boot joins not tested against themselves. Seated girl actual lower-leg/stocking/shoe contralateral meshes are included; her actual modeled static hip/thigh/knee chain is included. Not all-body self-collision or continuous swept volume.",
+  "contralateral_contacts": [],
+  "leg_terrain_contacts": [],
+  "passed": true
+}

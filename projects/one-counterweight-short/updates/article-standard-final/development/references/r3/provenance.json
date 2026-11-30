@@ -1,0 +1,41 @@
+{
+  "kind": "design-only generated reference",
+  "tool": "built-in image generation",
+  "model_version": "not exposed",
+  "created_utc": "2026-11-29T22:46:25.141139+00:00",
+  "size": [
+    1672,
+    941
+  ],
+  "preview_private_metadata_removed": false,
+  "not_film_footage": true,
+  "not_approved_keyframe": true,
+  "not_physics_certificate": true,
+  "files": [
+    {
+      "path": "references/r3/construction-design-reference.png",
+      "sha256": "078afed12d0627d2bf08587b9e0a4967033d7f5de2add09c19ade11d4a4b1d8b",
+      "bytes": 2162543
+    },
+    {
+      "path": "references/r3/construction-design-reference-preview.jpg",
+      "sha256": "210bbfb08debdf13e5e017d80ccf5cf4ee10bcef15bf8bb18bdff27869de3617",
+      "bytes": 472547
+    },
+    {
+      "path": "references/r3/PROMPT.md",
+      "sha256": "d6f246c2d3ff00da79cde14a0675c7fb06184cd3c8117fdaeac02b7d167a92cb",
+      "bytes": 2946
+    },
+    {
+      "path": "checks/shape-r2c/film-204.png",
+      "sha256": "95ace1bc0d99b087b8f7b7e73f0ff81ad40b79bceb4eea5b624259cbc0c6d7b7",
+      "bytes": 557831
+    }
+  ],
+  "article_reference": {
+    "path": "article-art-direction/pelican.webp",
+    "panel": "RIGHT / With skill",
+    "sha256": "38dceaf22d882dd7e8213656cb3a4aa33971697f1a399935499b7869c752b7e8"
+  }
+}

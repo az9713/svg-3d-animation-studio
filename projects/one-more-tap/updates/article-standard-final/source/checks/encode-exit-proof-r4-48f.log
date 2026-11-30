@@ -1,0 +1,22 @@
+{
+  "artifact": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\exit-native-cpu-r4-48f.mp4",
+  "frame_range": [
+    300,
+    347
+  ],
+  "decoded_frames": 48,
+  "fps": 24,
+  "width": 640,
+  "height": 360,
+  "duration_s": 2.0,
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "cached_mix_excerpt_start_s": 12.458333333333334,
+  "cached_mix_excerpt_duration_s": 2.0,
+  "full_decode_passed": true,
+  "render_backend": "CPU Cycles, 3 threads, 4 samples, film camera",
+  "native_sha256": "d9a162b0af832d6d0773accd749ab87a54d142fbe2d47adb6fb45d07ffc1e737",
+  "video_sha256": "a36039990caf206967d138897c89b482df5a80d6ebf1e0d1f6ca183417c98ee4",
+  "scope": "Exact two-second partial exit proof. Frames308-344 reuse has a render-state equivalence receipt; missing frames rendered from the repaired frozen native. No full-film render.",
+  "render_state_equivalence_receipt": "exit-render-state-equivalence-r4.json"
+}

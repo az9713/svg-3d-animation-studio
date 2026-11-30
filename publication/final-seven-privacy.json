@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "projects": 7,
+  "git_files_scanned": 3322,
+  "git_payload_bytes_scanned": 1103977052,
+  "native_blend_files_decompressed_and_scanned": 28,
+  "compressed_metric_records_scanned": 8831239,
+  "email_contact_literals_found": 0,
+  "python_matrix_operator_literals_preserved": 4,
+  "known_workstation_identities_absent": true,
+  "private_home_paths_and_account_references_absent": true,
+  "credential_signatures_and_literal_key_fields_absent": true,
+  "raster_metadata_removed_by_export": true,
+  "release_member_hashes_verified_separately": true,
+  "scope": "Sanitized exports only. No environment/key files read or exported; original frozen records are unchanged."
+}

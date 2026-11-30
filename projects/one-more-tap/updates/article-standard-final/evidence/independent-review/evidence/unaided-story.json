@@ -1,0 +1,17 @@
+{
+  "recorded_before_reference_images_and_rubric": true,
+  "basis": "All 384 frames freshly decoded from the bound MP4, viewed in sequential 24-frame contact pages; full-size refinement follows. No reference consulted yet.",
+  "visible_plot": "A white-dressed stage performer presents, lowers her arms, and moves into a tight crouch on a black stool. A cut reveals a blue-clad worker below the stage on a ladder, repeatedly moving a hammer-like tool. The performer is shown upright again, then crouches toward a small silver floor fitting and raises a trapdoor. The worker climbs through the opening, turns to face the audience, and performs a brief lifted-knee/tap-like finish alongside her.",
+  "payoff_inference": "The hidden stage worker becomes an onstage partner; a backstage tapping interruption seems to turn into a shared tap routine. This is an inference from the intercut tool action, title, emergence, and lifted-foot ending.",
+  "uncertainty": [
+    "The silver floor object reads as a hatch fitting/knob, but its exact role is not established in the small-frame view.",
+    "I cannot establish a sound-driven joke, rhythmic synchronization, or actual tapping sounds from still frames.",
+    "The hammer action appears under the stage; its exact struck surface and repair purpose are not yet clear.",
+    "The final relationship is welcoming/invitational by pose; precise emotional cause and whether this is a rescue or simply an entrance remain uncertain."
+  ],
+  "visual_concerns_to_check": [
+    "Worker support during ladder-to-deck transfer around frames 323-344.",
+    "Body/seat relationship in performer crouch around 97-132.",
+    "Continuity and hand/tool contact at the below-stage shot, including frame154."
+  ]
+}

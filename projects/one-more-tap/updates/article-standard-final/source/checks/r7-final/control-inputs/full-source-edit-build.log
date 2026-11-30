@@ -1,0 +1,30 @@
+__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r7-svg-edit-control\scripts\build.py:16: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.diffuse_color=(*c,1);m.use_nodes=True;p=m.node_tree.nodes.get('Principled BSDF');p.inputs['Base Color'].default_value=(*c,1);p.inputs['Metallic'].default_value=metal;p.inputs['Roughness'].default_value=rough;return m
+Info: Applied modifier was not first, result may not be as expected
+R5_RECONSTRUCTION_OK [{'actor': 'ADA', 'upper_mesh': 'ADA continuous shoulder elbow anatomy', 'lower_mesh': 'ADA continuous pelvis articulated legs', 'rig': 'ADA anatomical deformation', 'vertices': [14118, 12548], 'functional_parts': ['continuous torso/deltoid/upper arm', 'shared elbow and knee deformation', 'continuous pelvis/seat/crotch', 'tapered wrist and shaped palm', 'offset articulated finger roots', 'opposing thumb saddle', 'fitted sleeveless bodice over continuous shoulder skin']}, {'actor': 'JO', 'upper_mesh': 'JO continuous shoulder elbow anatomy', 'lower_mesh': 'JO continuous pelvis articulated legs', 'rig': 'JO anatomical deformation', 'vertices': [15576, 15088], 'functional_parts': ['continuous torso/deltoid/upper arm', 'shared elbow and knee deformation', 'continuous pelvis/seat/crotch', 'tapered wrist and shaped palm', 'offset articulated finger roots', 'opposing thumb saddle', 'folded collar leaves with physical thickness']}]
+R6_BAKE_PROGRESS 1.0
+R6_BAKE_PROGRESS 126.0
+R6_BAKE_PROGRESS 251.0
+R6_BAKE_PROGRESS 274.5
+R6_BAKE_PROGRESS 290.125
+R6_BAKE_PROGRESS 305.75
+R6_BAKE_PROGRESS 321.375
+R6_BAKE_PROGRESS 337.0
+R6_BAKE_PROGRESS 352.625
+R6_BAKE_PROGRESS 368.25
+R7_WHOLEBODY_BAKE 1.0
+R7_WHOLEBODY_BAKE 151.0
+R7_WHOLEBODY_BAKE 265.125
+R7_WHOLEBODY_BAKE 283.875
+R7_WHOLEBODY_BAKE 302.625
+R7_WHOLEBODY_BAKE 321.375
+R7_WHOLEBODY_BAKE 340.125
+R7_WHOLEBODY_BAKE 358.875
+R7_WHOLEBODY_BAKE 377.625
+Info: No new files have been packed
+Info: Saved as "One More Tap-r7-final.blend"
+R7_FROZEN d7cbeaa81587cf0064789e335db4ab35e1a8f83d38c95b652bcab25affcd6c34 TARGET_FAILURES 10
+BUILD_OK 352
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

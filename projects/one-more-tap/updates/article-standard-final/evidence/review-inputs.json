@@ -1,0 +1,753 @@
+{
+  "scope": "Fresh independent review of exact complete delivered movie and supplied geometry diagnostics. No source, builder account, earlier scores, tests, logs or history supplied. Any uncovered construction stays explicitly unverified.",
+  "film": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\film.mp4",
+    "sha256": "1ce4b6d59ed95e7d70c6b59b8a769ad27b3c91c5162bbfb7d5569e3656b0b9ea",
+    "fps": 24,
+    "frames": 384,
+    "duration_s": 16.0,
+    "size": [
+      1280,
+      720
+    ]
+  },
+  "native": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\One More Tap-r7-final.blend",
+    "sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+    "access": "Hash bytes only; do not inspect source."
+  },
+  "whole_timeline_atlases": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\half-second-sequence.jpg",
+      "sha256": "d9599680d30b98a359bc39cd0062a3a36ff2ca4065da161998e308202f6cc4bc"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\all-frames.jpg",
+      "sha256": "db0cc05c384db19d16081a30a742719dfc41220dd61dcc8f6f05c69f717adf07"
+    }
+  ],
+  "full_size_keyframes": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0001.jpg",
+      "sha256": "2d5d977b20f9d0668c6d28b5de97422c2a0e84b47056bbc90fbe7f457e99539e",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0025.jpg",
+      "sha256": "299267437b151577be3924de58ac5f678c0ba822b3e3ed161736493e1f80d8e0",
+      "frame": 25,
+      "time_s": 1.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0049.jpg",
+      "sha256": "4f0bd5354aa8272772190cf1adb11c1393d04acd3af2e8467a758dd00aa0450b",
+      "frame": 49,
+      "time_s": 2.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0073.jpg",
+      "sha256": "b93a9cf9b1c8df75a4b20137a57813da12c01b5192d5d26f2db8273dc97f195b",
+      "frame": 73,
+      "time_s": 3.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0097.jpg",
+      "sha256": "1e498d1ce0d424b76589e155491381031e758b14bc241b839d584e5a7694aa26",
+      "frame": 97,
+      "time_s": 4.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0121.jpg",
+      "sha256": "256b65300afc56e0c27b9782a8d116d8dfa998bca0d1cc64f33ef81dc8f4f94c",
+      "frame": 121,
+      "time_s": 5.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0140.jpg",
+      "sha256": "4d08a1c9e0d9b9e264e2f3b7657a533f177526cc309e465d26c7719cbf8c7e5c",
+      "frame": 140,
+      "time_s": 5.791666666666667
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0145.jpg",
+      "sha256": "de7d637f125b41ba5dddf76c825b337336076c75325fcc83953f52b0441df1fe",
+      "frame": 145,
+      "time_s": 6.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0154.jpg",
+      "sha256": "137b0d39e3df0800d004789d3b66d65954d8397b1f73744cf8644563c7b323c9",
+      "frame": 154,
+      "time_s": 6.375
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0160.jpg",
+      "sha256": "4f2fc68c911c195d708a20cf985050d89624efff3d3d388b532e0ad2a1558f45",
+      "frame": 160,
+      "time_s": 6.625
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0169.jpg",
+      "sha256": "e78b8ffa121896c8868e91d5701e55cd9a6aca628115e0e13cf909f67e924a07",
+      "frame": 169,
+      "time_s": 7.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0190.jpg",
+      "sha256": "7af0af070cf111c7d41a2313b83e84e381dc373975ec9450b4d1949cc55c25e5",
+      "frame": 190,
+      "time_s": 7.875
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0193.jpg",
+      "sha256": "ca4096917271a0b442024ae8815f9b062212e0dcb48a54f9dd9f8463bd4cffe2",
+      "frame": 193,
+      "time_s": 8.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0217.jpg",
+      "sha256": "554d58e943ff2fe4a16deb7f1b4d4ba10179fb2c67cd820f23923a967bc23c77",
+      "frame": 217,
+      "time_s": 9.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0240.jpg",
+      "sha256": "cb295ab7a65ab130289994a88fc71e6f960738402561749a2ef012e0185ee3d8",
+      "frame": 240,
+      "time_s": 9.958333333333334
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0241.jpg",
+      "sha256": "1c50284ba4a24e376a92af1f37b15a90e349e15d40b857c34cd78c53b8baf2b3",
+      "frame": 241,
+      "time_s": 10.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0260.jpg",
+      "sha256": "09e610b0ff349cc6727bab23a59a082e2bf1655d0a2ab1af38da41873cff8156",
+      "frame": 260,
+      "time_s": 10.791666666666666
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0265.jpg",
+      "sha256": "9c3ed4738dc60c8867a4f7f72c8cea07eaaaa21a96f6c2cc838b9f007fa7b33f",
+      "frame": 265,
+      "time_s": 11.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0289.jpg",
+      "sha256": "78048ed9848e0e9a3c9437a6f43d273ce2f155620565c289795ea25754c543d1",
+      "frame": 289,
+      "time_s": 12.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0305.jpg",
+      "sha256": "7d1d38544ff8594a38278daa5ce9882facc6d9bede777c6a1bf9ef7dbf569d4e",
+      "frame": 305,
+      "time_s": 12.666666666666666
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0313.jpg",
+      "sha256": "ce2e9a78d5432462d4b13ec502aaf1497c437d7b40b5d7da9e0800f63f1f4188",
+      "frame": 313,
+      "time_s": 13.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0316.jpg",
+      "sha256": "556ba88042465ef1573f8dd88fd160944eb3542aafae12e679167daaed41234f",
+      "frame": 316,
+      "time_s": 13.125
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0330.jpg",
+      "sha256": "5c44bb3624d5d70a0e1a3bf49871b9626e3c722ea44f5f44b87695007d1a8bc2",
+      "frame": 330,
+      "time_s": 13.708333333333334
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0337.jpg",
+      "sha256": "2609db314517ff7732c5cea4140182af595a9802133bbce32ac4d7148336b5ad",
+      "frame": 337,
+      "time_s": 14.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0344.jpg",
+      "sha256": "a01a2600578091d1528e443fcb9957f7dacd3377fbefcac8797abddca19fa1f4",
+      "frame": 344,
+      "time_s": 14.291666666666666
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0352.jpg",
+      "sha256": "678083aafa3b325f794f6009da7d8f067455c949de0057fdcffaeb2a6f16eb8a",
+      "frame": 352,
+      "time_s": 14.625
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0361.jpg",
+      "sha256": "515180964420f5a6c9817d672fc90aee11f49d733a6a546ef8001ea815feb533",
+      "frame": 361,
+      "time_s": 15.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0378.jpg",
+      "sha256": "f4f495cbf65d09d9fc5196d85ce91e44d442cfe873ec0ec09451c8ebc9ee31d5",
+      "frame": 378,
+      "time_s": 15.708333333333334
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\frames\\frame-0384.jpg",
+      "sha256": "b8b8b71530151fe5be8025bf9f0fc2cef51d5c14675eb1c57fad7ec42d880498",
+      "frame": 384,
+      "time_s": 15.958333333333334
+    }
+  ],
+  "neutral_geometry_renders": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-front.png",
+      "sha256": "3d14f5764ec916e192019e4c95a65d352e76859fd17b81dd3098f25337f5bbd7",
+      "family": "ADA",
+      "view": "ada-family-front",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-side.png",
+      "sha256": "9a21c6fdfb72161c81e034c3dd9e42bd565344bf8306ffecbabbc9ba64df2b42",
+      "family": "ADA",
+      "view": "ada-family-side",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-rear.png",
+      "sha256": "919294ede0f991536881395881d24f869f21da735620649b330e95e8bf9814f4",
+      "family": "ADA",
+      "view": "ada-family-rear",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-three-quarter.png",
+      "sha256": "83d1e6e1b985806626908537916fc9d913da4eb61800516fd769c52dc7d8ef3f",
+      "family": "ADA",
+      "view": "ada-family-three-quarter",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-shoulder-join.png",
+      "sha256": "ea64df1bb194b021c66dd7609cc915810a6cfdcc612f1d3e3c64423229957f45",
+      "family": "ADA",
+      "view": "ada-shoulder-join",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-pelvis-join.png",
+      "sha256": "ee6a4e2edf8b55dbd1906000d5ecf559f5f9bfc61279390651dc54f8924121d0",
+      "family": "ADA",
+      "view": "ada-pelvis-join",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-front.png",
+      "sha256": "7119af1fe43bec8884845aec405bd08b270f8cbfc4d1128eb8953aeb3fb493e7",
+      "family": "JO",
+      "view": "jo-family-front",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-side.png",
+      "sha256": "063f301c2a2a045f35814b744c47e31e182533414cd3907780cc45f77811597e",
+      "family": "JO",
+      "view": "jo-family-side",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-rear.png",
+      "sha256": "a8440791d2827e5c65c2f17bb45d2b886824db02cf2654b760eca06d74e47631",
+      "family": "JO",
+      "view": "jo-family-rear",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-three-quarter.png",
+      "sha256": "0b72cb6fd2541c81e5d025a8c264a87ca6bcaca186b1b9e6e23d1a8f0efe431e",
+      "family": "JO",
+      "view": "jo-family-three-quarter",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-shoulder-join.png",
+      "sha256": "4ebd687b6cc9a0cd32b723892a6c9484798de6218533651ddf1ca8cda639835f",
+      "family": "JO",
+      "view": "jo-shoulder-join",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-pelvis-join.png",
+      "sha256": "4f0d0d9d585e46945cd472bb4ef18211a48055206fe0fa4b283d920de40194f6",
+      "family": "JO",
+      "view": "jo-pelvis-join",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-306-front.png",
+      "sha256": "7b188479cff255792b75880759a58f99e67a855d907bc24252444393dca4a556",
+      "family": "story/transition/context",
+      "view": "transfer-306-front",
+      "frame": 306
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-306-side.png",
+      "sha256": "61b4a1dff9ff57426232e5dcb0c6d7238067370fb1e5ce5c2261f905116806e7",
+      "family": "story/transition/context",
+      "view": "transfer-306-side",
+      "frame": 306
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-306-rear.png",
+      "sha256": "5164a1567e57e8333301b1c3824921eab285447f35249e1988a305bbb9081009",
+      "family": "story/transition/context",
+      "view": "transfer-306-rear",
+      "frame": 306
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-316-front.png",
+      "sha256": "f640a1b7d3040e649a8ab1b2b70cd1b19b4f94be4e06780ea2dc15c09c079252",
+      "family": "story/transition/context",
+      "view": "transfer-316-front",
+      "frame": 316
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-316-side.png",
+      "sha256": "105959b350b20334f10261df460591f404c7dc0a1356e48be4ab020d09f73767",
+      "family": "story/transition/context",
+      "view": "transfer-316-side",
+      "frame": 316
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-316-rear.png",
+      "sha256": "ac9d0cf3a9c0877e7331b61882b041901082ce1f3b09ff221930d581fd755b2c",
+      "family": "story/transition/context",
+      "view": "transfer-316-rear",
+      "frame": 316
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-323-front.png",
+      "sha256": "a4075e43111f9802635408659c1dcdce88a05822c9b88198f11dfa102956d9cf",
+      "family": "story/transition/context",
+      "view": "transfer-323-front",
+      "frame": 323
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-323-side.png",
+      "sha256": "d5b38c454019ee80cdd041c8ae7e174b9cf67f0b75eb0f21109760537413d7de",
+      "family": "story/transition/context",
+      "view": "transfer-323-side",
+      "frame": 323
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-323-rear.png",
+      "sha256": "c66dfc40334132936eaee03511b86398265311618bcc615a271eea723226c991",
+      "family": "story/transition/context",
+      "view": "transfer-323-rear",
+      "frame": 323
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-330-front.png",
+      "sha256": "cdbe2d255519c924679c76154fa5d45c2f55c5f8e877a2229882ee4d1bf513ac",
+      "family": "story/transition/context",
+      "view": "transfer-330-front",
+      "frame": 330
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-330-side.png",
+      "sha256": "63d7112e5cdbb75e7446ebce1f50161db95a1e60ce25bea2c9ea2b4c335843fc",
+      "family": "story/transition/context",
+      "view": "transfer-330-side",
+      "frame": 330
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-330-rear.png",
+      "sha256": "d4b996fb666f942c2a2a84d3c5c9d0d8bc2ae7a3b8a510af4874dd1c26a7c756",
+      "family": "story/transition/context",
+      "view": "transfer-330-rear",
+      "frame": 330
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-337-front.png",
+      "sha256": "95575f11851d22592fad7f319279e8a4cb3979b7203ebd54ee938226c7ee93bf",
+      "family": "story/transition/context",
+      "view": "transfer-337-front",
+      "frame": 337
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-337-side.png",
+      "sha256": "98c074a27d82d4a9c70d8a74a252cdf2c8b60ab0276d8bfb26904c05ed25fe3e",
+      "family": "story/transition/context",
+      "view": "transfer-337-side",
+      "frame": 337
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-337-rear.png",
+      "sha256": "5b77cec29563d6c563518e8819a5f40900a046683d050beeb2fefdffcdc6fdf3",
+      "family": "story/transition/context",
+      "view": "transfer-337-rear",
+      "frame": 337
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-344-front.png",
+      "sha256": "12094da19c42f3ef6ba5f0b42eb76e2d2341045c5fa771f622bc8533fec26d5e",
+      "family": "story/transition/context",
+      "view": "transfer-344-front",
+      "frame": 344
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-344-side.png",
+      "sha256": "54e46921cc4767da4cf3591ec0be2de5f5fe795e9202de75359b67afb27360a2",
+      "family": "story/transition/context",
+      "view": "transfer-344-side",
+      "frame": 344
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-344-rear.png",
+      "sha256": "5145dba0c32352d9a7b9c2666ab58255371812c3ed7037e024448475b3d4630d",
+      "family": "story/transition/context",
+      "view": "transfer-344-rear",
+      "frame": 344
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-356-front.png",
+      "sha256": "7987cc679f7273476708813eec81c824a491f6b86e89fa9ffe91d4386d712ca5",
+      "family": "story/transition/context",
+      "view": "transfer-356-front",
+      "frame": 356
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-356-side.png",
+      "sha256": "f330b76ea4c9a88b07e8a5657eb9ede8302106122a2e4ca4ad691b2d967e79b5",
+      "family": "story/transition/context",
+      "view": "transfer-356-side",
+      "frame": 356
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-356-rear.png",
+      "sha256": "4117b643f8735a67bf03fad3adb4c1c797199414eb7b56ea9f78e0bc08ee0e34",
+      "family": "story/transition/context",
+      "view": "transfer-356-rear",
+      "frame": 356
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ladder-join-detail.png",
+      "sha256": "020ee0b409dc45365d899ac087baf21ff6dbc06033978801050a945c35d075d4",
+      "family": "Ladder/deck",
+      "view": "ladder-join-detail",
+      "frame": 316
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-024.png",
+      "sha256": "fc2fd0c02171e14969b62f23cd7c66a44817f45f67c6325bd4f3cc96cb50f9ae",
+      "family": "story/transition/context",
+      "view": "story-024",
+      "frame": 24
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-108.png",
+      "sha256": "8b01a91f3000befc40ad76c2ba85e848a048840574e187a4daa10e2b9dfe8f83",
+      "family": "story/transition/context",
+      "view": "story-108",
+      "frame": 108
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-154.png",
+      "sha256": "a59b698835a8716f506861a7f0261511b990bf1f534b1dbe51d6dfa61c2500b6",
+      "family": "story/transition/context",
+      "view": "story-154",
+      "frame": 154
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-223.png",
+      "sha256": "c21a789018139352761686d6b97bdd0c6819292215399e18030de971595ec66b",
+      "family": "story/transition/context",
+      "view": "story-223",
+      "frame": 223
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-254.png",
+      "sha256": "0f13a5ed1576037f9a3c95a82d2fcfeac4fc0a087bebf3823057b653b8c64f48",
+      "family": "story/transition/context",
+      "view": "story-254",
+      "frame": 254
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-316.png",
+      "sha256": "1270d315eb616e90469c24033a6739364a75e22ef8a77ff2c34b56b1b9b650a1",
+      "family": "story/transition/context",
+      "view": "story-316",
+      "frame": 316
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-344.png",
+      "sha256": "8093ca86b5ac8b3ec4969119c6a526d923485891143c91acce97e1b9e59207b7",
+      "family": "story/transition/context",
+      "view": "story-344",
+      "frame": 344
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-370.png",
+      "sha256": "e2506b3de77ca6a4d23bec81625d4ca20aaa352a2d97b47c144d6d96fec25cd1",
+      "family": "story/transition/context",
+      "view": "story-370",
+      "frame": 370
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-378.png",
+      "sha256": "951b241d08484b5776983bc8c2d58ec5129fd9a07d1b9d7b9f9757fa34eca5a5",
+      "family": "story/transition/context",
+      "view": "story-378",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-full-front.png",
+      "sha256": "dc02a2bc7298d6b69710aa71ccf03bc38c73a1cf5e951e2e9752b1f3d8365440",
+      "family": "ADA",
+      "view": "Workbench diagnostic",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-full-side.png",
+      "sha256": "f88a967cdaba235977dd4c5c5f5b273b9a0ea053b8fe4ea4ec9f84c302db0d3e",
+      "family": "ADA",
+      "view": "Workbench diagnostic",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-full-rear.png",
+      "sha256": "81c3cf20dbd5be7df78082c68377a732c85603e6ac571bfb0671871732055cdc",
+      "family": "ADA",
+      "view": "Workbench diagnostic",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-full-front.png",
+      "sha256": "8f338bf8dc28a9b9328fee1815c56e7f9a043a22f9f28b343e8e76bfc95f82a1",
+      "family": "JO",
+      "view": "Workbench diagnostic",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-full-side.png",
+      "sha256": "87c28da023444ecff99fa05b3b108e1b61362ad64dcc192e43729f66d417abbb",
+      "family": "JO",
+      "view": "Workbench diagnostic",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-full-rear.png",
+      "sha256": "6345d1ea8f4424233e88122324257d498aef073cf058b7666192187f00b47653",
+      "family": "JO",
+      "view": "Workbench diagnostic",
+      "frame": 378
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-024.png",
+      "sha256": "939200de6d37308ec719abb7d975aabc64da7c5f367933fe9fc14d993a4dae03",
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 24
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-108.png",
+      "sha256": "696ef841f34c05306c5f83bda6a4c115747e43edbec52199284a47322b0c90bf",
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 108
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-154.png",
+      "sha256": "a46b815df0a9d0384aca42c7619306babed2606ec0c7c022bb5510bfc3fa9b2b",
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 154
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-223.png",
+      "sha256": "9bc24b4ff3ef61e7b3744b9a5257dd0e22c7e1f0f0f47785d7b0ebb63872a1b2",
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 223
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-254.png",
+      "sha256": "b6923f22e5dcba363e24a182d92652eadc5ea783262ea4ae2afca16f26d58cb6",
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 254
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-316.png",
+      "sha256": "49ef15746c9b4cffe2fbe9487623696cbdb344998a69e75642abe8975e3211bb",
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 316
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-344.png",
+      "sha256": "601bc8ac5da6400323178a13dfbde556c7a7d4074bfa095bd60e00f9fbe1dcfa",
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 344
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-370.png",
+      "sha256": "c9fa54d2b51cb9d2082a70e163fbdb094e6e4973c2d72414392a4d2595a098b2",
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 370
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-378.png",
+      "sha256": "69aacb0ef4da3c1f81d49ce1b04ef3aa998623830d12c6b4ebe8f7a535f67c1c",
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 378
+    }
+  ],
+  "construction_families": [
+    {
+      "name": "ADA",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-side.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-rear.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-three-quarter.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-shoulder-join.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-pelvis-join.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-full-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-full-side.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ada-family-full-rear.png"
+      ]
+    },
+    {
+      "name": "JO",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-side.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-rear.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-three-quarter.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-shoulder-join.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-pelvis-join.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-full-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-full-side.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\jo-family-full-rear.png"
+      ]
+    },
+    {
+      "name": "story/transition/context",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-306-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-306-side.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-306-rear.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-316-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-316-side.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-316-rear.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-323-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-323-side.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-323-rear.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-330-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-330-side.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-330-rear.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-337-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-337-side.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-337-rear.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-344-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-344-side.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-344-rear.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-356-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-356-side.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\transfer-356-rear.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-024.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-108.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-154.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-223.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-254.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-316.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-344.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-370.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\story-378.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-024.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-108.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-154.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-223.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-254.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-316.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-344.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-370.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\full-story-original-camera-378.png"
+      ]
+    },
+    {
+      "name": "Ladder/deck",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\ladder-join-detail.png"
+      ]
+    }
+  ],
+  "scene_inventory": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\final-r7\\root-inventory.json",
+    "sha256": "fafb0b6ef80a297d3c980d308bd4d0fcae58296bca40a3722f1778a13b571edf"
+  },
+  "reference_images": [
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\woodland.webp",
+      "sha256": "b14740c5bd2edaa805eb1fcd709c9a09ea8d3a845cf97d9c47c6d61cb0d776b4"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\pelican.webp",
+      "sha256": "38dceaf22d882dd7e8213656cb3a4aa33971697f1a399935499b7869c752b7e8"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\museum-gallery.webp",
+      "sha256": "c4fc22dc433c20c75d5bf6fd7a22d073534ebc64096f07e2dd054ced5d95856a"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\storm-to-sunrise-v2.webp",
+      "sha256": "f26ad1300da801a8eb6725b7a7f442bd27650ae90914e63205bbedcb19c42801"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\volcano-wide-v2.webp",
+      "sha256": "d12d1f7475cc25cd761150779519bb4996e761832b6fc0a7d2ef0df3e43b85b5"
+    }
+  ],
+  "reference_authority": "Article exemplars calibrate craft and visual/temporal quality, not literal layout, counts, material identity or dimensions. Inspect RIGHT panels of woodland/pelican/tide-pool where supplied and actual timing of animated weather/volcano. Preserve the delivered medium: flat SVG/manuscript/cut-paper work need not become photoreal sculpture. Neutral/cutaway/colored diagnostic views are not production materials. Judge each medium on its coherent terms.",
+  "rubric": {
+    "path": "__WORKSPACE__\\article-art-direction\\rubric.json",
+    "sha256": "47af2f2828d114278190b9958bcd7486b1b10eca7953ea7f45f76bb3f5ee394e"
+  },
+  "axes": [
+    "Identity",
+    "Form",
+    "Composition",
+    "Surface and light",
+    "Choreography"
+  ],
+  "scale": {
+    "0": "broken",
+    "1": "generic",
+    "2": "developing",
+    "3": "resolved below strongest comparable reference",
+    "4": "matches strongest comparable article example",
+    "5": "demonstrably exceeds it with located film/reference evidence"
+  },
+  "scoring_rule": "Five independent whole-film axes, no averages or caps between axes. All-five target requires each at least5. Separately reconcile inventory and give construction appendix family scores/minimum, missing coverage and weakest3 from actual neutral renders; do not certify unseen scene construction.",
+  "stranger_questions": [
+    "What is it?",
+    "How is it built: what supports it and what joins to what?",
+    "How is it used: what does a person or organism do with it?"
+  ],
+  "review_instructions": "First record unaided visible story/payoff inference from actual movie before references. Inspect all decoded movieframes and dense every-frame proof interval(s), full-size keys, all supplied neutral views and actual references. Verify hashes, bind verdict to exact movie/native/packet, and state playback/listening and physical/anatomical coverage limits. Do not infer all-scene motion safety from visual samples or a source inventory.",
+  "proof_intervals": [
+    [
+      305,
+      352
+    ]
+  ],
+  "output": "Write only independent-review/verdict.md,verdict.json and evidence beneath this movie output directory. Do not modify source or media. Provide located evidence for each score, limitations and future discussion ideas."
+}

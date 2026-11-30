@@ -1,0 +1,443 @@
+{
+  "scope": "Fresh independent review of exact complete delivered movie and supplied geometry diagnostics. No source, builder account, earlier scores, tests, logs or history supplied. Any uncovered construction stays explicitly unverified.",
+  "film": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\film.mp4",
+    "sha256": "fb0b60e3cd391f3168ceab66b87e837ae65e42823eb1fe724a56114cc37ca3b1",
+    "fps": 24,
+    "frames": 384,
+    "duration_s": 16.0,
+    "size": [
+      1280,
+      720
+    ]
+  },
+  "native": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\Open Wide, Your Majesty.blend",
+    "sha256": "e59e2e0c4b8ac71773eb1d396203416db7e9c2bc760954f3e328fca6bdf40fef",
+    "access": "Hash bytes only; do not inspect source."
+  },
+  "whole_timeline_atlases": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\half-second-sequence.jpg",
+      "sha256": "1bf00ca516b7a75be27278548f15a08b38a2891c2ae0e9bd16d4290331a90c30"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\all-frames.jpg",
+      "sha256": "783ed8ba85c9313a6c33695931f1e0f9cb8f2b73346a468712f267feafa2742a"
+    }
+  ],
+  "full_size_keyframes": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0001.png",
+      "sha256": "78e319b165ce64b0b2cbd5217bd54dcf9592a8788077b34fc1daa77992163196",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0025.png",
+      "sha256": "6005b9f654c1fb02b63f01b255625ae1ff794307869a308db79278c2084a223d",
+      "frame": 25,
+      "time_s": 1.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0049.png",
+      "sha256": "f15276725faa02dee3ecb55023d5bde1c17d775e8767b428d2513dd3ee3e8dfe",
+      "frame": 49,
+      "time_s": 2.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0073.png",
+      "sha256": "10c10418bb15fd8a609c80ad5189e805242fa6e6795e659f01df9ac12f6fc428",
+      "frame": 73,
+      "time_s": 3.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0097.png",
+      "sha256": "c39f7f1ca1c79bf1cf0f03f4eab7a2fe8a3f4e776da0c62753ae0a5945eb140b",
+      "frame": 97,
+      "time_s": 4.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0121.png",
+      "sha256": "c4372952424f61c0fe906cdd366d9fc68df099aa7fa39d032ed1d761034fff8d",
+      "frame": 121,
+      "time_s": 5.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0133.png",
+      "sha256": "36adec53bf6e455116bb230663d42e8b1084d62bdc9395b6199af07cb2aec954",
+      "frame": 133,
+      "time_s": 5.5
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0145.png",
+      "sha256": "4c57ea4809cddb6bc2369b0ad4a86c813cf47b46eb614c4324093223f1fb1cef",
+      "frame": 145,
+      "time_s": 6.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0157.png",
+      "sha256": "0ead2ce143e7d5d35b4c4478e415abd43a78335b79a64f360c4211c7cbedae82",
+      "frame": 157,
+      "time_s": 6.5
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0169.png",
+      "sha256": "2421facf7a146735e0a9441c8a063db16eddb975687711bcd866c60beb5a5549",
+      "frame": 169,
+      "time_s": 7.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0180.png",
+      "sha256": "7c440d7b12351a586a7441d53f2242dfee3e77abddb309691c0b60d6296261c4",
+      "frame": 180,
+      "time_s": 7.458333333333333
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0181.png",
+      "sha256": "6405f47a9d6165cbb69618ceea249fdebced53e0ef8d2da3e1092fa68bef008e",
+      "frame": 181,
+      "time_s": 7.5
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0193.png",
+      "sha256": "9fff6b77b59f4d594b0b4c0ef30f307186b67d1b7593efb7250dbb8d50281193",
+      "frame": 193,
+      "time_s": 8.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0212.png",
+      "sha256": "0b1d08b4560f697f589b4f7e040af252303273c493d00fd225b688157be93555",
+      "frame": 212,
+      "time_s": 8.791666666666666
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0217.png",
+      "sha256": "086fb5ae007657ecb846fc5bc98ca5505415c6d66e13c45cf325eada9389a2fe",
+      "frame": 217,
+      "time_s": 9.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0220.png",
+      "sha256": "2cb67dea54ab2d69bab86f748ac6bc55ec4a1479acb7d70ece24ab40682b2204",
+      "frame": 220,
+      "time_s": 9.125
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0241.png",
+      "sha256": "d8c9e2657d4cd9b5b374a61a8db7f06578c709f4d19699ee6215d92cbb2af4e5",
+      "frame": 241,
+      "time_s": 10.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0249.png",
+      "sha256": "7e0dcb1ce2548a5baaed5616ede9c600efb0b0f6dab15d9f94ead73f8abb7fb1",
+      "frame": 249,
+      "time_s": 10.333333333333334
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0250.png",
+      "sha256": "ee21f4b73597a4d238be7d4614d44ae97d5f7f385b000545ad2ac167d05cc53a",
+      "frame": 250,
+      "time_s": 10.375
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0265.png",
+      "sha256": "2ce8e38fdb01dfa94446d10655ea07f3741e9e99d38c523c12ade13fbbf27932",
+      "frame": 265,
+      "time_s": 11.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0289.png",
+      "sha256": "ddb36c5cfe4aa4945a121756dc3f00e67db7518ff3a7bbb48b46262285ae31a0",
+      "frame": 289,
+      "time_s": 12.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0313.png",
+      "sha256": "d255eb7f6b3361e33b065bfde8fc3b1d075d16d0f7eeda0fca658d9f4025944f",
+      "frame": 313,
+      "time_s": 13.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0337.png",
+      "sha256": "b4fc2b6e415414e4ff6ebe59fd6dd41a8fe0044b3ad5ff68740ff75883794501",
+      "frame": 337,
+      "time_s": 14.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0361.png",
+      "sha256": "339d3e9eb3af76cdc24a49ec0151cf747fea85b22417e97813094a70f81b9131",
+      "frame": 361,
+      "time_s": 15.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0365.png",
+      "sha256": "9375fa660228920ab5a95eb431183215affe34e10437cba3ffa4e2dac2cff814",
+      "frame": 365,
+      "time_s": 15.166666666666666
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\frames\\frame-0384.png",
+      "sha256": "67099046c6312d22255bbe82113f527bab144e82c9ebe8e5e70463455acf359b",
+      "frame": 384,
+      "time_s": 15.958333333333334
+    }
+  ],
+  "neutral_geometry_renders": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-133.png",
+      "sha256": "7525a63e32735f84be09f04f96f918739e1472222be211917bb84a46496b4581",
+      "family": "story/context",
+      "view": "story",
+      "frame": 133
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-151.png",
+      "sha256": "e1abef50419c742f3a9b00e4024eeaf5015567befa7e7f16035cd03360177d8c",
+      "family": "story/context",
+      "view": "story",
+      "frame": 151
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-169.png",
+      "sha256": "ee442f3c2f52bc35a3cf1e94d999a1b7cddd22472f064aace280ce7a3224a796",
+      "family": "story/context",
+      "view": "story",
+      "frame": 169
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-212.png",
+      "sha256": "2eb2002ad6510f6b803b3bd35f8c1e66ce741abe59624a54bc13730d291643a6",
+      "family": "story/context",
+      "view": "story",
+      "frame": 212
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-220.png",
+      "sha256": "961496f4a17588b7a63dae9c416c51dee5cf6f50c40277adc230aa678e9a0eeb",
+      "family": "story/context",
+      "view": "story",
+      "frame": 220
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-278.png",
+      "sha256": "2e12ef2fbaba859deab9648aec0615e1476295c173ec7865ab8f4cc3bffe60c1",
+      "family": "story/context",
+      "view": "story",
+      "frame": 278
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\knight-181-angle0-neutral.png",
+      "sha256": "18fc14b4db4f80c151b3059232d91f97df6cff0b43fcc0c9d8c543a22785a3aa",
+      "family": "knight",
+      "view": "family neutral",
+      "frame": 181
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\knight-181-angle2-neutral.png",
+      "sha256": "4c61e949418e9fd611498545dea2ad3dd1d805d6caa67f4369535bf3480f5d56",
+      "family": "knight",
+      "view": "family neutral",
+      "frame": 181
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\knight-final-365-angle0-neutral.png",
+      "sha256": "88490029aeb729fa01ae8d83d48f5faaa6ef4ff623ffc793eea21ca74f9fc4ab",
+      "family": "knight",
+      "view": "family neutral",
+      "frame": 365
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\red-181-angle0-neutral.png",
+      "sha256": "b3749631b1f7b9665dd169f58854c280ccea2a810f1a973668aa7c7b6662a9e5",
+      "family": "red",
+      "view": "family neutral",
+      "frame": 181
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\red-181-angle2-neutral.png",
+      "sha256": "4872b07f02623058b384c0d61fe222a0838348da30b9fbdab8b952f124f42d36",
+      "family": "red",
+      "view": "family neutral",
+      "frame": 181
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\blue-365-angle0-neutral.png",
+      "sha256": "6ab21c52325c25aa59526744f0cd90d664bd05a3dcb0539248fa9aa748b5ab33",
+      "family": "blue",
+      "view": "family neutral",
+      "frame": 365
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\blue-365-angle2-neutral.png",
+      "sha256": "2ba0d361974e3bdc1fa3993bd34801689a515d73271ea2aeb456e317f2ad7803",
+      "family": "blue",
+      "view": "family neutral",
+      "frame": 365
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\grips-and-brace-181-angle0-neutral.png",
+      "sha256": "e8b75bfbeceba2c17706d643c870c470ea53c22ea18d4f65da42fd2730c1b575",
+      "family": "grips-and-brace",
+      "view": "family neutral",
+      "frame": 181
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\gate-and-ground-64-angle0-neutral.png",
+      "sha256": "9048c57d717b2092649ce2dbf2fcd40dfe04443efb1a2dfe9dac48d8d61935ba",
+      "family": "gate-and-ground",
+      "view": "family neutral",
+      "frame": 64
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\sword-and-scabbard-64-angle0-neutral.png",
+      "sha256": "467536d3f94730ea92a39f3138d6db4a91c5fb53a743b167dd325b65fb7f4443",
+      "family": "sword-and-scabbard",
+      "view": "family neutral",
+      "frame": 64
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\breath-278-angle0-neutral.png",
+      "sha256": "5d3fbc0f74e22505517c61e9ee18f58add0b2eaa8bb17ed612df5b7b454dc03d",
+      "family": "breath",
+      "view": "family neutral",
+      "frame": 278
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\retained-failure-249.75.png",
+      "sha256": "13d5bf45adc2b518531f0ad7db2f7acd7a370369e6d422d358953423272ad3cf",
+      "family": "story/context",
+      "view": "known retained motion failure witness",
+      "frame": 249.75
+    }
+  ],
+  "construction_families": [
+    {
+      "name": "story/context",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-133.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-151.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-169.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-212.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-220.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\story-278.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\retained-failure-249.75.png"
+      ]
+    },
+    {
+      "name": "knight",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\knight-181-angle0-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\knight-181-angle2-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\knight-final-365-angle0-neutral.png"
+      ]
+    },
+    {
+      "name": "red",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\red-181-angle0-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\red-181-angle2-neutral.png"
+      ]
+    },
+    {
+      "name": "blue",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\blue-365-angle0-neutral.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\blue-365-angle2-neutral.png"
+      ]
+    },
+    {
+      "name": "grips-and-brace",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\grips-and-brace-181-angle0-neutral.png"
+      ]
+    },
+    {
+      "name": "gate-and-ground",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\gate-and-ground-64-angle0-neutral.png"
+      ]
+    },
+    {
+      "name": "sword-and-scabbard",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\sword-and-scabbard-64-angle0-neutral.png"
+      ]
+    },
+    {
+      "name": "breath",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\source-project\\diagnostics\\breath-278-angle0-neutral.png"
+      ]
+    }
+  ],
+  "scene_inventory": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\open-wide\\final-cycle-r3\\root-inventory.json",
+    "sha256": "71a15d821d27b2aca99044ed2a67ce024c669013ca85c6c76d3fd9fa9f8cbeb7"
+  },
+  "reference_images": [
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\tide-pool.webp",
+      "sha256": "1228b1b2ab45c6baddd937f10f248a5ef0181bb2ea910359245832b3447516fb"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\moth.png",
+      "sha256": "137be992a48a310acbb4ef6e1196e7ae9ba664757298a2dc8e80731c1793ff1e"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\woodland.webp",
+      "sha256": "b14740c5bd2edaa805eb1fcd709c9a09ea8d3a845cf97d9c47c6d61cb0d776b4"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\pelican.webp",
+      "sha256": "38dceaf22d882dd7e8213656cb3a4aa33971697f1a399935499b7869c752b7e8"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\museum-gallery.webp",
+      "sha256": "c4fc22dc433c20c75d5bf6fd7a22d073534ebc64096f07e2dd054ced5d95856a"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\storm-to-sunrise-v2.webp",
+      "sha256": "f26ad1300da801a8eb6725b7a7f442bd27650ae90914e63205bbedcb19c42801"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\volcano-wide-v2.webp",
+      "sha256": "d12d1f7475cc25cd761150779519bb4996e761832b6fc0a7d2ef0df3e43b85b5"
+    }
+  ],
+  "reference_authority": "Article exemplars calibrate craft and visual/temporal quality, not literal layout, counts, material identity or dimensions. Inspect RIGHT panels of woodland/pelican/tide-pool where supplied and actual timing of animated weather/volcano. Preserve the delivered medium: flat SVG/manuscript/cut-paper work need not become photoreal sculpture. Neutral/cutaway/colored diagnostic views are not production materials. Judge each medium on its coherent terms.",
+  "rubric": {
+    "path": "__WORKSPACE__\\article-art-direction\\rubric.json",
+    "sha256": "47af2f2828d114278190b9958bcd7486b1b10eca7953ea7f45f76bb3f5ee394e"
+  },
+  "axes": [
+    "Identity",
+    "Form",
+    "Composition",
+    "Surface and light",
+    "Choreography"
+  ],
+  "scale": {
+    "0": "broken",
+    "1": "generic",
+    "2": "developing",
+    "3": "resolved below strongest comparable reference",
+    "4": "matches strongest comparable article example",
+    "5": "demonstrably exceeds it with located film/reference evidence"
+  },
+  "scoring_rule": "Five independent whole-film axes, no averages or caps between axes. All-five target requires each at least5. Separately reconcile inventory and give construction appendix family scores/minimum, missing coverage and weakest3 from actual neutral renders; do not certify unseen scene construction.",
+  "stranger_questions": [
+    "What is it?",
+    "How is it built: what supports it and what joins to what?",
+    "How is it used: what does a person or organism do with it?"
+  ],
+  "review_instructions": "First record unaided visible story/payoff inference from actual movie before references. Inspect all decoded movieframes and dense every-frame proof interval(s), full-size keys, all supplied neutral views and actual references. Verify hashes, bind verdict to exact movie/native/packet, and state playback/listening and physical/anatomical coverage limits. Do not infer all-scene motion safety from visual samples or a source inventory.",
+  "proof_intervals": [
+    [
+      133,
+      180
+    ]
+  ],
+  "output": "Write only independent-review/verdict.md,verdict.json and evidence beneath this movie output directory. Do not modify source or media. Provide located evidence for each score, limitations and future discussion ideas."
+}

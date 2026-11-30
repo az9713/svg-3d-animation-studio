@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "body": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "Long wooden tournament lance being pulled with effort out of a tight leathery crevice, dry wooden creaking friction, a little stop start strain, ends in one small satisfying cork pop, close foley, no voices no music.",
+    "duration_seconds": 3.0,
+    "prompt_influence": 0.65
+  },
+  "request_id": null,
+  "sha256": "473d1307166418d83191b02f98a4a66f645ce2c8d1fab650662e82859d4c2c68"
+}

@@ -1,0 +1,567 @@
+[
+  {
+    "path": "FINAL-CHANGELOG.md",
+    "bytes": 12409,
+    "sha256": "e748b39af4015ef240d2a32b5d7e615c4c08a6dd237ff33f649ea98ac7a6b27b"
+  },
+  {
+    "path": "audio/boots.json",
+    "bytes": 435,
+    "sha256": "9f36678bb31c107684f8e40f94cb65f3455bce8315bb20773cb9e31743b7982c"
+  },
+  {
+    "path": "audio/boots.mp3",
+    "bytes": 24702,
+    "sha256": "88e235796ea3f1dc057b4a2e0159147e4ab92eeb68828808a007f9a054d289f1"
+  },
+  {
+    "path": "audio/clip.json",
+    "bytes": 403,
+    "sha256": "92490b1d1b97b71d3b97d8faf2e759c204891e9696e1880368eb961ebff0da1b"
+  },
+  {
+    "path": "audio/clip.mp3",
+    "bytes": 17179,
+    "sha256": "aa828e3ec1f478b16a2f2210cbb5ebecd95bd7e151786aef6ccb0488cf55bfab"
+  },
+  {
+    "path": "audio/cues.json",
+    "bytes": 1260,
+    "sha256": "31bba49cda03f31c744ae05d9e300b1b050947ab4e34c9e2c0d56c4214f60e7d"
+  },
+  {
+    "path": "audio/dad-pier.json",
+    "bytes": 446,
+    "sha256": "90dd3592eaf41a65fc3ac11c471e7d8dccae99dc7d0294b35d6549e01e3c1816"
+  },
+  {
+    "path": "audio/dad-pier.mp3",
+    "bytes": 20523,
+    "sha256": "a35ea46712da0f1fc434d8d8ca10caf15c881d4d1c6c74eee26367cdc2a7da48"
+  },
+  {
+    "path": "audio/everybody.json",
+    "bytes": 440,
+    "sha256": "8cf28d3fc0540e5382389cf7011dfe3cb3b36b9b44417b0c62a536232d05ad1a"
+  },
+  {
+    "path": "audio/everybody.mp3",
+    "bytes": 20523,
+    "sha256": "639da8803f7b44c12065142e08ec71ba90502a460fce8d7511f2f217af74467b"
+  },
+  {
+    "path": "audio/fish.json",
+    "bytes": 439,
+    "sha256": "ca780b2bf5a553f8c1d8214930ca88e0d9b254b67fee6c572ba6713b77327a81"
+  },
+  {
+    "path": "audio/fish.mp3",
+    "bytes": 19687,
+    "sha256": "9c1fabbd22b3357b712e15baafa532c8e99807951617b47df3e7d1afdcbebf10"
+  },
+  {
+    "path": "audio/harbor.json",
+    "bytes": 512,
+    "sha256": "bd30274d20e2c92718f8eb9795b5e2619fb6fc3a7b0204efc52420b16c4226d9"
+  },
+  {
+    "path": "audio/harbor.mp3",
+    "bytes": 257087,
+    "sha256": "db09aacb1cf62b1b094d1845b831c5c089654096fc49bebaad8184f5b32bbf74"
+  },
+  {
+    "path": "audio/hold.json",
+    "bytes": 431,
+    "sha256": "0a029073cde3a0efdc4e5c30f2f899fd0ab4a7d4d56cd45707cf6c2696df0d51"
+  },
+  {
+    "path": "audio/hold.mp3",
+    "bytes": 13835,
+    "sha256": "4062dba21c4cee7da7148df990dc4947b2914c2690c1d08914d20fdb18f73ede"
+  },
+  {
+    "path": "audio/mix.wav",
+    "bytes": 3072044,
+    "sha256": "f6f64ac9b4fb5c304b3e6a9a0836d649754a8474a43666f7193d0d577f84aded"
+  },
+  {
+    "path": "audio/reel.json",
+    "bytes": 452,
+    "sha256": "f444852bbd3f06e67dcf5e7753ec794268be8dd6768c6037d26c98a600019a50"
+  },
+  {
+    "path": "audio/reel.mp3",
+    "bytes": 33061,
+    "sha256": "81cb4bd1f2dad78e82886c060115594470f0e553c1ed297cab3304b024b0b429"
+  },
+  {
+    "path": "audio/rope.json",
+    "bytes": 445,
+    "sha256": "3cb86e52b9886762c64e181bc4c62c538d013b1d89cfc39fbe29d1ff0ae8c4f7"
+  },
+  {
+    "path": "audio/rope.mp3",
+    "bytes": 21358,
+    "sha256": "3354408041b1015e01dfe808e759c6d2feba83fd8131791d151dcb96a290dbf4"
+  },
+  {
+    "path": "audio/score.json",
+    "bytes": 685,
+    "sha256": "0675aa157480b5d5285cbf68b7323e5aa1314d6155dccfab1235d73821c11fd9"
+  },
+  {
+    "path": "audio/score.mp3",
+    "bytes": 384812,
+    "sha256": "79b50a3e1c0439153485bd1d5efdc04bb6a1d16247f2f30643b118e42decbcfc"
+  },
+  {
+    "path": "audio/there.json",
+    "bytes": 429,
+    "sha256": "d380995aa7c080c0b8879ec7f75102c5dd888f76a280a555e1280d604d41dbcb"
+  },
+  {
+    "path": "audio/there.mp3",
+    "bytes": 10910,
+    "sha256": "dac15cf004e5a8cc471e2536245468084a03157f1254c407627e019a0411926a"
+  },
+  {
+    "path": "audit_r5_supports.py",
+    "bytes": 4327,
+    "sha256": "4edc94ae17a09a4925cf5db6d928750821d19233a770a96c79abced7aff179ba"
+  },
+  {
+    "path": "audit_r6.py",
+    "bytes": 4031,
+    "sha256": "4dd16b1c4257cbc9193e9b5fcbd3a7b9e9f2a305004fea415e1ae94d11aca06c"
+  },
+  {
+    "path": "build_scene.py",
+    "bytes": 31287,
+    "sha256": "756449d1b8bd8113b1ec77b15f525ff349fbe3816649a921e2b23c8af6e05a23"
+  },
+  {
+    "path": "details_r6.py",
+    "bytes": 1767,
+    "sha256": "f95cc34f4fec98765f809c6489b4f5b4be3a8359a0ee0cf78a089ee42af6c1f6"
+  },
+  {
+    "path": "diagnose_r6.py",
+    "bytes": 3197,
+    "sha256": "48ed1973a5c1580bf1c7341e807260c1e2720fd22d5ccfa15257e68d72c1de45"
+  },
+  {
+    "path": "inspect_scene.py",
+    "bytes": 3302,
+    "sha256": "80967751e510dca2ef50bb7a10975a8c57a10c222e4ac24f4e27db6f9e765f67"
+  },
+  {
+    "path": "lantern-shoal.blend",
+    "bytes": 9059116,
+    "sha256": "3fc09db0cc164fcbcb2d9d77d79ca18ff4c724b4705295fb31cb5dc4e7d22cec"
+  },
+  {
+    "path": "make_assets.py",
+    "bytes": 13284,
+    "sha256": "91dcf687d526dc6ee03bcf7921e6c64d71784d08ced0b71dab60c0a2d6257130"
+  },
+  {
+    "path": "package_final_r6.py",
+    "bytes": 2555,
+    "sha256": "c2fbc96717d9a2783f73b51c50d350a56a4db91ca1a28b4f3a59e0419821e643"
+  },
+  {
+    "path": "probe_r6.py",
+    "bytes": 1083,
+    "sha256": "7223290cdef1b8b470831bd9c5ce262dbf5ab098007813a03f3b173209aa93b3"
+  },
+  {
+    "path": "public_scene_r6.py",
+    "bytes": 2641,
+    "sha256": "bd491b1b5eefca51a2d498763566e76fdd457c74e1ad9942dd37198986f27996"
+  },
+  {
+    "path": "r3_assets.py",
+    "bytes": 14601,
+    "sha256": "b1ea3f50a97d2b2fd12490df7baad1ec926566e7b4c1ef8f50c2afb94e8f98ac"
+  },
+  {
+    "path": "r3_vector_geometry.py",
+    "bytes": 3299,
+    "sha256": "f60df35e6c35850bf3788e7a8e274e3d1dc862d799777a3cbeaa39e3ce8b4714"
+  },
+  {
+    "path": "r4_assets.py",
+    "bytes": 13700,
+    "sha256": "f321f6071f3a340114a36c028f321d3219671a5ac04a6bfe8d90f479c78a703a"
+  },
+  {
+    "path": "r5_assets.py",
+    "bytes": 6267,
+    "sha256": "81260ea3b3d80f8ec82e358814d8c35fc7c67813a6272ea4c9bbd3b371b8d06d"
+  },
+  {
+    "path": "r5_physical_evidence.py",
+    "bytes": 2285,
+    "sha256": "8844f9c3b6512d63413e2782e8e327d02810133ba35de8d0e2ff425270054222"
+  },
+  {
+    "path": "r6_assets.py",
+    "bytes": 3066,
+    "sha256": "61b4b5a84c4216676fb61fd70f4eac94795e592b06e73d34317d66b6fef79796"
+  },
+  {
+    "path": "rebuild_r6.py",
+    "bytes": 1330,
+    "sha256": "c576d129080e4f5c787ac6aab55ead20161c2a153e9a9f001b3d35cfaa94d348"
+  },
+  {
+    "path": "render_existing.py",
+    "bytes": 913,
+    "sha256": "89af9054edee12d483e896d129d98c3c53bde8bb18b1182ac0bc0c7dede15f9a"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 120,
+    "sha256": "1684be6c7c376f5e5e824903e7610abecdd09f9d36cb587fa8025c3787441022"
+  },
+  {
+    "path": "source_edit_r6.py",
+    "bytes": 2129,
+    "sha256": "f733aad5429f5d5fe3db2dd8245ee3a2d189f1e41dcbdf00fc35df95a4ec5765"
+  },
+  {
+    "path": "svg-validation.json",
+    "bytes": 7131,
+    "sha256": "44bcd130a9fb26bee91f8fd2f2be6d437091dabf6c47cef5a0ddf9cf5602d225"
+  },
+  {
+    "path": "svg/boat-deck.svg",
+    "bytes": 1485,
+    "sha256": "0269a0681d030b5c41284d9d3324c6b731f7de3c7a197664378e625d161c380e"
+  },
+  {
+    "path": "svg/boat-landing.svg",
+    "bytes": 1873,
+    "sha256": "bd36ccd48460edd9e0f23da5da4ca7985ad525dc5083f53bd5eadaf514b2e59f"
+  },
+  {
+    "path": "svg/boat.svg",
+    "bytes": 4871,
+    "sha256": "80cc1ff9c0695e8ad7fbaf31e07a0001ae2a26f2c08f809f2fe316569f71cb55"
+  },
+  {
+    "path": "svg/bollard.svg",
+    "bytes": 1301,
+    "sha256": "c0fec046d918b7188a25e872eb940038cd0282b7e66a938fea14c122c09fb9dc"
+  },
+  {
+    "path": "svg/boy-arm.svg",
+    "bytes": 1262,
+    "sha256": "7a296f887c57edf4e616e1ec09422aaba7cccb0f997b20acb38acd802ed07cda"
+  },
+  {
+    "path": "svg/boy-body.svg",
+    "bytes": 2332,
+    "sha256": "c29c7fc537061fc8e907c32f3e8a9db50c6958747aed6be58a5eb2686efeff72"
+  },
+  {
+    "path": "svg/boy-elbow.svg",
+    "bytes": 1326,
+    "sha256": "8d3445875f55dc7ea56233c9e01f45c582258727e33c83b3fe7619679c8c11f7"
+  },
+  {
+    "path": "svg/boy-forearm.svg",
+    "bytes": 1849,
+    "sha256": "48b6fc940cb1ef4ba952545e143fb0858cf50874b267b45d98e1431a7ac2a012"
+  },
+  {
+    "path": "svg/boy-hand.svg",
+    "bytes": 1478,
+    "sha256": "098fdb913225a6251d7c6827a0dcf517bb6a9b0a761efab93b36e9864d202d67"
+  },
+  {
+    "path": "svg/boy-head.svg",
+    "bytes": 2997,
+    "sha256": "76e1d105c5f0febf3ffc0f90d1eb3941c21452808a089107a7ccb8c9d2edc468"
+  },
+  {
+    "path": "svg/boy-leg.svg",
+    "bytes": 1909,
+    "sha256": "ff217296d9c38ac74d5060d653116639aca3522f29ba984827cdafcc8ed10528"
+  },
+  {
+    "path": "svg/boy-sleeve.svg",
+    "bytes": 2132,
+    "sha256": "f8e8924b039fc78092d7093d60c2fd2ae4d8e5e2e27bd398f196173d105b319e"
+  },
+  {
+    "path": "svg/boy-thumb.svg",
+    "bytes": 1325,
+    "sha256": "8f8aeb24e511746a8e08decf489e09bde2943896c3c8c190d7688e2570cf7782"
+  },
+  {
+    "path": "svg/boy-upper.svg",
+    "bytes": 1505,
+    "sha256": "49e375b0ea4260750b57d13c89dfced3bc76cb6067bf73b95898e570b5287003"
+  },
+  {
+    "path": "svg/dad-arm.svg",
+    "bytes": 1262,
+    "sha256": "268e46101241b62c500ed859d55f9b5c7ac4361f7886577aa821aa0dacf15cfd"
+  },
+  {
+    "path": "svg/dad-body.svg",
+    "bytes": 2332,
+    "sha256": "c8f12a5834b0e9541e5eb7dec9d334c3d2f7bc92856094510b4f2fdae02af6ba"
+  },
+  {
+    "path": "svg/dad-elbow.svg",
+    "bytes": 1326,
+    "sha256": "c99a8c7ed34a7a5c52a69ebddfdca4de2813712cbb75b8e4b876addb58a79442"
+  },
+  {
+    "path": "svg/dad-embrace-hand.svg",
+    "bytes": 1765,
+    "sha256": "11345a4e9cd66a444fd4d1502313861e019c6c5ddbd8fff49f7e36d4ad985e0c"
+  },
+  {
+    "path": "svg/dad-forearm.svg",
+    "bytes": 1849,
+    "sha256": "79e0219fee07e31abb3173b0c46a9a2dd64d022a2b24f192640580b65ff51879"
+  },
+  {
+    "path": "svg/dad-hand.svg",
+    "bytes": 1583,
+    "sha256": "c2c3eb25511161b7b527a3a8c53a0ff9ee4ed0676d5b4362d0288cf696076192"
+  },
+  {
+    "path": "svg/dad-head.svg",
+    "bytes": 3093,
+    "sha256": "29a86a7be5038b3e785a78f8406d6289bf1e0ff3b4d3c3a3d159e541516f44c3"
+  },
+  {
+    "path": "svg/dad-leg.svg",
+    "bytes": 1909,
+    "sha256": "ff217296d9c38ac74d5060d653116639aca3522f29ba984827cdafcc8ed10528"
+  },
+  {
+    "path": "svg/dad-sleeve.svg",
+    "bytes": 2132,
+    "sha256": "86b9c61be152a8edf39aa900e3654b0fc0bf443abff9388f41783c9eec83e2f6"
+  },
+  {
+    "path": "svg/dad-upper.svg",
+    "bytes": 1505,
+    "sha256": "74114d6a797670828fa6d4b7ad8e95af6661166ed9a352721640d1e03430ec24"
+  },
+  {
+    "path": "svg/drawing.svg",
+    "bytes": 1419,
+    "sha256": "1cbefdd114a20bf1ebed11a28ec2f2c20ab80cde4785255a455b6a4457de778b"
+  },
+  {
+    "path": "svg/fish-emblem.svg",
+    "bytes": 1442,
+    "sha256": "0764f3db7539e6031c5adff87ccf0bb9f6ce9ed531235d0bc97fff1143c3a0b1"
+  },
+  {
+    "path": "svg/fog.svg",
+    "bytes": 1245,
+    "sha256": "0068036403a5688b373e1a267de77f491d606bf08225d8adffa0dbe4105b6527"
+  },
+  {
+    "path": "svg/harbor.svg",
+    "bytes": 19392,
+    "sha256": "f2a05506b05571cb8b655b653ab65737b23e26096dd674e7641328598aa08067"
+  },
+  {
+    "path": "svg/lamp.svg",
+    "bytes": 1483,
+    "sha256": "0daaf01db5e3f1239341be13ec7c4a8e766e5a8f887d403a4822fb221abbac02"
+  },
+  {
+    "path": "svg/pier.svg",
+    "bytes": 7509,
+    "sha256": "843182fa3527c9a2ef1e0087668ab873f813611ce1f315ee5f1203f06184e745"
+  },
+  {
+    "path": "svg/rock.svg",
+    "bytes": 1452,
+    "sha256": "c2031197a59cf1fb5a35276fe3b9603e4a9df8c40cb495b8c4dae8af382e24a9"
+  },
+  {
+    "path": "svg/subtitle-bg.svg",
+    "bytes": 1231,
+    "sha256": "4e4fc29ece4f61be84008ca37526704ca05963ebd909a73f6b05cc6b3d9fc0c2"
+  },
+  {
+    "path": "textures/boat-deck.png",
+    "bytes": 5491,
+    "sha256": "cb9c85ad84b263a19b79de4016eb399f66eed159154dfd1403b66b7720579842"
+  },
+  {
+    "path": "textures/boat-landing.png",
+    "bytes": 4975,
+    "sha256": "a98824ad3c34920ce38a4449f6ef7acc864c90e2583ffa84b11f27bcc0756f7e"
+  },
+  {
+    "path": "textures/boat.png",
+    "bytes": 44467,
+    "sha256": "6263c8776e2bd85e2a03031de3f1e7428ed6fd9202ab93637b3067643c1cac6f"
+  },
+  {
+    "path": "textures/bollard.png",
+    "bytes": 8427,
+    "sha256": "e592f16b98c8fd11a813905e0c41f90d8e64ff3c377cba4c431214f02808b075"
+  },
+  {
+    "path": "textures/boy-arm.png",
+    "bytes": 6749,
+    "sha256": "f5f7717c3b99ffb6a71c67ed47037864abd02ff8872fe78408dad65e7eb0e56a"
+  },
+  {
+    "path": "textures/boy-body.png",
+    "bytes": 16497,
+    "sha256": "cebf76bb6727f21574ea179f6f94280c5776c31850b77d48812f96f92cf509f6"
+  },
+  {
+    "path": "textures/boy-elbow.png",
+    "bytes": 4109,
+    "sha256": "cfd72502af5125aa8665e14a7f91e2390a3e1682d0ade9a09cebadd857d14ef2"
+  },
+  {
+    "path": "textures/boy-forearm.png",
+    "bytes": 9166,
+    "sha256": "c4863f2017110725bf0cee871556e9a7d272b25b70aa07549bf5875f4df48d8f"
+  },
+  {
+    "path": "textures/boy-hand.png",
+    "bytes": 4469,
+    "sha256": "900d181c1a822d75fb672fd217a65f5627cb719139acc6ae182422b2a8050283"
+  },
+  {
+    "path": "textures/boy-head.png",
+    "bytes": 21668,
+    "sha256": "d6125c4044f652ed3dc7def926915c96a953f4df1e6e94c831be1a6308f99ed6"
+  },
+  {
+    "path": "textures/boy-leg.png",
+    "bytes": 8113,
+    "sha256": "8d7df7e3c7975d147b6ceb85e8b32805a1b3d9e0755ea40eb503a0d8ab5462ee"
+  },
+  {
+    "path": "textures/boy-sleeve.png",
+    "bytes": 8726,
+    "sha256": "db9b2a077dabe9a9793c8f2410079253f57f69fe41d884f05a705eaf3782a407"
+  },
+  {
+    "path": "textures/boy-thumb.png",
+    "bytes": 3090,
+    "sha256": "78aa5e07b606626574768e388b3d787a23eef36cebad41c7059d9c4fcafbf426"
+  },
+  {
+    "path": "textures/boy-upper.png",
+    "bytes": 7251,
+    "sha256": "a09bd6cbec56b91307afc70578af66a74a47fea1d841e742107fdba790f7e68c"
+  },
+  {
+    "path": "textures/dad-arm.png",
+    "bytes": 6694,
+    "sha256": "fc181cef520101acd016cb0dc741c291a02d41023b29545ad8cd2cc68df4ac83"
+  },
+  {
+    "path": "textures/dad-body.png",
+    "bytes": 16928,
+    "sha256": "aaf2511704012a9c681bc62db618b19b59d212439ae725610f65af3004f33ac0"
+  },
+  {
+    "path": "textures/dad-elbow.png",
+    "bytes": 4151,
+    "sha256": "3f29725588d174e336898810fdce5d3eaa451820376093a7c1e49a2c3a890abb"
+  },
+  {
+    "path": "textures/dad-embrace-hand.png",
+    "bytes": 6863,
+    "sha256": "f184e675f00ef5c748b9008167a31d6100bb27ea06b4e63d39253e43b6ea1efb"
+  },
+  {
+    "path": "textures/dad-forearm.png",
+    "bytes": 9201,
+    "sha256": "b6768a4c79fc4298d9582d81de9ad06c00d14b9695900502b42322f58fb806d1"
+  },
+  {
+    "path": "textures/dad-hand.png",
+    "bytes": 5513,
+    "sha256": "52b6ad64898b80fd879f14b39375a448d3b04bf78e668f521d55dde48754188d"
+  },
+  {
+    "path": "textures/dad-head.png",
+    "bytes": 21698,
+    "sha256": "1d003f8ef58dc31ae7317a0c8853f18d9f51c152a00f47fa483df21559432982"
+  },
+  {
+    "path": "textures/dad-leg.png",
+    "bytes": 8113,
+    "sha256": "8d7df7e3c7975d147b6ceb85e8b32805a1b3d9e0755ea40eb503a0d8ab5462ee"
+  },
+  {
+    "path": "textures/dad-sleeve.png",
+    "bytes": 8982,
+    "sha256": "e4f83f34bbb6e4b5d8c060613028d0a10ea85012a4c5746346c6660acc3ac991"
+  },
+  {
+    "path": "textures/dad-upper.png",
+    "bytes": 7356,
+    "sha256": "441c34531448dc20e40568d809e773a17b41bde106eb9ff370b564a604849fdb"
+  },
+  {
+    "path": "textures/drawing.png",
+    "bytes": 10286,
+    "sha256": "b3eb137298a9b285b06430bcb94e33f88798ffe00e65efd3d986d9a4a22a22fc"
+  },
+  {
+    "path": "textures/fish-emblem.png",
+    "bytes": 22564,
+    "sha256": "4e058f03be266aa59c859353529155057272f590109ff8f157988a4bddb4afea"
+  },
+  {
+    "path": "textures/fog.png",
+    "bytes": 9174,
+    "sha256": "da433d3b9a782252c500d64410cbfa7b251e354cce192dbcb539bf1c23871578"
+  },
+  {
+    "path": "textures/harbor.png",
+    "bytes": 94395,
+    "sha256": "84c32ffae498d074261f836f9f4687455bb81cb6b0cbbeb4b201367ba3d928ba"
+  },
+  {
+    "path": "textures/lamp.png",
+    "bytes": 67262,
+    "sha256": "6257afac9d1564e4bd6c6a0560c62d00eafe2f55b2359184c846174ed40ad315"
+  },
+  {
+    "path": "textures/pier.png",
+    "bytes": 17467,
+    "sha256": "0d926042faa7ebc4dbe6d5ccb01aeb18f8b17f7b8bc7dbbfffdc10e9f184b503"
+  },
+  {
+    "path": "textures/reference-design-master.png",
+    "bytes": 3309778,
+    "sha256": "9e57b4ed19bcb287bd02305deb62ee78b3f73eacc8bdea9976775645842b6442"
+  },
+  {
+    "path": "textures/rock.png",
+    "bytes": 13188,
+    "sha256": "87ab224ac3baa05c291e9319823d96ffd048028e76a52d3d25775a06220ff6db"
+  },
+  {
+    "path": "textures/subtitle-bg.png",
+    "bytes": 2643,
+    "sha256": "5659cc6770ecdf710cb56308724ba63af3b1c2f5258052c38f5a72b535582b73"
+  },
+  {
+    "path": "vector-geometry.json",
+    "bytes": 1506706,
+    "sha256": "5dc6c1e20db5a9badb3d3469e3067b1b626d74bebf6dc23994ceabf211718465"
+  }
+]

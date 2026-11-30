@@ -1,0 +1,47 @@
+{
+  "native_sha256": "591499fbf780097545e83a71f195f40a4801ffbfa3480fe6d94318fe68489d15",
+  "script_sha256": "c27c92e9ecbcd05c6782fd29eeaffdd26449aec3d8a747ed80b067a6542e4be9",
+  "renders": [
+    {
+      "path": "checks\\actors-r5\\ada-clay-face.png",
+      "frame": 344,
+      "sha256": "1c0c7d3f0c0f2147ec5d799d50c25ed683ffa86e3baff128b29470678c8886af"
+    },
+    {
+      "path": "checks\\actors-r5\\ada-clay-three-quarter.png",
+      "frame": 344,
+      "sha256": "3808a8eb626bfb23eaca325de317f61e7672959a30a47f7cf95b7f685369a9b0"
+    },
+    {
+      "path": "checks\\actors-r5\\ada-clay-join-detail.png",
+      "frame": 344,
+      "sha256": "36c4eba021ab01010eda420799728c95023a3bbfb1da9d9a08dc85aedfe45ed6"
+    },
+    {
+      "path": "checks\\actors-r5\\ada-clay-hand-detail.png",
+      "frame": 344,
+      "sha256": "6b81e6b304d73ca1b7a4888a70a05d69a85b4f62eb25bec011f02a533844462d"
+    },
+    {
+      "path": "checks\\actors-r5\\jo-clay-face.png",
+      "frame": 344,
+      "sha256": "a7698af2ef3472b79cbd9cd4b772b1d24acfee9c526c45f3fb0f97a94ac14817"
+    },
+    {
+      "path": "checks\\actors-r5\\jo-clay-three-quarter.png",
+      "frame": 344,
+      "sha256": "b84c50379644955e94194ad456015ebcc5bffe44a4e7aa96c2811b0213afd35d"
+    },
+    {
+      "path": "checks\\actors-r5\\jo-clay-join-detail.png",
+      "frame": 344,
+      "sha256": "7f0416baf24d86a55b91d6dc594adf3bed3a3d1bb92d2e0194c98213f832289b"
+    },
+    {
+      "path": "checks\\actors-r5\\jo-clay-hand-detail.png",
+      "frame": 344,
+      "sha256": "29558476b688d2e9bf21230bbc9252d7b2b5d8cea68d7e82922137e778ff9bdf"
+    }
+  ],
+  "scope": "Actual native film states plus geometry-only assembly cameras. Matching r4 canonical views retained; closer front/oblique/rear and joint/support evidence added. No Form score assigned."
+}

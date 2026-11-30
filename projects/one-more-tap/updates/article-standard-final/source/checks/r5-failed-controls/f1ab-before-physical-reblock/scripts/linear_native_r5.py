@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('scripts/reconstruct_r5.py');s=p.read_text();s += '''\n# Linear native joint/garment keys prevent unintended between-frame spline overshoot.\nfor action in bpy.data.actions:\n for layer in action.layers:\n  for strip in layer.strips:\n   for bag in strip.channelbags:\n    for fc in bag.fcurves:\n     for k in fc.keyframe_points:k.interpolation='LINEAR'\n''';p.write_text(s)

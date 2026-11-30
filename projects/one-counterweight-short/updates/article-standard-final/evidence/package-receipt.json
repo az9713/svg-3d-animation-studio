@@ -1,0 +1,13 @@
+{
+  "archive": "editable-source-final-r3.zip",
+  "bytes": 7775621,
+  "sha256": "71e5d50c5ff7df2791dd80f7e8843a7f0dcbc6768cef43fb26a13e3a0a7c48d7",
+  "members": 38,
+  "crc_test": "all members readable; no bad CRC",
+  "private_path_scan": "passed original public_scene.verify",
+  "frozen_native_sha256": "f3558616ca236c0cefb2e51a41f875a31672a60559db7306ca46bb119e92a125",
+  "public_native_sha256": "13fff1a2b01dbc1b09662fe21659c4a8d1dba1400b3d8ccb3a4d9b4d06aa5101",
+  "native_path_fields_cleaned": 2,
+  "geometry_change": "none; fixed-width native path-field sanitation only",
+  "notes": "Article reference images, private text sources, credentials, environment files, historical evidence and final movies are excluded. Exact generated construction reference retained."
+}

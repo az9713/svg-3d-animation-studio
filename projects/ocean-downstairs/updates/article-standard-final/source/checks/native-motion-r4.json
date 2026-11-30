@@ -1,0 +1,3329 @@
+{
+  "scene": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\An Ocean Downstairs.blend",
+  "sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "frame_start": 1,
+  "frame_end": 384,
+  "fps": 24,
+  "seconds": 16.0,
+  "root_samples": {
+    "Guide": [
+      {
+        "frame": 1,
+        "xyz_m": [
+          -5.5500006675720215,
+          0.6758999824523926,
+          1.0162198543548584
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 48,
+        "xyz_m": [
+          -5.5500006675720215,
+          1.3217366933822632,
+          1.335808515548706
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 96,
+        "xyz_m": [
+          -5.5500006675720215,
+          1.4858999252319336,
+          1.5112199783325195
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 144,
+        "xyz_m": [
+          -5.554647445678711,
+          1.4459197521209717,
+          1.5105305910110474
+        ],
+        "yaw_degrees": 177.16624148458808
+      },
+      {
+        "frame": 192,
+        "xyz_m": [
+          -5.55916166305542,
+          1.5781389474868774,
+          1.4784315824508667
+        ],
+        "yaw_degrees": 6.229326329669328
+      },
+      {
+        "frame": 240,
+        "xyz_m": [
+          -5.5500006675720215,
+          0.0855434387922287,
+          0.5111098885536194
+        ],
+        "yaw_degrees": 0.0
+      },
+      {
+        "frame": 264,
+        "xyz_m": [
+          -5.546323299407959,
+          -0.5790113210678101,
+          0.15778616070747375
+        ],
+        "yaw_degrees": 0.0
+      },
+      {
+        "frame": 288,
+        "xyz_m": [
+          -5.5500006675720215,
+          -1.0259000062942505,
+          0.02550201676785946
+        ],
+        "yaw_degrees": 0.0
+      },
+      {
+        "frame": 304,
+        "xyz_m": [
+          -5.539802551269531,
+          -1.12187659740448,
+          0.0007307003834284842
+        ],
+        "yaw_degrees": 11.550987966762015
+      },
+      {
+        "frame": 326,
+        "xyz_m": [
+          -4.127124309539795,
+          -1.648339867591858,
+          -0.020107779651880264
+        ],
+        "yaw_degrees": 90.32102822565794
+      },
+      {
+        "frame": 368,
+        "xyz_m": [
+          -3.0001025199890137,
+          1.0567995309829712,
+          -0.014250200241804123
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 384,
+        "xyz_m": [
+          -3.0729689598083496,
+          1.3149206638336182,
+          0.02573220804333687
+        ],
+        "yaw_degrees": 117.16987347557442
+      }
+    ],
+    "Child 1": [
+      {
+        "frame": 1,
+        "xyz_m": [
+          -4.550000190734863,
+          0.4228000044822693,
+          0.8452399969100952
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 48,
+        "xyz_m": [
+          -4.550000190734863,
+          0.6927999258041382,
+          1.010240077972412
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 96,
+        "xyz_m": [
+          -4.550000190734863,
+          0.6927999258041382,
+          1.010240077972412
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 144,
+        "xyz_m": [
+          -4.550000190734863,
+          0.6927999258041382,
+          1.0102359056472778
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 192,
+        "xyz_m": [
+          -4.510252475738525,
+          0.7137565612792969,
+          0.9921538233757019
+        ],
+        "yaw_degrees": 31.052673004803005
+      },
+      {
+        "frame": 240,
+        "xyz_m": [
+          -4.550000190734863,
+          -0.3085971474647522,
+          0.29103782773017883
+        ],
+        "yaw_degrees": 0.0
+      },
+      {
+        "frame": 264,
+        "xyz_m": [
+          -4.559028148651123,
+          -0.8716006875038147,
+          -0.003747950540855527
+        ],
+        "yaw_degrees": 0.0
+      },
+      {
+        "frame": 288,
+        "xyz_m": [
+          -4.325192451477051,
+          -1.5986651182174683,
+          -0.013359821401536465
+        ],
+        "yaw_degrees": 67.29721868454283
+      },
+      {
+        "frame": 304,
+        "xyz_m": [
+          -3.313657283782959,
+          -1.5916296243667603,
+          -0.007661548908799887
+        ],
+        "yaw_degrees": 126.575767962734
+      },
+      {
+        "frame": 326,
+        "xyz_m": [
+          -3.1072006225585938,
+          -0.42489093542099,
+          -0.021641457453370094
+        ],
+        "yaw_degrees": 176.05955959374927
+      },
+      {
+        "frame": 368,
+        "xyz_m": [
+          -2.245877504348755,
+          0.09290160238742828,
+          0.019471829757094383
+        ],
+        "yaw_degrees": 100.25607112819674
+      },
+      {
+        "frame": 384,
+        "xyz_m": [
+          -2.2508883476257324,
+          0.07388075441122055,
+          0.020239977166056633
+        ],
+        "yaw_degrees": 117.16987347557442
+      }
+    ],
+    "Child 2": [
+      {
+        "frame": 1,
+        "xyz_m": [
+          -5.5500006675720215,
+          -0.11947234719991684,
+          0.5159874558448792
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 48,
+        "xyz_m": [
+          -5.5500006675720215,
+          0.4204495847225189,
+          0.8459290266036987
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 96,
+        "xyz_m": [
+          -5.5500006675720215,
+          0.4205249845981598,
+          0.8460449576377869
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 144,
+        "xyz_m": [
+          -5.594471454620361,
+          0.4193633496761322,
+          0.8425642251968384
+        ],
+        "yaw_degrees": 147.69691219732616
+      },
+      {
+        "frame": 192,
+        "xyz_m": [
+          -5.551387786865234,
+          0.11761771142482758,
+          0.5190737843513489
+        ],
+        "yaw_degrees": 0.06413006684995794
+      },
+      {
+        "frame": 240,
+        "xyz_m": [
+          -5.576844215393066,
+          -1.2840710878372192,
+          -0.025593943893909454
+        ],
+        "yaw_degrees": 16.2653817536171
+      },
+      {
+        "frame": 264,
+        "xyz_m": [
+          -4.525076866149902,
+          -1.649156928062439,
+          -0.02817661315202713
+        ],
+        "yaw_degrees": 89.97771559721642
+      },
+      {
+        "frame": 288,
+        "xyz_m": [
+          -3.1720809936523438,
+          -1.4361628293991089,
+          -0.016054091975092888
+        ],
+        "yaw_degrees": 147.912281722235
+      },
+      {
+        "frame": 304,
+        "xyz_m": [
+          -3.10699462890625,
+          -0.5942211747169495,
+          -0.039017096161842346
+        ],
+        "yaw_degrees": 179.98880349871752
+      },
+      {
+        "frame": 326,
+        "xyz_m": [
+          -2.6338977813720703,
+          0.2929527461528778,
+          -0.02745509333908558
+        ],
+        "yaw_degrees": 93.94192324054596
+      },
+      {
+        "frame": 368,
+        "xyz_m": [
+          -0.7416213750839233,
+          0.015018216334283352,
+          0.016004206612706184
+        ],
+        "yaw_degrees": 17.98258181096481
+      },
+      {
+        "frame": 384,
+        "xyz_m": [
+          -0.7530399560928345,
+          -0.07773899286985397,
+          0.020983388647437096
+        ],
+        "yaw_degrees": 117.16987347557442
+      }
+    ],
+    "Child 3": [
+      {
+        "frame": 1,
+        "xyz_m": [
+          -4.550000190734863,
+          -0.3917500078678131,
+          0.3518472909927368
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 48,
+        "xyz_m": [
+          -4.550000190734863,
+          -0.12174999713897705,
+          0.5168500542640686
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 96,
+        "xyz_m": [
+          -4.550000190734863,
+          -0.12174999713897705,
+          0.5168500542640686
+        ],
+        "yaw_degrees": 180.00000500895632
+      },
+      {
+        "frame": 144,
+        "xyz_m": [
+          -4.567157745361328,
+          -0.12494473159313202,
+          0.515010416507721
+        ],
+        "yaw_degrees": 150.64076471073668
+      },
+      {
+        "frame": 192,
+        "xyz_m": [
+          -4.5500006675720215,
+          -0.3603879511356354,
+          0.25173553824424744
+        ],
+        "yaw_degrees": 0.0
+      },
+      {
+        "frame": 240,
+        "xyz_m": [
+          -4.072340488433838,
+          -1.6121461391448975,
+          -0.013251109980046749
+        ],
+        "yaw_degrees": 79.46148506801205
+      },
+      {
+        "frame": 264,
+        "xyz_m": [
+          -3.1003832817077637,
+          -1.2372828722000122,
+          -0.021881187334656715
+        ],
+        "yaw_degrees": 170.6706769423926
+      },
+      {
+        "frame": 288,
+        "xyz_m": [
+          -3.007509469985962,
+          0.1853371411561966,
+          -0.007282241713255644
+        ],
+        "yaw_degrees": 129.51356892853988
+      },
+      {
+        "frame": 304,
+        "xyz_m": [
+          -2.1313815116882324,
+          0.29995521903038025,
+          -0.017104046419262886
+        ],
+        "yaw_degrees": 90.00044646677422
+      },
+      {
+        "frame": 326,
+        "xyz_m": [
+          -0.7788543105125427,
+          0.3000003397464752,
+          -0.02017052099108696
+        ],
+        "yaw_degrees": 90.00000250447816
+      },
+      {
+        "frame": 368,
+        "xyz_m": [
+          0.752888023853302,
+          0.8481931090354919,
+          0.01832931488752365
+        ],
+        "yaw_degrees": 158.80360575008896
+      },
+      {
+        "frame": 384,
+        "xyz_m": [
+          0.6950637102127075,
+          0.8718030452728271,
+          0.02184973657131195
+        ],
+        "yaw_degrees": 117.16987347557442
+      }
+    ],
+    "Girl red coat": [
+      {
+        "frame": 1,
+        "xyz_m": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "yaw_degrees": 117.16987347557442
+      },
+      {
+        "frame": 48,
+        "xyz_m": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "yaw_degrees": 117.16987347557442
+      },
+      {
+        "frame": 96,
+        "xyz_m": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "yaw_degrees": 117.16987347557442
+      },
+      {
+        "frame": 144,
+        "xyz_m": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "yaw_degrees": 117.16987347557442
+      },
+      {
+        "frame": 192,
+        "xyz_m": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "yaw_degrees": 117.16987347557442
+      },
+      {
+        "frame": 240,
+        "xyz_m": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "yaw_degrees": 117.16987347557442
+      },
+      {
+        "frame": 264,
+        "xyz_m": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "yaw_degrees": 117.16987347557442
+      },
+      {
+        "frame": 288,
+        "xyz_m": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "yaw_degrees": 117.16987347557442
+      },
+      {
+        "frame": 304,
+        "xyz_m": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "yaw_degrees": 117.16987347557442
+      },
+      {
+        "frame": 326,
+        "xyz_m": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "yaw_degrees": 117.16987347557442
+      },
+      {
+        "frame": 368,
+        "xyz_m": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "yaw_degrees": 117.16987347557442
+      },
+      {
+        "frame": 384,
+        "xyz_m": [
+          -1.5,
+          -1.5,
+          0.0
+        ],
+        "yaw_degrees": 117.16987347557442
+      }
+    ],
+    "Cleaner": [
+      {
+        "frame": 1,
+        "xyz_m": [
+          0.4886956810951233,
+          -2.1803345680236816,
+          0.04479999840259552
+        ],
+        "yaw_degrees": 106.63182732216103
+      },
+      {
+        "frame": 48,
+        "xyz_m": [
+          0.4886956810951233,
+          -2.1803345680236816,
+          0.04479999840259552
+        ],
+        "yaw_degrees": 106.63182732216103
+      },
+      {
+        "frame": 96,
+        "xyz_m": [
+          0.4886956810951233,
+          -2.1803345680236816,
+          0.04479999840259552
+        ],
+        "yaw_degrees": 106.63182732216103
+      },
+      {
+        "frame": 144,
+        "xyz_m": [
+          0.4886956810951233,
+          -2.1803345680236816,
+          0.04479999840259552
+        ],
+        "yaw_degrees": 106.63182732216103
+      },
+      {
+        "frame": 192,
+        "xyz_m": [
+          0.4886956810951233,
+          -2.1803345680236816,
+          0.04479999840259552
+        ],
+        "yaw_degrees": 106.63182732216103
+      },
+      {
+        "frame": 240,
+        "xyz_m": [
+          0.4886956810951233,
+          -2.1803345680236816,
+          0.04479999840259552
+        ],
+        "yaw_degrees": 106.63182732216103
+      },
+      {
+        "frame": 264,
+        "xyz_m": [
+          0.4886956810951233,
+          -2.1803345680236816,
+          0.04479999840259552
+        ],
+        "yaw_degrees": 106.63182732216103
+      },
+      {
+        "frame": 288,
+        "xyz_m": [
+          0.4886956810951233,
+          -2.1803345680236816,
+          0.04479999840259552
+        ],
+        "yaw_degrees": 106.63182732216103
+      },
+      {
+        "frame": 304,
+        "xyz_m": [
+          0.4886956810951233,
+          -2.1803345680236816,
+          0.04479999840259552
+        ],
+        "yaw_degrees": 106.63182732216103
+      },
+      {
+        "frame": 326,
+        "xyz_m": [
+          0.4886956810951233,
+          -2.1803345680236816,
+          0.04479999840259552
+        ],
+        "yaw_degrees": 106.63182732216103
+      },
+      {
+        "frame": 368,
+        "xyz_m": [
+          0.4886956810951233,
+          -2.1803345680236816,
+          0.04479999840259552
+        ],
+        "yaw_degrees": 106.63182732216103
+      },
+      {
+        "frame": 384,
+        "xyz_m": [
+          0.4886956810951233,
+          -2.1803345680236816,
+          0.04479999840259552
+        ],
+        "yaw_degrees": 106.63182732216103
+      }
+    ]
+  },
+  "inventory": {
+    "Guide": [
+      {
+        "name": "Guide locomotion",
+        "type": "EMPTY",
+        "data": null,
+        "parent": null
+      },
+      {
+        "name": "Guide articulated leg left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide locomotion"
+      },
+      {
+        "name": "Guide knee left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide articulated leg left"
+      },
+      {
+        "name": "Guide level ankle left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide knee left"
+      },
+      {
+        "name": "Guide shoe left",
+        "type": "MESH",
+        "data": "Sphere.144",
+        "parent": "Guide level ankle left"
+      },
+      {
+        "name": "Guide tailored knee left",
+        "type": "MESH",
+        "data": "Sphere.143",
+        "parent": "Guide knee left"
+      },
+      {
+        "name": "Guide trouser shin left",
+        "type": "MESH",
+        "data": "Cone.122",
+        "parent": "Guide knee left"
+      },
+      {
+        "name": "Guide trouser thigh left",
+        "type": "MESH",
+        "data": "Cone.121",
+        "parent": "Guide articulated leg left"
+      },
+      {
+        "name": "Guide articulated leg right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide locomotion"
+      },
+      {
+        "name": "Guide knee right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide articulated leg right"
+      },
+      {
+        "name": "Guide level ankle right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide knee right"
+      },
+      {
+        "name": "Guide shoe right",
+        "type": "MESH",
+        "data": "Sphere.146",
+        "parent": "Guide level ankle right"
+      },
+      {
+        "name": "Guide tailored knee right",
+        "type": "MESH",
+        "data": "Sphere.145",
+        "parent": "Guide knee right"
+      },
+      {
+        "name": "Guide trouser shin right",
+        "type": "MESH",
+        "data": "Cone.124",
+        "parent": "Guide knee right"
+      },
+      {
+        "name": "Guide trouser thigh right",
+        "type": "MESH",
+        "data": "Cone.123",
+        "parent": "Guide articulated leg right"
+      },
+      {
+        "name": "Guide body performance",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide locomotion"
+      },
+      {
+        "name": "Guide brass cap badge",
+        "type": "MESH",
+        "data": "Sphere.160",
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide cap visor",
+        "type": "MESH",
+        "data": "Sphere.159",
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide coat button",
+        "type": "MESH",
+        "data": "Sphere.152",
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide coat button.001",
+        "type": "MESH",
+        "data": "Sphere.153",
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide coat button.002",
+        "type": "MESH",
+        "data": "Sphere.154",
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide coat button.003",
+        "type": "MESH",
+        "data": "Sphere.155",
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide coat button.004",
+        "type": "MESH",
+        "data": "Sphere.156",
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide coat button.005",
+        "type": "MESH",
+        "data": "Sphere.157",
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide coat torso",
+        "type": "MESH",
+        "data": "Sphere.129",
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide expressive head",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide catchlight",
+        "type": "MESH",
+        "data": "Sphere.134",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide catchlight.001",
+        "type": "MESH",
+        "data": "Sphere.139",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide cheek",
+        "type": "MESH",
+        "data": "Sphere.135",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide cheek.001",
+        "type": "MESH",
+        "data": "Sphere.140",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide ear",
+        "type": "MESH",
+        "data": "Sphere.131",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide ear.001",
+        "type": "MESH",
+        "data": "Sphere.136",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide eye white",
+        "type": "MESH",
+        "data": "Sphere.132",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide eye white.001",
+        "type": "MESH",
+        "data": "Sphere.137",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide eyebrow",
+        "type": "CURVE",
+        "data": "Guide eyebrow",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide eyebrow.001",
+        "type": "CURVE",
+        "data": "Guide eyebrow.001",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide face",
+        "type": "MESH",
+        "data": "Sphere.130",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide hair cap",
+        "type": "MESH",
+        "data": "Sphere.142",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide nose",
+        "type": "MESH",
+        "data": "Sphere.141",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide pupil",
+        "type": "MESH",
+        "data": "Sphere.133",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide pupil.001",
+        "type": "MESH",
+        "data": "Sphere.138",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide smile",
+        "type": "CURVE",
+        "data": "Guide smile",
+        "parent": "Guide expressive head"
+      },
+      {
+        "name": "Guide left arm bank",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide coat sleeve",
+        "type": "MESH",
+        "data": "Cone.125",
+        "parent": "Guide left arm bank"
+      },
+      {
+        "name": "Guide elbow left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide left arm bank"
+      },
+      {
+        "name": "Guide forearm sleeve",
+        "type": "MESH",
+        "data": "Cone.126",
+        "parent": "Guide elbow left"
+      },
+      {
+        "name": "Guide tailored elbow left",
+        "type": "MESH",
+        "data": "Sphere.147",
+        "parent": "Guide elbow left"
+      },
+      {
+        "name": "Guide wrist left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide elbow left"
+      },
+      {
+        "name": "Guide finger",
+        "type": "MESH",
+        "data": "Cone.127",
+        "parent": "Guide wrist left"
+      },
+      {
+        "name": "Guide finger.001",
+        "type": "MESH",
+        "data": "Cone.128",
+        "parent": "Guide wrist left"
+      },
+      {
+        "name": "Guide finger.002",
+        "type": "MESH",
+        "data": "Cone.129",
+        "parent": "Guide wrist left"
+      },
+      {
+        "name": "Guide hand",
+        "type": "MESH",
+        "data": "Sphere.148",
+        "parent": "Guide wrist left"
+      },
+      {
+        "name": "Guide navy peaked cap",
+        "type": "MESH",
+        "data": "Sphere.158",
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide neck",
+        "type": "MESH",
+        "data": "Cone.120",
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide right arm bank",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide coat sleeve.001",
+        "type": "MESH",
+        "data": "Cone.130",
+        "parent": "Guide right arm bank"
+      },
+      {
+        "name": "Guide elbow right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide right arm bank"
+      },
+      {
+        "name": "Guide forearm sleeve.001",
+        "type": "MESH",
+        "data": "Cone.131",
+        "parent": "Guide elbow right"
+      },
+      {
+        "name": "Guide tailored elbow right",
+        "type": "MESH",
+        "data": "Sphere.149",
+        "parent": "Guide elbow right"
+      },
+      {
+        "name": "Guide wrist right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide elbow right"
+      },
+      {
+        "name": "Guide hand.001",
+        "type": "MESH",
+        "data": "Guide hand",
+        "parent": "Guide wrist right"
+      },
+      {
+        "name": "Guide pennant grip",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Guide wrist right"
+      },
+      {
+        "name": "Blue pennant staff",
+        "type": "MESH",
+        "data": "Cone.177",
+        "parent": "Guide pennant grip"
+      },
+      {
+        "name": "Editable blue pennant cloth",
+        "type": "MESH",
+        "data": "Editable blue pennant cloth",
+        "parent": "Guide pennant grip"
+      },
+      {
+        "name": "Guide waist band",
+        "type": "MESH",
+        "data": "Cube.109",
+        "parent": "Guide body performance"
+      },
+      {
+        "name": "Guide native fixed-length support rig",
+        "type": "ARMATURE",
+        "data": "Guide native fixed-length support rig",
+        "parent": "Guide locomotion"
+      }
+    ],
+    "Child 1": [
+      {
+        "name": "Child 1 locomotion",
+        "type": "EMPTY",
+        "data": null,
+        "parent": null
+      },
+      {
+        "name": "Child 1 articulated leg left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 locomotion"
+      },
+      {
+        "name": "Child 1 knee left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 articulated leg left"
+      },
+      {
+        "name": "Child 1 level ankle left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 knee left"
+      },
+      {
+        "name": "Child 1 shoe left",
+        "type": "MESH",
+        "data": "Sphere.176",
+        "parent": "Child 1 level ankle left"
+      },
+      {
+        "name": "Child 1 tailored knee left",
+        "type": "MESH",
+        "data": "Sphere.175",
+        "parent": "Child 1 knee left"
+      },
+      {
+        "name": "Child 1 trouser shin left",
+        "type": "MESH",
+        "data": "Cone.134",
+        "parent": "Child 1 knee left"
+      },
+      {
+        "name": "Child 1 trouser thigh left",
+        "type": "MESH",
+        "data": "Cone.133",
+        "parent": "Child 1 articulated leg left"
+      },
+      {
+        "name": "Child 1 articulated leg right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 locomotion"
+      },
+      {
+        "name": "Child 1 knee right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 articulated leg right"
+      },
+      {
+        "name": "Child 1 level ankle right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 knee right"
+      },
+      {
+        "name": "Child 1 shoe right",
+        "type": "MESH",
+        "data": "Sphere.178",
+        "parent": "Child 1 level ankle right"
+      },
+      {
+        "name": "Child 1 tailored knee right",
+        "type": "MESH",
+        "data": "Sphere.177",
+        "parent": "Child 1 knee right"
+      },
+      {
+        "name": "Child 1 trouser shin right",
+        "type": "MESH",
+        "data": "Cone.136",
+        "parent": "Child 1 knee right"
+      },
+      {
+        "name": "Child 1 trouser thigh right",
+        "type": "MESH",
+        "data": "Cone.135",
+        "parent": "Child 1 articulated leg right"
+      },
+      {
+        "name": "Child 1 body performance",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 locomotion"
+      },
+      {
+        "name": "Child 1 coat button",
+        "type": "MESH",
+        "data": "Sphere.185",
+        "parent": "Child 1 body performance"
+      },
+      {
+        "name": "Child 1 coat button.001",
+        "type": "MESH",
+        "data": "Sphere.186",
+        "parent": "Child 1 body performance"
+      },
+      {
+        "name": "Child 1 coat button.002",
+        "type": "MESH",
+        "data": "Sphere.187",
+        "parent": "Child 1 body performance"
+      },
+      {
+        "name": "Child 1 coat button.003",
+        "type": "MESH",
+        "data": "Sphere.188",
+        "parent": "Child 1 body performance"
+      },
+      {
+        "name": "Child 1 coat button.004",
+        "type": "MESH",
+        "data": "Sphere.189",
+        "parent": "Child 1 body performance"
+      },
+      {
+        "name": "Child 1 coat button.005",
+        "type": "MESH",
+        "data": "Sphere.190",
+        "parent": "Child 1 body performance"
+      },
+      {
+        "name": "Child 1 coat torso",
+        "type": "MESH",
+        "data": "Sphere.161",
+        "parent": "Child 1 body performance"
+      },
+      {
+        "name": "Child 1 expressive head",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 body performance"
+      },
+      {
+        "name": "Child 1 catchlight",
+        "type": "MESH",
+        "data": "Sphere.166",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 catchlight.001",
+        "type": "MESH",
+        "data": "Sphere.171",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 cheek",
+        "type": "MESH",
+        "data": "Sphere.167",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 cheek.001",
+        "type": "MESH",
+        "data": "Sphere.172",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 ear",
+        "type": "MESH",
+        "data": "Sphere.163",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 ear.001",
+        "type": "MESH",
+        "data": "Sphere.168",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 eye white",
+        "type": "MESH",
+        "data": "Sphere.164",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 eye white.001",
+        "type": "MESH",
+        "data": "Sphere.169",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 eyebrow",
+        "type": "CURVE",
+        "data": "Child 1 eyebrow",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 eyebrow.001",
+        "type": "CURVE",
+        "data": "Child 1 eyebrow.001",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 face",
+        "type": "MESH",
+        "data": "Sphere.162",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 hair cap",
+        "type": "MESH",
+        "data": "Sphere.174",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 nose",
+        "type": "MESH",
+        "data": "Sphere.173",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 pupil",
+        "type": "MESH",
+        "data": "Sphere.165",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 pupil.001",
+        "type": "MESH",
+        "data": "Sphere.170",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 smile",
+        "type": "CURVE",
+        "data": "Child 1 smile",
+        "parent": "Child 1 expressive head"
+      },
+      {
+        "name": "Child 1 left arm bank",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 body performance"
+      },
+      {
+        "name": "Child 1 coat sleeve",
+        "type": "MESH",
+        "data": "Cone.137",
+        "parent": "Child 1 left arm bank"
+      },
+      {
+        "name": "Child 1 elbow left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 left arm bank"
+      },
+      {
+        "name": "Child 1 forearm sleeve",
+        "type": "MESH",
+        "data": "Cone.138",
+        "parent": "Child 1 elbow left"
+      },
+      {
+        "name": "Child 1 tailored elbow left",
+        "type": "MESH",
+        "data": "Sphere.179",
+        "parent": "Child 1 elbow left"
+      },
+      {
+        "name": "Child 1 wrist left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 elbow left"
+      },
+      {
+        "name": "Child 1 finger",
+        "type": "MESH",
+        "data": "Cone.139",
+        "parent": "Child 1 wrist left"
+      },
+      {
+        "name": "Child 1 finger.001",
+        "type": "MESH",
+        "data": "Cone.140",
+        "parent": "Child 1 wrist left"
+      },
+      {
+        "name": "Child 1 finger.002",
+        "type": "MESH",
+        "data": "Cone.141",
+        "parent": "Child 1 wrist left"
+      },
+      {
+        "name": "Child 1 hand",
+        "type": "MESH",
+        "data": "Sphere.180",
+        "parent": "Child 1 wrist left"
+      },
+      {
+        "name": "Child 1 neck",
+        "type": "MESH",
+        "data": "Cone.132",
+        "parent": "Child 1 body performance"
+      },
+      {
+        "name": "Child 1 right arm bank",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 body performance"
+      },
+      {
+        "name": "Child 1 coat sleeve.001",
+        "type": "MESH",
+        "data": "Cone.142",
+        "parent": "Child 1 right arm bank"
+      },
+      {
+        "name": "Child 1 elbow right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 right arm bank"
+      },
+      {
+        "name": "Child 1 forearm sleeve.001",
+        "type": "MESH",
+        "data": "Cone.143",
+        "parent": "Child 1 elbow right"
+      },
+      {
+        "name": "Child 1 tailored elbow right",
+        "type": "MESH",
+        "data": "Sphere.181",
+        "parent": "Child 1 elbow right"
+      },
+      {
+        "name": "Child 1 wrist right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 1 elbow right"
+      },
+      {
+        "name": "Child 1 finger.003",
+        "type": "MESH",
+        "data": "Cone.144",
+        "parent": "Child 1 wrist right"
+      },
+      {
+        "name": "Child 1 finger.004",
+        "type": "MESH",
+        "data": "Cone.145",
+        "parent": "Child 1 wrist right"
+      },
+      {
+        "name": "Child 1 finger.005",
+        "type": "MESH",
+        "data": "Cone.146",
+        "parent": "Child 1 wrist right"
+      },
+      {
+        "name": "Child 1 hand.001",
+        "type": "MESH",
+        "data": "Sphere.182",
+        "parent": "Child 1 wrist right"
+      },
+      {
+        "name": "Child 1 waist band",
+        "type": "MESH",
+        "data": "Cube.110",
+        "parent": "Child 1 body performance"
+      },
+      {
+        "name": "Child 1 native fixed-length support rig",
+        "type": "ARMATURE",
+        "data": "Child 1 native fixed-length support rig",
+        "parent": "Child 1 locomotion"
+      }
+    ],
+    "Child 2": [
+      {
+        "name": "Child 2 locomotion",
+        "type": "EMPTY",
+        "data": null,
+        "parent": null
+      },
+      {
+        "name": "Child 2 articulated leg left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 locomotion"
+      },
+      {
+        "name": "Child 2 knee left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 articulated leg left"
+      },
+      {
+        "name": "Child 2 level ankle left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 knee left"
+      },
+      {
+        "name": "Child 2 shoe left",
+        "type": "MESH",
+        "data": "Sphere.206",
+        "parent": "Child 2 level ankle left"
+      },
+      {
+        "name": "Child 2 tailored knee left",
+        "type": "MESH",
+        "data": "Sphere.205",
+        "parent": "Child 2 knee left"
+      },
+      {
+        "name": "Child 2 trouser shin left",
+        "type": "MESH",
+        "data": "Cone.149",
+        "parent": "Child 2 knee left"
+      },
+      {
+        "name": "Child 2 trouser thigh left",
+        "type": "MESH",
+        "data": "Cone.148",
+        "parent": "Child 2 articulated leg left"
+      },
+      {
+        "name": "Child 2 articulated leg right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 locomotion"
+      },
+      {
+        "name": "Child 2 knee right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 articulated leg right"
+      },
+      {
+        "name": "Child 2 level ankle right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 knee right"
+      },
+      {
+        "name": "Child 2 shoe right",
+        "type": "MESH",
+        "data": "Sphere.208",
+        "parent": "Child 2 level ankle right"
+      },
+      {
+        "name": "Child 2 tailored knee right",
+        "type": "MESH",
+        "data": "Sphere.207",
+        "parent": "Child 2 knee right"
+      },
+      {
+        "name": "Child 2 trouser shin right",
+        "type": "MESH",
+        "data": "Cone.151",
+        "parent": "Child 2 knee right"
+      },
+      {
+        "name": "Child 2 trouser thigh right",
+        "type": "MESH",
+        "data": "Cone.150",
+        "parent": "Child 2 articulated leg right"
+      },
+      {
+        "name": "Child 2 body performance",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 locomotion"
+      },
+      {
+        "name": "Child 2 coat button",
+        "type": "MESH",
+        "data": "Sphere.215",
+        "parent": "Child 2 body performance"
+      },
+      {
+        "name": "Child 2 coat button.001",
+        "type": "MESH",
+        "data": "Sphere.216",
+        "parent": "Child 2 body performance"
+      },
+      {
+        "name": "Child 2 coat button.002",
+        "type": "MESH",
+        "data": "Sphere.217",
+        "parent": "Child 2 body performance"
+      },
+      {
+        "name": "Child 2 coat button.003",
+        "type": "MESH",
+        "data": "Sphere.218",
+        "parent": "Child 2 body performance"
+      },
+      {
+        "name": "Child 2 coat button.004",
+        "type": "MESH",
+        "data": "Sphere.219",
+        "parent": "Child 2 body performance"
+      },
+      {
+        "name": "Child 2 coat button.005",
+        "type": "MESH",
+        "data": "Sphere.220",
+        "parent": "Child 2 body performance"
+      },
+      {
+        "name": "Child 2 coat torso",
+        "type": "MESH",
+        "data": "Sphere.191",
+        "parent": "Child 2 body performance"
+      },
+      {
+        "name": "Child 2 expressive head",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 body performance"
+      },
+      {
+        "name": "Child 2 catchlight",
+        "type": "MESH",
+        "data": "Sphere.196",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 catchlight.001",
+        "type": "MESH",
+        "data": "Sphere.201",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 cheek",
+        "type": "MESH",
+        "data": "Sphere.197",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 cheek.001",
+        "type": "MESH",
+        "data": "Sphere.202",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 ear",
+        "type": "MESH",
+        "data": "Sphere.193",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 ear.001",
+        "type": "MESH",
+        "data": "Sphere.198",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 eye white",
+        "type": "MESH",
+        "data": "Sphere.194",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 eye white.001",
+        "type": "MESH",
+        "data": "Sphere.199",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 eyebrow",
+        "type": "CURVE",
+        "data": "Child 2 eyebrow",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 eyebrow.001",
+        "type": "CURVE",
+        "data": "Child 2 eyebrow.001",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 face",
+        "type": "MESH",
+        "data": "Sphere.192",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 hair cap",
+        "type": "MESH",
+        "data": "Sphere.204",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 nose",
+        "type": "MESH",
+        "data": "Sphere.203",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 pupil",
+        "type": "MESH",
+        "data": "Sphere.195",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 pupil.001",
+        "type": "MESH",
+        "data": "Sphere.200",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 smile",
+        "type": "CURVE",
+        "data": "Child 2 smile",
+        "parent": "Child 2 expressive head"
+      },
+      {
+        "name": "Child 2 left arm bank",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 body performance"
+      },
+      {
+        "name": "Child 2 coat sleeve",
+        "type": "MESH",
+        "data": "Cone.152",
+        "parent": "Child 2 left arm bank"
+      },
+      {
+        "name": "Child 2 elbow left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 left arm bank"
+      },
+      {
+        "name": "Child 2 forearm sleeve",
+        "type": "MESH",
+        "data": "Cone.153",
+        "parent": "Child 2 elbow left"
+      },
+      {
+        "name": "Child 2 tailored elbow left",
+        "type": "MESH",
+        "data": "Sphere.209",
+        "parent": "Child 2 elbow left"
+      },
+      {
+        "name": "Child 2 wrist left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 elbow left"
+      },
+      {
+        "name": "Child 2 finger",
+        "type": "MESH",
+        "data": "Cone.154",
+        "parent": "Child 2 wrist left"
+      },
+      {
+        "name": "Child 2 finger.001",
+        "type": "MESH",
+        "data": "Cone.155",
+        "parent": "Child 2 wrist left"
+      },
+      {
+        "name": "Child 2 finger.002",
+        "type": "MESH",
+        "data": "Cone.156",
+        "parent": "Child 2 wrist left"
+      },
+      {
+        "name": "Child 2 hand",
+        "type": "MESH",
+        "data": "Sphere.210",
+        "parent": "Child 2 wrist left"
+      },
+      {
+        "name": "Child 2 neck",
+        "type": "MESH",
+        "data": "Cone.147",
+        "parent": "Child 2 body performance"
+      },
+      {
+        "name": "Child 2 right arm bank",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 body performance"
+      },
+      {
+        "name": "Child 2 coat sleeve.001",
+        "type": "MESH",
+        "data": "Cone.157",
+        "parent": "Child 2 right arm bank"
+      },
+      {
+        "name": "Child 2 elbow right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 right arm bank"
+      },
+      {
+        "name": "Child 2 forearm sleeve.001",
+        "type": "MESH",
+        "data": "Cone.158",
+        "parent": "Child 2 elbow right"
+      },
+      {
+        "name": "Child 2 tailored elbow right",
+        "type": "MESH",
+        "data": "Sphere.211",
+        "parent": "Child 2 elbow right"
+      },
+      {
+        "name": "Child 2 wrist right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 2 elbow right"
+      },
+      {
+        "name": "Child 2 finger.003",
+        "type": "MESH",
+        "data": "Cone.159",
+        "parent": "Child 2 wrist right"
+      },
+      {
+        "name": "Child 2 finger.004",
+        "type": "MESH",
+        "data": "Cone.160",
+        "parent": "Child 2 wrist right"
+      },
+      {
+        "name": "Child 2 finger.005",
+        "type": "MESH",
+        "data": "Cone.161",
+        "parent": "Child 2 wrist right"
+      },
+      {
+        "name": "Child 2 hand.001",
+        "type": "MESH",
+        "data": "Sphere.212",
+        "parent": "Child 2 wrist right"
+      },
+      {
+        "name": "Child 2 waist band",
+        "type": "MESH",
+        "data": "Cube.111",
+        "parent": "Child 2 body performance"
+      },
+      {
+        "name": "Child 2 native fixed-length support rig",
+        "type": "ARMATURE",
+        "data": "Child 2 native fixed-length support rig",
+        "parent": "Child 2 locomotion"
+      }
+    ],
+    "Child 3": [
+      {
+        "name": "Child 3 locomotion",
+        "type": "EMPTY",
+        "data": null,
+        "parent": null
+      },
+      {
+        "name": "Child 3 articulated leg left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 locomotion"
+      },
+      {
+        "name": "Child 3 knee left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 articulated leg left"
+      },
+      {
+        "name": "Child 3 level ankle left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 knee left"
+      },
+      {
+        "name": "Child 3 shoe left",
+        "type": "MESH",
+        "data": "Sphere.236",
+        "parent": "Child 3 level ankle left"
+      },
+      {
+        "name": "Child 3 tailored knee left",
+        "type": "MESH",
+        "data": "Sphere.235",
+        "parent": "Child 3 knee left"
+      },
+      {
+        "name": "Child 3 trouser shin left",
+        "type": "MESH",
+        "data": "Cone.164",
+        "parent": "Child 3 knee left"
+      },
+      {
+        "name": "Child 3 trouser thigh left",
+        "type": "MESH",
+        "data": "Cone.163",
+        "parent": "Child 3 articulated leg left"
+      },
+      {
+        "name": "Child 3 articulated leg right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 locomotion"
+      },
+      {
+        "name": "Child 3 knee right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 articulated leg right"
+      },
+      {
+        "name": "Child 3 level ankle right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 knee right"
+      },
+      {
+        "name": "Child 3 shoe right",
+        "type": "MESH",
+        "data": "Sphere.238",
+        "parent": "Child 3 level ankle right"
+      },
+      {
+        "name": "Child 3 tailored knee right",
+        "type": "MESH",
+        "data": "Sphere.237",
+        "parent": "Child 3 knee right"
+      },
+      {
+        "name": "Child 3 trouser shin right",
+        "type": "MESH",
+        "data": "Cone.166",
+        "parent": "Child 3 knee right"
+      },
+      {
+        "name": "Child 3 trouser thigh right",
+        "type": "MESH",
+        "data": "Cone.165",
+        "parent": "Child 3 articulated leg right"
+      },
+      {
+        "name": "Child 3 body performance",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 locomotion"
+      },
+      {
+        "name": "Child 3 coat button",
+        "type": "MESH",
+        "data": "Sphere.245",
+        "parent": "Child 3 body performance"
+      },
+      {
+        "name": "Child 3 coat button.001",
+        "type": "MESH",
+        "data": "Sphere.246",
+        "parent": "Child 3 body performance"
+      },
+      {
+        "name": "Child 3 coat button.002",
+        "type": "MESH",
+        "data": "Sphere.247",
+        "parent": "Child 3 body performance"
+      },
+      {
+        "name": "Child 3 coat button.003",
+        "type": "MESH",
+        "data": "Sphere.248",
+        "parent": "Child 3 body performance"
+      },
+      {
+        "name": "Child 3 coat button.004",
+        "type": "MESH",
+        "data": "Sphere.249",
+        "parent": "Child 3 body performance"
+      },
+      {
+        "name": "Child 3 coat button.005",
+        "type": "MESH",
+        "data": "Sphere.250",
+        "parent": "Child 3 body performance"
+      },
+      {
+        "name": "Child 3 coat torso",
+        "type": "MESH",
+        "data": "Sphere.221",
+        "parent": "Child 3 body performance"
+      },
+      {
+        "name": "Child 3 expressive head",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 body performance"
+      },
+      {
+        "name": "Child 3 catchlight",
+        "type": "MESH",
+        "data": "Sphere.226",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 catchlight.001",
+        "type": "MESH",
+        "data": "Sphere.231",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 cheek",
+        "type": "MESH",
+        "data": "Sphere.227",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 cheek.001",
+        "type": "MESH",
+        "data": "Sphere.232",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 ear",
+        "type": "MESH",
+        "data": "Sphere.223",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 ear.001",
+        "type": "MESH",
+        "data": "Sphere.228",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 eye white",
+        "type": "MESH",
+        "data": "Sphere.224",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 eye white.001",
+        "type": "MESH",
+        "data": "Sphere.229",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 eyebrow",
+        "type": "CURVE",
+        "data": "Child 3 eyebrow",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 eyebrow.001",
+        "type": "CURVE",
+        "data": "Child 3 eyebrow.001",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 face",
+        "type": "MESH",
+        "data": "Sphere.222",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 hair cap",
+        "type": "MESH",
+        "data": "Sphere.234",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 nose",
+        "type": "MESH",
+        "data": "Sphere.233",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 pupil",
+        "type": "MESH",
+        "data": "Sphere.225",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 pupil.001",
+        "type": "MESH",
+        "data": "Sphere.230",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 smile",
+        "type": "CURVE",
+        "data": "Child 3 smile",
+        "parent": "Child 3 expressive head"
+      },
+      {
+        "name": "Child 3 left arm bank",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 body performance"
+      },
+      {
+        "name": "Child 3 coat sleeve",
+        "type": "MESH",
+        "data": "Cone.167",
+        "parent": "Child 3 left arm bank"
+      },
+      {
+        "name": "Child 3 elbow left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 left arm bank"
+      },
+      {
+        "name": "Child 3 forearm sleeve",
+        "type": "MESH",
+        "data": "Cone.168",
+        "parent": "Child 3 elbow left"
+      },
+      {
+        "name": "Child 3 tailored elbow left",
+        "type": "MESH",
+        "data": "Sphere.239",
+        "parent": "Child 3 elbow left"
+      },
+      {
+        "name": "Child 3 wrist left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 elbow left"
+      },
+      {
+        "name": "Child 3 finger",
+        "type": "MESH",
+        "data": "Cone.169",
+        "parent": "Child 3 wrist left"
+      },
+      {
+        "name": "Child 3 finger.001",
+        "type": "MESH",
+        "data": "Cone.170",
+        "parent": "Child 3 wrist left"
+      },
+      {
+        "name": "Child 3 finger.002",
+        "type": "MESH",
+        "data": "Cone.171",
+        "parent": "Child 3 wrist left"
+      },
+      {
+        "name": "Child 3 hand",
+        "type": "MESH",
+        "data": "Sphere.240",
+        "parent": "Child 3 wrist left"
+      },
+      {
+        "name": "Child 3 neck",
+        "type": "MESH",
+        "data": "Cone.162",
+        "parent": "Child 3 body performance"
+      },
+      {
+        "name": "Child 3 right arm bank",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 body performance"
+      },
+      {
+        "name": "Child 3 coat sleeve.001",
+        "type": "MESH",
+        "data": "Cone.172",
+        "parent": "Child 3 right arm bank"
+      },
+      {
+        "name": "Child 3 elbow right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 right arm bank"
+      },
+      {
+        "name": "Child 3 forearm sleeve.001",
+        "type": "MESH",
+        "data": "Cone.173",
+        "parent": "Child 3 elbow right"
+      },
+      {
+        "name": "Child 3 tailored elbow right",
+        "type": "MESH",
+        "data": "Sphere.241",
+        "parent": "Child 3 elbow right"
+      },
+      {
+        "name": "Child 3 wrist right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Child 3 elbow right"
+      },
+      {
+        "name": "Child 3 finger.003",
+        "type": "MESH",
+        "data": "Cone.174",
+        "parent": "Child 3 wrist right"
+      },
+      {
+        "name": "Child 3 finger.004",
+        "type": "MESH",
+        "data": "Cone.175",
+        "parent": "Child 3 wrist right"
+      },
+      {
+        "name": "Child 3 finger.005",
+        "type": "MESH",
+        "data": "Cone.176",
+        "parent": "Child 3 wrist right"
+      },
+      {
+        "name": "Child 3 hand.001",
+        "type": "MESH",
+        "data": "Sphere.242",
+        "parent": "Child 3 wrist right"
+      },
+      {
+        "name": "Child 3 waist band",
+        "type": "MESH",
+        "data": "Cube.112",
+        "parent": "Child 3 body performance"
+      },
+      {
+        "name": "Child 3 native fixed-length support rig",
+        "type": "ARMATURE",
+        "data": "Child 3 native fixed-length support rig",
+        "parent": "Child 3 locomotion"
+      }
+    ],
+    "Girl red coat": [
+      {
+        "name": "Girl red coat locomotion",
+        "type": "EMPTY",
+        "data": null,
+        "parent": null
+      },
+      {
+        "name": "Girl red coat articulated leg left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat locomotion"
+      },
+      {
+        "name": "Girl red coat knee left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat articulated leg left"
+      },
+      {
+        "name": "Girl ivory stocking",
+        "type": "MESH",
+        "data": "Cone.040",
+        "parent": "Girl red coat knee left"
+      },
+      {
+        "name": "Girl lower leg",
+        "type": "MESH",
+        "data": "Cone.039",
+        "parent": "Girl red coat knee left"
+      },
+      {
+        "name": "Girl red coat level ankle left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat knee left"
+      },
+      {
+        "name": "Girl polished shoe",
+        "type": "MESH",
+        "data": "Sphere.081",
+        "parent": "Girl red coat level ankle left"
+      },
+      {
+        "name": "Girl red coat tailored knee left",
+        "type": "MESH",
+        "data": "Sphere.080",
+        "parent": "Girl red coat knee left"
+      },
+      {
+        "name": "Girl red coat trouser thigh left",
+        "type": "MESH",
+        "data": "Cone.038",
+        "parent": "Girl red coat articulated leg left"
+      },
+      {
+        "name": "Girl red coat articulated leg right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat locomotion"
+      },
+      {
+        "name": "Girl red coat knee right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat articulated leg right"
+      },
+      {
+        "name": "Girl ivory stocking.001",
+        "type": "MESH",
+        "data": "Cone.043",
+        "parent": "Girl red coat knee right"
+      },
+      {
+        "name": "Girl lower leg.001",
+        "type": "MESH",
+        "data": "Cone.042",
+        "parent": "Girl red coat knee right"
+      },
+      {
+        "name": "Girl red coat level ankle right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat knee right"
+      },
+      {
+        "name": "Girl polished shoe.001",
+        "type": "MESH",
+        "data": "Sphere.083",
+        "parent": "Girl red coat level ankle right"
+      },
+      {
+        "name": "Girl red coat tailored knee right",
+        "type": "MESH",
+        "data": "Sphere.082",
+        "parent": "Girl red coat knee right"
+      },
+      {
+        "name": "Girl red coat trouser thigh right",
+        "type": "MESH",
+        "data": "Cone.041",
+        "parent": "Girl red coat articulated leg right"
+      },
+      {
+        "name": "Girl red coat body performance",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat locomotion"
+      },
+      {
+        "name": "Girl red coat coat button",
+        "type": "MESH",
+        "data": "Sphere.090",
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat coat button.001",
+        "type": "MESH",
+        "data": "Sphere.091",
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat coat button.002",
+        "type": "MESH",
+        "data": "Sphere.092",
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat coat button.003",
+        "type": "MESH",
+        "data": "Sphere.093",
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat coat button.004",
+        "type": "MESH",
+        "data": "Sphere.094",
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat coat button.005",
+        "type": "MESH",
+        "data": "Sphere.095",
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat coat torso",
+        "type": "MESH",
+        "data": "Sphere.058",
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat expressive head",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat catchlight",
+        "type": "MESH",
+        "data": "Sphere.063",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat catchlight.001",
+        "type": "MESH",
+        "data": "Sphere.068",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat cheek",
+        "type": "MESH",
+        "data": "Sphere.064",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat cheek.001",
+        "type": "MESH",
+        "data": "Sphere.069",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat ear",
+        "type": "MESH",
+        "data": "Sphere.060",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat ear.001",
+        "type": "MESH",
+        "data": "Sphere.065",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat eye white",
+        "type": "MESH",
+        "data": "Sphere.061",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat eye white.001",
+        "type": "MESH",
+        "data": "Sphere.066",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat eyebrow",
+        "type": "CURVE",
+        "data": "Girl red coat eyebrow",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat eyebrow.001",
+        "type": "CURVE",
+        "data": "Girl red coat eyebrow.001",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat face",
+        "type": "MESH",
+        "data": "Sphere.059",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat forehead ringlet",
+        "type": "MESH",
+        "data": "Sphere.072",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat forehead ringlet.001",
+        "type": "MESH",
+        "data": "Sphere.073",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat forehead ringlet.002",
+        "type": "MESH",
+        "data": "Sphere.074",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat forehead ringlet.003",
+        "type": "MESH",
+        "data": "Sphere.075",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat forehead ringlet.004",
+        "type": "MESH",
+        "data": "Sphere.076",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat forehead ringlet.005",
+        "type": "MESH",
+        "data": "Sphere.077",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat forehead ringlet.006",
+        "type": "MESH",
+        "data": "Sphere.078",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat hair cap",
+        "type": "MESH",
+        "data": "Sphere.071",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat nose",
+        "type": "MESH",
+        "data": "Sphere.070",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat pupil",
+        "type": "MESH",
+        "data": "Sphere.062",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat pupil.001",
+        "type": "MESH",
+        "data": "Sphere.067",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.001",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.001",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.002",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.002",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.003",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.003",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.004",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.004",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.005",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.005",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.006",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.006",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.007",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.007",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.008",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.008",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.009",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.009",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.010",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.010",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.011",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.011",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.012",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.012",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.013",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.013",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.014",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.014",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.015",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.015",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat sculpted ringlet.016",
+        "type": "CURVE",
+        "data": "Girl red coat sculpted ringlet.016",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat smile",
+        "type": "CURVE",
+        "data": "Girl red coat smile",
+        "parent": "Girl red coat expressive head"
+      },
+      {
+        "name": "Girl red coat lapel",
+        "type": "MESH",
+        "data": "Cube.099",
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat lapel.001",
+        "type": "MESH",
+        "data": "Cube.100",
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat left arm bank",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat coat sleeve",
+        "type": "MESH",
+        "data": "Cone.044",
+        "parent": "Girl red coat left arm bank"
+      },
+      {
+        "name": "Girl red coat elbow left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat left arm bank"
+      },
+      {
+        "name": "Girl red coat forearm sleeve",
+        "type": "MESH",
+        "data": "Cone.045",
+        "parent": "Girl red coat elbow left"
+      },
+      {
+        "name": "Girl red coat tailored elbow left",
+        "type": "MESH",
+        "data": "Sphere.084",
+        "parent": "Girl red coat elbow left"
+      },
+      {
+        "name": "Girl red coat wrist left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat elbow left"
+      },
+      {
+        "name": "Girl red coat finger",
+        "type": "MESH",
+        "data": "Cone.046",
+        "parent": "Girl red coat wrist left"
+      },
+      {
+        "name": "Girl red coat finger.001",
+        "type": "MESH",
+        "data": "Cone.047",
+        "parent": "Girl red coat wrist left"
+      },
+      {
+        "name": "Girl red coat finger.002",
+        "type": "MESH",
+        "data": "Cone.048",
+        "parent": "Girl red coat wrist left"
+      },
+      {
+        "name": "Girl red coat hand",
+        "type": "MESH",
+        "data": "Sphere.085",
+        "parent": "Girl red coat wrist left"
+      },
+      {
+        "name": "Girl red coat neck",
+        "type": "MESH",
+        "data": "Cone.037",
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat right arm bank",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat body performance"
+      },
+      {
+        "name": "Girl red coat coat sleeve.001",
+        "type": "MESH",
+        "data": "Cone.049",
+        "parent": "Girl red coat right arm bank"
+      },
+      {
+        "name": "Girl red coat elbow right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat right arm bank"
+      },
+      {
+        "name": "Girl red coat forearm sleeve.001",
+        "type": "MESH",
+        "data": "Cone.050",
+        "parent": "Girl red coat elbow right"
+      },
+      {
+        "name": "Girl red coat tailored elbow right",
+        "type": "MESH",
+        "data": "Sphere.086",
+        "parent": "Girl red coat elbow right"
+      },
+      {
+        "name": "Girl red coat wrist right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Girl red coat elbow right"
+      },
+      {
+        "name": "Girl red coat finger.003",
+        "type": "MESH",
+        "data": "Cone.051",
+        "parent": "Girl red coat wrist right"
+      },
+      {
+        "name": "Girl red coat finger.004",
+        "type": "MESH",
+        "data": "Cone.052",
+        "parent": "Girl red coat wrist right"
+      },
+      {
+        "name": "Girl red coat finger.005",
+        "type": "MESH",
+        "data": "Cone.053",
+        "parent": "Girl red coat wrist right"
+      },
+      {
+        "name": "Girl red coat hand.001",
+        "type": "MESH",
+        "data": "Sphere.087",
+        "parent": "Girl red coat wrist right"
+      },
+      {
+        "name": "Girl red coat waist band",
+        "type": "MESH",
+        "data": "Cube.098",
+        "parent": "Girl red coat locomotion"
+      },
+      {
+        "name": "Red wool skirt on lap",
+        "type": "MESH",
+        "data": "Sphere.079",
+        "parent": "Girl red coat locomotion"
+      }
+    ],
+    "Cleaner": [
+      {
+        "name": "Cleaner locomotion",
+        "type": "EMPTY",
+        "data": null,
+        "parent": null
+      },
+      {
+        "name": "Cleaner articulated leg left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner locomotion"
+      },
+      {
+        "name": "Cleaner knee left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner articulated leg left"
+      },
+      {
+        "name": "Cleaner level ankle left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner knee left"
+      },
+      {
+        "name": "Cleaner shoe left",
+        "type": "MESH",
+        "data": "Sphere.111",
+        "parent": "Cleaner level ankle left"
+      },
+      {
+        "name": "Cleaner tailored knee left",
+        "type": "MESH",
+        "data": "Sphere.110",
+        "parent": "Cleaner knee left"
+      },
+      {
+        "name": "Cleaner trouser shin left",
+        "type": "MESH",
+        "data": "Cone.108",
+        "parent": "Cleaner knee left"
+      },
+      {
+        "name": "Cleaner trouser thigh left",
+        "type": "MESH",
+        "data": "Cone.107",
+        "parent": "Cleaner articulated leg left"
+      },
+      {
+        "name": "Cleaner articulated leg right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner locomotion"
+      },
+      {
+        "name": "Cleaner knee right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner articulated leg right"
+      },
+      {
+        "name": "Cleaner level ankle right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner knee right"
+      },
+      {
+        "name": "Cleaner shoe right",
+        "type": "MESH",
+        "data": "Sphere.113",
+        "parent": "Cleaner level ankle right"
+      },
+      {
+        "name": "Cleaner tailored knee right",
+        "type": "MESH",
+        "data": "Sphere.112",
+        "parent": "Cleaner knee right"
+      },
+      {
+        "name": "Cleaner trouser shin right",
+        "type": "MESH",
+        "data": "Cone.110",
+        "parent": "Cleaner knee right"
+      },
+      {
+        "name": "Cleaner trouser thigh right",
+        "type": "MESH",
+        "data": "Cone.109",
+        "parent": "Cleaner articulated leg right"
+      },
+      {
+        "name": "Cleaner body performance",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner locomotion"
+      },
+      {
+        "name": "Cleaner brass cap badge",
+        "type": "MESH",
+        "data": "Sphere.128",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner cap visor",
+        "type": "MESH",
+        "data": "Sphere.127",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner coat button",
+        "type": "MESH",
+        "data": "Sphere.120",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner coat button.001",
+        "type": "MESH",
+        "data": "Sphere.121",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner coat button.002",
+        "type": "MESH",
+        "data": "Sphere.122",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner coat button.003",
+        "type": "MESH",
+        "data": "Sphere.123",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner coat button.004",
+        "type": "MESH",
+        "data": "Sphere.124",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner coat button.005",
+        "type": "MESH",
+        "data": "Sphere.125",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner coat torso",
+        "type": "MESH",
+        "data": "Sphere.096",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner expressive head",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner catchlight",
+        "type": "MESH",
+        "data": "Sphere.101",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner catchlight.001",
+        "type": "MESH",
+        "data": "Sphere.106",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner cheek",
+        "type": "MESH",
+        "data": "Sphere.102",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner cheek.001",
+        "type": "MESH",
+        "data": "Sphere.107",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner ear",
+        "type": "MESH",
+        "data": "Sphere.098",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner ear.001",
+        "type": "MESH",
+        "data": "Sphere.103",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner eye white",
+        "type": "MESH",
+        "data": "Sphere.099",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner eye white.001",
+        "type": "MESH",
+        "data": "Sphere.104",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner eyebrow",
+        "type": "CURVE",
+        "data": "Cleaner eyebrow",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner eyebrow.001",
+        "type": "CURVE",
+        "data": "Cleaner eyebrow.001",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner face",
+        "type": "MESH",
+        "data": "Sphere.097",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner hair cap",
+        "type": "MESH",
+        "data": "Sphere.109",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner nose",
+        "type": "MESH",
+        "data": "Sphere.108",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner pupil",
+        "type": "MESH",
+        "data": "Sphere.100",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner pupil.001",
+        "type": "MESH",
+        "data": "Sphere.105",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner smile",
+        "type": "CURVE",
+        "data": "Cleaner smile",
+        "parent": "Cleaner expressive head"
+      },
+      {
+        "name": "Cleaner folded wiping cloth",
+        "type": "MESH",
+        "data": "Cube.108",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner left arm bank",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner coat sleeve",
+        "type": "MESH",
+        "data": "Cone.111",
+        "parent": "Cleaner left arm bank"
+      },
+      {
+        "name": "Cleaner elbow left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner left arm bank"
+      },
+      {
+        "name": "Cleaner forearm sleeve",
+        "type": "MESH",
+        "data": "Cone.112",
+        "parent": "Cleaner elbow left"
+      },
+      {
+        "name": "Cleaner tailored elbow left",
+        "type": "MESH",
+        "data": "Sphere.114",
+        "parent": "Cleaner elbow left"
+      },
+      {
+        "name": "Cleaner wrist left",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner elbow left"
+      },
+      {
+        "name": "Cleaner connected wrist skin",
+        "type": "MESH",
+        "data": "Sphere.115",
+        "parent": "Cleaner wrist left"
+      },
+      {
+        "name": "Cleaner hand",
+        "type": "MESH",
+        "data": "Cleaner hand",
+        "parent": "Cleaner wrist left"
+      },
+      {
+        "name": "Cleaner navy peaked cap",
+        "type": "MESH",
+        "data": "Sphere.126",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner navy suspender",
+        "type": "MESH",
+        "data": "Cone.118",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner navy suspender.001",
+        "type": "MESH",
+        "data": "Cone.119",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner neck",
+        "type": "MESH",
+        "data": "Cone.106",
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner right arm bank",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner body performance"
+      },
+      {
+        "name": "Cleaner coat sleeve.001",
+        "type": "MESH",
+        "data": "Cone.113",
+        "parent": "Cleaner right arm bank"
+      },
+      {
+        "name": "Cleaner elbow right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner right arm bank"
+      },
+      {
+        "name": "Cleaner forearm sleeve.001",
+        "type": "MESH",
+        "data": "Cone.114",
+        "parent": "Cleaner elbow right"
+      },
+      {
+        "name": "Cleaner tailored elbow right",
+        "type": "MESH",
+        "data": "Sphere.116",
+        "parent": "Cleaner elbow right"
+      },
+      {
+        "name": "Cleaner wrist right",
+        "type": "EMPTY",
+        "data": null,
+        "parent": "Cleaner elbow right"
+      },
+      {
+        "name": "Cleaner finger",
+        "type": "MESH",
+        "data": "Cone.115",
+        "parent": "Cleaner wrist right"
+      },
+      {
+        "name": "Cleaner finger.001",
+        "type": "MESH",
+        "data": "Cone.116",
+        "parent": "Cleaner wrist right"
+      },
+      {
+        "name": "Cleaner finger.002",
+        "type": "MESH",
+        "data": "Cone.117",
+        "parent": "Cleaner wrist right"
+      },
+      {
+        "name": "Cleaner hand.001",
+        "type": "MESH",
+        "data": "Sphere.117",
+        "parent": "Cleaner wrist right"
+      },
+      {
+        "name": "Cleaner waist band",
+        "type": "MESH",
+        "data": "Cube.107",
+        "parent": "Cleaner body performance"
+      }
+    ]
+  },
+  "largest_object_origin_deltas": [
+    {
+      "object": "Guide finger.002",
+      "translation_m": 0.31638685729207855,
+      "frame": 382,
+      "rotation_degrees_same_frame": 35.472792360136324
+    },
+    {
+      "object": "Guide finger.001",
+      "translation_m": 0.30598694533029347,
+      "frame": 382,
+      "rotation_degrees_same_frame": 35.472792360136324
+    },
+    {
+      "object": "Guide level ankle left",
+      "translation_m": 0.29822664495553614,
+      "frame": 334,
+      "rotation_degrees_same_frame": 19.184123076544065
+    },
+    {
+      "object": "Guide finger",
+      "translation_m": 0.29572476115119145,
+      "frame": 382,
+      "rotation_degrees_same_frame": 35.472792360136324
+    },
+    {
+      "object": "Guide shoe left",
+      "translation_m": 0.2909278538253166,
+      "frame": 334,
+      "rotation_degrees_same_frame": 19.184123076544065
+    },
+    {
+      "object": "Guide hand",
+      "translation_m": 0.2811331970012919,
+      "frame": 382,
+      "rotation_degrees_same_frame": 35.472792360136324
+    },
+    {
+      "object": "Guide trouser shin left",
+      "translation_m": 0.26797886030796303,
+      "frame": 333,
+      "rotation_degrees_same_frame": 15.737870876091383
+    },
+    {
+      "object": "Guide knee left",
+      "translation_m": 0.26419040464660953,
+      "frame": 333,
+      "rotation_degrees_same_frame": 15.737920394962865
+    },
+    {
+      "object": "Guide tailored knee left",
+      "translation_m": 0.26419040464660953,
+      "frame": 333,
+      "rotation_degrees_same_frame": 15.737920394962865
+    },
+    {
+      "object": "Child 2 finger.005",
+      "translation_m": 0.26223896407565983,
+      "frame": 376,
+      "rotation_degrees_same_frame": 30.010164156311035
+    },
+    {
+      "object": "Child 2 finger.004",
+      "translation_m": 0.2596142720513384,
+      "frame": 376,
+      "rotation_degrees_same_frame": 30.010164156311035
+    },
+    {
+      "object": "Guide wrist left",
+      "translation_m": 0.2589605932550775,
+      "frame": 382,
+      "rotation_degrees_same_frame": 35.472792360136324
+    },
+    {
+      "object": "Child 2 finger.003",
+      "translation_m": 0.25708092673977645,
+      "frame": 376,
+      "rotation_degrees_same_frame": 30.010164156311035
+    },
+    {
+      "object": "Child 3 finger.002",
+      "translation_m": 0.24293682504436084,
+      "frame": 370,
+      "rotation_degrees_same_frame": 28.974403534719038
+    },
+    {
+      "object": "Child 3 finger.001",
+      "translation_m": 0.23926675850336385,
+      "frame": 370,
+      "rotation_degrees_same_frame": 28.974403534719038
+    },
+    {
+      "object": "Child 2 hand.001",
+      "translation_m": 0.23711922643171424,
+      "frame": 376,
+      "rotation_degrees_same_frame": 30.010164156311035
+    },
+    {
+      "object": "Child 3 finger",
+      "translation_m": 0.23570683531469253,
+      "frame": 370,
+      "rotation_degrees_same_frame": 28.974403534719038
+    },
+    {
+      "object": "Guide knee right",
+      "translation_m": 0.23089181403346604,
+      "frame": 362,
+      "rotation_degrees_same_frame": 3.5813503540277716
+    },
+    {
+      "object": "Guide tailored knee right",
+      "translation_m": 0.23089181403346604,
+      "frame": 362,
+      "rotation_degrees_same_frame": 3.581131787974331
+    },
+    {
+      "object": "Child 1 shoe right",
+      "translation_m": 0.2273491676885666,
+      "frame": 340,
+      "rotation_degrees_same_frame": 19.935641960731395
+    },
+    {
+      "object": "Child 1 level ankle right",
+      "translation_m": 0.22672117817731713,
+      "frame": 340,
+      "rotation_degrees_same_frame": 19.935641960731395
+    },
+    {
+      "object": "Child 2 wrist right",
+      "translation_m": 0.22644665136298467,
+      "frame": 376,
+      "rotation_degrees_same_frame": 30.010164156311035
+    },
+    {
+      "object": "Child 1 finger.005",
+      "translation_m": 0.22623125501865077,
+      "frame": 367,
+      "rotation_degrees_same_frame": 30.747971663110654
+    },
+    {
+      "object": "Guide shoe right",
+      "translation_m": 0.2247273790798705,
+      "frame": 315,
+      "rotation_degrees_same_frame": 8.854794697561577
+    },
+    {
+      "object": "Child 1 finger.004",
+      "translation_m": 0.2246309783124537,
+      "frame": 367,
+      "rotation_degrees_same_frame": 30.747971663110654
+    }
+  ],
+  "seated_anchor_max_drift_m": 0.0,
+  "grasp_surface_evidence": "checks/grasp-solids-r4.json",
+  "cameras": [
+    {
+      "frame": 1,
+      "camera": "01 Fixed museum geography"
+    },
+    {
+      "frame": 99,
+      "camera": "02 Girl directs the mirror"
+    },
+    {
+      "frame": 199,
+      "camera": "01 Fixed museum geography"
+    },
+    {
+      "frame": 289,
+      "camera": "03 Girl leads the whole flock"
+    }
+  ],
+  "scope": "Persistent native datablocks and hierarchy, root positions, all child object origin frame deltas, girl seated root anchor. Origin deltas are not max surface-vertex displacements or biomechanics."
+}

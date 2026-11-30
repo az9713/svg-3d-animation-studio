@@ -1,0 +1,300 @@
+[
+  {
+    "frame": 42.0,
+    "a": "Wool mitten",
+    "b": "Placard wooden handle",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 6,
+    "maximum_depth": 0.002055579563602805,
+    "witness": {
+      "source": "A",
+      "vertex": 21,
+      "point": [
+        -0.5507013201713562,
+        -0.40236780047416687,
+        0.68231201171875
+      ],
+      "depth": 0.002055579563602805
+    },
+    "narrow_crossing": null,
+    "aabb_separated": false
+  },
+  {
+    "frame": 189.0,
+    "a": "Moustache swept tip -1",
+    "b": "Sun ray.010",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 2,
+    "maximum_depth": 0.0012230145512148738,
+    "witness": {
+      "source": "A",
+      "vertex": 110,
+      "point": [
+        -0.09803030639886856,
+        -0.20740756392478943,
+        1.1505664587020874
+      ],
+      "depth": 0.0012230145512148738
+    },
+    "narrow_crossing": null,
+    "aabb_separated": false
+  },
+  {
+    "frame": 189.5,
+    "a": "Moustache swept tip -1",
+    "b": "Sun ray.010",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 5,
+    "maximum_depth": 0.002036257879808545,
+    "witness": {
+      "source": "A",
+      "vertex": 94,
+      "point": [
+        -0.086826391518116,
+        -0.20834630727767944,
+        1.1544420719146729
+      ],
+      "depth": 0.002036257879808545
+    },
+    "narrow_crossing": null,
+    "aabb_separated": false
+  },
+  {
+    "frame": 190.0,
+    "a": "Moustache swept tip -1",
+    "b": "Sun ray.010",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 3,
+    "maximum_depth": 0.000920054386369884,
+    "witness": {
+      "source": "A",
+      "vertex": 78,
+      "point": [
+        -0.0770452544093132,
+        -0.2077670395374298,
+        1.1587892770767212
+      ],
+      "depth": 0.000920054386369884
+    },
+    "narrow_crossing": null,
+    "aabb_separated": false
+  },
+  {
+    "frame": 190.5,
+    "a": "Moustache swept tip -1",
+    "b": "Sun ray.010",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 1,
+    "maximum_depth": 5.8318968513049185e-05,
+    "witness": {
+      "source": "A",
+      "vertex": 62,
+      "point": [
+        -0.06823232024908066,
+        -0.2063918262720108,
+        1.1632614135742188
+      ],
+      "depth": 5.8318968513049185e-05
+    },
+    "narrow_crossing": null,
+    "aabb_separated": false
+  },
+  {
+    "frame": 192.5,
+    "a": "Moustache swept tip -1",
+    "b": "Sun ray.010",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 4,
+    "maximum_depth": 0.0007830444374121726,
+    "witness": {
+      "source": "A",
+      "vertex": 54,
+      "point": [
+        -0.06311479955911636,
+        -0.20692628622055054,
+        1.1624246835708618
+      ],
+      "depth": 0.0007830444374121726
+    },
+    "narrow_crossing": null,
+    "aabb_separated": false
+  },
+  {
+    "frame": 192.5,
+    "a": "Walrus moustache",
+    "b": "Sun ray.010",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 0,
+    "maximum_depth": 0.0,
+    "witness": null,
+    "narrow_crossing": {
+      "source": "A",
+      "edge": [
+        149,
+        162
+      ],
+      "entry_parameter": 0.46960496340310615,
+      "exit_parameter": 0.5155174976907914,
+      "inside_witness": [
+        -0.05413118377327919,
+        -0.20605967938899994,
+        1.155928134918213
+      ],
+      "inside_depth": 4.036986501887441e-05,
+      "positive_interior_interval": 0.0007506296169594862
+    },
+    "aabb_separated": false
+  },
+  {
+    "frame": 193.0,
+    "a": "Moustache swept tip -1",
+    "b": "Sun ray.010",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 7,
+    "maximum_depth": 0.0021961608435958624,
+    "witness": {
+      "source": "A",
+      "vertex": 62,
+      "point": [
+        -0.06695730984210968,
+        -0.20824751257896423,
+        1.158827304840088
+      ],
+      "depth": 0.0021961608435958624
+    },
+    "narrow_crossing": null,
+    "aabb_separated": false
+  },
+  {
+    "frame": 193.0,
+    "a": "Walrus moustache",
+    "b": "Sun ray.010",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 1,
+    "maximum_depth": 0.0005185597110539675,
+    "witness": {
+      "source": "A",
+      "vertex": 162,
+      "point": [
+        -0.06189071014523506,
+        -0.20680958032608032,
+        1.1529403924942017
+      ],
+      "depth": 0.0005185597110539675
+    },
+    "narrow_crossing": null,
+    "aabb_separated": false
+  },
+  {
+    "frame": 193.5,
+    "a": "Moustache swept tip -1",
+    "b": "Sun ray.010",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 7,
+    "maximum_depth": 0.004085571505129337,
+    "witness": {
+      "source": "A",
+      "vertex": 86,
+      "point": [
+        -0.07985769212245941,
+        -0.21083121001720428,
+        1.1498925685882568
+      ],
+      "depth": 0.004085571505129337
+    },
+    "narrow_crossing": null,
+    "aabb_separated": false
+  },
+  {
+    "frame": 193.5,
+    "a": "Walrus moustache",
+    "b": "Sun ray.010",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 0,
+    "maximum_depth": 0.0,
+    "witness": null,
+    "narrow_crossing": {
+      "source": "A",
+      "edge": [
+        163,
+        164
+      ],
+      "entry_parameter": 0.03773751569093039,
+      "exit_parameter": 0.14316699750192455,
+      "inside_witness": [
+        -0.05930802971124649,
+        -0.2070900946855545,
+        1.1439592838287354
+      ],
+      "inside_depth": 3.561402627383359e-05,
+      "positive_interior_interval": 0.0007822964262231835
+    },
+    "aabb_separated": false
+  },
+  {
+    "frame": 194.0,
+    "a": "Moustache swept tip -1",
+    "b": "Sun ray.010",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 9,
+    "maximum_depth": 0.004797462839633226,
+    "witness": {
+      "source": "A",
+      "vertex": 94,
+      "point": [
+        -0.08451055735349655,
+        -0.21144749224185944,
+        1.146388053894043
+      ],
+      "depth": 0.004797462839633226
+    },
+    "narrow_crossing": null,
+    "aabb_separated": false
+  },
+  {
+    "frame": 194.5,
+    "a": "Moustache swept tip -1",
+    "b": "Sun ray.010",
+    "class": "independent prop or chair obstacle",
+    "gate": true,
+    "intersecting": true,
+    "inside_vertices": 7,
+    "maximum_depth": 0.0033055588137358427,
+    "witness": {
+      "source": "A",
+      "vertex": 118,
+      "point": [
+        -0.1013411208987236,
+        -0.21003061532974243,
+        1.138762354850769
+      ],
+      "depth": 0.0033055588137358427
+    },
+    "narrow_crossing": null,
+    "aabb_separated": false
+  }
+]

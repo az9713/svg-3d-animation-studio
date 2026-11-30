@@ -1,0 +1,188 @@
+{
+  "audio_contacts": [
+    {
+      "frame": 8,
+      "time": 0.2916666666666667,
+      "source": "shoe",
+      "side": 1,
+      "contact_z": 0.0,
+      "evaluated_contact_z_m": -1.862645149230957e-09,
+      "absolute_error_m": 1.862645149230957e-09
+    },
+    {
+      "frame": 15,
+      "time": 0.5833333333333334,
+      "source": "shoe",
+      "side": -1,
+      "contact_z": 0.0,
+      "evaluated_contact_z_m": -1.862645149230957e-09,
+      "absolute_error_m": 1.862645149230957e-09
+    },
+    {
+      "frame": 24,
+      "time": 0.9583333333333334,
+      "source": "shoe",
+      "side": -1,
+      "contact_z": 0.0,
+      "evaluated_contact_z_m": -1.862645149230957e-09,
+      "absolute_error_m": 1.862645149230957e-09
+    },
+    {
+      "frame": 33,
+      "time": 1.3333333333333333,
+      "source": "hammer",
+      "contact_z": -0.18,
+      "offscreen": true,
+      "evaluated_contact_z_m": -0.18000003695487976,
+      "absolute_error_m": 3.6954879767403526e-08
+    },
+    {
+      "frame": 52,
+      "time": 2.125,
+      "source": "shoe",
+      "side": 1,
+      "contact_z": 0.0,
+      "evaluated_contact_z_m": -1.862645149230957e-09,
+      "absolute_error_m": 1.862645149230957e-09
+    },
+    {
+      "frame": 60,
+      "time": 2.4583333333333335,
+      "source": "shoe",
+      "side": -1,
+      "contact_z": 0.0,
+      "evaluated_contact_z_m": -1.862645149230957e-09,
+      "absolute_error_m": 1.862645149230957e-09
+    },
+    {
+      "frame": 76,
+      "time": 3.125,
+      "source": "shoe",
+      "side": 1,
+      "contact_z": 0.0,
+      "evaluated_contact_z_m": -1.862645149230957e-09,
+      "absolute_error_m": 1.862645149230957e-09
+    },
+    {
+      "frame": 86,
+      "time": 3.5416666666666665,
+      "source": "hammer",
+      "contact_z": -0.18,
+      "offscreen": true,
+      "evaluated_contact_z_m": -0.18000003695487976,
+      "absolute_error_m": 3.6954879767403526e-08
+    },
+    {
+      "frame": 108,
+      "time": 4.458333333333333,
+      "source": "hammer",
+      "contact_z": -0.18,
+      "offscreen": true,
+      "evaluated_contact_z_m": -0.18000003695487976,
+      "absolute_error_m": 3.6954879767403526e-08
+    },
+    {
+      "frame": 119,
+      "time": 4.916666666666667,
+      "source": "hammer",
+      "contact_z": -0.18,
+      "offscreen": true,
+      "evaluated_contact_z_m": -0.18000003695487976,
+      "absolute_error_m": 3.6954879767403526e-08
+    },
+    {
+      "frame": 142,
+      "time": 5.875,
+      "source": "hammer",
+      "contact_z": -0.18,
+      "offscreen": false,
+      "evaluated_contact_z_m": -0.18000003695487976,
+      "absolute_error_m": 3.6954879767403526e-08
+    },
+    {
+      "frame": 154,
+      "time": 6.375,
+      "source": "hammer",
+      "contact_z": -0.18,
+      "offscreen": false,
+      "evaluated_contact_z_m": -0.18000003695487976,
+      "absolute_error_m": 3.6954879767403526e-08
+    },
+    {
+      "frame": 166,
+      "time": 6.875,
+      "source": "hammer",
+      "contact_z": -0.18,
+      "offscreen": false,
+      "evaluated_contact_z_m": -0.18000003695487976,
+      "absolute_error_m": 3.6954879767403526e-08
+    },
+    {
+      "frame": 199,
+      "time": 8.25,
+      "source": "shoe",
+      "side": 1,
+      "contact_z": 0.0,
+      "evaluated_contact_z_m": -1.862645149230957e-09,
+      "absolute_error_m": 1.862645149230957e-09
+    },
+    {
+      "frame": 207,
+      "time": 8.583333333333334,
+      "source": "shoe",
+      "side": -1,
+      "contact_z": 0.0,
+      "evaluated_contact_z_m": -1.862645149230957e-09,
+      "absolute_error_m": 1.862645149230957e-09
+    },
+    {
+      "frame": 215,
+      "time": 8.916666666666666,
+      "source": "hammer",
+      "contact_z": -0.18,
+      "offscreen": true,
+      "evaluated_contact_z_m": -0.18000003695487976,
+      "absolute_error_m": 3.6954879767403526e-08
+    },
+    {
+      "frame": 223,
+      "time": 9.25,
+      "source": "shoe",
+      "side": 1,
+      "contact_z": 0.0,
+      "evaluated_contact_z_m": -1.862645149230957e-09,
+      "absolute_error_m": 1.862645149230957e-09
+    },
+    {
+      "frame": 231,
+      "time": 9.583333333333334,
+      "source": "shoe",
+      "side": -1,
+      "contact_z": 0.0,
+      "evaluated_contact_z_m": -1.862645149230957e-09,
+      "absolute_error_m": 1.862645149230957e-09
+    },
+    {
+      "frame": 239,
+      "time": 9.916666666666666,
+      "source": "hammer",
+      "contact_z": -0.18,
+      "offscreen": true,
+      "evaluated_contact_z_m": -0.18000003695487976,
+      "absolute_error_m": 3.6954879767403526e-08
+    },
+    {
+      "frame": 247,
+      "time": 10.25,
+      "source": "hammer",
+      "contact_z": -0.18,
+      "offscreen": true,
+      "evaluated_contact_z_m": -0.18000003695487976,
+      "absolute_error_m": 3.6954879767403526e-08
+    }
+  ],
+  "maximum_contact_error_m": 3.6954879767403526e-08,
+  "cached_mix_sha256": "0efa7fe0ef0d30513021adcd8b8cf6054ef0b14dd213c8ef8c66ad519f6a09ac",
+  "cue_review": "All twenty shoe/hammer event times are unchanged. Existing applause 10.5-15.5 s covers the bow at frames 344-368. Squeak begins 15.35 s after the bow return. No cue retiming or new generation.",
+  "api_calls": 0
+}

@@ -1,0 +1,21 @@
+{
+  "runs": [
+    {
+      "script": "contact_fit_r7.py",
+      "exit_code": 0
+    },
+    {
+      "script": "inventory_r7.py",
+      "exit_code": 0
+    },
+    {
+      "script": "family_full_r7.py",
+      "exit_code": 0
+    },
+    {
+      "script": "svg_edit_control_r7.py",
+      "exit_code": 0
+    }
+  ],
+  "no_creative_iteration": true
+}

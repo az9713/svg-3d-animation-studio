@@ -1,0 +1,106 @@
+{
+  "scene_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "renders": [
+    {
+      "frame": 381.25,
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\evidence-ec79\\contact-front.png",
+      "camera": "r4 genuine diagnostic camera",
+      "location": [
+        0.5715088844299316,
+        3.047274351119995,
+        1.600000023841858
+      ],
+      "kind": "actual worst recorded interactor failure; both complete actors retained; offending surfaces red",
+      "engine": "BLENDER_WORKBENCH",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "frame": 381.25,
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\evidence-ec79\\contact-side.png",
+      "camera": "r4 genuine diagnostic camera",
+      "location": [
+        -5.018063545227051,
+        3.917146921157837,
+        1.600000023841858
+      ],
+      "kind": "actual worst recorded interactor failure; both complete actors retained; offending surfaces red",
+      "engine": "BLENDER_WORKBENCH",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "frame": 381.25,
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\evidence-ec79\\contact-rear.png",
+      "camera": "r4 genuine diagnostic camera",
+      "location": [
+        -5.887936115264893,
+        -1.6724255084991455,
+        1.600000023841858
+      ],
+      "kind": "actual worst recorded interactor failure; both complete actors retained; offending surfaces red",
+      "engine": "BLENDER_WORKBENCH",
+      "width": 800,
+      "height": 450
+    }
+  ],
+  "removed_marker_bindings_in_diagnostic_copy": [
+    {
+      "frame": 1,
+      "camera": "01 Fixed museum geography"
+    },
+    {
+      "frame": 99,
+      "camera": "02 Girl directs the mirror"
+    },
+    {
+      "frame": 199,
+      "camera": "01 Fixed museum geography"
+    },
+    {
+      "frame": 289,
+      "camera": "03 Girl leads the whole flock"
+    }
+  ],
+  "native_saved": false,
+  "actual_failed_contact": {
+    "frame": 381.25,
+    "actors": [
+      "Guide",
+      "Child 1"
+    ],
+    "surface_pairs": [
+      [
+        "Guide forearm sleeve",
+        "Child 1 finger.003"
+      ],
+      [
+        "Guide forearm sleeve",
+        "Child 1 finger.004"
+      ],
+      [
+        "Guide forearm sleeve",
+        "Child 1 finger.005"
+      ],
+      [
+        "Guide forearm sleeve",
+        "Child 1 forearm sleeve.001"
+      ],
+      [
+        "Guide forearm sleeve",
+        "Child 1 hand.001"
+      ],
+      [
+        "Guide tailored elbow left",
+        "Child 1 forearm sleeve.001"
+      ],
+      [
+        "Guide tailored elbow left",
+        "Child 1 hand.001"
+      ]
+    ],
+    "triangle_pairs": 376
+  },
+  "status": "Final capped candidate physicalFAIL. Three true actor-front/side/rear Workbench witnesses, not an artistic score or a repaired native. Actual colliding meshes colored red; other parts of both actors and floor retained.",
+  "view_limits": "Front/rear expose the failing limb region. Guide-relative side view is occluded by Guide torso; upper head/hat framing is cropped. Raw three views retained without a rerender to improve framing. Native/model were not edited or saved."
+}

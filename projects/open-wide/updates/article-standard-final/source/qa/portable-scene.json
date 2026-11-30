@@ -1,0 +1,9 @@
+{
+  "copied_scene_without_external_assets": true,
+  "external_mix_absent": true,
+  "embedded_stereo_mix_bytes": 3072044,
+  "embedded_mix_sha256": "7949a8410a52baaa313f93cea1870fd9c423d17a4b3a84eadcaec036668dcf65",
+  "packed_font": "Georgia Regular",
+  "rendered_frame": 181,
+  "render": "qa/portable-render.png"
+}

@@ -1,0 +1,34 @@
+{
+  "native_sha256": "a859db29c2a91743268fdae1807e79c5ed83516e38e471565476f96e45b9880f",
+  "scope": "Fresh current-native actor, hanger, brace and exact48frame proof evidence. Existing production diagnostic scripts; no asset changes/native save.",
+  "script_sha256": {
+    "scripts\\actor_evidence.py": "018e0610e46490d48b70c7d2cf82885de0f77557995c46f3281239dc12a50c9e",
+    "scripts\\hanger_evidence.py": "aef283a248044ddd1ace8973e0da2757af78e60c861d442d647c17f3f0ec0f6f",
+    "scripts\\brace_evidence.py": "87e7cacd557ce47c9f035729799a84bb714ca98961b9e83eeed6b46b5739a87b",
+    "scripts\\final_proof_render.py": "c87b8cccf6f1aec383caee4dbb45cb95618df2d86321f1ee4ed0d402670a0d92"
+  },
+  "images_sha256": {
+    "ada-clay-face.png": "63e104bdd88d9583a5cf58513a6717500a656275b263d00a29c564fe01375dae",
+    "ada-clay-hand-detail.png": "78507ff428cc873b65c0d4b332410ff3f331d036998a4fc7f732d97713499d7e",
+    "ada-clay-join-detail.png": "9d777198bb8d1b78a05786552db55eaa40caa297ebd9cb3a1816b81f650caf8a",
+    "ada-clay-three-quarter.png": "2f66be265697e3340d35a547c81e18d0b7241efde785db769835aa8adec1795a",
+    "film-154.png": "3646bdbf8997a8035d596ee894df5dccb3771129ac15536abf1c1466a63c20f8",
+    "film-254.png": "3f8cdbcd3d66d91b6d0a1e4f31aa01968b2438839cc4640ebf4e2fea262d820b",
+    "film-280.png": "e424ba68f5d6a9ad782270e8cfe5659b116b4fd40305149290bfe6c7316ae692",
+    "film-299.png": "26ffaa8988302e6f3510e34e942aa9cf1585d37212a29a974f880997838ef4d0",
+    "film-318.png": "d4d3aabd9c4756e7a7da06f52b38d69e558a401b5ba7e4b6a3ab9713c762d017",
+    "film-326.png": "0471f1e56666296ffe3ac6eca4a1535dc02123cbd47130ace531b4df2b240795",
+    "film-338.png": "17e7b3dfcaa0ead19ebc67c6f08dad154d45d1ce70c96946015c2cf10dd5bf35",
+    "film-356.png": "d18355f018eb59f01d1f905eb77adba19bd939bb722c0ae58e0afa5914273723",
+    "jo-clay-face.png": "6def85abe0c1c4f8e1e491650d7fc52b24ac91369a8d14f5b99291d30c36c25f",
+    "jo-clay-hand-detail.png": "ad50ebf28ef3ecdb04b33bf28cdcfea1bd952ceb33153f960a228a78b74c1af9",
+    "jo-clay-join-detail.png": "9910f21ca4d9e85b209307f790b27e7beae719fa1b98c40ab7dc30d75d89c5db",
+    "jo-clay-ladder-brace-front.png": "234d9e988682d7bbc85676673a780f37096d733f7b9100024740c39e4666be1c",
+    "jo-clay-ladder-brace-side.png": "e113fb761f556f932d342cf782b3b0097b0f1ef06ef2c0a52bcfefc18d2556d9",
+    "jo-clay-three-quarter.png": "197dfc2eb8ba087a349ffbc40be95e6dda0b7f50d804f4dec3dfa8c77fe2baff",
+    "jo-clay-turn-rear-support.png": "ea945c3ef81fbec547da163388c9100533bcb4d11ea4b1ac95fb639722f1168c",
+    "jo-tool-hanger-color.png": "b526225c70f2b5e1e787f0f0188b6d3758e5cc563bd8d45336b225f9278c272b",
+    "jo-tool-hanger-front.png": "15ffa275fd5b5adf12f228c7f0dc58529e9a819ab0738842f7f6d2205b488744",
+    "jo-tool-hanger-side.png": "7009bd39a8250e9f423d87f5bcd6665aed865996281f63462ef61eae100d3962"
+  }
+}

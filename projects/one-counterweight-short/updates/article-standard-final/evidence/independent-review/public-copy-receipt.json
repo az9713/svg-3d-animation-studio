@@ -1,0 +1,20 @@
+{
+  "raw_sha256": "989983e5a84abc04f205216a7f2e1c5e7f6e365b158e9bf6fb15998ad448b9f9",
+  "portable_sha256": "90c797720c38f5cb8c5e5c101995df3517dbf910ef88e9e34475d7123d04214c",
+  "format_repair_only": [
+    {
+      "character": "\u2014",
+      "replacements": 14
+    },
+    {
+      "character": "\u2013",
+      "replacements": 4
+    },
+    {
+      "character": "\u00d7",
+      "replacements": 6
+    }
+  ],
+  "raw_preserved": true,
+  "scope": "Portable path/encoding copy; scores and findings unchanged."
+}

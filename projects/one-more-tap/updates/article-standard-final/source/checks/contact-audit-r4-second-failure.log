@@ -1,0 +1,45 @@
+00:05.344  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+CONTACT_PROGRESS 248.0
+CONTACT_PROGRESS 252.0
+CONTACT_PROGRESS 256.0
+CONTACT_PROGRESS 260.0
+CONTACT_PROGRESS 264.0
+CONTACT_PROGRESS 268.0
+CONTACT_PROGRESS 272.0
+CONTACT_PROGRESS 276.0
+CONTACT_PROGRESS 280.0
+CONTACT_PROGRESS 284.0
+CONTACT_PROGRESS 288.0
+CONTACT_PROGRESS 292.0
+CONTACT_PROGRESS 296.0
+CONTACT_PROGRESS 300.0
+CONTACT_PROGRESS 304.0
+CONTACT_PROGRESS 308.0
+CONTACT_PROGRESS 312.0
+CONTACT_PROGRESS 316.0
+CONTACT_PROGRESS 320.0
+CONTACT_PROGRESS 324.0
+CONTACT_PROGRESS 328.0
+CONTACT_PROGRESS 332.0
+CONTACT_PROGRESS 336.0
+CONTACT_PROGRESS 340.0
+CONTACT_PROGRESS 344.0
+CONTACT_AUDIT {"passed": false, "errors": 64, "hammer": 0, "worst": {"from_frame": 315.5, "to_frame": 316.0, "side": 1, "distance_m": 0.09862095931563729, "elapsed_s": 0.020833333333333332, "speed_m_per_s": 4.73380604715059, "contact": []}}
+Traceback (most recent call last):
+  File "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\scripts\scene_qa.py", line 4, in <module>
+    runpy.run_path(str(Path(__file__).with_name('contact_audit.py')),run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\scripts\contact_audit.py", line 96, in <module>
+    assert report['passed'],report['errors'][:30]
+           ~~~~~~^^^^^^^^^^
+AssertionError: [{'frame': 262.0, 'actor_part': 'ADA gloved finger.004', 'obstacle': 'hatch lid'}, {'frame': 262.0, 'actor_part': 'ADA gloved finger.005', 'obstacle': 'hatch lid'}, {'frame': 262.5, 'actor_part': 'ADA gloved finger.005', 'obstacle': 'hatch lid'}, {'frame': 262.5, 'actor_part': 'ADA gloved finger.006', 'obstacle': 'hatch lid'}, {'frame': 262.5, 'actor_part': 'ADA gloved finger.007', 'obstacle': 'hatch lid'}, {'frame': 269.0, 'actor_part': 'JO shaped leather upper.001', 'obstacle': 'Hatch ladder rung'}, {'frame': 269.5, 'actor_part': 'JO shaped leather upper.001', 'obstacle': 'Hatch ladder rung'}, {'frame': 270.0, 'actor_part': 'JO shaped leather upper.001', 'obstacle': 'Hatch ladder rung'}, {'frame': 270.0, 'actor_part': 'JO silver tap plate1', 'obstacle': 'Hatch ladder rung'}, {'frame': 270.5, 'actor_part': 'JO silver tap plate1', 'obstacle': 'Hatch ladder rung'}, {'frame': 271.0, 'actor_part': 'JO silver tap plate1', 'obstacle': 'Hatch ladder rung'}, {'frame': 271.5, 'actor_part': 'JO silver tap plate1', 'obstacle': 'Hatch ladder rung'}, {'frame': 276.0, 'actor_part': 'JO shaped leather upper', 'obstacle': 'Hatch ladder rung'}, {'frame': 279.5, 'actor_part': 'JO shaped leather upper', 'obstacle': 'Hatch ladder rung.001'}, {'frame': 280.0, 'actor_part': 'JO shaped leather upper', 'obstacle': 'Hatch ladder rung.001'}, {'frame': 280.0, 'actor_part': 'JO silver tap plate-1', 'obstacle': 'Hatch ladder rung.001'}, {'frame': 280.5, 'actor_part': 'JO shaped leather upper', 'obstacle': 'Hatch ladder rung.001'}, {'frame': 280.5, 'actor_part': 'JO silver tap plate-1', 'obstacle': 'Hatch ladder rung.001'}, {'frame': 281.0, 'actor_part': 'JO silver tap plate-1', 'obstacle': 'Hatch ladder rung.001'}, {'frame': 281.5, 'actor_part': 'JO silver tap plate-1', 'obstacle': 'Hatch ladder rung.001'}, {'frame': 289.5, 'actor_part': 'JO shaped leather upper.001', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 290.0, 'actor_part': 'JO shaped leather upper.001', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 290.5, 'actor_part': 'JO shaped leather upper.001', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 290.5, 'actor_part': 'JO silver tap plate1', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 291.0, 'actor_part': 'JO silver tap plate1', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 291.5, 'actor_part': 'JO silver tap plate1', 'obstacle': 'Hatch ladder rung.002'}, {'frame': 299.5, 'actor_part': 'JO shaped leather upper', 'obstacle': 'Hatch ladder rung.003'}, {'frame': 300.0, 'actor_part': 'JO shaped leather upper', 'obstacle': 'Hatch ladder rung.003'}, {'frame': 300.5, 'actor_part': 'JO shaped leather upper', 'obstacle': 'Hatch ladder rung.003'}, {'frame': 300.5, 'actor_part': 'JO silver tap plate-1', 'obstacle': 'Hatch ladder rung.003'}]
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

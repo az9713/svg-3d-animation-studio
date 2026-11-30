@@ -1,0 +1,209 @@
+{
+  "native_sha256": "e59e2e0c4b8ac71773eb1d396203416db7e9c2bc760954f3e328fca6bdf40fef",
+  "native_unchanged": true,
+  "renders": [
+    {
+      "kind": "story",
+      "frame": 133,
+      "path": "diagnostics\\story-133.png",
+      "sha256": "7525a63e32735f84be09f04f96f918739e1472222be211917bb84a46496b4581"
+    },
+    {
+      "kind": "story",
+      "frame": 151,
+      "path": "diagnostics\\story-151.png",
+      "sha256": "e1abef50419c742f3a9b00e4024eeaf5015567befa7e7f16035cd03360177d8c"
+    },
+    {
+      "kind": "story",
+      "frame": 169,
+      "path": "diagnostics\\story-169.png",
+      "sha256": "ee442f3c2f52bc35a3cf1e94d999a1b7cddd22472f064aace280ce7a3224a796"
+    },
+    {
+      "kind": "story",
+      "frame": 212,
+      "path": "diagnostics\\story-212.png",
+      "sha256": "2eb2002ad6510f6b803b3bd35f8c1e66ce741abe59624a54bc13730d291643a6"
+    },
+    {
+      "kind": "story",
+      "frame": 220,
+      "path": "diagnostics\\story-220.png",
+      "sha256": "961496f4a17588b7a63dae9c416c51dee5cf6f50c40277adc230aa678e9a0eeb"
+    },
+    {
+      "kind": "story",
+      "frame": 278,
+      "path": "diagnostics\\story-278.png",
+      "sha256": "2e12ef2fbaba859deab9648aec0615e1476295c173ec7865ab8f4cc3bffe60c1"
+    },
+    {
+      "kind": "family neutral",
+      "family": "knight",
+      "frame": 181,
+      "angle_deg": 0,
+      "path": "diagnostics\\knight-181-angle0-neutral.png",
+      "sha256": "18fc14b4db4f80c151b3059232d91f97df6cff0b43fcc0c9d8c543a22785a3aa"
+    },
+    {
+      "kind": "family neutral",
+      "family": "knight",
+      "frame": 181,
+      "angle_deg": 2,
+      "path": "diagnostics\\knight-181-angle2-neutral.png",
+      "sha256": "4c61e949418e9fd611498545dea2ad3dd1d805d6caa67f4369535bf3480f5d56"
+    },
+    {
+      "kind": "family neutral",
+      "family": "knight-final",
+      "frame": 365,
+      "angle_deg": 0,
+      "path": "diagnostics\\knight-final-365-angle0-neutral.png",
+      "sha256": "88490029aeb729fa01ae8d83d48f5faaa6ef4ff623ffc793eea21ca74f9fc4ab"
+    },
+    {
+      "kind": "family neutral",
+      "family": "red",
+      "frame": 181,
+      "angle_deg": 0,
+      "path": "diagnostics\\red-181-angle0-neutral.png",
+      "sha256": "b3749631b1f7b9665dd169f58854c280ccea2a810f1a973668aa7c7b6662a9e5"
+    },
+    {
+      "kind": "family neutral",
+      "family": "red",
+      "frame": 181,
+      "angle_deg": 2,
+      "path": "diagnostics\\red-181-angle2-neutral.png",
+      "sha256": "4872b07f02623058b384c0d61fe222a0838348da30b9fbdab8b952f124f42d36"
+    },
+    {
+      "kind": "family neutral",
+      "family": "blue",
+      "frame": 365,
+      "angle_deg": 0,
+      "path": "diagnostics\\blue-365-angle0-neutral.png",
+      "sha256": "6ab21c52325c25aa59526744f0cd90d664bd05a3dcb0539248fa9aa748b5ab33"
+    },
+    {
+      "kind": "family neutral",
+      "family": "blue",
+      "frame": 365,
+      "angle_deg": 2,
+      "path": "diagnostics\\blue-365-angle2-neutral.png",
+      "sha256": "2ba0d361974e3bdc1fa3993bd34801689a515d73271ea2aeb456e317f2ad7803"
+    },
+    {
+      "kind": "family neutral",
+      "family": "grips-and-brace",
+      "frame": 181,
+      "angle_deg": 0,
+      "path": "diagnostics\\grips-and-brace-181-angle0-neutral.png",
+      "sha256": "e8b75bfbeceba2c17706d643c870c470ea53c22ea18d4f65da42fd2730c1b575"
+    },
+    {
+      "kind": "family neutral",
+      "family": "gate-and-ground",
+      "frame": 64,
+      "angle_deg": 0,
+      "path": "diagnostics\\gate-and-ground-64-angle0-neutral.png",
+      "sha256": "9048c57d717b2092649ce2dbf2fcd40dfe04443efb1a2dfe9dac48d8d61935ba"
+    },
+    {
+      "kind": "family neutral",
+      "family": "sword-and-scabbard",
+      "frame": 64,
+      "angle_deg": 0,
+      "path": "diagnostics\\sword-and-scabbard-64-angle0-neutral.png",
+      "sha256": "467536d3f94730ea92a39f3138d6db4a91c5fb53a743b167dd325b65fb7f4443"
+    },
+    {
+      "kind": "family neutral",
+      "family": "breath",
+      "frame": 278,
+      "angle_deg": 0,
+      "path": "diagnostics\\breath-278-angle0-neutral.png",
+      "sha256": "5d3fbc0f74e22505517c61e9ee18f58add0b2eaa8bb17ed612df5b7b454dc03d"
+    },
+    {
+      "kind": "original source-build story",
+      "frame": 64,
+      "path": "01-the-inconvenience.png",
+      "sha256": "42e2a62654db3a7ebdb6e3c963ff4145a5d10b435a520db04160053a10074cd2"
+    },
+    {
+      "kind": "original source-build story",
+      "frame": 181,
+      "path": "02-the-heave.png",
+      "sha256": "47271b8843902305336681cec74a74ea8a740c6c8bba7bb2f7f5ce62c20e5ca0"
+    },
+    {
+      "kind": "original source-build story",
+      "frame": 365,
+      "path": "03-the-next-patient.png",
+      "sha256": "3fb4f49490e6d11444e6409e0504ec584760a3557ae5ac69297264cb03b9a91a"
+    },
+    {
+      "kind": "known retained motion failure witness",
+      "frame": 249.75,
+      "path": "diagnostics/retained-failure-249.75.png",
+      "sha256": "13d5bf45adc2b518531f0ad7db2f7acd7a370369e6d422d358953423272ad3cf"
+    }
+  ],
+  "scope": "Geometry-only neutral card/ink diagnostics and actual manuscript story renders. Second angle is a2degree view of the actual layered planar stage, not a volumetric skeleton certificate. All changes unsaved. No artistic selfscores.",
+  "part_families": [
+    "Colophon",
+    "Illuminated title",
+    "blue.body",
+    "blue.claw",
+    "blue.head",
+    "blue.jaw",
+    "blue.leg.far",
+    "blue.leg.near",
+    "blue.lid",
+    "blue.mouth",
+    "blue.strain",
+    "blue.tail",
+    "blue.wing",
+    "frame",
+    "ground.flowers",
+    "knight.arm.far.lower",
+    "knight.arm.far.upper",
+    "knight.arm.near.lower",
+    "knight.arm.near.upper",
+    "knight.boot.far",
+    "knight.boot.near",
+    "knight.face",
+    "knight.hand.far",
+    "knight.hand.near",
+    "knight.helmet",
+    "knight.leg.far.lower",
+    "knight.leg.far.upper",
+    "knight.leg.near.lower",
+    "knight.leg.near.upper",
+    "knight.torso",
+    "lance",
+    "marginalia",
+    "page",
+    "red.body",
+    "red.claw",
+    "red.head",
+    "red.jaw",
+    "red.leg.far",
+    "red.leg.near",
+    "red.lid",
+    "red.mouth",
+    "red.strain",
+    "red.tail",
+    "red.wing",
+    "scabbard",
+    "shield",
+    "sleeve.far",
+    "sleeve.near",
+    "smoke",
+    "smoke.small",
+    "sword"
+  ],
+  "approval": "UNAPPROVED: actual between-key arm join failure; final independent artistic review pending"
+}

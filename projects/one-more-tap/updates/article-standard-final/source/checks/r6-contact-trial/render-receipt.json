@@ -1,0 +1,91 @@
+{
+  "native_sha256": "d9ee9cc601131827a9a203a9513fef03347462a6b6f07274ab5eeff46d3201a2",
+  "renderer": "BLENDER_WORKBENCH actual saved-scene geometry, single clay colour, textures disabled",
+  "renders": [
+    {
+      "frame": 316,
+      "view": "front",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-316-front.png",
+      "sha256": "5c86fa038dfd8a21941408a40add33fad5b532e1698dac139e70ff7d219f1193"
+    },
+    {
+      "frame": 316,
+      "view": "side",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-316-side.png",
+      "sha256": "16fda3f8aa67e479470f755e887bdeeb09bb421a8cced99e80903756a6afee3f"
+    },
+    {
+      "frame": 323,
+      "view": "front",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-323-front.png",
+      "sha256": "0af2f3c5f54aa24202801cfd4d030a154d4ad56b86904a93db1cc1974c69d6e6"
+    },
+    {
+      "frame": 323,
+      "view": "side",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-323-side.png",
+      "sha256": "d9e5081bdf941a75e4010a5d842fa6ce496bbc4a0fb72c2e904602d174644071"
+    },
+    {
+      "frame": 330,
+      "view": "front",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-330-front.png",
+      "sha256": "e736f33fb98fe0c8aa9ec5337ffefdf601631f6d2d44dda375a4d4d0e4d2677e"
+    },
+    {
+      "frame": 330,
+      "view": "side",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-330-side.png",
+      "sha256": "5db0e258a4aaa744de6a30b9a8b2503439a199814b0af324ae8c46d0b81a72b0"
+    },
+    {
+      "frame": 337,
+      "view": "front",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-337-front.png",
+      "sha256": "0cb68afa0640c34746120587ec376ef101cada8d33263b0d5fd5acfd9b568023"
+    },
+    {
+      "frame": 337,
+      "view": "side",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-337-side.png",
+      "sha256": "547285f2a12f4fbf8cbbe203d25233bfab85d2fd3db558ec9691def588b96f2c"
+    },
+    {
+      "frame": 344,
+      "view": "front",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-344-front.png",
+      "sha256": "44bf5c0ed7bad21e51f7f460fce335c4b3b40a7e3b64f155a6fd1d4b1bf278fc"
+    },
+    {
+      "frame": 344,
+      "view": "side",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-344-side.png",
+      "sha256": "1ddb9e36937fa4a361e4363cc89bee44efe29aea5ef6e2066a2e0d465fe139d1"
+    },
+    {
+      "frame": 366,
+      "view": "front",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-366-front.png",
+      "sha256": "d1bf15af1e570e4be16c8cb36e9e0c6a71fa138f5c13ef2b293313bbd95d160c"
+    },
+    {
+      "frame": 366,
+      "view": "side",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-366-side.png",
+      "sha256": "291375db4b0286616ab8f57e8bc09ed1dacb5a18dc9fc01a2cba2e378b685538"
+    },
+    {
+      "frame": 378,
+      "view": "front",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-378-front.png",
+      "sha256": "eb27448bc641a80df97347ef9c641a4f6062b36294bef8187a19d8e0a5311326"
+    },
+    {
+      "frame": 378,
+      "view": "side",
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r6-contact-trial\\transfer-378-side.png",
+      "sha256": "48f980512088817ebc298e68492be6ac8200581dadfb54071dbf6049c1cca0d2"
+    }
+  ],
+  "artistic_verdict": "UNVERIFIED; fresh parent-commissioned review required"
+}

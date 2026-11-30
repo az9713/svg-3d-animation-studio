@@ -1,0 +1,37 @@
+{
+  "native": "one-more-tap/checks/r7-final/One More Tap-r7-final.blend",
+  "native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+  "audio": "one-more-tap/audio/mix.wav",
+  "audio_sha256": "0efa7fe0ef0d30513021adcd8b8cf6054ef0b14dd213c8ef8c66ad519f6a09ac",
+  "output": "one-more-tap/final-r7",
+  "frames": 384,
+  "proof_ranges": [
+    [
+      305,
+      352
+    ]
+  ],
+  "keyframes": [
+    1,
+    140,
+    154,
+    160,
+    190,
+    240,
+    260,
+    305,
+    316,
+    330,
+    344,
+    352,
+    378,
+    384
+  ],
+  "frame_extension": "jpg",
+  "scope": "Final single capped native film; no creative corrections after assessment.",
+  "execution_flags": [
+    "--threads4",
+    "--animation"
+  ],
+  "execution_note": "Same savedEEVEE64, nativeanimationoperator,4CPUthreads; initial15per-stillframespreserved."
+}

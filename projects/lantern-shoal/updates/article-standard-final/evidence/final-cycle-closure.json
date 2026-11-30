@@ -1,0 +1,35 @@
+{
+  "utc": "2026-11-30T04:32:24.828557+00:00",
+  "cycle_closed": true,
+  "stop": "No further creative revision authorized.",
+  "scores": {
+    "Identity": 4,
+    "Form": 4,
+    "Composition": 3,
+    "Surface and light": 4,
+    "Choreography": 3
+  },
+  "target_met": false,
+  "physical_status": "BOUNDED ONLY",
+  "approval": "UNAPPROVED where any target or required physical scope is unmet.",
+  "prior_whole_film_review": {
+    "scored_revision": "baseline",
+    "scores": [
+      4,
+      2,
+      2,
+      3,
+      2
+    ],
+    "comparison": "Independent reviews of different artifacts; not a controlled causal A/B study."
+  },
+  "native_sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+  "film_sha256": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+  "review_json_sha256": "221381794d6b3705f8eede6682b1a7092f6647bfcaaf4698aca3a0d647819c7f",
+  "portable_review_sha256": "79b12ef21b714a3116698806e5d805dbbd3c6c965e93de2f2728c629f0f2a5be",
+  "changelog_sha256": "b0ed96f6b2cd46c0ac027ddaa7ffe9b6cdb61c1c1ddf41856db46a1388b7dc3b",
+  "source_archive": "final-r6/editable-source-final-r6.zip",
+  "source_archive_sha256": "1dc5202b7a9817975ce6f7c9c88044ebad6afe222ba0ebf2b29ea61200c926ef",
+  "source_archive_crc_pass": true,
+  "artifact_inventory_sha256": "18da4375ae708ed2376b6620bb6b7ec5af69946e5a3bd374c876337e1292c4c6"
+}

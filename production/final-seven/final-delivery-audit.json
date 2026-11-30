@@ -1,0 +1,151 @@
+{
+  "recorded_utc": "2026-11-30T04:35:00.244896+00:00",
+  "scope": "Final capped delivery audit. Original quality target is reported separately; capped completion never relabels unapproved films as passing.",
+  "cap_stop_condition_satisfied": true,
+  "verified_final_cycles": 7,
+  "original_all_five_goal_met": false,
+  "verified_all_five_target_count": 0,
+  "rows": [
+    {
+      "slug": "lantern-shoal",
+      "cycle_closed": true,
+      "verified": true,
+      "scores": [
+        4,
+        4,
+        3,
+        4,
+        3
+      ],
+      "target_met": false,
+      "native_sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+      "film_sha256": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+      "frame_count": 384,
+      "source_audio_sha256": "f6f64ac9b4fb5c304b3e6a9a0836d649754a8474a43666f7193d0d577f84aded",
+      "space_movie_reference": "PRIVATE_REFERENCE_REMOVED",
+      "original_movie_unchanged": true,
+      "limitations": "See preserved independent review and physical/source failures; technical playback is not perceptual audio or universal physics approval."
+    },
+    {
+      "slug": "ocean-downstairs",
+      "cycle_closed": true,
+      "verified": true,
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "target_met": false,
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "film_sha256": "6dd9e776375d9b07b780a42b5a87d8c8154e71af8ceb1301d6dfc4641671cd77",
+      "frame_count": 384,
+      "source_audio_sha256": "4d522039fbfa157ee5d0d9b6ea9bfd991c7f9258daa40584d1546ead55fe1acf",
+      "space_movie_reference": "PRIVATE_REFERENCE_REMOVED",
+      "original_movie_unchanged": true,
+      "limitations": "See preserved independent review and physical/source failures; technical playback is not perceptual audio or universal physics approval."
+    },
+    {
+      "slug": "open-wide",
+      "cycle_closed": true,
+      "verified": true,
+      "scores": [
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "target_met": false,
+      "native_sha256": "e59e2e0c4b8ac71773eb1d396203416db7e9c2bc760954f3e328fca6bdf40fef",
+      "film_sha256": "fb0b60e3cd391f3168ceab66b87e837ae65e42823eb1fe724a56114cc37ca3b1",
+      "frame_count": 384,
+      "source_audio_sha256": "7949a8410a52baaa313f93cea1870fd9c423d17a4b3a84eadcaec036668dcf65",
+      "space_movie_reference": "PRIVATE_REFERENCE_REMOVED",
+      "original_movie_unchanged": true,
+      "limitations": "See preserved independent review and physical/source failures; technical playback is not perceptual audio or universal physics approval."
+    },
+    {
+      "slug": "one-more-tap",
+      "cycle_closed": true,
+      "verified": true,
+      "scores": [
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "target_met": false,
+      "native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+      "film_sha256": "1ce4b6d59ed95e7d70c6b59b8a769ad27b3c91c5162bbfb7d5569e3656b0b9ea",
+      "frame_count": 384,
+      "source_audio_sha256": "0efa7fe0ef0d30513021adcd8b8cf6054ef0b14dd213c8ef8c66ad519f6a09ac",
+      "space_movie_reference": "PRIVATE_REFERENCE_REMOVED",
+      "original_movie_unchanged": true,
+      "limitations": "See preserved independent review and physical/source failures; technical playback is not perceptual audio or universal physics approval."
+    },
+    {
+      "slug": "chance-of-fingers",
+      "cycle_closed": true,
+      "verified": true,
+      "scores": [
+        4,
+        3,
+        4,
+        4,
+        4
+      ],
+      "target_met": false,
+      "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+      "film_sha256": "ded1a1514a7dc927c334efa442cf733e41f64fee756ecdc5caab28360e74c274",
+      "frame_count": 384,
+      "source_audio_sha256": "cebe1ea99c3eccf9364fdaf4616eeff8083d5374f73e86547ab59ee73bee407a",
+      "space_movie_reference": "PRIVATE_REFERENCE_REMOVED",
+      "original_movie_unchanged": true,
+      "limitations": "See preserved independent review and physical/source failures; technical playback is not perceptual audio or universal physics approval."
+    },
+    {
+      "slug": "the-last-desk-lamp",
+      "cycle_closed": true,
+      "verified": true,
+      "scores": [
+        4,
+        3,
+        4,
+        3,
+        3
+      ],
+      "target_met": false,
+      "native_sha256": "c75fb6105cfdc09e8c19caefc756d177e861eb5f3032808b1c77901183220ef5",
+      "film_sha256": "1934b4630e09781c7c9032c307e38197eb8587c8c4d2e2281ee714840408be86",
+      "frame_count": 288,
+      "source_audio_sha256": "7f1c77b24897edb555e5eebecb5bd3ecdea18c211efa779a851c79083ce84045",
+      "space_movie_reference": "PRIVATE_REFERENCE_REMOVED",
+      "original_movie_unchanged": true,
+      "limitations": "See preserved independent review and physical/source failures; technical playback is not perceptual audio or universal physics approval."
+    },
+    {
+      "slug": "one-counterweight-short",
+      "cycle_closed": true,
+      "verified": true,
+      "scores": [
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "target_met": false,
+      "native_sha256": "f3558616ca236c0cefb2e51a41f875a31672a60559db7306ca46bb119e92a125",
+      "film_sha256": "c6544cfeb9b4f8495a13dc68bf72c2e29fd47e593ae7e41db6e8f0ddd83e4d69",
+      "frame_count": 288,
+      "source_audio_sha256": "3805f4a9fd075d534f6d30a34f837e5569832e71947bae69f6f2666a7c663f9a",
+      "space_movie_reference": "PRIVATE_REFERENCE_REMOVED",
+      "original_movie_unchanged": true,
+      "limitations": "See preserved independent review and physical/source failures; technical playback is not perceptual audio or universal physics approval."
+    }
+  ],
+  "errors": []
+}

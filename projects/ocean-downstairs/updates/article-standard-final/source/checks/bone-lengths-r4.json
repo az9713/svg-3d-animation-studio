@@ -1,0 +1,1086 @@
+{
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "sample_times": 3441,
+  "grid": "Every eighth frame plus all authored quantized support samples; world evaluated mesh cap centers re-read at every time.",
+  "leg_gate_passed": true,
+  "leg_object_scale_baselines": {
+    "Guide articulated leg left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Guide knee left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Guide level ankle left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Guide articulated leg right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Guide knee right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Guide level ankle right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 1 articulated leg left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 1 knee left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 1 level ankle left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 1 articulated leg right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 1 knee right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 1 level ankle right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 2 articulated leg left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 2 knee left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 2 level ankle left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 2 articulated leg right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 2 knee right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 2 level ankle right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 3 articulated leg left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 3 knee left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 3 level ankle left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 3 articulated leg right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 3 knee right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Child 3 level ankle right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Cleaner articulated leg left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Cleaner knee left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Cleaner level ankle left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Cleaner articulated leg right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Cleaner knee right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Cleaner level ankle right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Girl red coat articulated leg left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Girl red coat knee left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Girl red coat level ankle left": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Girl red coat articulated leg right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Girl red coat knee right": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "Girl red coat level ankle right": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "human_root_scale_baselines": {
+    "Guide": [
+      1.1399999856948853,
+      1.1399999856948853,
+      1.1399999856948853
+    ],
+    "Child 1": [
+      0.8799999952316284,
+      0.8799999952316284,
+      0.8799999952316284
+    ],
+    "Child 2": [
+      0.9150000214576721,
+      0.9150000214576721,
+      0.9150000214576721
+    ],
+    "Child 3": [
+      0.949999988079071,
+      0.949999988079071,
+      0.949999988079071
+    ],
+    "Cleaner": [
+      1.2799999713897705,
+      1.2799999713897705,
+      1.2799999713897705
+    ],
+    "Girl red coat": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "leg_local_object_scale_max_change": 0.0,
+  "human_root_scale_max_change": 0.0,
+  "mesh_lengths": [
+    {
+      "actor": "Guide",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "trouser thigh",
+      "group": "leg",
+      "expected_world_m": 0.38759999513626103,
+      "minimum_world_m": 0.3875996990635392,
+      "maximum_world_m": 0.3876003592308718,
+      "maximum_template_residual_m": 3.64094610794119e-07,
+      "maximum_template_residual_frame": 161.625,
+      "mesh_modifiers": [],
+      "world_length_range_m": 6.601673326334101e-07
+    },
+    {
+      "actor": "Guide",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "trouser shin",
+      "group": "leg",
+      "expected_world_m": 0.42749999463558197,
+      "minimum_world_m": 0.4274996642636353,
+      "maximum_world_m": 0.42750048883797764,
+      "maximum_template_residual_m": 4.942023956733266e-07,
+      "maximum_template_residual_frame": 168.75,
+      "mesh_modifiers": [],
+      "world_length_range_m": 8.245743423618279e-07
+    },
+    {
+      "actor": "Guide",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "trouser thigh",
+      "group": "leg",
+      "expected_world_m": 0.38759999513626103,
+      "minimum_world_m": 0.38759957086127056,
+      "maximum_world_m": 0.38760041029017284,
+      "maximum_template_residual_m": 4.242749904737053e-07,
+      "maximum_template_residual_frame": 168.625,
+      "mesh_modifiers": [],
+      "world_length_range_m": 8.394289022772838e-07
+    },
+    {
+      "actor": "Guide",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "trouser shin",
+      "group": "leg",
+      "expected_world_m": 0.42749999463558197,
+      "minimum_world_m": 0.42749982874292436,
+      "maximum_world_m": 0.4275005618187213,
+      "maximum_template_residual_m": 5.671831393438964e-07,
+      "maximum_template_residual_frame": 312.75,
+      "mesh_modifiers": [],
+      "world_length_range_m": 7.330757969548074e-07
+    },
+    {
+      "actor": "Child 1",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "trouser thigh",
+      "group": "leg",
+      "expected_world_m": 0.29919999837875366,
+      "minimum_world_m": 0.2991996914070281,
+      "maximum_world_m": 0.2992002516947265,
+      "maximum_template_residual_m": 3.0697172553884045e-07,
+      "maximum_template_residual_frame": 172.625,
+      "mesh_modifiers": [],
+      "world_length_range_m": 5.602876984034388e-07
+    },
+    {
+      "actor": "Child 1",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "trouser shin",
+      "group": "leg",
+      "expected_world_m": 0.32999999821186066,
+      "minimum_world_m": 0.329999654093068,
+      "maximum_world_m": 0.3300005224453044,
+      "maximum_template_residual_m": 5.242334437660645e-07,
+      "maximum_template_residual_frame": 185.75,
+      "mesh_modifiers": [],
+      "world_length_range_m": 8.683522364494323e-07
+    },
+    {
+      "actor": "Child 1",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "trouser thigh",
+      "group": "leg",
+      "expected_world_m": 0.29919999837875366,
+      "minimum_world_m": 0.2991995308591184,
+      "maximum_world_m": 0.2992003964355448,
+      "maximum_template_residual_m": 4.6751963528324225e-07,
+      "maximum_template_residual_frame": 179.5,
+      "mesh_modifiers": [],
+      "world_length_range_m": 8.655764264231536e-07
+    },
+    {
+      "actor": "Child 1",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "trouser shin",
+      "group": "leg",
+      "expected_world_m": 0.32999999821186066,
+      "minimum_world_m": 0.32999989186270706,
+      "maximum_world_m": 0.3300004614155449,
+      "maximum_template_residual_m": 4.6320368424224156e-07,
+      "maximum_template_residual_frame": 292.828125,
+      "mesh_modifiers": [],
+      "world_length_range_m": 5.695528378368842e-07
+    },
+    {
+      "actor": "Child 2",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "trouser thigh",
+      "group": "leg",
+      "expected_world_m": 0.31110000729560855,
+      "minimum_world_m": 0.3110997149481413,
+      "maximum_world_m": 0.31110030469594396,
+      "maximum_template_residual_m": 2.974003354139221e-07,
+      "maximum_template_residual_frame": 255.1875,
+      "mesh_modifiers": [],
+      "world_length_range_m": 5.897478026484215e-07
+    },
+    {
+      "actor": "Child 2",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "trouser shin",
+      "group": "leg",
+      "expected_world_m": 0.34312500804662704,
+      "minimum_world_m": 0.34312467498299226,
+      "maximum_world_m": 0.34312558900195433,
+      "maximum_template_residual_m": 5.809553272895229e-07,
+      "maximum_template_residual_frame": 161.125,
+      "mesh_modifiers": [],
+      "world_length_range_m": 9.140189620726602e-07
+    },
+    {
+      "actor": "Child 2",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "trouser thigh",
+      "group": "leg",
+      "expected_world_m": 0.31110000729560855,
+      "minimum_world_m": 0.3110996079252603,
+      "maximum_world_m": 0.3111003845887234,
+      "maximum_template_residual_m": 3.9937034823633866e-07,
+      "maximum_template_residual_frame": 155.625,
+      "mesh_modifiers": [],
+      "world_length_range_m": 7.766634630979041e-07
+    },
+    {
+      "actor": "Child 2",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "trouser shin",
+      "group": "leg",
+      "expected_world_m": 0.34312500804662704,
+      "minimum_world_m": 0.34312484937284116,
+      "maximum_world_m": 0.3431254347995942,
+      "maximum_template_residual_m": 4.267529671309056e-07,
+      "maximum_template_residual_frame": 259.0,
+      "mesh_modifiers": [],
+      "world_length_range_m": 5.854267530192026e-07
+    },
+    {
+      "actor": "Child 3",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "trouser thigh",
+      "group": "leg",
+      "expected_world_m": 0.32299999594688417,
+      "minimum_world_m": 0.3229997120163397,
+      "maximum_world_m": 0.32300025985317216,
+      "maximum_template_residual_m": 2.8393054446462784e-07,
+      "maximum_template_residual_frame": 232.875,
+      "mesh_modifiers": [],
+      "world_length_range_m": 5.478368324540739e-07
+    },
+    {
+      "actor": "Child 3",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "trouser shin",
+      "group": "leg",
+      "expected_world_m": 0.35624999552965164,
+      "minimum_world_m": 0.3562496297122322,
+      "maximum_world_m": 0.35625054250642396,
+      "maximum_template_residual_m": 5.469767723198515e-07,
+      "maximum_template_residual_frame": 164.5,
+      "mesh_modifiers": [],
+      "world_length_range_m": 9.127941917874693e-07
+    },
+    {
+      "actor": "Child 3",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "trouser thigh",
+      "group": "leg",
+      "expected_world_m": 0.32299999594688417,
+      "minimum_world_m": 0.32299961398228216,
+      "maximum_world_m": 0.3230004330793456,
+      "maximum_template_residual_m": 4.3713246145049567e-07,
+      "maximum_template_residual_frame": 156.625,
+      "mesh_modifiers": [],
+      "world_length_range_m": 8.190970634536221e-07
+    },
+    {
+      "actor": "Child 3",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "trouser shin",
+      "group": "leg",
+      "expected_world_m": 0.35624999552965164,
+      "minimum_world_m": 0.3562498863328786,
+      "maximum_world_m": 0.356250419637366,
+      "maximum_template_residual_m": 4.241077143363192e-07,
+      "maximum_template_residual_frame": 236.5,
+      "mesh_modifiers": [],
+      "world_length_range_m": 5.333044874045179e-07
+    },
+    {
+      "actor": "Cleaner",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "trouser thigh",
+      "group": "leg",
+      "expected_world_m": 0.435199990272522,
+      "minimum_world_m": 0.43519997573955027,
+      "maximum_world_m": 0.43519997573955027,
+      "maximum_template_residual_m": 1.4532971714942278e-08,
+      "maximum_template_residual_frame": 1.0,
+      "mesh_modifiers": [],
+      "world_length_range_m": 0.0
+    },
+    {
+      "actor": "Cleaner",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "trouser shin",
+      "group": "leg",
+      "expected_world_m": 0.47999998927116394,
+      "minimum_world_m": 0.4800000113993882,
+      "maximum_world_m": 0.4800000113993882,
+      "maximum_template_residual_m": 2.2128224252959683e-08,
+      "maximum_template_residual_frame": 1.0,
+      "mesh_modifiers": [],
+      "world_length_range_m": 0.0
+    },
+    {
+      "actor": "Cleaner",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "trouser thigh",
+      "group": "leg",
+      "expected_world_m": 0.435199990272522,
+      "minimum_world_m": 0.4351999757395543,
+      "maximum_world_m": 0.4351999757395543,
+      "maximum_template_residual_m": 1.4532967662628238e-08,
+      "maximum_template_residual_frame": 1.0,
+      "mesh_modifiers": [],
+      "world_length_range_m": 0.0
+    },
+    {
+      "actor": "Cleaner",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "trouser shin",
+      "group": "leg",
+      "expected_world_m": 0.47999998927116394,
+      "minimum_world_m": 0.48000001139939186,
+      "maximum_world_m": 0.48000001139939186,
+      "maximum_template_residual_m": 2.2128227916695664e-08,
+      "maximum_template_residual_frame": 1.0,
+      "mesh_modifiers": [],
+      "world_length_range_m": 0.0
+    },
+    {
+      "actor": "Guide",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "coat sleeve",
+      "group": "arm",
+      "expected_world_m": 0.39757080742259965,
+      "minimum_world_m": 0.3975705298775073,
+      "maximum_world_m": 0.3975711022972953,
+      "maximum_template_residual_m": 2.948746956610293e-07,
+      "maximum_template_residual_frame": 186.625,
+      "mesh_modifiers": [],
+      "world_length_range_m": 5.724197880141446e-07
+    },
+    {
+      "actor": "Guide",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "forearm sleeve",
+      "group": "arm",
+      "expected_world_m": 0.2540026319073399,
+      "minimum_world_m": 0.2540021686780001,
+      "maximum_world_m": 0.25400312116326335,
+      "maximum_template_residual_m": 4.892559234415117e-07,
+      "maximum_template_residual_frame": 320.5,
+      "mesh_modifiers": [],
+      "world_length_range_m": 9.524852632725178e-07
+    },
+    {
+      "actor": "Guide",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "coat sleeve",
+      "group": "arm",
+      "expected_world_m": 0.39757080742259965,
+      "minimum_world_m": 0.3975703600803416,
+      "maximum_world_m": 0.3975712883088426,
+      "maximum_template_residual_m": 4.808862429372951e-07,
+      "maximum_template_residual_frame": 163.625,
+      "mesh_modifiers": [],
+      "world_length_range_m": 9.282285010070446e-07
+    },
+    {
+      "actor": "Guide",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "forearm sleeve",
+      "group": "arm",
+      "expected_world_m": 0.2540026319073399,
+      "minimum_world_m": 0.25400256281137756,
+      "maximum_world_m": 0.2540027936916926,
+      "maximum_template_residual_m": 1.6178435269242897e-07,
+      "maximum_template_residual_frame": 234.5,
+      "mesh_modifiers": [],
+      "world_length_range_m": 2.3088031503304407e-07
+    },
+    {
+      "actor": "Child 1",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "coat sleeve",
+      "group": "arm",
+      "expected_world_m": 0.3068967658125577,
+      "minimum_world_m": 0.3068965903576857,
+      "maximum_world_m": 0.30689695007566453,
+      "maximum_template_residual_m": 1.8426310682828628e-07,
+      "maximum_template_residual_frame": 150.796875,
+      "mesh_modifiers": [],
+      "world_length_range_m": 3.5971797884837287e-07
+    },
+    {
+      "actor": "Child 1",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "forearm sleeve",
+      "group": "arm",
+      "expected_world_m": 0.19607220848431195,
+      "minimum_world_m": 0.19607178443441003,
+      "maximum_world_m": 0.19607264030625635,
+      "maximum_template_residual_m": 4.3182194439661536e-07,
+      "maximum_template_residual_frame": 187.5,
+      "mesh_modifiers": [],
+      "world_length_range_m": 8.558718463114179e-07
+    },
+    {
+      "actor": "Child 1",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "coat sleeve",
+      "group": "arm",
+      "expected_world_m": 0.3068967658125577,
+      "minimum_world_m": 0.30689660239551053,
+      "maximum_world_m": 0.3068969506090978,
+      "maximum_template_residual_m": 1.8479654007030888e-07,
+      "maximum_template_residual_frame": 35.875,
+      "mesh_modifiers": [],
+      "world_length_range_m": 3.4821358724235196e-07
+    },
+    {
+      "actor": "Child 1",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "forearm sleeve",
+      "group": "arm",
+      "expected_world_m": 0.19607220848431195,
+      "minimum_world_m": 0.19607185353068887,
+      "maximum_world_m": 0.1960726629795362,
+      "maximum_template_residual_m": 4.5449522426133093e-07,
+      "maximum_template_residual_frame": 177.125,
+      "mesh_modifiers": [],
+      "world_length_range_m": 8.094488473386896e-07
+    },
+    {
+      "actor": "Child 2",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "coat sleeve",
+      "group": "arm",
+      "expected_world_m": 0.3191028963924792,
+      "minimum_world_m": 0.3191027388597415,
+      "maximum_world_m": 0.3191030843621916,
+      "maximum_template_residual_m": 1.8796971240631066e-07,
+      "maximum_template_residual_frame": 140.875,
+      "mesh_modifiers": [],
+      "world_length_range_m": 3.455024500942372e-07
+    },
+    {
+      "actor": "Child 2",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "forearm sleeve",
+      "group": "arm",
+      "expected_world_m": 0.20387054084378306,
+      "minimum_world_m": 0.2038701201955418,
+      "maximum_world_m": 0.20387099272277104,
+      "maximum_template_residual_m": 4.518789879781604e-07,
+      "maximum_template_residual_frame": 256.90625,
+      "mesh_modifiers": [],
+      "world_length_range_m": 8.725272292453568e-07
+    },
+    {
+      "actor": "Child 2",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "coat sleeve",
+      "group": "arm",
+      "expected_world_m": 0.3191028963924792,
+      "minimum_world_m": 0.3191027571634854,
+      "maximum_world_m": 0.3191030878220626,
+      "maximum_template_residual_m": 1.9142958340712113e-07,
+      "maximum_template_residual_frame": 171.375,
+      "mesh_modifiers": [],
+      "world_length_range_m": 3.306585771856163e-07
+    },
+    {
+      "actor": "Child 2",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "forearm sleeve",
+      "group": "arm",
+      "expected_world_m": 0.20387054084378306,
+      "minimum_world_m": 0.20387008878906013,
+      "maximum_world_m": 0.20387100528530858,
+      "maximum_template_residual_m": 4.6444152551616824e-07,
+      "maximum_template_residual_frame": 148.75,
+      "mesh_modifiers": [],
+      "world_length_range_m": 9.164962484486949e-07
+    },
+    {
+      "actor": "Child 3",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "coat sleeve",
+      "group": "arm",
+      "expected_world_m": 0.3313090061854997,
+      "minimum_world_m": 0.3313088480545266,
+      "maximum_world_m": 0.3313091647191805,
+      "maximum_template_residual_m": 1.5853368079410401e-07,
+      "maximum_template_residual_frame": 118.75,
+      "mesh_modifiers": [],
+      "world_length_range_m": 3.166646538876883e-07
+    },
+    {
+      "actor": "Child 3",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "forearm sleeve",
+      "group": "arm",
+      "expected_world_m": 0.21166885992278325,
+      "minimum_world_m": 0.21166846633419484,
+      "maximum_world_m": 0.2116693340087656,
+      "maximum_template_residual_m": 4.7408598233267263e-07,
+      "maximum_template_residual_frame": 163.25,
+      "mesh_modifiers": [],
+      "world_length_range_m": 8.676745707481004e-07
+    },
+    {
+      "actor": "Child 3",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "coat sleeve",
+      "group": "arm",
+      "expected_world_m": 0.3313090061854997,
+      "minimum_world_m": 0.33130887504490614,
+      "maximum_world_m": 0.3313091910836391,
+      "maximum_template_residual_m": 1.8489813941036104e-07,
+      "maximum_template_residual_frame": 173.375,
+      "mesh_modifiers": [],
+      "world_length_range_m": 3.1603873296148777e-07
+    },
+    {
+      "actor": "Child 3",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "forearm sleeve",
+      "group": "arm",
+      "expected_world_m": 0.21166885992278325,
+      "minimum_world_m": 0.2116684908087026,
+      "maximum_world_m": 0.21166929929085132,
+      "maximum_template_residual_m": 4.39368068066992e-07,
+      "maximum_template_residual_frame": 150.25,
+      "mesh_modifiers": [],
+      "world_length_range_m": 8.084821487286398e-07
+    },
+    {
+      "actor": "Cleaner",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "coat sleeve",
+      "group": "arm",
+      "expected_world_m": 0.4999627559933651,
+      "minimum_world_m": 0.4999626963453563,
+      "maximum_world_m": 0.4999626963453563,
+      "maximum_template_residual_m": 5.9648008809976e-08,
+      "maximum_template_residual_frame": 1.0,
+      "mesh_modifiers": [],
+      "world_length_range_m": 0.0
+    },
+    {
+      "actor": "Cleaner",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "forearm sleeve",
+      "group": "arm",
+      "expected_world_m": 0.31941948928677194,
+      "minimum_world_m": 0.3194197437574905,
+      "maximum_world_m": 0.3194197437574905,
+      "maximum_template_residual_m": 2.5447071855255743e-07,
+      "maximum_template_residual_frame": 1.0,
+      "mesh_modifiers": [],
+      "world_length_range_m": 0.0
+    },
+    {
+      "actor": "Cleaner",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "coat sleeve",
+      "group": "arm",
+      "expected_world_m": 0.4999627559933651,
+      "minimum_world_m": 0.499962663746633,
+      "maximum_world_m": 0.4999630009104682,
+      "maximum_template_residual_m": 2.449171030982633e-07,
+      "maximum_template_residual_frame": 111.0,
+      "mesh_modifiers": [],
+      "world_length_range_m": 3.3716383518456183e-07
+    },
+    {
+      "actor": "Cleaner",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "forearm sleeve",
+      "group": "arm",
+      "expected_world_m": 0.31941948928677194,
+      "minimum_world_m": 0.31941939132568087,
+      "maximum_world_m": 0.31941968435070806,
+      "maximum_template_residual_m": 1.9506393611479211e-07,
+      "maximum_template_residual_frame": 152.375,
+      "mesh_modifiers": [],
+      "world_length_range_m": 2.9302502718708823e-07
+    },
+    {
+      "actor": "Girl red coat",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "coat sleeve",
+      "group": "arm",
+      "expected_world_m": 0.3487463266767157,
+      "minimum_world_m": 0.3487461390749448,
+      "maximum_world_m": 0.34874652162222114,
+      "maximum_template_residual_m": 1.9494550546061973e-07,
+      "maximum_template_residual_frame": 370.375,
+      "mesh_modifiers": [],
+      "world_length_range_m": 3.8254727635633756e-07
+    },
+    {
+      "actor": "Girl red coat",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "forearm sleeve",
+      "group": "arm",
+      "expected_world_m": 0.2228093290303973,
+      "minimum_world_m": 0.22280907719077694,
+      "maximum_world_m": 0.22280956937499774,
+      "maximum_template_residual_m": 2.518396203521345e-07,
+      "maximum_template_residual_frame": 292.125,
+      "mesh_modifiers": [],
+      "world_length_range_m": 4.921842207961102e-07
+    },
+    {
+      "actor": "Girl red coat",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "coat sleeve",
+      "group": "arm",
+      "expected_world_m": 0.3487463266767157,
+      "minimum_world_m": 0.34874619315233396,
+      "maximum_world_m": 0.34874646954774746,
+      "maximum_template_residual_m": 1.4287103178300953e-07,
+      "maximum_template_residual_frame": 176.375,
+      "mesh_modifiers": [],
+      "world_length_range_m": 2.7639541350099606e-07
+    },
+    {
+      "actor": "Girl red coat",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "forearm sleeve",
+      "group": "arm",
+      "expected_world_m": 0.2228093290303973,
+      "minimum_world_m": 0.2228092267532414,
+      "maximum_world_m": 0.22280943914483065,
+      "maximum_template_residual_m": 1.1011443334929538e-07,
+      "maximum_template_residual_frame": 342.515625,
+      "mesh_modifiers": [],
+      "world_length_range_m": 2.1239158923269663e-07
+    },
+    {
+      "actor": "Girl red coat",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "seated thigh",
+      "group": "leg",
+      "expected_world_m": 0.4159326784067969,
+      "minimum_world_m": 0.4159327175913696,
+      "maximum_world_m": 0.4159327175913696,
+      "maximum_template_residual_m": 3.918457275320364e-08,
+      "maximum_template_residual_frame": 1.0,
+      "mesh_modifiers": [],
+      "world_length_range_m": 0.0
+    },
+    {
+      "actor": "Girl red coat",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "part": "seated calf",
+      "group": "leg",
+      "expected_world_m": 0.45541187867000327,
+      "minimum_world_m": 0.4554118720237155,
+      "maximum_world_m": 0.4554118720237155,
+      "maximum_template_residual_m": 6.646287742384516e-09,
+      "maximum_template_residual_frame": 1.0,
+      "mesh_modifiers": [],
+      "world_length_range_m": 0.0
+    },
+    {
+      "actor": "Girl red coat",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "seated thigh",
+      "group": "leg",
+      "expected_world_m": 0.4159326784067969,
+      "minimum_world_m": 0.4159327175913696,
+      "maximum_world_m": 0.4159327175913696,
+      "maximum_template_residual_m": 3.918457275320364e-08,
+      "maximum_template_residual_frame": 1.0,
+      "mesh_modifiers": [],
+      "world_length_range_m": 0.0
+    },
+    {
+      "actor": "Girl red coat",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "part": "seated calf",
+      "group": "leg",
+      "expected_world_m": 0.45541187867000327,
+      "minimum_world_m": 0.4554118720237155,
+      "maximum_world_m": 0.4554118720237155,
+      "maximum_template_residual_m": 6.646287742384516e-09,
+      "maximum_template_residual_frame": 1.0,
+      "mesh_modifiers": [],
+      "world_length_range_m": 0.0
+    }
+  ],
+  "authored_goal_reach": [
+    {
+      "actor": "Guide",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "authored_goal_samples": 3164,
+      "nominal_total_m": 0.8150999897718431,
+      "maximum_desired_hip_ankle_chord_m": 0.8029991899973723,
+      "maximum_reach_excess_m": 0.0,
+      "maximum_endpoint_residual_m": 7.747028722597788e-05,
+      "endpoint_residual_frame": 40.25
+    },
+    {
+      "actor": "Guide",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "authored_goal_samples": 3164,
+      "nominal_total_m": 0.8150999897718431,
+      "maximum_desired_hip_ankle_chord_m": 0.8027489207219148,
+      "maximum_reach_excess_m": 0.0,
+      "maximum_endpoint_residual_m": 7.745368447125068e-05,
+      "endpoint_residual_frame": 25.875
+    },
+    {
+      "actor": "Child 1",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "authored_goal_samples": 3147,
+      "nominal_total_m": 0.6291999965906144,
+      "maximum_desired_hip_ankle_chord_m": 0.6198384093875985,
+      "maximum_reach_excess_m": 0.0,
+      "maximum_endpoint_residual_m": 6.52076608092949e-05,
+      "endpoint_residual_frame": 224.625
+    },
+    {
+      "actor": "Child 1",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "authored_goal_samples": 3147,
+      "nominal_total_m": 0.6291999965906144,
+      "maximum_desired_hip_ankle_chord_m": 0.6198790213021665,
+      "maximum_reach_excess_m": 0.0,
+      "maximum_endpoint_residual_m": 6.524887549431525e-05,
+      "endpoint_residual_frame": 266.125
+    },
+    {
+      "actor": "Child 2",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "authored_goal_samples": 3170,
+      "nominal_total_m": 0.6542250153422356,
+      "maximum_desired_hip_ankle_chord_m": 0.6445090615181244,
+      "maximum_reach_excess_m": 0.0,
+      "maximum_endpoint_residual_m": 6.834005240847251e-05,
+      "endpoint_residual_frame": 202.875
+    },
+    {
+      "actor": "Child 2",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "authored_goal_samples": 3170,
+      "nominal_total_m": 0.6542250153422356,
+      "maximum_desired_hip_ankle_chord_m": 0.644726693980502,
+      "maximum_reach_excess_m": 0.0,
+      "maximum_endpoint_residual_m": 6.686860845852815e-05,
+      "endpoint_residual_frame": 25.875
+    },
+    {
+      "actor": "Child 3",
+      "rig_side": "left",
+      "anatomical_side": "right",
+      "authored_goal_samples": 3165,
+      "nominal_total_m": 0.6792499914765359,
+      "maximum_desired_hip_ankle_chord_m": 0.6694924254272046,
+      "maximum_reach_excess_m": 0.0,
+      "maximum_endpoint_residual_m": 6.286200865885579e-05,
+      "endpoint_residual_frame": 18.125
+    },
+    {
+      "actor": "Child 3",
+      "rig_side": "right",
+      "anatomical_side": "left",
+      "authored_goal_samples": 3165,
+      "nominal_total_m": 0.6792499914765359,
+      "maximum_desired_hip_ankle_chord_m": 0.668953759077444,
+      "maximum_reach_excess_m": 0.0,
+      "maximum_endpoint_residual_m": 6.870343703958006e-05,
+      "endpoint_residual_frame": 188.875
+    }
+  ],
+  "arm_uniform_scale_ranges": {
+    "Guide left arm bank": [
+      1.0,
+      1.0
+    ],
+    "Guide elbow left": [
+      1.0,
+      1.0
+    ],
+    "Guide right arm bank": [
+      1.0,
+      1.0
+    ],
+    "Guide elbow right": [
+      1.0,
+      1.0
+    ],
+    "Child 1 left arm bank": [
+      1.0,
+      1.0
+    ],
+    "Child 1 elbow left": [
+      1.0,
+      1.0
+    ],
+    "Child 1 right arm bank": [
+      1.0,
+      1.0
+    ],
+    "Child 1 elbow right": [
+      1.0,
+      1.0
+    ],
+    "Child 2 left arm bank": [
+      1.0,
+      1.0
+    ],
+    "Child 2 elbow left": [
+      1.0,
+      1.0
+    ],
+    "Child 2 right arm bank": [
+      1.0,
+      1.0
+    ],
+    "Child 2 elbow right": [
+      1.0,
+      1.0
+    ],
+    "Child 3 left arm bank": [
+      1.0,
+      1.0
+    ],
+    "Child 3 elbow left": [
+      1.0,
+      1.0
+    ],
+    "Child 3 right arm bank": [
+      1.0,
+      1.0
+    ],
+    "Child 3 elbow right": [
+      1.0,
+      1.0
+    ],
+    "Cleaner left arm bank": [
+      1.0,
+      1.0
+    ],
+    "Cleaner elbow left": [
+      1.0,
+      1.0
+    ],
+    "Cleaner right arm bank": [
+      1.0,
+      1.0
+    ],
+    "Cleaner elbow right": [
+      1.0,
+      1.0
+    ],
+    "Girl red coat left arm bank": [
+      1.0,
+      1.0
+    ],
+    "Girl red coat elbow left": [
+      1.0,
+      1.0
+    ],
+    "Girl red coat right arm bank": [
+      1.0,
+      1.0
+    ],
+    "Girl red coat elbow right": [
+      1.0,
+      1.0
+    ]
+  },
+  "arm_length_preservation_passed": true,
+  "scope": "Actual evaluated cone-mesh cap separations in WORLD metres, not normalized bone endpoints alone. Template residual and across-pose range both checked. Authored ankle goal from planned sole anchor, measured shoe heading, and anatomical ankle offset; independent of FK endpoint. Goal residual evaluated at each actor authored samples; mesh length/scale invariance at every shared eighth-frame/support time. Existing grip-arm scaling is reported separately and is not normalized away. Seated girl actual modeled femur and calf lengths and static control scales included; film-camera occlusion does not remove them from evaluated-mesh measurements."
+}

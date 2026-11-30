@@ -1,0 +1,769 @@
+{
+  "manifest_sha256": "bd643f70da86b82e79af66ebd1caf9aaf178f50fe3daadc64c4c047af4e6b344",
+  "verified_files": 127,
+  "all_match": true,
+  "files": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\film.mp4",
+      "expected": "6dd9e776375d9b07b780a42b5a87d8c8154e71af8ceb1301d6dfc4641671cd77",
+      "actual": "6dd9e776375d9b07b780a42b5a87d8c8154e71af8ceb1301d6dfc4641671cd77",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\An Ocean Downstairs.blend",
+      "expected": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "actual": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\half-second-sequence.jpg",
+      "expected": "94e1f59f13f9fa5aa470770504740590dc13f0b62e203c3b95718da5396dad02",
+      "actual": "94e1f59f13f9fa5aa470770504740590dc13f0b62e203c3b95718da5396dad02",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\all-frames.jpg",
+      "expected": "b4a9a66e980b15205b7c2cff3a4a1a0545305035c75cbca730cbb43a3c6ed677",
+      "actual": "b4a9a66e980b15205b7c2cff3a4a1a0545305035c75cbca730cbb43a3c6ed677",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0001.jpg",
+      "expected": "a676a09c719a897a836cdb95099227c6cd0d8307b402d04e1c358f3ca6c16987",
+      "actual": "a676a09c719a897a836cdb95099227c6cd0d8307b402d04e1c358f3ca6c16987",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0025.jpg",
+      "expected": "a1cbd90ec5b852561613893473abf19a03a43c07c2cf8c739a4e57195510c4c5",
+      "actual": "a1cbd90ec5b852561613893473abf19a03a43c07c2cf8c739a4e57195510c4c5",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0049.jpg",
+      "expected": "91620ba4c2b90d9a27aa1dab078aca47f7ba55148fab2c1d5e01931b7affd61a",
+      "actual": "91620ba4c2b90d9a27aa1dab078aca47f7ba55148fab2c1d5e01931b7affd61a",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0073.jpg",
+      "expected": "230b133f41a9e5a24de6bbfde2f27162c69635e823f1833dbe67146f0fd3e188",
+      "actual": "230b133f41a9e5a24de6bbfde2f27162c69635e823f1833dbe67146f0fd3e188",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0084.jpg",
+      "expected": "ca325dc8419fe802f537557cb9834d73a4a13395f5cfa433f6559afde1904f43",
+      "actual": "ca325dc8419fe802f537557cb9834d73a4a13395f5cfa433f6559afde1904f43",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0097.jpg",
+      "expected": "cc1ca9d25dc62706575932b28fc0fd3073d96ee0f90415d91204ae155a732c33",
+      "actual": "cc1ca9d25dc62706575932b28fc0fd3073d96ee0f90415d91204ae155a732c33",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0121.jpg",
+      "expected": "ecd614ca0f1db27a8a9fe7f0eef955933300e8782a93788d741e50501175e1ed",
+      "actual": "ecd614ca0f1db27a8a9fe7f0eef955933300e8782a93788d741e50501175e1ed",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0144.jpg",
+      "expected": "bd6dd7e5420ad58870d08d07305160e87671c67acaaef2d3c8184ec6b129cd51",
+      "actual": "bd6dd7e5420ad58870d08d07305160e87671c67acaaef2d3c8184ec6b129cd51",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0145.jpg",
+      "expected": "56a8c31014255d7f136f6509dd90805a0b05411220323079bec41ca14359481b",
+      "actual": "56a8c31014255d7f136f6509dd90805a0b05411220323079bec41ca14359481b",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0168.jpg",
+      "expected": "706d3f4b999e3206f1d6e97354e26c2017242bf2be1638df02ad80f8c40950b4",
+      "actual": "706d3f4b999e3206f1d6e97354e26c2017242bf2be1638df02ad80f8c40950b4",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0169.jpg",
+      "expected": "95f7689839a1aa0c3a913e00b699f549149adf1e0d4a3971b03a5d4381e413a0",
+      "actual": "95f7689839a1aa0c3a913e00b699f549149adf1e0d4a3971b03a5d4381e413a0",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0193.jpg",
+      "expected": "96ffa987530892300e85d1da6696ab698744a7bc87b46db6f3d3a70403eddfd4",
+      "actual": "96ffa987530892300e85d1da6696ab698744a7bc87b46db6f3d3a70403eddfd4",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0205.jpg",
+      "expected": "d3e12542eef4c518d34b360295684ddc914def3fff24890bffe55e7df38d7456",
+      "actual": "d3e12542eef4c518d34b360295684ddc914def3fff24890bffe55e7df38d7456",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0217.jpg",
+      "expected": "884cf487482c0ab743ee162613574d7a2e0b32c7419444a8bf008f185706b313",
+      "actual": "884cf487482c0ab743ee162613574d7a2e0b32c7419444a8bf008f185706b313",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0229.jpg",
+      "expected": "f406e8775eb27df17c8bb790ba8446e99b8858a827519e56c65c0bdbe29b73c3",
+      "actual": "f406e8775eb27df17c8bb790ba8446e99b8858a827519e56c65c0bdbe29b73c3",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0241.jpg",
+      "expected": "d3349e62e570d01b748a6d41b28801fc827b246d882f5c24b586bb84d238414b",
+      "actual": "d3349e62e570d01b748a6d41b28801fc827b246d882f5c24b586bb84d238414b",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0252.jpg",
+      "expected": "49a2e47ee701350a57c3d4b81ef2b34f45d85b94b5bf6f0ef4bd3e1a3838dc52",
+      "actual": "49a2e47ee701350a57c3d4b81ef2b34f45d85b94b5bf6f0ef4bd3e1a3838dc52",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0265.jpg",
+      "expected": "853d959b8ebbc2fe0f139f591b1d58b267a5ca7e984cf018febe941e03f7dbf9",
+      "actual": "853d959b8ebbc2fe0f139f591b1d58b267a5ca7e984cf018febe941e03f7dbf9",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0286.jpg",
+      "expected": "ec694fe29f0add8cb99d7275bf48ba70adab83f09592e0dabb188a476984f5a9",
+      "actual": "ec694fe29f0add8cb99d7275bf48ba70adab83f09592e0dabb188a476984f5a9",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0289.jpg",
+      "expected": "07d22db2f28557639e1810f035647861b25033bbdcd705bea194287abc769fae",
+      "actual": "07d22db2f28557639e1810f035647861b25033bbdcd705bea194287abc769fae",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0310.jpg",
+      "expected": "4a6f43cc6fea62b3dcb2248a0aa15792bfbf615f65b6f3e0dead4158023cab3c",
+      "actual": "4a6f43cc6fea62b3dcb2248a0aa15792bfbf615f65b6f3e0dead4158023cab3c",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0313.jpg",
+      "expected": "0233e19d2d4724dd311d51ce9d8c7a0add3d4bb03c99e9e50f295d80455977ab",
+      "actual": "0233e19d2d4724dd311d51ce9d8c7a0add3d4bb03c99e9e50f295d80455977ab",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0333.jpg",
+      "expected": "30adadc98703acf80ca430dfca3cf0111d564540f9bc6714f19a4fd67cc62503",
+      "actual": "30adadc98703acf80ca430dfca3cf0111d564540f9bc6714f19a4fd67cc62503",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0337.jpg",
+      "expected": "4ebc06807d1fbb85000770bfed7a78d30ab44cad3879a73fc30cd54bd1d6096e",
+      "actual": "4ebc06807d1fbb85000770bfed7a78d30ab44cad3879a73fc30cd54bd1d6096e",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0361.jpg",
+      "expected": "bca6f2dba25bd50fc68ff3bba517ef70fa8b5c8dc0fa4ed17dfda2c21aaac7db",
+      "actual": "bca6f2dba25bd50fc68ff3bba517ef70fa8b5c8dc0fa4ed17dfda2c21aaac7db",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\frames\\frame-0384.jpg",
+      "expected": "8d553af569e63b9ef8fd825677f68428dea848f2b336b82568954cd848f52766",
+      "actual": "8d553af569e63b9ef8fd825677f68428dea848f2b336b82568954cd848f52766",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-25.87500-front.png",
+      "expected": "d38c9c82f64f265ab6d7438eab82ad5b7c68621b5480cb134c787d25b9d96507",
+      "actual": "d38c9c82f64f265ab6d7438eab82ad5b7c68621b5480cb134c787d25b9d96507",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-25.87500-side.png",
+      "expected": "196cdd92ef039a814c41db0a3c46199c539842b8137dcb2adb5d3042efda0545",
+      "actual": "196cdd92ef039a814c41db0a3c46199c539842b8137dcb2adb5d3042efda0545",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-25.87500-rear.png",
+      "expected": "48d81a4e6039ecfbc5fdea1cc1971183b56770c92f478828b6bda29b391a831c",
+      "actual": "48d81a4e6039ecfbc5fdea1cc1971183b56770c92f478828b6bda29b391a831c",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-40.37500-front.png",
+      "expected": "af7e03285a656e021964503b7fc779678cfe10ad4f6fb1534cb90a658c3965d5",
+      "actual": "af7e03285a656e021964503b7fc779678cfe10ad4f6fb1534cb90a658c3965d5",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-40.37500-side.png",
+      "expected": "b03b54e6785d3e01022af1a2ce8fd674e43c992937d9b9cb5126e0d08b4f5a5a",
+      "actual": "b03b54e6785d3e01022af1a2ce8fd674e43c992937d9b9cb5126e0d08b4f5a5a",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-40.37500-rear.png",
+      "expected": "1f568c889fc84a0abb471438a805e0d416237b92004d3f96bc32b522e1768ca0",
+      "actual": "1f568c889fc84a0abb471438a805e0d416237b92004d3f96bc32b522e1768ca0",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-318.85938-front.png",
+      "expected": "934fadaf5befa1de02f003b9d56db3ad9f09c8c6979b3f3f14bfdb7ff52350d5",
+      "actual": "934fadaf5befa1de02f003b9d56db3ad9f09c8c6979b3f3f14bfdb7ff52350d5",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-318.85938-side.png",
+      "expected": "9f48fc54c0063c7c51b2885484140072fc8b5036c0a4fe4aac44f2b8c2af2c6b",
+      "actual": "9f48fc54c0063c7c51b2885484140072fc8b5036c0a4fe4aac44f2b8c2af2c6b",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-318.85938-rear.png",
+      "expected": "92fdbcc902dc6343f6b6b23b237bec6d12dfdcc86078df12e6ba98235c7c5676",
+      "actual": "92fdbcc902dc6343f6b6b23b237bec6d12dfdcc86078df12e6ba98235c7c5676",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-336.56250-front.png",
+      "expected": "2965205308feccfa28ed9db675ca1abd7423615d092e78c83760491f0421dced",
+      "actual": "2965205308feccfa28ed9db675ca1abd7423615d092e78c83760491f0421dced",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-336.56250-side.png",
+      "expected": "6d9ed60d3f66cc5079c26bb538be4c18c66c5e7c300616f25855617c49c1b36c",
+      "actual": "6d9ed60d3f66cc5079c26bb538be4c18c66c5e7c300616f25855617c49c1b36c",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-336.56250-rear.png",
+      "expected": "76faf0105392abaa3dcca4b68293afde6e19deb52fadc7caeefed2fb0b9dc2e3",
+      "actual": "76faf0105392abaa3dcca4b68293afde6e19deb52fadc7caeefed2fb0b9dc2e3",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-383.21875-front.png",
+      "expected": "afe6b75cb94635832577e4038b41a5cb4005257d901c8c1c7984695298f9423c",
+      "actual": "afe6b75cb94635832577e4038b41a5cb4005257d901c8c1c7984695298f9423c",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-383.21875-side.png",
+      "expected": "371f638dc0a6643bcb943e1091456f6dfd247784faf7d587414747e984a575fe",
+      "actual": "371f638dc0a6643bcb943e1091456f6dfd247784faf7d587414747e984a575fe",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-383.21875-rear.png",
+      "expected": "87e934e5b71135ee0cd2724984068e24ecb910c6ec18bc4358cb150cca8be804",
+      "actual": "87e934e5b71135ee0cd2724984068e24ecb910c6ec18bc4358cb150cca8be804",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-384.00000-front.png",
+      "expected": "d401e22ecd4f888151aaac7da1f87ff48da6212913b6e3f7ebd451fc11fe52bf",
+      "actual": "d401e22ecd4f888151aaac7da1f87ff48da6212913b6e3f7ebd451fc11fe52bf",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-384.00000-side.png",
+      "expected": "9169ff7a9b0ea54f2d7b578423b346cefc79d025128d78e7a240b93b61071b24",
+      "actual": "9169ff7a9b0ea54f2d7b578423b346cefc79d025128d78e7a240b93b61071b24",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Guide-384.00000-rear.png",
+      "expected": "36efa131e84f8797e480bb8a9108e2031670773013289e336461867d0a28da50",
+      "actual": "36efa131e84f8797e480bb8a9108e2031670773013289e336461867d0a28da50",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-231.37500-front.png",
+      "expected": "230a008f073fa201721375e0b1898ab711c5c12d620366a1b191c30206960d85",
+      "actual": "230a008f073fa201721375e0b1898ab711c5c12d620366a1b191c30206960d85",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-231.37500-side.png",
+      "expected": "35381dbe81ad351a18b0641a051880cd8a594f6624cdab0b2903eed6608953ce",
+      "actual": "35381dbe81ad351a18b0641a051880cd8a594f6624cdab0b2903eed6608953ce",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-231.37500-rear.png",
+      "expected": "63def025d28a32d6b7cd5fbcb74fe80edc64a5d40ccd3dbbac49429805dbf709",
+      "actual": "63def025d28a32d6b7cd5fbcb74fe80edc64a5d40ccd3dbbac49429805dbf709",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-239.87500-front.png",
+      "expected": "df1687a3b9828348f3094a5bb71e4412c561cde08fb5f51eb83d3f6f8efb3732",
+      "actual": "df1687a3b9828348f3094a5bb71e4412c561cde08fb5f51eb83d3f6f8efb3732",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-239.87500-side.png",
+      "expected": "39fdfb5900e7eb90a7239d20685ffd0e4ff9094d69c819257a44180ee73885da",
+      "actual": "39fdfb5900e7eb90a7239d20685ffd0e4ff9094d69c819257a44180ee73885da",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-239.87500-rear.png",
+      "expected": "a07ec9a1992e236e033f87c6b43bec598673a207dd7ffc92921c2212291ca604",
+      "actual": "a07ec9a1992e236e033f87c6b43bec598673a207dd7ffc92921c2212291ca604",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-263.12500-front.png",
+      "expected": "2511ffa4913c33367d29d5ca3e1663ee3de18ccd8549922ce2428862288451fe",
+      "actual": "2511ffa4913c33367d29d5ca3e1663ee3de18ccd8549922ce2428862288451fe",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-263.12500-side.png",
+      "expected": "e54379754d07e8f6ee2375d7801f8402f8adf0695be18c2e0634752df4610d35",
+      "actual": "e54379754d07e8f6ee2375d7801f8402f8adf0695be18c2e0634752df4610d35",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-263.12500-rear.png",
+      "expected": "08f706a990b307be97857943525c95eaa0b4a938a3063dbb786056ebe0d4dd60",
+      "actual": "08f706a990b307be97857943525c95eaa0b4a938a3063dbb786056ebe0d4dd60",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-350.25000-front.png",
+      "expected": "9e5a022f5fe78c844f4cc8910ba14f89c2e8a4afff854fdb1de360c8cfe61347",
+      "actual": "9e5a022f5fe78c844f4cc8910ba14f89c2e8a4afff854fdb1de360c8cfe61347",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-350.25000-side.png",
+      "expected": "a23cd66586f477703b3ad2cc6c9153d0fb5c0f908ac5ab1da52d74a7494b1c7b",
+      "actual": "a23cd66586f477703b3ad2cc6c9153d0fb5c0f908ac5ab1da52d74a7494b1c7b",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-350.25000-rear.png",
+      "expected": "090c4f8bf72bfea9b368c5f3816d60b35b0f001999021915fb6bc8447e5c8b4d",
+      "actual": "090c4f8bf72bfea9b368c5f3816d60b35b0f001999021915fb6bc8447e5c8b4d",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-379.87500-front.png",
+      "expected": "8097ac35cba1aa326aa53793e69032bee3b72b0c63caaf51a683bd03b5eb63e9",
+      "actual": "8097ac35cba1aa326aa53793e69032bee3b72b0c63caaf51a683bd03b5eb63e9",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-379.87500-side.png",
+      "expected": "a81dec9aacdcaf694d3a71f4a88845796acedd777a79acdd794d93c935e7502b",
+      "actual": "a81dec9aacdcaf694d3a71f4a88845796acedd777a79acdd794d93c935e7502b",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-379.87500-rear.png",
+      "expected": "a7720e4e7bf4c5ece6ee2033cbb25bda7b2b868a6a107ef69a3e2a8e28f09628",
+      "actual": "a7720e4e7bf4c5ece6ee2033cbb25bda7b2b868a6a107ef69a3e2a8e28f09628",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-384.00000-front.png",
+      "expected": "d748b80c4a69fcb47d53d7350d26915d71e1587c2a8b1427770fee1529415882",
+      "actual": "d748b80c4a69fcb47d53d7350d26915d71e1587c2a8b1427770fee1529415882",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-384.00000-side.png",
+      "expected": "fed25bbdf46c7cc7815414960bf68099288288b12b00ee3b1d194676cc707826",
+      "actual": "fed25bbdf46c7cc7815414960bf68099288288b12b00ee3b1d194676cc707826",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-1-384.00000-rear.png",
+      "expected": "44596184f81160fb22d924a5c08293a375d8862728b6776539a92326d96b9f90",
+      "actual": "44596184f81160fb22d924a5c08293a375d8862728b6776539a92326d96b9f90",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-21.12500-front.png",
+      "expected": "5a5c2fd5be1611398e46d13d380b26a10439a19bc55296c3bb855dfec44032ca",
+      "actual": "5a5c2fd5be1611398e46d13d380b26a10439a19bc55296c3bb855dfec44032ca",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-21.12500-side.png",
+      "expected": "68afe96de59e22653b03add3032c82f58efe6c6a2eaf4315e7832c784766774d",
+      "actual": "68afe96de59e22653b03add3032c82f58efe6c6a2eaf4315e7832c784766774d",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-21.12500-rear.png",
+      "expected": "374e9b6890b1895ad84890be7237da6b464070c3717a7c18b1f2d3e99066b448",
+      "actual": "374e9b6890b1895ad84890be7237da6b464070c3717a7c18b1f2d3e99066b448",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-214.62500-front.png",
+      "expected": "4e01294a1b8e754e3950983a9a3db07c480e68e32a969e96a2bb6f6caea663df",
+      "actual": "4e01294a1b8e754e3950983a9a3db07c480e68e32a969e96a2bb6f6caea663df",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-214.62500-side.png",
+      "expected": "0d3b3653694cf592d5d94f98b0f474f62ddd3f363a0c40ae3f55eca7715aac65",
+      "actual": "0d3b3653694cf592d5d94f98b0f474f62ddd3f363a0c40ae3f55eca7715aac65",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-214.62500-rear.png",
+      "expected": "afd821a5917bf61063da72a3a78a63097e03097b7af0bef357cdbe45a78e7488",
+      "actual": "afd821a5917bf61063da72a3a78a63097e03097b7af0bef357cdbe45a78e7488",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-319.12500-front.png",
+      "expected": "f3968a631b1a68f8401619bd2c51f221b620a01e404364f53c5da985c145f796",
+      "actual": "f3968a631b1a68f8401619bd2c51f221b620a01e404364f53c5da985c145f796",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-319.12500-side.png",
+      "expected": "8d977517931e2175ef8247608b12fe08ac357dd94f4afbe98f53bf0ee36f1017",
+      "actual": "8d977517931e2175ef8247608b12fe08ac357dd94f4afbe98f53bf0ee36f1017",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-319.12500-rear.png",
+      "expected": "fe20a1043f9e2c7f4b56c840583433c95cb31bed5496ce06887304eb01c95513",
+      "actual": "fe20a1043f9e2c7f4b56c840583433c95cb31bed5496ce06887304eb01c95513",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-383.62500-front.png",
+      "expected": "13ce2f00eeac65ecb115880adad9adf86d07340750a3d72ad89fed87dbd4e8a8",
+      "actual": "13ce2f00eeac65ecb115880adad9adf86d07340750a3d72ad89fed87dbd4e8a8",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-383.62500-side.png",
+      "expected": "d0eca971451570b24844040904b6fa2da8d1fd7896c272d6f9d475bd7ae578f0",
+      "actual": "d0eca971451570b24844040904b6fa2da8d1fd7896c272d6f9d475bd7ae578f0",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-383.62500-rear.png",
+      "expected": "483ec57f0e78bbc84b23522cd469d9b2e64c769b7579c27529b7816441a129cf",
+      "actual": "483ec57f0e78bbc84b23522cd469d9b2e64c769b7579c27529b7816441a129cf",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-384.00000-front.png",
+      "expected": "0bb49d13115c91e5363ea386aa3b01bbd6904c77bc9d5ff530e87d0c0b5c966e",
+      "actual": "0bb49d13115c91e5363ea386aa3b01bbd6904c77bc9d5ff530e87d0c0b5c966e",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-384.00000-side.png",
+      "expected": "5be0a99828949d0b30e310505c08a46ceb0e682b3f004b754e6918e0edcba990",
+      "actual": "5be0a99828949d0b30e310505c08a46ceb0e682b3f004b754e6918e0edcba990",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-2-384.00000-rear.png",
+      "expected": "90acfaf1735cc2a4f34a1c77d3967de60d9362494607dcfe84be7ae6178516ee",
+      "actual": "90acfaf1735cc2a4f34a1c77d3967de60d9362494607dcfe84be7ae6178516ee",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-190.12500-front.png",
+      "expected": "eaa814f54770cccba20611abe520efaddc398d84c63330710d09280d808b1336",
+      "actual": "eaa814f54770cccba20611abe520efaddc398d84c63330710d09280d808b1336",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-190.12500-side.png",
+      "expected": "f4959fb233d22ca6a83cbab37b9d696943b94e9d9ed72ad18d2ac1f0cf24408b",
+      "actual": "f4959fb233d22ca6a83cbab37b9d696943b94e9d9ed72ad18d2ac1f0cf24408b",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-190.12500-rear.png",
+      "expected": "43a3222cfc82ce913cf31930c419e9cc76fb81716bc3b250c8763c4ec7d12781",
+      "actual": "43a3222cfc82ce913cf31930c419e9cc76fb81716bc3b250c8763c4ec7d12781",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-197.87500-front.png",
+      "expected": "9f0ccace047a17638d665a42b1fbcc750cba1308a1120aa72f3c15de1314a05a",
+      "actual": "9f0ccace047a17638d665a42b1fbcc750cba1308a1120aa72f3c15de1314a05a",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-197.87500-side.png",
+      "expected": "e197d788779b1cd7c98358147498b0d84d48caa173a4758da3314b3fea71dce2",
+      "actual": "e197d788779b1cd7c98358147498b0d84d48caa173a4758da3314b3fea71dce2",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-197.87500-rear.png",
+      "expected": "120699d3b826364d3c3b94a5cb0db97cb2e246c8d3c706817c7fd852e96faf44",
+      "actual": "120699d3b826364d3c3b94a5cb0db97cb2e246c8d3c706817c7fd852e96faf44",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-212.12500-front.png",
+      "expected": "6e7690cb7e0d6aa4379bd7c2995f2d46b9272db3051a4f142db95c4921d69bbd",
+      "actual": "6e7690cb7e0d6aa4379bd7c2995f2d46b9272db3051a4f142db95c4921d69bbd",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-212.12500-side.png",
+      "expected": "0652cba50806713b82ee6fca76e7a9b577747807f12aabe886b01f819fe622d8",
+      "actual": "0652cba50806713b82ee6fca76e7a9b577747807f12aabe886b01f819fe622d8",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-212.12500-rear.png",
+      "expected": "59b8ede22c980c416400a8e80a3ad764b7a4349ac3106ee9a39eec8723c89625",
+      "actual": "59b8ede22c980c416400a8e80a3ad764b7a4349ac3106ee9a39eec8723c89625",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-347.20312-front.png",
+      "expected": "57462eb88a3af14f7beed823295ab8dccbc89de6fa743314641d45bc1f4d2d8e",
+      "actual": "57462eb88a3af14f7beed823295ab8dccbc89de6fa743314641d45bc1f4d2d8e",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-347.20312-side.png",
+      "expected": "cceb023fab9ed928842dec9082ae62ffb410a547fff60d5294a6e4e91ff194a7",
+      "actual": "cceb023fab9ed928842dec9082ae62ffb410a547fff60d5294a6e4e91ff194a7",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-347.20312-rear.png",
+      "expected": "db23fd6a50309472178b7ef187dc4212fa77fb7824ba225309a6447698be1969",
+      "actual": "db23fd6a50309472178b7ef187dc4212fa77fb7824ba225309a6447698be1969",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-375.37500-front.png",
+      "expected": "39c02fd247537839cbc5d7122067a98b3842d42876bfe1b4005a62361b8e26d5",
+      "actual": "39c02fd247537839cbc5d7122067a98b3842d42876bfe1b4005a62361b8e26d5",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-375.37500-side.png",
+      "expected": "a2bd2aad3e05c533905781430f097521917c8b5027f92493dfdd1b2c3246bd13",
+      "actual": "a2bd2aad3e05c533905781430f097521917c8b5027f92493dfdd1b2c3246bd13",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-375.37500-rear.png",
+      "expected": "3608941ceb70e013b729dbddabc04b4639cddf22fe25859b6decffd255f992f5",
+      "actual": "3608941ceb70e013b729dbddabc04b4639cddf22fe25859b6decffd255f992f5",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-384.00000-front.png",
+      "expected": "822a8f2efbe0193c2c55e8f4aeab8c229366873e4e8e22c29195631ed3d55f35",
+      "actual": "822a8f2efbe0193c2c55e8f4aeab8c229366873e4e8e22c29195631ed3d55f35",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-384.00000-side.png",
+      "expected": "502f833f04fdffcfcd9c0f0064b1eb7b51b501d80cc1cd8e7457fafde146c503",
+      "actual": "502f833f04fdffcfcd9c0f0064b1eb7b51b501d80cc1cd8e7457fafde146c503",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Child-3-384.00000-rear.png",
+      "expected": "bd68303411c73cd8f53c99fdcf1f8e33d5c1b497c1c82e2efb8c96c9fa67aa3c",
+      "actual": "bd68303411c73cd8f53c99fdcf1f8e33d5c1b497c1c82e2efb8c96c9fa67aa3c",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-1.00000-front.png",
+      "expected": "87419ed03c7b8609be56c764bf7f8f38b6d5e364efe224982c0fd1b5cf010624",
+      "actual": "87419ed03c7b8609be56c764bf7f8f38b6d5e364efe224982c0fd1b5cf010624",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-1.00000-side.png",
+      "expected": "af565b29f84a83bdc7a84ecf295986f6ab96d13446b1757ee6d977ddd55606c0",
+      "actual": "af565b29f84a83bdc7a84ecf295986f6ab96d13446b1757ee6d977ddd55606c0",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-1.00000-rear.png",
+      "expected": "f97e5f5219cb5af32439429d20eaf95280e559e1b3c5b0b6f8ad370db8ecd503",
+      "actual": "f97e5f5219cb5af32439429d20eaf95280e559e1b3c5b0b6f8ad370db8ecd503",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-120.50000-front.png",
+      "expected": "b446f4f29f750f7bf80da5cca711928fc9aca1699c7384b41bb969f265e1576f",
+      "actual": "b446f4f29f750f7bf80da5cca711928fc9aca1699c7384b41bb969f265e1576f",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-120.50000-side.png",
+      "expected": "6a90ba705e61b7b4ac42d6df91a7b199456710c50662166883204b961c01057d",
+      "actual": "6a90ba705e61b7b4ac42d6df91a7b199456710c50662166883204b961c01057d",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-120.50000-rear.png",
+      "expected": "d80d7025c6e730d9b2ab9bbb621216ab2ad1d9779b9820c77cfd34abc59435fe",
+      "actual": "d80d7025c6e730d9b2ab9bbb621216ab2ad1d9779b9820c77cfd34abc59435fe",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-227.25000-front.png",
+      "expected": "605893e09e318d4711eda8cb3042ec41d51243ddac470651b377e49216f0e612",
+      "actual": "605893e09e318d4711eda8cb3042ec41d51243ddac470651b377e49216f0e612",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-227.25000-side.png",
+      "expected": "5411434deb1712788160ab4c7e4b9793c42af658038ac8e4b3e62ea8ceca9c66",
+      "actual": "5411434deb1712788160ab4c7e4b9793c42af658038ac8e4b3e62ea8ceca9c66",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-227.25000-rear.png",
+      "expected": "72c6826496903d623a4f3869e899c59d779b79ecbe760f77851672b1ae1005c2",
+      "actual": "72c6826496903d623a4f3869e899c59d779b79ecbe760f77851672b1ae1005c2",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-384.00000-front.png",
+      "expected": "cbdc2c3ed648cc527ce9b031d3c88a0fc924a67608e743d7733fdc27a2f6b96d",
+      "actual": "cbdc2c3ed648cc527ce9b031d3c88a0fc924a67608e743d7733fdc27a2f6b96d",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-384.00000-side.png",
+      "expected": "77aa055ce9f9fede0424e96989447807be1786f5462441be3eb696bef9f6a115",
+      "actual": "77aa055ce9f9fede0424e96989447807be1786f5462441be3eb696bef9f6a115",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Girl-red-coat-384.00000-rear.png",
+      "expected": "f30adcfc939518ca5317871d8119f5a2e2bb6206d44181354fc636043957ebf8",
+      "actual": "f30adcfc939518ca5317871d8119f5a2e2bb6206d44181354fc636043957ebf8",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Cleaner-1.00000-front.png",
+      "expected": "a4a41d009b5b4452b67f9a4f5bcb141567652c16ed315a396864a728b1bb5443",
+      "actual": "a4a41d009b5b4452b67f9a4f5bcb141567652c16ed315a396864a728b1bb5443",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Cleaner-1.00000-side.png",
+      "expected": "65d3928c951ad047796cb6f4355e4d0f7231b233802c54f2f88fae2ded110528",
+      "actual": "65d3928c951ad047796cb6f4355e4d0f7231b233802c54f2f88fae2ded110528",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\anatomy-views-ec79\\Cleaner-1.00000-rear.png",
+      "expected": "527fe3fa7c5129afecdb8cf11001d4b3724b80a9732611c9bc0b32c1c7236e7d",
+      "actual": "527fe3fa7c5129afecdb8cf11001d4b3724b80a9732611c9bc0b32c1c7236e7d",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\seated-chain-ec79\\Girl-red-coat-1.00000-front.png",
+      "expected": "988a83f85f7f60f8f38b3755f59e6e66f70e5f9844e2fbb0b9b6faa4cdce39f4",
+      "actual": "988a83f85f7f60f8f38b3755f59e6e66f70e5f9844e2fbb0b9b6faa4cdce39f4",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\seated-chain-ec79\\Girl-red-coat-1.00000-side.png",
+      "expected": "225aff16c84bfb093f35955cbeea32eab1026c4bd2e958bce52dd28561a61a6a",
+      "actual": "225aff16c84bfb093f35955cbeea32eab1026c4bd2e958bce52dd28561a61a6a",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\seated-chain-ec79\\Girl-red-coat-1.00000-rear.png",
+      "expected": "497ba992ab6d2ab3ac5f7e7e8823bf2fcbdcae6b8640611ad88f602a7d3c08d6",
+      "actual": "497ba992ab6d2ab3ac5f7e7e8823bf2fcbdcae6b8640611ad88f602a7d3c08d6",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\evidence-ec79\\contact-front.png",
+      "expected": "afede7ba56dbafc9c682d83e356af5f320258333cf08fa6bb61a3fb359147c9e",
+      "actual": "afede7ba56dbafc9c682d83e356af5f320258333cf08fa6bb61a3fb359147c9e",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\evidence-ec79\\contact-side.png",
+      "expected": "88447a7e556e1796d3a5815e1f510c825dfafbb86612d371d3e20fc47dcce496",
+      "actual": "88447a7e556e1796d3a5815e1f510c825dfafbb86612d371d3e20fc47dcce496",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\checks\\evidence-ec79\\contact-rear.png",
+      "expected": "b05e8257faa498dbd1b5bb4be532a0a002e3b045ba8a7921ba7046d6e96bf05c",
+      "actual": "b05e8257faa498dbd1b5bb4be532a0a002e3b045ba8a7921ba7046d6e96bf05c",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\ocean-downstairs\\final-r4\\root-inventory.json",
+      "expected": "8ec666b68b15d0fb1331cd99a0586eb69bb66a8815271e77f9cdfebf05081979",
+      "actual": "8ec666b68b15d0fb1331cd99a0586eb69bb66a8815271e77f9cdfebf05081979",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\woodland.webp",
+      "expected": "b14740c5bd2edaa805eb1fcd709c9a09ea8d3a845cf97d9c47c6d61cb0d776b4",
+      "actual": "b14740c5bd2edaa805eb1fcd709c9a09ea8d3a845cf97d9c47c6d61cb0d776b4",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\pelican.webp",
+      "expected": "38dceaf22d882dd7e8213656cb3a4aa33971697f1a399935499b7869c752b7e8",
+      "actual": "38dceaf22d882dd7e8213656cb3a4aa33971697f1a399935499b7869c752b7e8",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\museum-gallery.webp",
+      "expected": "c4fc22dc433c20c75d5bf6fd7a22d073534ebc64096f07e2dd054ced5d95856a",
+      "actual": "c4fc22dc433c20c75d5bf6fd7a22d073534ebc64096f07e2dd054ced5d95856a",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\storm-to-sunrise-v2.webp",
+      "expected": "f26ad1300da801a8eb6725b7a7f442bd27650ae90914e63205bbedcb19c42801",
+      "actual": "f26ad1300da801a8eb6725b7a7f442bd27650ae90914e63205bbedcb19c42801",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\volcano-wide-v2.webp",
+      "expected": "d12d1f7475cc25cd761150779519bb4996e761832b6fc0a7d2ef0df3e43b85b5",
+      "actual": "d12d1f7475cc25cd761150779519bb4996e761832b6fc0a7d2ef0df3e43b85b5",
+      "match": true
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\rubric.json",
+      "expected": "47af2f2828d114278190b9958bcd7486b1b10eca7953ea7f45f76bb3f5ee394e",
+      "actual": "47af2f2828d114278190b9958bcd7486b1b10eca7953ea7f45f76bb3f5ee394e",
+      "match": true
+    }
+  ]
+}

@@ -1,0 +1,4686 @@
+{
+  "native_sha256": "a859db29c2a91743268fdae1807e79c5ed83516e38e471565476f96e45b9880f",
+  "authoritative_entries": 333,
+  "actual_entries": 333,
+  "unique_names": 333,
+  "category_counts": {
+    "control": 28,
+    "ADA": 140,
+    "JO": 91,
+    "stage": 58,
+    "context_props": 16
+  },
+  "reconciled": true,
+  "scope": "Only ADA and JO assemblies receive Form scores. All context/stage/control entries remain unscored.",
+  "visibility_policy": "Assembly renders are evidence for the assembly, not proof that every named micro-object, hidden side or alternate expression is visible. No unseen object receives an automatic pass.",
+  "explicit_unseen_or_unverified": [
+    "ADA rear shoulder attachment, rear bodice fastening and hidden hem underside lack a dedicated rear/underside view.",
+    "Alternate expression parts, catchlight/pearl/groove duplicate instances cannot all be identified one-to-one from the supplied views.",
+    "JO hidden hip and lower-body contacts during early ladder ascent are cropped or occluded.",
+    "Stage/proscenium/lighting and all sixteen context-prop entries have no complete independent all-sided asset evidence and remain outside scoring."
+  ],
+  "entries": [
+    {
+      "name": "01 Proscenium",
+      "type": "CAMERA",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "02 The floor answers",
+      "type": "CAMERA",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "03 Honest underside",
+      "type": "CAMERA",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "04 Trading rhythm",
+      "type": "CAMERA",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "05 A first curtain call",
+      "type": "CAMERA",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "ADA MASTER",
+      "type": "EMPTY",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "ADA bob hair",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA bob rear shell",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 125,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA bodice princess seam",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA bodice princess seam.001",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA bound neckline",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA bound neckline.001",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA catchlight",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA catchlight.001",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA cheek",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA cheek.001",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA combed bob groove",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA combed bob groove.001",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA combed bob groove.002",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA combed bob groove.003",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA combed bob groove.004",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA combed bob groove.005",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA combed bob groove.006",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA ear",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA ear.001",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA expressive head",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "ADA eyebrow",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA eyebrow.001",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA eyelid",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA eyelid.001",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA face",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 432,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA fan feather",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA fan feather.001",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA fan feather.002",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA feather rib",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA feather rib.001",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA feather rib.002",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA fluted silver skirt",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA forearm-1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA forearm1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA glove-1",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "ADA glove1",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "ADA gloved finger",
+      "type": "CURVE",
+      "parent": "ADA glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA gloved finger.001",
+      "type": "CURVE",
+      "parent": "ADA glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA gloved finger.002",
+      "type": "CURVE",
+      "parent": "ADA glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA gloved finger.003",
+      "type": "CURVE",
+      "parent": "ADA glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA gloved finger.004",
+      "type": "CURVE",
+      "parent": "ADA glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA gloved finger.005",
+      "type": "CURVE",
+      "parent": "ADA glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA gloved finger.006",
+      "type": "CURVE",
+      "parent": "ADA glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA gloved finger.007",
+      "type": "CURVE",
+      "parent": "ADA glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA hip",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "ADA hip beaded chevron",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA hip beaded chevron.001",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neck",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 144,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neckline pearl",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neckline pearl.001",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neckline pearl.002",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neckline pearl.003",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neckline pearl.004",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neckline pearl.005",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neckline pearl.006",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neckline pearl.007",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neckline pearl.008",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neckline pearl.009",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neckline pearl.010",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA neutral mouth",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA nose",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA nose bridge",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 72,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA palm",
+      "type": "MESH",
+      "parent": "ADA glove-1",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA palm.001",
+      "type": "MESH",
+      "parent": "ADA glove1",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA pupil",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA pupil.001",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sclera",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sclera.001",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.001",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.002",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.003",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.004",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.005",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.006",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.007",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.008",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.009",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.010",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.011",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.012",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.013",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.014",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.015",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.016",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.017",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.018",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.019",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.020",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.021",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.022",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.023",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.024",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.025",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.026",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.027",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.028",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.029",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.030",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.031",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.032",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.033",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.034",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA sewn pearl hem.035",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA shaped leather upper",
+      "type": "MESH",
+      "parent": "ADA tap shoe-1",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA shaped leather upper.001",
+      "type": "MESH",
+      "parent": "ADA tap shoe1",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA shin-1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA shin1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA shoe heel",
+      "type": "MESH",
+      "parent": "ADA tap shoe-1",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA shoe heel.001",
+      "type": "MESH",
+      "parent": "ADA tap shoe1",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA silver headband",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA silver tap plate-1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA silver tap plate1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA skirt stitched flute",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA skirt stitched flute.001",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA skirt stitched flute.002",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA skirt stitched flute.003",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA skirt stitched flute.004",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA skirt stitched flute.005",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA skirt stitched flute.006",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA skirt stitched flute.007",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA skirt stitched flute.008",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA skirt stitched flute.009",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA skirt stitched flute.010",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA skirt stitched flute.011",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA smile stroke 0",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA smile stroke 1",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA smile stroke 2",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA smile stroke 3",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA smile stroke 4",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA smile stroke 5",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA stitched vamp",
+      "type": "CURVE",
+      "parent": "ADA tap shoe-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA stitched vamp.001",
+      "type": "CURVE",
+      "parent": "ADA tap shoe1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA swept bob lock",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA swept bob lock.001",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA tailored torso",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 336,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA tap shoe-1",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "ADA tap shoe1",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "ADA thigh-1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA thigh1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA thumb",
+      "type": "CURVE",
+      "parent": "ADA glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA thumb.001",
+      "type": "CURVE",
+      "parent": "ADA glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA torso",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "ADA upperarm-1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA upperarm1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA wrist cuff",
+      "type": "MESH",
+      "parent": "ADA glove-1",
+      "vertices": 72,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "ADA wrist cuff.001",
+      "type": "MESH",
+      "parent": "ADA glove1",
+      "vertices": 72,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "ADA",
+      "review_scope": "scored within ADA assembly",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "ada-clay-face.png; ada-clay-three-quarter.png; relevant join/hand close-ups; current film context"
+    },
+    {
+      "name": "Ash hammer handle",
+      "type": "MESH",
+      "parent": "HAMMER grip",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "Fascia silver trim",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fascia silver trim.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fixed stage plank",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fixed stage plank.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fixed stage plank.002",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fixed stage plank.003",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fixed stage plank.004",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fixed stage plank.005",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fixed stage plank.006",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fixed stage plank.007",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fixed stage plank.008",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fixed stage plank.009",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fixed stage plank.010",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Fixed stage plank.011",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Front fascia",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Front softbox",
+      "type": "LIGHT",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "HAMMER grip",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "HATCH hinge",
+      "type": "EMPTY",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "Hatch ladder rail",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Hatch ladder rail.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Hatch ladder rung",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Hatch ladder rung.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Hatch ladder rung.002",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Hatch ladder rung.003",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Hatch ladder rung.004",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Hatch lid",
+      "type": "MESH",
+      "parent": "HATCH hinge",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Hatch pull knob",
+      "type": "MESH",
+      "parent": "HATCH hinge",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Hatch spring housing",
+      "type": "MESH",
+      "parent": "HATCH hinge",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "JO MASTER",
+      "type": "EMPTY",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "JO belt buckle",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO bob hair",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO bob rear shell",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 125,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO brass button",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO brass button.001",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO cap band",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO cap visor",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO catchlight",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO catchlight.001",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO cheek",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO cheek.001",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO combed bob groove",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO combed bob groove.001",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO combed bob groove.002",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO combed bob groove.003",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO combed bob groove.004",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO combed bob groove.005",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO combed bob groove.006",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO curled grip finger",
+      "type": "CURVE",
+      "parent": "JO glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO curled grip finger.001",
+      "type": "CURVE",
+      "parent": "JO glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO curled grip finger.002",
+      "type": "CURVE",
+      "parent": "JO glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO curled grip finger.003",
+      "type": "CURVE",
+      "parent": "JO glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO curled grip finger.004",
+      "type": "CURVE",
+      "parent": "JO glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO curled grip finger.005",
+      "type": "CURVE",
+      "parent": "JO glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO curled grip finger.006",
+      "type": "CURVE",
+      "parent": "JO glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO curled grip finger.007",
+      "type": "CURVE",
+      "parent": "JO glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO ear",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO ear.001",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO expressive head",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "JO eyebrow",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO eyebrow.001",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO eyelid",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO eyelid.001",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO face",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 432,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO folded shirt collar",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO folded shirt collar.001",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO forearm-1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO forearm1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO glove-1",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "JO glove1",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "JO hammer belt loop",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO hanger fixing rivet",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO hanger fixing rivet.001",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO hip",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "JO neck",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 144,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO neutral mouth",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO nose",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO nose bridge",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 72,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO overall bib",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO overall strap",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO overall strap.001",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO palm",
+      "type": "MESH",
+      "parent": "JO glove-1",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO palm.001",
+      "type": "MESH",
+      "parent": "JO glove1",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO patch pocket",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO pinned bob curl",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO pinned bob curl.001",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO pocket stitched U",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO pocket welt",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO pupil",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO pupil.001",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO sclera",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO sclera.001",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO shaped leather upper",
+      "type": "MESH",
+      "parent": "JO tap shoe-1",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO shaped leather upper.001",
+      "type": "MESH",
+      "parent": "JO tap shoe1",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO shin-1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO shin1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO shoe heel",
+      "type": "MESH",
+      "parent": "JO tap shoe-1",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO shoe heel.001",
+      "type": "MESH",
+      "parent": "JO tap shoe1",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO silver tap plate-1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO silver tap plate1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO smile stroke 0",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO smile stroke 1",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO smile stroke 2",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO smile stroke 3",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO smile stroke 4",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO smile stroke 5",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO stitched vamp",
+      "type": "CURVE",
+      "parent": "JO tap shoe-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO stitched vamp.001",
+      "type": "CURVE",
+      "parent": "JO tap shoe1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO swept bob lock",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO swept bob lock.001",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO tailored torso",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 336,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO tap shoe-1",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "JO tap shoe1",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "JO thigh-1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO thigh1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO thumb",
+      "type": "CURVE",
+      "parent": "JO glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO thumb.001",
+      "type": "CURVE",
+      "parent": "JO glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO tool hanger bridge",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO tool hanger mounting link",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO torso",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "JO upperarm-1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO upperarm1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO waistband",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 192,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO work cap",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO wrist cuff",
+      "type": "MESH",
+      "parent": "JO glove-1",
+      "vertices": 72,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "JO wrist cuff.001",
+      "type": "MESH",
+      "parent": "JO glove1",
+      "vertices": 72,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "Pearl theatre lamp",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Pearl theatre lamp.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Pearl theatre lamp.002",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Pearl theatre lamp.003",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Pearl theatre lamp.004",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Pearl theatre lamp.005",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Rear lacquer wall",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "STOOL",
+      "type": "EMPTY",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "SVG marquee",
+      "type": "FONT",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG proscenium 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG proscenium 1",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG proscenium 2",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG proscenium 3",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG proscenium 4",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-00 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-01 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-02 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-03 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-04 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-05 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-06 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-07 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-08 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-09 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-10 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-11 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "SVG silver-ray-12 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Silver hammer head",
+      "type": "MESH",
+      "parent": "HAMMER grip",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "JO",
+      "review_scope": "scored within JO assembly including attached tool",
+      "evidence_status": "assembly evidenced; individual instance and hidden surface visibility not independently certified",
+      "evidence": "jo-clay-face.png; jo-clay-three-quarter.png; relevant join/hand/hanger/brace/rear close-ups; current proof"
+    },
+    {
+      "name": "Silver rim",
+      "type": "LIGHT",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "Stage joists",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stage joists.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stage joists.002",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stage side supports",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stage side supports.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stepped Deco column",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stepped Deco column.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stepped Deco column.002",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stepped Deco column.003",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stepped Deco column.004",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stepped Deco column.005",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stepped Deco column.006",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stepped Deco column.007",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stepped Deco column.008",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stepped Deco column.009",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Stool crossbar",
+      "type": "MESH",
+      "parent": "STOOL",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Stool leg",
+      "type": "MESH",
+      "parent": "STOOL",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Stool leg.001",
+      "type": "MESH",
+      "parent": "STOOL",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Stool leg.002",
+      "type": "MESH",
+      "parent": "STOOL",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Stool leg.003",
+      "type": "MESH",
+      "parent": "STOOL",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Stool upholstered seat",
+      "type": "MESH",
+      "parent": "STOOL",
+      "vertices": 96,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "context_props",
+      "review_scope": "unscored support context",
+      "evidence_status": "partial context evidence; per-entry visibility unverified; no hidden pass",
+      "evidence": "film-154/254/280/299/318/326/338/356.png and JO brace close-ups show portions, not every component"
+    },
+    {
+      "name": "Theatre subtitle",
+      "type": "FONT",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Understage floor",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "stage",
+      "review_scope": "unscored",
+      "evidence_status": "unverified as an individual object; no hidden pass",
+      "evidence": "Floor and rear wall portions visible in context; no complete stage evidence in bounded pack"
+    },
+    {
+      "name": "Understage practical",
+      "type": "LIGHT",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    },
+    {
+      "name": "Warm key",
+      "type": "LIGHT",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false,
+      "category": "control",
+      "review_scope": "unscored",
+      "evidence_status": "not a drawable Form asset",
+      "evidence": "Nonrendered camera/light/transform. Its existence earns no Form credit."
+    }
+  ]
+}

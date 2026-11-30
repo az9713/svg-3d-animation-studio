@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-30T03:16:02.848515+00:00",
+  "cycle_closed": true,
+  "stop": "No further creative iteration authorized.",
+  "approval": "UNAPPROVED; all-five target unmet and retained physical FAIL.",
+  "native_sha256": "f3558616ca236c0cefb2e51a41f875a31672a60559db7306ca46bb119e92a125",
+  "film_sha256": "c6544cfeb9b4f8495a13dc68bf72c2e29fd47e593ae7e41db6e8f0ddd83e4d69",
+  "review_json_sha256": "948b1ecc8514e98d2af4952ca9bf0511d1b8bef9f0a03a8efe16ca8a2d6fbb81",
+  "scores": {
+    "Identity": 4,
+    "Form": 3,
+    "Composition": 4,
+    "Surface and light": 3,
+    "Choreography": 4
+  },
+  "target_met": false,
+  "changelog_sha256": "9a53a582739252f4de58758479173c34a8cd8a1cb95ddae3dae20eb7fb0a320a",
+  "portable_review_sha256": "90c797720c38f5cb8c5e5c101995df3517dbf910ef88e9e34475d7123d04214c",
+  "local_source_bundle": "final-cycle-source-and-records-local.zip",
+  "local_source_bundle_sha256": "db417528c00e4a356fc2f489710339e27031ad4a0b65cb49582372f903689186",
+  "local_source_bundle_bytes": 133599315,
+  "local_source_bundle_crc": true,
+  "publication": "Local raw record; no public-export claim."
+}

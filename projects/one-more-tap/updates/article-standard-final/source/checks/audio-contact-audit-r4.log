@@ -1,0 +1,25 @@
+00:06.875  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+AUDIO_CONTACT_AUDIT_OK 3.6954879767403526e-08
+Higgsfield SDK account lookup failed
+Traceback (most recent call last):
+  File "__LOCAL_HOME__\AppData\Roaming\Blender Foundation\Blender\5.3\extensions\user_default\higgsfield_blender\fnf\account.py", line 553, in _sdk_account_summary
+    balance = get_sdk_client(workspace_id).account.get_balance(timeout=30)
+  File "__LOCAL_HOME__\AppData\Roaming\Blender Foundation\Blender\5.3\extensions\.local\lib\python3.13\site-packages\higgsfield\resources\account.py", line 29, in get_balance
+    return Balance.from_dict(self._get_json("/developer/v2alpha/account/balance", **options))
+                             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "__LOCAL_HOME__\AppData\Roaming\Blender Foundation\Blender\5.3\extensions\.local\lib\python3.13\site-packages\higgsfield\resources\_base.py", line 41, in _get_json
+    return self._request("get", url, params=params, **options).json()
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "__LOCAL_HOME__\AppData\Roaming\Blender Foundation\Blender\5.3\extensions\.local\lib\python3.13\site-packages\higgsfield\resources\_base.py", line 30, in _request
+    return self._client._request(method, url, params=params, json=json, **options)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "__LOCAL_HOME__\AppData\Roaming\Blender Foundation\Blender\5.3\extensions\.local\lib\python3.13\site-packages\higgsfield\_client.py", line 173, in _request
+    raise HiggsfieldError.from_response(response)
+higgsfield._exceptions.HiggsfieldError: Request failed with status 400
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

@@ -1,0 +1,572 @@
+[
+  {
+    "path": "FINAL-CHANGELOG.md",
+    "bytes": 12409,
+    "crc32": "0x113d372d"
+  },
+  {
+    "path": "audio/boots.json",
+    "bytes": 435,
+    "crc32": "0xc6d7c21"
+  },
+  {
+    "path": "audio/boots.mp3",
+    "bytes": 24702,
+    "crc32": "0x459318cf"
+  },
+  {
+    "path": "audio/clip.json",
+    "bytes": 403,
+    "crc32": "0x5861bf04"
+  },
+  {
+    "path": "audio/clip.mp3",
+    "bytes": 17179,
+    "crc32": "0xeced652e"
+  },
+  {
+    "path": "audio/cues.json",
+    "bytes": 1260,
+    "crc32": "0x47ef3e52"
+  },
+  {
+    "path": "audio/dad-pier.json",
+    "bytes": 446,
+    "crc32": "0xd113f50b"
+  },
+  {
+    "path": "audio/dad-pier.mp3",
+    "bytes": 20523,
+    "crc32": "0xd3518dd5"
+  },
+  {
+    "path": "audio/everybody.json",
+    "bytes": 440,
+    "crc32": "0xb50b35f2"
+  },
+  {
+    "path": "audio/everybody.mp3",
+    "bytes": 20523,
+    "crc32": "0x47399c34"
+  },
+  {
+    "path": "audio/fish.json",
+    "bytes": 439,
+    "crc32": "0x2fcb7633"
+  },
+  {
+    "path": "audio/fish.mp3",
+    "bytes": 19687,
+    "crc32": "0x330d0e0f"
+  },
+  {
+    "path": "audio/harbor.json",
+    "bytes": 512,
+    "crc32": "0xd45b60c1"
+  },
+  {
+    "path": "audio/harbor.mp3",
+    "bytes": 257087,
+    "crc32": "0x570d6baf"
+  },
+  {
+    "path": "audio/hold.json",
+    "bytes": 431,
+    "crc32": "0x211c5096"
+  },
+  {
+    "path": "audio/hold.mp3",
+    "bytes": 13835,
+    "crc32": "0x9c864e1e"
+  },
+  {
+    "path": "audio/mix.wav",
+    "bytes": 3072044,
+    "crc32": "0xb29d631e"
+  },
+  {
+    "path": "audio/reel.json",
+    "bytes": 452,
+    "crc32": "0xfdd0294c"
+  },
+  {
+    "path": "audio/reel.mp3",
+    "bytes": 33061,
+    "crc32": "0x50a22090"
+  },
+  {
+    "path": "audio/rope.json",
+    "bytes": 445,
+    "crc32": "0xa0262788"
+  },
+  {
+    "path": "audio/rope.mp3",
+    "bytes": 21358,
+    "crc32": "0x6a3b6821"
+  },
+  {
+    "path": "audio/score.json",
+    "bytes": 685,
+    "crc32": "0xb5c071e6"
+  },
+  {
+    "path": "audio/score.mp3",
+    "bytes": 384812,
+    "crc32": "0x413f8d2e"
+  },
+  {
+    "path": "audio/there.json",
+    "bytes": 429,
+    "crc32": "0x803da6b6"
+  },
+  {
+    "path": "audio/there.mp3",
+    "bytes": 10910,
+    "crc32": "0x3d8539b1"
+  },
+  {
+    "path": "audit_r5_supports.py",
+    "bytes": 4327,
+    "crc32": "0x6c9f17b1"
+  },
+  {
+    "path": "audit_r6.py",
+    "bytes": 4031,
+    "crc32": "0x653a3f03"
+  },
+  {
+    "path": "build_scene.py",
+    "bytes": 31287,
+    "crc32": "0xf55aa28e"
+  },
+  {
+    "path": "details_r6.py",
+    "bytes": 1767,
+    "crc32": "0x989474a3"
+  },
+  {
+    "path": "diagnose_r6.py",
+    "bytes": 3197,
+    "crc32": "0xaf4bfb8b"
+  },
+  {
+    "path": "inspect_scene.py",
+    "bytes": 3302,
+    "crc32": "0x4bc394f8"
+  },
+  {
+    "path": "lantern-shoal.blend",
+    "bytes": 9059116,
+    "crc32": "0x6e59e28e"
+  },
+  {
+    "path": "make_assets.py",
+    "bytes": 13284,
+    "crc32": "0x7759214c"
+  },
+  {
+    "path": "package_final_r6.py",
+    "bytes": 2555,
+    "crc32": "0x501627e9"
+  },
+  {
+    "path": "probe_r6.py",
+    "bytes": 1083,
+    "crc32": "0x76e80be0"
+  },
+  {
+    "path": "public_scene_r6.py",
+    "bytes": 2641,
+    "crc32": "0x7628e0cf"
+  },
+  {
+    "path": "r3_assets.py",
+    "bytes": 14601,
+    "crc32": "0x9ad642f7"
+  },
+  {
+    "path": "r3_vector_geometry.py",
+    "bytes": 3299,
+    "crc32": "0x990e920c"
+  },
+  {
+    "path": "r4_assets.py",
+    "bytes": 13700,
+    "crc32": "0xcac1bc92"
+  },
+  {
+    "path": "r5_assets.py",
+    "bytes": 6267,
+    "crc32": "0x240e3049"
+  },
+  {
+    "path": "r5_physical_evidence.py",
+    "bytes": 2285,
+    "crc32": "0x74a6cf19"
+  },
+  {
+    "path": "r6_assets.py",
+    "bytes": 3066,
+    "crc32": "0xc96101c7"
+  },
+  {
+    "path": "rebuild_r6.py",
+    "bytes": 1330,
+    "crc32": "0x98efc849"
+  },
+  {
+    "path": "render_existing.py",
+    "bytes": 913,
+    "crc32": "0xcad0092"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 120,
+    "crc32": "0xbaf915d7"
+  },
+  {
+    "path": "source-helper-inventory.json",
+    "bytes": 16709,
+    "crc32": "0x3656795e"
+  },
+  {
+    "path": "source_edit_r6.py",
+    "bytes": 2129,
+    "crc32": "0x5b792729"
+  },
+  {
+    "path": "svg-validation.json",
+    "bytes": 7131,
+    "crc32": "0x6a63ffca"
+  },
+  {
+    "path": "svg/boat-deck.svg",
+    "bytes": 1485,
+    "crc32": "0x3faae44e"
+  },
+  {
+    "path": "svg/boat-landing.svg",
+    "bytes": 1873,
+    "crc32": "0x3be478eb"
+  },
+  {
+    "path": "svg/boat.svg",
+    "bytes": 4871,
+    "crc32": "0xdc0a1cc0"
+  },
+  {
+    "path": "svg/bollard.svg",
+    "bytes": 1301,
+    "crc32": "0xd23cc921"
+  },
+  {
+    "path": "svg/boy-arm.svg",
+    "bytes": 1262,
+    "crc32": "0x4b35f6a"
+  },
+  {
+    "path": "svg/boy-body.svg",
+    "bytes": 2332,
+    "crc32": "0xd847771b"
+  },
+  {
+    "path": "svg/boy-elbow.svg",
+    "bytes": 1326,
+    "crc32": "0x306ac8e7"
+  },
+  {
+    "path": "svg/boy-forearm.svg",
+    "bytes": 1849,
+    "crc32": "0xa5018ab7"
+  },
+  {
+    "path": "svg/boy-hand.svg",
+    "bytes": 1478,
+    "crc32": "0x370e4a13"
+  },
+  {
+    "path": "svg/boy-head.svg",
+    "bytes": 2997,
+    "crc32": "0x8a8e118f"
+  },
+  {
+    "path": "svg/boy-leg.svg",
+    "bytes": 1909,
+    "crc32": "0x3d1b3cb"
+  },
+  {
+    "path": "svg/boy-sleeve.svg",
+    "bytes": 2132,
+    "crc32": "0x38b10852"
+  },
+  {
+    "path": "svg/boy-thumb.svg",
+    "bytes": 1325,
+    "crc32": "0xe186eda3"
+  },
+  {
+    "path": "svg/boy-upper.svg",
+    "bytes": 1505,
+    "crc32": "0x48a37c2"
+  },
+  {
+    "path": "svg/dad-arm.svg",
+    "bytes": 1262,
+    "crc32": "0x5b13b042"
+  },
+  {
+    "path": "svg/dad-body.svg",
+    "bytes": 2332,
+    "crc32": "0xa28bc059"
+  },
+  {
+    "path": "svg/dad-elbow.svg",
+    "bytes": 1326,
+    "crc32": "0x1293184"
+  },
+  {
+    "path": "svg/dad-embrace-hand.svg",
+    "bytes": 1765,
+    "crc32": "0xaea9f2ec"
+  },
+  {
+    "path": "svg/dad-forearm.svg",
+    "bytes": 1849,
+    "crc32": "0x171956c4"
+  },
+  {
+    "path": "svg/dad-hand.svg",
+    "bytes": 1583,
+    "crc32": "0xd57fa628"
+  },
+  {
+    "path": "svg/dad-head.svg",
+    "bytes": 3093,
+    "crc32": "0xe8d35122"
+  },
+  {
+    "path": "svg/dad-leg.svg",
+    "bytes": 1909,
+    "crc32": "0x3d1b3cb"
+  },
+  {
+    "path": "svg/dad-sleeve.svg",
+    "bytes": 2132,
+    "crc32": "0xd04e3d0b"
+  },
+  {
+    "path": "svg/dad-upper.svg",
+    "bytes": 1505,
+    "crc32": "0xbf7f9c91"
+  },
+  {
+    "path": "svg/drawing.svg",
+    "bytes": 1419,
+    "crc32": "0xcfd346c"
+  },
+  {
+    "path": "svg/fish-emblem.svg",
+    "bytes": 1442,
+    "crc32": "0x39a7a14c"
+  },
+  {
+    "path": "svg/fog.svg",
+    "bytes": 1245,
+    "crc32": "0x4c0c64dd"
+  },
+  {
+    "path": "svg/harbor.svg",
+    "bytes": 19392,
+    "crc32": "0x61e2f5a1"
+  },
+  {
+    "path": "svg/lamp.svg",
+    "bytes": 1483,
+    "crc32": "0xb2bf1382"
+  },
+  {
+    "path": "svg/pier.svg",
+    "bytes": 7509,
+    "crc32": "0xaa4415af"
+  },
+  {
+    "path": "svg/rock.svg",
+    "bytes": 1452,
+    "crc32": "0x48251fbf"
+  },
+  {
+    "path": "svg/subtitle-bg.svg",
+    "bytes": 1231,
+    "crc32": "0xcf11539e"
+  },
+  {
+    "path": "textures/boat-deck.png",
+    "bytes": 5491,
+    "crc32": "0x88388560"
+  },
+  {
+    "path": "textures/boat-landing.png",
+    "bytes": 4975,
+    "crc32": "0xc4a90186"
+  },
+  {
+    "path": "textures/boat.png",
+    "bytes": 44467,
+    "crc32": "0x932e1c17"
+  },
+  {
+    "path": "textures/bollard.png",
+    "bytes": 8427,
+    "crc32": "0x730c5c4d"
+  },
+  {
+    "path": "textures/boy-arm.png",
+    "bytes": 6749,
+    "crc32": "0x95a4b4bb"
+  },
+  {
+    "path": "textures/boy-body.png",
+    "bytes": 16497,
+    "crc32": "0x6bb31829"
+  },
+  {
+    "path": "textures/boy-elbow.png",
+    "bytes": 4109,
+    "crc32": "0x5d8bf9b5"
+  },
+  {
+    "path": "textures/boy-forearm.png",
+    "bytes": 9166,
+    "crc32": "0xafabe6d9"
+  },
+  {
+    "path": "textures/boy-hand.png",
+    "bytes": 4469,
+    "crc32": "0xcda8cb57"
+  },
+  {
+    "path": "textures/boy-head.png",
+    "bytes": 21668,
+    "crc32": "0xb0261830"
+  },
+  {
+    "path": "textures/boy-leg.png",
+    "bytes": 8113,
+    "crc32": "0xea1c6f3f"
+  },
+  {
+    "path": "textures/boy-sleeve.png",
+    "bytes": 8726,
+    "crc32": "0x95fd3317"
+  },
+  {
+    "path": "textures/boy-thumb.png",
+    "bytes": 3090,
+    "crc32": "0xdbce5170"
+  },
+  {
+    "path": "textures/boy-upper.png",
+    "bytes": 7251,
+    "crc32": "0x9328f4d2"
+  },
+  {
+    "path": "textures/dad-arm.png",
+    "bytes": 6694,
+    "crc32": "0x317f93fb"
+  },
+  {
+    "path": "textures/dad-body.png",
+    "bytes": 16928,
+    "crc32": "0x795308a6"
+  },
+  {
+    "path": "textures/dad-elbow.png",
+    "bytes": 4151,
+    "crc32": "0xd148e991"
+  },
+  {
+    "path": "textures/dad-embrace-hand.png",
+    "bytes": 6863,
+    "crc32": "0xe321b156"
+  },
+  {
+    "path": "textures/dad-forearm.png",
+    "bytes": 9201,
+    "crc32": "0x39a72487"
+  },
+  {
+    "path": "textures/dad-hand.png",
+    "bytes": 5513,
+    "crc32": "0x9ecbb7f8"
+  },
+  {
+    "path": "textures/dad-head.png",
+    "bytes": 21698,
+    "crc32": "0xb08007dc"
+  },
+  {
+    "path": "textures/dad-leg.png",
+    "bytes": 8113,
+    "crc32": "0xea1c6f3f"
+  },
+  {
+    "path": "textures/dad-sleeve.png",
+    "bytes": 8982,
+    "crc32": "0xa2094ceb"
+  },
+  {
+    "path": "textures/dad-upper.png",
+    "bytes": 7356,
+    "crc32": "0x48bf9093"
+  },
+  {
+    "path": "textures/drawing.png",
+    "bytes": 10286,
+    "crc32": "0x91d551c1"
+  },
+  {
+    "path": "textures/fish-emblem.png",
+    "bytes": 22564,
+    "crc32": "0xe7fc319"
+  },
+  {
+    "path": "textures/fog.png",
+    "bytes": 9174,
+    "crc32": "0x75509fff"
+  },
+  {
+    "path": "textures/harbor.png",
+    "bytes": 94395,
+    "crc32": "0x35ca3a51"
+  },
+  {
+    "path": "textures/lamp.png",
+    "bytes": 67262,
+    "crc32": "0xa4b466cb"
+  },
+  {
+    "path": "textures/pier.png",
+    "bytes": 17467,
+    "crc32": "0x9996548c"
+  },
+  {
+    "path": "textures/reference-design-master.png",
+    "bytes": 3309778,
+    "crc32": "0x1cefbd3a"
+  },
+  {
+    "path": "textures/rock.png",
+    "bytes": 13188,
+    "crc32": "0xcc8300eb"
+  },
+  {
+    "path": "textures/subtitle-bg.png",
+    "bytes": 2643,
+    "crc32": "0xadf2c4e8"
+  },
+  {
+    "path": "vector-geometry.json",
+    "bytes": 1506706,
+    "crc32": "0xd8c5cbf5"
+  }
+]

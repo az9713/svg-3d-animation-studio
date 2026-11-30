@@ -1,0 +1,22 @@
+{
+  "frame_range": [
+    326,
+    347.5
+  ],
+  "sampling_interval_frames": 0.5,
+  "samples": 44,
+  "opposite_leg_surface_intersections": [
+    {
+      "frame": 337.0,
+      "part_a": "JO shin-1",
+      "part_b": "JO shaped leather upper.001"
+    },
+    {
+      "frame": 337.0,
+      "part_a": "JO shin-1",
+      "part_b": "JO stitched vamp.001"
+    }
+  ],
+  "passed": false,
+  "scope": "Evaluated opposite-leg thighs/shins/shoe uppers/heels/stitches/plates, including the closing crossing step. Not a whole-body self-contact certificate."
+}

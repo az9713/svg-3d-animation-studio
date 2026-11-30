@@ -1,0 +1,1157 @@
+00:02.844  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\scene.blend"
+00:02.954  render           | Rendering animation (frames 97..192)
+00:02.954  render           | Rendering frame 97
+00:03.282  render           | Start rendering: Scene, ViewLayer
+00:03.282  render           | Engine: EEVEE
+00:04.204  render           | Fra: 97 | Rendering 1 / 128 samples
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:04.500  render           | Fra: 97 | Rendering 25 / 128 samples
+00:04.829  render           | Fra: 97 | Rendering 50 / 128 samples
+00:05.172  render           | Fra: 97 | Rendering 75 / 128 samples
+00:05.500  render           | Fra: 97 | Rendering 100 / 128 samples
+00:05.829  render           | Fra: 97 | Rendering 125 / 128 samples
+00:05.875  render           | Fra: 97 | Rendering 128 / 128 samples
+00:06.125  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0097.jpg'
+00:06.125  render           | Time: 00:03.15 (Saving: 00:00.19)
+00:06.125  render           | Rendering frame 98
+00:06.125  render           | Start rendering: Scene, ViewLayer
+00:06.125  render           | Engine: EEVEE
+00:06.172  render           | Fra: 98 | Rendering 1 / 128 samples
+00:06.547  render           | Fra: 98 | Rendering 25 / 128 samples
+00:06.985  render           | Fra: 98 | Rendering 50 / 128 samples
+00:07.407  render           | Fra: 98 | Rendering 75 / 128 samples
+00:07.844  render           | Fra: 98 | Rendering 100 / 128 samples
+00:08.266  render           | Fra: 98 | Rendering 125 / 128 samples
+00:08.329  render           | Fra: 98 | Rendering 128 / 128 samples
+00:08.454  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0098.jpg'
+00:08.454  render           | Time: 00:02.33 (Saving: 00:00.06)
+00:08.454  render           | Rendering frame 99
+00:08.454  render           | Start rendering: Scene, ViewLayer
+00:08.454  render           | Engine: EEVEE
+00:08.500  render           | Fra: 99 | Rendering 1 / 128 samples
+00:08.891  render           | Fra: 99 | Rendering 25 / 128 samples
+00:09.297  render           | Fra: 99 | Rendering 50 / 128 samples
+00:09.735  render           | Fra: 99 | Rendering 75 / 128 samples
+00:10.157  render           | Fra: 99 | Rendering 100 / 128 samples
+00:10.594  render           | Fra: 99 | Rendering 125 / 128 samples
+00:10.641  render           | Fra: 99 | Rendering 128 / 128 samples
+00:10.766  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0099.jpg'
+00:10.766  render           | Time: 00:02.30 (Saving: 00:00.05)
+00:10.766  render           | Rendering frame 100
+00:10.766  render           | Start rendering: Scene, ViewLayer
+00:10.766  render           | Engine: EEVEE
+00:10.797  render           | Fra: 100 | Rendering 1 / 128 samples
+00:11.188  render           | Fra: 100 | Rendering 25 / 128 samples
+00:11.610  render           | Fra: 100 | Rendering 50 / 128 samples
+00:12.032  render           | Fra: 100 | Rendering 75 / 128 samples
+00:12.454  render           | Fra: 100 | Rendering 100 / 128 samples
+00:12.891  render           | Fra: 100 | Rendering 125 / 128 samples
+00:12.938  render           | Fra: 100 | Rendering 128 / 128 samples
+00:13.047  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0100.jpg'
+00:13.047  render           | Time: 00:02.29 (Saving: 00:00.05)
+00:13.047  render           | Rendering frame 101
+00:13.063  render           | Start rendering: Scene, ViewLayer
+00:13.063  render           | Engine: EEVEE
+00:13.094  render           | Fra: 101 | Rendering 1 / 128 samples
+00:13.485  render           | Fra: 101 | Rendering 25 / 128 samples
+00:13.907  render           | Fra: 101 | Rendering 50 / 128 samples
+00:14.344  render           | Fra: 101 | Rendering 75 / 128 samples
+00:14.782  render           | Fra: 101 | Rendering 100 / 128 samples
+00:15.219  render           | Fra: 101 | Rendering 125 / 128 samples
+00:15.266  render           | Fra: 101 | Rendering 128 / 128 samples
+00:15.391  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0101.jpg'
+00:15.391  render           | Time: 00:02.33 (Saving: 00:00.05)
+00:15.391  render           | Rendering frame 102
+00:15.391  render           | Start rendering: Scene, ViewLayer
+00:15.391  render           | Engine: EEVEE
+00:15.438  render           | Fra: 102 | Rendering 1 / 128 samples
+00:15.844  render           | Fra: 102 | Rendering 25 / 128 samples
+00:16.266  render           | Fra: 102 | Rendering 50 / 128 samples
+00:16.704  render           | Fra: 102 | Rendering 75 / 128 samples
+00:17.141  render           | Fra: 102 | Rendering 100 / 128 samples
+00:17.579  render           | Fra: 102 | Rendering 125 / 128 samples
+00:17.625  render           | Fra: 102 | Rendering 128 / 128 samples
+00:17.750  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0102.jpg'
+00:17.750  render           | Time: 00:02.35 (Saving: 00:00.05)
+00:17.750  render           | Rendering frame 103
+00:17.750  render           | Start rendering: Scene, ViewLayer
+00:17.750  render           | Engine: EEVEE
+00:17.782  render           | Fra: 103 | Rendering 1 / 128 samples
+00:18.188  render           | Fra: 103 | Rendering 25 / 128 samples
+00:18.594  render           | Fra: 103 | Rendering 50 / 128 samples
+00:19.032  render           | Fra: 103 | Rendering 75 / 128 samples
+00:19.469  render           | Fra: 103 | Rendering 100 / 128 samples
+00:19.891  render           | Fra: 103 | Rendering 125 / 128 samples
+00:19.954  render           | Fra: 103 | Rendering 128 / 128 samples
+00:20.063  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0103.jpg'
+00:20.063  render           | Time: 00:02.32 (Saving: 00:00.05)
+00:20.063  render           | Rendering frame 104
+00:20.063  render           | Start rendering: Scene, ViewLayer
+00:20.063  render           | Engine: EEVEE
+00:20.110  render           | Fra: 104 | Rendering 1 / 128 samples
+00:20.485  render           | Fra: 104 | Rendering 25 / 128 samples
+00:20.922  render           | Fra: 104 | Rendering 50 / 128 samples
+00:21.360  render           | Fra: 104 | Rendering 75 / 128 samples
+00:21.797  render           | Fra: 104 | Rendering 100 / 128 samples
+00:22.235  render           | Fra: 104 | Rendering 125 / 128 samples
+00:22.282  render           | Fra: 104 | Rendering 128 / 128 samples
+00:22.407  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0104.jpg'
+00:22.407  render           | Time: 00:02.33 (Saving: 00:00.05)
+00:22.407  render           | Rendering frame 105
+00:22.407  render           | Start rendering: Scene, ViewLayer
+00:22.407  render           | Engine: EEVEE
+00:22.438  render           | Fra: 105 | Rendering 1 / 128 samples
+00:22.829  render           | Fra: 105 | Rendering 25 / 128 samples
+00:23.266  render           | Fra: 105 | Rendering 50 / 128 samples
+00:23.688  render           | Fra: 105 | Rendering 75 / 128 samples
+00:24.125  render           | Fra: 105 | Rendering 100 / 128 samples
+00:24.563  render           | Fra: 105 | Rendering 125 / 128 samples
+00:24.610  render           | Fra: 105 | Rendering 128 / 128 samples
+00:24.735  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0105.jpg'
+00:24.735  render           | Time: 00:02.32 (Saving: 00:00.05)
+00:24.735  render           | Rendering frame 106
+00:24.735  render           | Start rendering: Scene, ViewLayer
+00:24.735  render           | Engine: EEVEE
+00:24.766  render           | Fra: 106 | Rendering 1 / 128 samples
+00:25.157  render           | Fra: 106 | Rendering 25 / 128 samples
+00:25.579  render           | Fra: 106 | Rendering 50 / 128 samples
+00:26.016  render           | Fra: 106 | Rendering 75 / 128 samples
+00:26.454  render           | Fra: 106 | Rendering 100 / 128 samples
+00:26.875  render           | Fra: 106 | Rendering 125 / 128 samples
+00:26.922  render           | Fra: 106 | Rendering 128 / 128 samples
+00:27.047  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0106.jpg'
+00:27.047  render           | Time: 00:02.32 (Saving: 00:00.06)
+00:27.047  render           | Rendering frame 107
+00:27.047  render           | Start rendering: Scene, ViewLayer
+00:27.047  render           | Engine: EEVEE
+00:27.110  render           | Fra: 107 | Rendering 1 / 128 samples
+00:27.485  render           | Fra: 107 | Rendering 25 / 128 samples
+00:27.907  render           | Fra: 107 | Rendering 50 / 128 samples
+00:28.344  render           | Fra: 107 | Rendering 75 / 128 samples
+00:28.782  render           | Fra: 107 | Rendering 100 / 128 samples
+00:29.204  render           | Fra: 107 | Rendering 125 / 128 samples
+00:29.266  render           | Fra: 107 | Rendering 128 / 128 samples
+00:29.375  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0107.jpg'
+00:29.375  render           | Time: 00:02.32 (Saving: 00:00.05)
+00:29.375  render           | Rendering frame 108
+00:29.375  render           | Start rendering: Scene, ViewLayer
+00:29.375  render           | Engine: EEVEE
+00:29.422  render           | Fra: 108 | Rendering 1 / 128 samples
+00:29.813  render           | Fra: 108 | Rendering 25 / 128 samples
+00:30.235  render           | Fra: 108 | Rendering 50 / 128 samples
+00:30.657  render           | Fra: 108 | Rendering 75 / 128 samples
+00:31.094  render           | Fra: 108 | Rendering 100 / 128 samples
+00:31.532  render           | Fra: 108 | Rendering 125 / 128 samples
+00:31.579  render           | Fra: 108 | Rendering 128 / 128 samples
+00:31.719  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0108.jpg'
+00:31.719  render           | Time: 00:02.34 (Saving: 00:00.06)
+00:31.719  render           | Rendering frame 109
+00:31.719  render           | Start rendering: Scene, ViewLayer
+00:31.719  render           | Engine: EEVEE
+00:31.766  render           | Fra: 109 | Rendering 1 / 128 samples
+00:32.141  render           | Fra: 109 | Rendering 25 / 128 samples
+00:32.594  render           | Fra: 109 | Rendering 50 / 128 samples
+00:33.032  render           | Fra: 109 | Rendering 75 / 128 samples
+00:33.469  render           | Fra: 109 | Rendering 100 / 128 samples
+00:33.891  render           | Fra: 109 | Rendering 125 / 128 samples
+00:33.954  render           | Fra: 109 | Rendering 128 / 128 samples
+00:34.047  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0109.jpg'
+00:34.047  render           | Time: 00:02.33 (Saving: 00:00.04)
+00:34.047  render           | Rendering frame 110
+00:34.047  render           | Start rendering: Scene, ViewLayer
+00:34.047  render           | Engine: EEVEE
+00:34.110  render           | Fra: 110 | Rendering 1 / 128 samples
+00:34.500  render           | Fra: 110 | Rendering 25 / 128 samples
+00:34.922  render           | Fra: 110 | Rendering 50 / 128 samples
+00:35.344  render           | Fra: 110 | Rendering 75 / 128 samples
+00:35.797  render           | Fra: 110 | Rendering 100 / 128 samples
+00:36.219  render           | Fra: 110 | Rendering 125 / 128 samples
+00:36.282  render           | Fra: 110 | Rendering 128 / 128 samples
+00:36.407  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0110.jpg'
+00:36.407  render           | Time: 00:02.35 (Saving: 00:00.06)
+00:36.407  render           | Rendering frame 111
+00:36.407  render           | Start rendering: Scene, ViewLayer
+00:36.407  render           | Engine: EEVEE
+00:36.454  render           | Fra: 111 | Rendering 1 / 128 samples
+00:36.844  render           | Fra: 111 | Rendering 25 / 128 samples
+00:37.266  render           | Fra: 111 | Rendering 50 / 128 samples
+00:37.704  render           | Fra: 111 | Rendering 75 / 128 samples
+00:38.141  render           | Fra: 111 | Rendering 100 / 128 samples
+00:38.579  render           | Fra: 111 | Rendering 125 / 128 samples
+00:38.625  render           | Fra: 111 | Rendering 128 / 128 samples
+00:38.750  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0111.jpg'
+00:38.750  render           | Time: 00:02.35 (Saving: 00:00.06)
+00:38.750  render           | Rendering frame 112
+00:38.750  render           | Start rendering: Scene, ViewLayer
+00:38.750  render           | Engine: EEVEE
+00:38.797  render           | Fra: 112 | Rendering 1 / 128 samples
+00:39.188  render           | Fra: 112 | Rendering 25 / 128 samples
+00:39.625  render           | Fra: 112 | Rendering 50 / 128 samples
+00:40.047  render           | Fra: 112 | Rendering 75 / 128 samples
+00:40.500  render           | Fra: 112 | Rendering 100 / 128 samples
+00:40.938  render           | Fra: 112 | Rendering 125 / 128 samples
+00:40.985  render           | Fra: 112 | Rendering 128 / 128 samples
+00:41.110  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0112.jpg'
+00:41.110  render           | Time: 00:02.36 (Saving: 00:00.06)
+00:41.110  render           | Rendering frame 113
+00:41.110  render           | Start rendering: Scene, ViewLayer
+00:41.110  render           | Engine: EEVEE
+00:41.172  render           | Fra: 113 | Rendering 1 / 128 samples
+00:41.547  render           | Fra: 113 | Rendering 25 / 128 samples
+00:41.985  render           | Fra: 113 | Rendering 50 / 128 samples
+00:42.407  render           | Fra: 113 | Rendering 75 / 128 samples
+00:42.860  render           | Fra: 113 | Rendering 100 / 128 samples
+00:43.297  render           | Fra: 113 | Rendering 125 / 128 samples
+00:43.344  render           | Fra: 113 | Rendering 128 / 128 samples
+00:43.469  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0113.jpg'
+00:43.469  render           | Time: 00:02.35 (Saving: 00:00.07)
+00:43.469  render           | Rendering frame 114
+00:43.469  render           | Start rendering: Scene, ViewLayer
+00:43.469  render           | Engine: EEVEE
+00:43.532  render           | Fra: 114 | Rendering 1 / 128 samples
+00:43.922  render           | Fra: 114 | Rendering 25 / 128 samples
+00:44.360  render           | Fra: 114 | Rendering 50 / 128 samples
+00:44.797  render           | Fra: 114 | Rendering 75 / 128 samples
+00:45.235  render           | Fra: 114 | Rendering 100 / 128 samples
+00:45.672  render           | Fra: 114 | Rendering 125 / 128 samples
+00:45.719  render           | Fra: 114 | Rendering 128 / 128 samples
+00:45.844  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0114.jpg'
+00:45.844  render           | Time: 00:02.36 (Saving: 00:00.05)
+00:45.844  render           | Rendering frame 115
+00:45.844  render           | Start rendering: Scene, ViewLayer
+00:45.844  render           | Engine: EEVEE
+00:45.891  render           | Fra: 115 | Rendering 1 / 128 samples
+00:46.266  render           | Fra: 115 | Rendering 25 / 128 samples
+00:46.704  render           | Fra: 115 | Rendering 50 / 128 samples
+00:47.141  render           | Fra: 115 | Rendering 75 / 128 samples
+00:47.579  render           | Fra: 115 | Rendering 100 / 128 samples
+00:48.000  render           | Fra: 115 | Rendering 125 / 128 samples
+00:48.063  render           | Fra: 115 | Rendering 128 / 128 samples
+00:48.172  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0115.jpg'
+00:48.172  render           | Time: 00:02.34 (Saving: 00:00.06)
+00:48.172  render           | Rendering frame 116
+00:48.172  render           | Start rendering: Scene, ViewLayer
+00:48.172  render           | Engine: EEVEE
+00:48.235  render           | Fra: 116 | Rendering 1 / 128 samples
+00:48.610  render           | Fra: 116 | Rendering 25 / 128 samples
+00:49.047  render           | Fra: 116 | Rendering 50 / 128 samples
+00:49.485  render           | Fra: 116 | Rendering 75 / 128 samples
+00:49.922  render           | Fra: 116 | Rendering 100 / 128 samples
+00:50.360  render           | Fra: 116 | Rendering 125 / 128 samples
+00:50.407  render           | Fra: 116 | Rendering 128 / 128 samples
+00:50.547  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0116.jpg'
+00:50.547  render           | Time: 00:02.36 (Saving: 00:00.08)
+00:50.547  render           | Rendering frame 117
+00:50.547  render           | Start rendering: Scene, ViewLayer
+00:50.547  render           | Engine: EEVEE
+00:50.594  render           | Fra: 117 | Rendering 1 / 128 samples
+00:50.985  render           | Fra: 117 | Rendering 25 / 128 samples
+00:51.422  render           | Fra: 117 | Rendering 50 / 128 samples
+00:51.844  render           | Fra: 117 | Rendering 75 / 128 samples
+00:52.282  render           | Fra: 117 | Rendering 100 / 128 samples
+00:52.719  render           | Fra: 117 | Rendering 125 / 128 samples
+00:52.766  render           | Fra: 117 | Rendering 128 / 128 samples
+00:52.891  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0117.jpg'
+00:52.891  render           | Time: 00:02.33 (Saving: 00:00.05)
+00:52.891  render           | Rendering frame 118
+00:52.891  render           | Start rendering: Scene, ViewLayer
+00:52.891  render           | Engine: EEVEE
+00:52.938  render           | Fra: 118 | Rendering 1 / 128 samples
+00:53.313  render           | Fra: 118 | Rendering 25 / 128 samples
+00:53.750  render           | Fra: 118 | Rendering 50 / 128 samples
+00:54.204  render           | Fra: 118 | Rendering 75 / 128 samples
+00:54.641  render           | Fra: 118 | Rendering 100 / 128 samples
+00:55.063  render           | Fra: 118 | Rendering 125 / 128 samples
+00:55.110  render           | Fra: 118 | Rendering 128 / 128 samples
+00:55.235  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0118.jpg'
+00:55.235  render           | Time: 00:02.34 (Saving: 00:00.05)
+00:55.235  render           | Rendering frame 119
+00:55.235  render           | Start rendering: Scene, ViewLayer
+00:55.235  render           | Engine: EEVEE
+00:55.266  render           | Fra: 119 | Rendering 1 / 128 samples
+00:55.657  render           | Fra: 119 | Rendering 25 / 128 samples
+00:56.110  render           | Fra: 119 | Rendering 50 / 128 samples
+00:56.547  render           | Fra: 119 | Rendering 75 / 128 samples
+00:56.985  render           | Fra: 119 | Rendering 100 / 128 samples
+00:57.407  render           | Fra: 119 | Rendering 125 / 128 samples
+00:57.469  render           | Fra: 119 | Rendering 128 / 128 samples
+00:57.594  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0119.jpg'
+00:57.594  render           | Time: 00:02.35 (Saving: 00:00.05)
+00:57.594  render           | Rendering frame 120
+00:57.594  render           | Start rendering: Scene, ViewLayer
+00:57.594  render           | Engine: EEVEE
+00:57.625  render           | Fra: 120 | Rendering 1 / 128 samples
+00:58.016  render           | Fra: 120 | Rendering 25 / 128 samples
+00:58.438  render           | Fra: 120 | Rendering 50 / 128 samples
+00:58.875  render           | Fra: 120 | Rendering 75 / 128 samples
+00:59.313  render           | Fra: 120 | Rendering 100 / 128 samples
+00:59.735  render           | Fra: 120 | Rendering 125 / 128 samples
+00:59.782  render           | Fra: 120 | Rendering 128 / 128 samples
+00:59.922  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0120.jpg'
+00:59.938  render           | Time: 00:02.33 (Saving: 00:00.07)
+00:59.938  render           | Rendering frame 121
+00:59.938  render           | Start rendering: Scene, ViewLayer
+00:59.938  render           | Engine: EEVEE
+00:59.985  render           | Fra: 121 | Rendering 1 / 128 samples
+01:00.360  render           | Fra: 121 | Rendering 25 / 128 samples
+01:00.797  render           | Fra: 121 | Rendering 50 / 128 samples
+01:01.266  render           | Fra: 121 | Rendering 75 / 128 samples
+01:01.688  render           | Fra: 121 | Rendering 100 / 128 samples
+01:02.125  render           | Fra: 121 | Rendering 125 / 128 samples
+01:02.172  render           | Fra: 121 | Rendering 128 / 128 samples
+01:02.313  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0121.jpg'
+01:02.313  render           | Time: 00:02.38 (Saving: 00:00.06)
+01:02.313  render           | Rendering frame 122
+01:02.313  render           | Start rendering: Scene, ViewLayer
+01:02.313  render           | Engine: EEVEE
+01:02.360  render           | Fra: 122 | Rendering 1 / 128 samples
+01:02.750  render           | Fra: 122 | Rendering 25 / 128 samples
+01:03.172  render           | Fra: 122 | Rendering 50 / 128 samples
+01:03.610  render           | Fra: 122 | Rendering 75 / 128 samples
+01:04.047  render           | Fra: 122 | Rendering 100 / 128 samples
+01:04.500  render           | Fra: 122 | Rendering 125 / 128 samples
+01:04.547  render           | Fra: 122 | Rendering 128 / 128 samples
+01:04.672  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0122.jpg'
+01:04.688  render           | Time: 00:02.36 (Saving: 00:00.07)
+01:04.688  render           | Rendering frame 123
+01:04.688  render           | Start rendering: Scene, ViewLayer
+01:04.688  render           | Engine: EEVEE
+01:04.735  render           | Fra: 123 | Rendering 1 / 128 samples
+01:05.125  render           | Fra: 123 | Rendering 25 / 128 samples
+01:05.563  render           | Fra: 123 | Rendering 50 / 128 samples
+01:06.016  render           | Fra: 123 | Rendering 75 / 128 samples
+01:06.469  render           | Fra: 123 | Rendering 100 / 128 samples
+01:06.907  render           | Fra: 123 | Rendering 125 / 128 samples
+01:06.954  render           | Fra: 123 | Rendering 128 / 128 samples
+01:07.079  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0123.jpg'
+01:07.079  render           | Time: 00:02.40 (Saving: 00:00.05)
+01:07.079  render           | Rendering frame 124
+01:07.079  render           | Start rendering: Scene, ViewLayer
+01:07.079  render           | Engine: EEVEE
+01:07.125  render           | Fra: 124 | Rendering 1 / 128 samples
+01:07.516  render           | Fra: 124 | Rendering 25 / 128 samples
+01:07.954  render           | Fra: 124 | Rendering 50 / 128 samples
+01:08.391  render           | Fra: 124 | Rendering 75 / 128 samples
+01:08.829  render           | Fra: 124 | Rendering 100 / 128 samples
+01:09.266  render           | Fra: 124 | Rendering 125 / 128 samples
+01:09.313  render           | Fra: 124 | Rendering 128 / 128 samples
+01:09.438  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0124.jpg'
+01:09.438  render           | Time: 00:02.36 (Saving: 00:00.06)
+01:09.438  render           | Rendering frame 125
+01:09.438  render           | Start rendering: Scene, ViewLayer
+01:09.438  render           | Engine: EEVEE
+01:09.500  render           | Fra: 125 | Rendering 1 / 128 samples
+01:09.891  render           | Fra: 125 | Rendering 25 / 128 samples
+01:10.344  render           | Fra: 125 | Rendering 50 / 128 samples
+01:10.766  render           | Fra: 125 | Rendering 75 / 128 samples
+01:11.204  render           | Fra: 125 | Rendering 100 / 128 samples
+01:11.641  render           | Fra: 125 | Rendering 125 / 128 samples
+01:11.688  render           | Fra: 125 | Rendering 128 / 128 samples
+01:11.829  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0125.jpg'
+01:11.829  render           | Time: 00:02.37 (Saving: 00:00.06)
+01:11.829  render           | Rendering frame 126
+01:11.829  render           | Start rendering: Scene, ViewLayer
+01:11.829  render           | Engine: EEVEE
+01:11.875  render           | Fra: 126 | Rendering 1 / 128 samples
+01:12.282  render           | Fra: 126 | Rendering 25 / 128 samples
+01:12.719  render           | Fra: 126 | Rendering 50 / 128 samples
+01:13.157  render           | Fra: 126 | Rendering 75 / 128 samples
+01:13.594  render           | Fra: 126 | Rendering 100 / 128 samples
+01:14.016  render           | Fra: 126 | Rendering 125 / 128 samples
+01:14.079  render           | Fra: 126 | Rendering 128 / 128 samples
+01:14.204  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0126.jpg'
+01:14.204  render           | Time: 00:02.37 (Saving: 00:00.06)
+01:14.204  render           | Rendering frame 127
+01:14.204  render           | Start rendering: Scene, ViewLayer
+01:14.204  render           | Engine: EEVEE
+01:14.250  render           | Fra: 127 | Rendering 1 / 128 samples
+01:14.625  render           | Fra: 127 | Rendering 25 / 128 samples
+01:15.063  render           | Fra: 127 | Rendering 50 / 128 samples
+01:15.516  render           | Fra: 127 | Rendering 75 / 128 samples
+01:15.954  render           | Fra: 127 | Rendering 100 / 128 samples
+01:16.391  render           | Fra: 127 | Rendering 125 / 128 samples
+01:16.454  render           | Fra: 127 | Rendering 128 / 128 samples
+01:16.563  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0127.jpg'
+01:16.563  render           | Time: 00:02.35 (Saving: 00:00.05)
+01:16.563  render           | Rendering frame 128
+01:16.563  render           | Start rendering: Scene, ViewLayer
+01:16.563  render           | Engine: EEVEE
+01:16.610  render           | Fra: 128 | Rendering 1 / 128 samples
+01:17.000  render           | Fra: 128 | Rendering 25 / 128 samples
+01:17.422  render           | Fra: 128 | Rendering 50 / 128 samples
+01:17.860  render           | Fra: 128 | Rendering 75 / 128 samples
+01:18.297  render           | Fra: 128 | Rendering 100 / 128 samples
+01:18.735  render           | Fra: 128 | Rendering 125 / 128 samples
+01:18.797  render           | Fra: 128 | Rendering 128 / 128 samples
+01:18.907  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0128.jpg'
+01:18.907  render           | Time: 00:02.34 (Saving: 00:00.05)
+01:18.907  render           | Rendering frame 129
+01:18.907  render           | Start rendering: Scene, ViewLayer
+01:18.907  render           | Engine: EEVEE
+01:18.954  render           | Fra: 129 | Rendering 1 / 128 samples
+01:19.344  render           | Fra: 129 | Rendering 25 / 128 samples
+01:19.766  render           | Fra: 129 | Rendering 50 / 128 samples
+01:20.204  render           | Fra: 129 | Rendering 75 / 128 samples
+01:20.641  render           | Fra: 129 | Rendering 100 / 128 samples
+01:21.079  render           | Fra: 129 | Rendering 125 / 128 samples
+01:21.125  render           | Fra: 129 | Rendering 128 / 128 samples
+01:21.250  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0129.jpg'
+01:21.250  render           | Time: 00:02.34 (Saving: 00:00.05)
+01:21.250  render           | Rendering frame 130
+01:21.250  render           | Start rendering: Scene, ViewLayer
+01:21.250  render           | Engine: EEVEE
+01:21.297  render           | Fra: 130 | Rendering 1 / 128 samples
+01:21.672  render           | Fra: 130 | Rendering 25 / 128 samples
+01:22.110  render           | Fra: 130 | Rendering 50 / 128 samples
+01:22.563  render           | Fra: 130 | Rendering 75 / 128 samples
+01:23.000  render           | Fra: 130 | Rendering 100 / 128 samples
+01:23.407  render           | Fra: 130 | Rendering 125 / 128 samples
+01:23.469  render           | Fra: 130 | Rendering 128 / 128 samples
+01:23.610  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0130.jpg'
+01:23.610  render           | Time: 00:02.35 (Saving: 00:00.07)
+01:23.610  render           | Rendering frame 131
+01:23.610  render           | Start rendering: Scene, ViewLayer
+01:23.610  render           | Engine: EEVEE
+01:23.672  render           | Fra: 131 | Rendering 1 / 128 samples
+01:24.063  render           | Fra: 131 | Rendering 25 / 128 samples
+01:24.500  render           | Fra: 131 | Rendering 50 / 128 samples
+01:24.922  render           | Fra: 131 | Rendering 75 / 128 samples
+01:25.360  render           | Fra: 131 | Rendering 100 / 128 samples
+01:25.782  render           | Fra: 131 | Rendering 125 / 128 samples
+01:25.844  render           | Fra: 131 | Rendering 128 / 128 samples
+01:25.954  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0131.jpg'
+01:25.954  render           | Time: 00:02.35 (Saving: 00:00.05)
+01:25.954  render           | Rendering frame 132
+01:25.954  render           | Start rendering: Scene, ViewLayer
+01:25.954  render           | Engine: EEVEE
+01:26.000  render           | Fra: 132 | Rendering 1 / 128 samples
+01:26.391  render           | Fra: 132 | Rendering 25 / 128 samples
+01:26.813  render           | Fra: 132 | Rendering 50 / 128 samples
+01:27.266  render           | Fra: 132 | Rendering 75 / 128 samples
+01:27.688  render           | Fra: 132 | Rendering 100 / 128 samples
+01:28.125  render           | Fra: 132 | Rendering 125 / 128 samples
+01:28.188  render           | Fra: 132 | Rendering 128 / 128 samples
+01:28.375  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0132.jpg'
+01:28.375  render           | Time: 00:02.41 (Saving: 00:00.13)
+01:28.375  render           | Rendering frame 133
+01:28.375  render           | Start rendering: Scene, ViewLayer
+01:28.375  render           | Engine: EEVEE
+01:28.422  render           | Fra: 133 | Rendering 1 / 128 samples
+01:28.813  render           | Fra: 133 | Rendering 25 / 128 samples
+01:29.250  render           | Fra: 133 | Rendering 50 / 128 samples
+01:29.688  render           | Fra: 133 | Rendering 75 / 128 samples
+01:30.141  render           | Fra: 133 | Rendering 100 / 128 samples
+01:30.579  render           | Fra: 133 | Rendering 125 / 128 samples
+01:30.610  render           | Fra: 133 | Rendering 128 / 128 samples
+01:30.782  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0133.jpg'
+01:30.782  render           | Time: 00:02.40 (Saving: 00:00.08)
+01:30.782  render           | Rendering frame 134
+01:30.782  render           | Start rendering: Scene, ViewLayer
+01:30.782  render           | Engine: EEVEE
+01:30.829  render           | Fra: 134 | Rendering 1 / 128 samples
+01:31.219  render           | Fra: 134 | Rendering 25 / 128 samples
+01:31.657  render           | Fra: 134 | Rendering 50 / 128 samples
+01:32.094  render           | Fra: 134 | Rendering 75 / 128 samples
+01:32.547  render           | Fra: 134 | Rendering 100 / 128 samples
+01:32.985  render           | Fra: 134 | Rendering 125 / 128 samples
+01:33.032  render           | Fra: 134 | Rendering 128 / 128 samples
+01:33.141  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0134.jpg'
+01:33.157  render           | Time: 00:02.37 (Saving: 00:00.05)
+01:33.157  render           | Rendering frame 135
+01:33.157  render           | Start rendering: Scene, ViewLayer
+01:33.157  render           | Engine: EEVEE
+01:33.188  render           | Fra: 135 | Rendering 1 / 128 samples
+01:33.579  render           | Fra: 135 | Rendering 25 / 128 samples
+01:34.016  render           | Fra: 135 | Rendering 50 / 128 samples
+01:34.454  render           | Fra: 135 | Rendering 75 / 128 samples
+01:34.891  render           | Fra: 135 | Rendering 100 / 128 samples
+01:35.344  render           | Fra: 135 | Rendering 125 / 128 samples
+01:35.391  render           | Fra: 135 | Rendering 128 / 128 samples
+01:35.516  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0135.jpg'
+01:35.516  render           | Time: 00:02.37 (Saving: 00:00.06)
+01:35.516  render           | Rendering frame 136
+01:35.516  render           | Start rendering: Scene, ViewLayer
+01:35.516  render           | Engine: EEVEE
+01:35.563  render           | Fra: 136 | Rendering 1 / 128 samples
+01:35.954  render           | Fra: 136 | Rendering 25 / 128 samples
+01:36.391  render           | Fra: 136 | Rendering 50 / 128 samples
+01:36.829  render           | Fra: 136 | Rendering 75 / 128 samples
+01:37.250  render           | Fra: 136 | Rendering 100 / 128 samples
+01:37.704  render           | Fra: 136 | Rendering 125 / 128 samples
+01:37.750  render           | Fra: 136 | Rendering 128 / 128 samples
+01:37.860  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0136.jpg'
+01:37.860  render           | Time: 00:02.35 (Saving: 00:00.06)
+01:37.860  render           | Rendering frame 137
+01:37.860  render           | Start rendering: Scene, ViewLayer
+01:37.860  render           | Engine: EEVEE
+01:37.922  render           | Fra: 137 | Rendering 1 / 128 samples
+01:38.297  render           | Fra: 137 | Rendering 25 / 128 samples
+01:38.735  render           | Fra: 137 | Rendering 50 / 128 samples
+01:39.172  render           | Fra: 137 | Rendering 75 / 128 samples
+01:39.625  render           | Fra: 137 | Rendering 100 / 128 samples
+01:40.063  render           | Fra: 137 | Rendering 125 / 128 samples
+01:40.110  render           | Fra: 137 | Rendering 128 / 128 samples
+01:40.235  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0137.jpg'
+01:40.235  render           | Time: 00:02.36 (Saving: 00:00.05)
+01:40.235  render           | Rendering frame 138
+01:40.235  render           | Start rendering: Scene, ViewLayer
+01:40.235  render           | Engine: EEVEE
+01:40.282  render           | Fra: 138 | Rendering 1 / 128 samples
+01:40.672  render           | Fra: 138 | Rendering 25 / 128 samples
+01:41.094  render           | Fra: 138 | Rendering 50 / 128 samples
+01:41.532  render           | Fra: 138 | Rendering 75 / 128 samples
+01:41.969  render           | Fra: 138 | Rendering 100 / 128 samples
+01:42.407  render           | Fra: 138 | Rendering 125 / 128 samples
+01:42.454  render           | Fra: 138 | Rendering 128 / 128 samples
+01:42.594  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0138.jpg'
+01:42.594  render           | Time: 00:02.35 (Saving: 00:00.05)
+01:42.594  render           | Rendering frame 139
+01:42.594  render           | Start rendering: Scene, ViewLayer
+01:42.594  render           | Engine: EEVEE
+01:42.625  render           | Fra: 139 | Rendering 1 / 128 samples
+01:43.000  render           | Fra: 139 | Rendering 25 / 128 samples
+01:43.438  render           | Fra: 139 | Rendering 50 / 128 samples
+01:43.875  render           | Fra: 139 | Rendering 75 / 128 samples
+01:44.313  render           | Fra: 139 | Rendering 100 / 128 samples
+01:44.750  render           | Fra: 139 | Rendering 125 / 128 samples
+01:44.797  render           | Fra: 139 | Rendering 128 / 128 samples
+01:44.969  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0139.jpg'
+01:44.969  render           | Time: 00:02.38 (Saving: 00:00.09)
+01:44.969  render           | Rendering frame 140
+01:44.969  render           | Start rendering: Scene, ViewLayer
+01:44.969  render           | Engine: EEVEE
+01:45.016  render           | Fra: 140 | Rendering 1 / 128 samples
+01:45.407  render           | Fra: 140 | Rendering 25 / 128 samples
+01:45.844  render           | Fra: 140 | Rendering 50 / 128 samples
+01:46.282  render           | Fra: 140 | Rendering 75 / 128 samples
+01:46.719  render           | Fra: 140 | Rendering 100 / 128 samples
+01:47.172  render           | Fra: 140 | Rendering 125 / 128 samples
+01:47.219  render           | Fra: 140 | Rendering 128 / 128 samples
+01:47.344  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0140.jpg'
+01:47.344  render           | Time: 00:02.36 (Saving: 00:00.05)
+01:47.344  render           | Rendering frame 141
+01:47.344  render           | Start rendering: Scene, ViewLayer
+01:47.344  render           | Engine: EEVEE
+01:47.375  render           | Fra: 141 | Rendering 1 / 128 samples
+01:47.766  render           | Fra: 141 | Rendering 25 / 128 samples
+01:48.204  render           | Fra: 141 | Rendering 50 / 128 samples
+01:48.641  render           | Fra: 141 | Rendering 75 / 128 samples
+01:49.079  render           | Fra: 141 | Rendering 100 / 128 samples
+01:49.516  render           | Fra: 141 | Rendering 125 / 128 samples
+01:49.563  render           | Fra: 141 | Rendering 128 / 128 samples
+01:49.688  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0141.jpg'
+01:49.688  render           | Time: 00:02.34 (Saving: 00:00.05)
+01:49.688  render           | Rendering frame 142
+01:49.688  render           | Start rendering: Scene, ViewLayer
+01:49.688  render           | Engine: EEVEE
+01:49.719  render           | Fra: 142 | Rendering 1 / 128 samples
+01:50.110  render           | Fra: 142 | Rendering 25 / 128 samples
+01:50.532  render           | Fra: 142 | Rendering 50 / 128 samples
+01:50.969  render           | Fra: 142 | Rendering 75 / 128 samples
+01:51.391  render           | Fra: 142 | Rendering 100 / 128 samples
+01:51.829  render           | Fra: 142 | Rendering 125 / 128 samples
+01:51.891  render           | Fra: 142 | Rendering 128 / 128 samples
+01:52.000  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0142.jpg'
+01:52.000  render           | Time: 00:02.31 (Saving: 00:00.05)
+01:52.000  render           | Rendering frame 143
+01:52.000  render           | Start rendering: Scene, ViewLayer
+01:52.000  render           | Engine: EEVEE
+01:52.032  render           | Fra: 143 | Rendering 1 / 128 samples
+01:52.422  render           | Fra: 143 | Rendering 25 / 128 samples
+01:52.860  render           | Fra: 143 | Rendering 50 / 128 samples
+01:53.297  render           | Fra: 143 | Rendering 75 / 128 samples
+01:53.735  render           | Fra: 143 | Rendering 100 / 128 samples
+01:54.188  render           | Fra: 143 | Rendering 125 / 128 samples
+01:54.235  render           | Fra: 143 | Rendering 128 / 128 samples
+01:54.360  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0143.jpg'
+01:54.360  render           | Time: 00:02.36 (Saving: 00:00.06)
+01:54.360  render           | Rendering frame 144
+01:54.360  render           | Start rendering: Scene, ViewLayer
+01:54.360  render           | Engine: EEVEE
+01:54.422  render           | Fra: 144 | Rendering 1 / 128 samples
+01:54.813  render           | Fra: 144 | Rendering 25 / 128 samples
+01:55.235  render           | Fra: 144 | Rendering 50 / 128 samples
+01:55.672  render           | Fra: 144 | Rendering 75 / 128 samples
+01:56.110  render           | Fra: 144 | Rendering 100 / 128 samples
+01:56.532  render           | Fra: 144 | Rendering 125 / 128 samples
+01:56.594  render           | Fra: 144 | Rendering 128 / 128 samples
+01:56.704  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0144.jpg'
+01:56.704  render           | Time: 00:02.34 (Saving: 00:00.05)
+01:56.704  render           | Rendering frame 145
+01:56.704  render           | Start rendering: Scene, ViewLayer
+01:56.704  render           | Engine: EEVEE
+01:56.766  render           | Fra: 145 | Rendering 1 / 128 samples
+01:57.125  render           | Fra: 145 | Rendering 25 / 128 samples
+01:57.579  render           | Fra: 145 | Rendering 50 / 128 samples
+01:58.016  render           | Fra: 145 | Rendering 75 / 128 samples
+01:58.438  render           | Fra: 145 | Rendering 100 / 128 samples
+01:58.891  render           | Fra: 145 | Rendering 125 / 128 samples
+01:58.938  render           | Fra: 145 | Rendering 128 / 128 samples
+01:59.047  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0145.jpg'
+01:59.047  render           | Time: 00:02.34 (Saving: 00:00.05)
+01:59.047  render           | Rendering frame 146
+01:59.047  render           | Start rendering: Scene, ViewLayer
+01:59.047  render           | Engine: EEVEE
+01:59.094  render           | Fra: 146 | Rendering 1 / 128 samples
+01:59.516  render           | Fra: 146 | Rendering 25 / 128 samples
+01:59.954  render           | Fra: 146 | Rendering 50 / 128 samples
+02:00.407  render           | Fra: 146 | Rendering 75 / 128 samples
+02:00.829  render           | Fra: 146 | Rendering 100 / 128 samples
+02:01.250  render           | Fra: 146 | Rendering 125 / 128 samples
+02:01.297  render           | Fra: 146 | Rendering 128 / 128 samples
+02:01.422  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0146.jpg'
+02:01.422  render           | Time: 00:02.36 (Saving: 00:00.05)
+02:01.422  render           | Rendering frame 147
+02:01.422  render           | Start rendering: Scene, ViewLayer
+02:01.422  render           | Engine: EEVEE
+02:01.469  render           | Fra: 147 | Rendering 1 / 128 samples
+02:01.844  render           | Fra: 147 | Rendering 25 / 128 samples
+02:02.297  render           | Fra: 147 | Rendering 50 / 128 samples
+02:02.735  render           | Fra: 147 | Rendering 75 / 128 samples
+02:03.172  render           | Fra: 147 | Rendering 100 / 128 samples
+02:03.594  render           | Fra: 147 | Rendering 125 / 128 samples
+02:03.641  render           | Fra: 147 | Rendering 128 / 128 samples
+02:03.766  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0147.jpg'
+02:03.766  render           | Time: 00:02.34 (Saving: 00:00.05)
+02:03.766  render           | Rendering frame 148
+02:03.766  render           | Start rendering: Scene, ViewLayer
+02:03.766  render           | Engine: EEVEE
+02:03.813  render           | Fra: 148 | Rendering 1 / 128 samples
+02:04.235  render           | Fra: 148 | Rendering 25 / 128 samples
+02:04.672  render           | Fra: 148 | Rendering 50 / 128 samples
+02:05.094  render           | Fra: 148 | Rendering 75 / 128 samples
+02:05.547  render           | Fra: 148 | Rendering 100 / 128 samples
+02:05.985  render           | Fra: 148 | Rendering 125 / 128 samples
+02:06.032  render           | Fra: 148 | Rendering 128 / 128 samples
+02:06.235  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0148.jpg'
+02:06.235  render           | Time: 00:02.45 (Saving: 00:00.13)
+02:06.235  render           | Rendering frame 149
+02:06.235  render           | Start rendering: Scene, ViewLayer
+02:06.235  render           | Engine: EEVEE
+02:06.329  render           | Fra: 149 | Rendering 1 / 128 samples
+02:06.813  render           | Fra: 149 | Rendering 25 / 128 samples
+02:07.235  render           | Fra: 149 | Rendering 50 / 128 samples
+02:07.657  render           | Fra: 149 | Rendering 75 / 128 samples
+02:08.110  render           | Fra: 149 | Rendering 100 / 128 samples
+02:08.547  render           | Fra: 149 | Rendering 125 / 128 samples
+02:08.594  render           | Fra: 149 | Rendering 128 / 128 samples
+02:08.750  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0149.jpg'
+02:08.750  render           | Time: 00:02.52 (Saving: 00:00.08)
+02:08.750  render           | Rendering frame 150
+02:08.750  render           | Start rendering: Scene, ViewLayer
+02:08.750  render           | Engine: EEVEE
+02:08.813  render           | Fra: 150 | Rendering 1 / 128 samples
+02:09.188  render           | Fra: 150 | Rendering 25 / 128 samples
+02:09.625  render           | Fra: 150 | Rendering 50 / 128 samples
+02:10.047  render           | Fra: 150 | Rendering 75 / 128 samples
+02:10.500  render           | Fra: 150 | Rendering 100 / 128 samples
+02:10.922  render           | Fra: 150 | Rendering 125 / 128 samples
+02:10.969  render           | Fra: 150 | Rendering 128 / 128 samples
+02:11.079  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0150.jpg'
+02:11.079  render           | Time: 00:02.33 (Saving: 00:00.05)
+02:11.079  render           | Rendering frame 151
+02:11.079  render           | Start rendering: Scene, ViewLayer
+02:11.079  render           | Engine: EEVEE
+02:11.141  render           | Fra: 151 | Rendering 1 / 128 samples
+02:11.516  render           | Fra: 151 | Rendering 25 / 128 samples
+02:11.938  render           | Fra: 151 | Rendering 50 / 128 samples
+02:12.391  render           | Fra: 151 | Rendering 75 / 128 samples
+02:12.829  render           | Fra: 151 | Rendering 100 / 128 samples
+02:13.266  render           | Fra: 151 | Rendering 125 / 128 samples
+02:13.329  render           | Fra: 151 | Rendering 128 / 128 samples
+02:13.422  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0151.jpg'
+02:13.422  render           | Time: 00:02.34 (Saving: 00:00.05)
+02:13.422  render           | Rendering frame 152
+02:13.422  render           | Start rendering: Scene, ViewLayer
+02:13.422  render           | Engine: EEVEE
+02:13.485  render           | Fra: 152 | Rendering 1 / 128 samples
+02:13.860  render           | Fra: 152 | Rendering 25 / 128 samples
+02:14.454  render           | Fra: 152 | Rendering 50 / 128 samples
+02:14.829  render           | Fra: 152 | Rendering 75 / 128 samples
+02:15.266  render           | Fra: 152 | Rendering 100 / 128 samples
+02:15.688  render           | Fra: 152 | Rendering 125 / 128 samples
+02:15.750  render           | Fra: 152 | Rendering 128 / 128 samples
+02:15.860  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0152.jpg'
+02:15.860  render           | Time: 00:02.43 (Saving: 00:00.05)
+02:15.860  render           | Rendering frame 153
+02:15.860  render           | Start rendering: Scene, ViewLayer
+02:15.860  render           | Engine: EEVEE
+02:15.922  render           | Fra: 153 | Rendering 1 / 128 samples
+02:16.313  render           | Fra: 153 | Rendering 25 / 128 samples
+02:16.735  render           | Fra: 153 | Rendering 50 / 128 samples
+02:17.157  render           | Fra: 153 | Rendering 75 / 128 samples
+02:17.579  render           | Fra: 153 | Rendering 100 / 128 samples
+02:18.016  render           | Fra: 153 | Rendering 125 / 128 samples
+02:18.079  render           | Fra: 153 | Rendering 128 / 128 samples
+02:18.250  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0153.jpg'
+02:18.250  render           | Time: 00:02.38 (Saving: 00:00.11)
+02:18.250  render           | Rendering frame 154
+02:18.250  render           | Start rendering: Scene, ViewLayer
+02:18.250  render           | Engine: EEVEE
+02:18.329  render           | Fra: 154 | Rendering 1 / 128 samples
+02:18.907  render           | Fra: 154 | Rendering 25 / 128 samples
+02:19.329  render           | Fra: 154 | Rendering 50 / 128 samples
+02:19.766  render           | Fra: 154 | Rendering 75 / 128 samples
+02:20.204  render           | Fra: 154 | Rendering 100 / 128 samples
+02:20.641  render           | Fra: 154 | Rendering 125 / 128 samples
+02:20.688  render           | Fra: 154 | Rendering 128 / 128 samples
+02:20.829  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0154.jpg'
+02:20.829  render           | Time: 00:02.56 (Saving: 00:00.06)
+02:20.829  render           | Rendering frame 155
+02:20.829  render           | Start rendering: Scene, ViewLayer
+02:20.829  render           | Engine: EEVEE
+02:20.875  render           | Fra: 155 | Rendering 1 / 128 samples
+02:21.266  render           | Fra: 155 | Rendering 25 / 128 samples
+02:21.704  render           | Fra: 155 | Rendering 50 / 128 samples
+02:22.141  render           | Fra: 155 | Rendering 75 / 128 samples
+02:22.563  render           | Fra: 155 | Rendering 100 / 128 samples
+02:23.000  render           | Fra: 155 | Rendering 125 / 128 samples
+02:23.047  render           | Fra: 155 | Rendering 128 / 128 samples
+02:23.172  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0155.jpg'
+02:23.172  render           | Time: 00:02.36 (Saving: 00:00.06)
+02:23.172  render           | Rendering frame 156
+02:23.172  render           | Start rendering: Scene, ViewLayer
+02:23.172  render           | Engine: EEVEE
+02:23.219  render           | Fra: 156 | Rendering 1 / 128 samples
+02:23.610  render           | Fra: 156 | Rendering 25 / 128 samples
+02:24.047  render           | Fra: 156 | Rendering 50 / 128 samples
+02:24.485  render           | Fra: 156 | Rendering 75 / 128 samples
+02:24.907  render           | Fra: 156 | Rendering 100 / 128 samples
+02:25.360  render           | Fra: 156 | Rendering 125 / 128 samples
+02:25.407  render           | Fra: 156 | Rendering 128 / 128 samples
+02:25.532  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0156.jpg'
+02:25.532  render           | Time: 00:02.34 (Saving: 00:00.06)
+02:25.532  render           | Rendering frame 157
+02:25.532  render           | Start rendering: Scene, ViewLayer
+02:25.532  render           | Engine: EEVEE
+02:25.579  render           | Fra: 157 | Rendering 1 / 128 samples
+02:25.969  render           | Fra: 157 | Rendering 25 / 128 samples
+02:26.407  render           | Fra: 157 | Rendering 50 / 128 samples
+02:26.844  render           | Fra: 157 | Rendering 75 / 128 samples
+02:27.282  render           | Fra: 157 | Rendering 100 / 128 samples
+02:27.735  render           | Fra: 157 | Rendering 125 / 128 samples
+02:27.782  render           | Fra: 157 | Rendering 128 / 128 samples
+02:27.891  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0157.jpg'
+02:27.891  render           | Time: 00:02.37 (Saving: 00:00.05)
+02:27.891  render           | Rendering frame 158
+02:27.891  render           | Start rendering: Scene, ViewLayer
+02:27.891  render           | Engine: EEVEE
+02:27.938  render           | Fra: 158 | Rendering 1 / 128 samples
+02:28.313  render           | Fra: 158 | Rendering 25 / 128 samples
+02:28.750  render           | Fra: 158 | Rendering 50 / 128 samples
+02:29.188  render           | Fra: 158 | Rendering 75 / 128 samples
+02:29.625  render           | Fra: 158 | Rendering 100 / 128 samples
+02:30.063  render           | Fra: 158 | Rendering 125 / 128 samples
+02:30.125  render           | Fra: 158 | Rendering 128 / 128 samples
+02:30.266  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0158.jpg'
+02:30.266  render           | Time: 00:02.37 (Saving: 00:00.09)
+02:30.266  render           | Rendering frame 159
+02:30.266  render           | Start rendering: Scene, ViewLayer
+02:30.266  render           | Engine: EEVEE
+02:30.344  render           | Fra: 159 | Rendering 1 / 128 samples
+02:30.766  render           | Fra: 159 | Rendering 25 / 128 samples
+02:31.204  render           | Fra: 159 | Rendering 50 / 128 samples
+02:31.625  render           | Fra: 159 | Rendering 75 / 128 samples
+02:32.063  render           | Fra: 159 | Rendering 100 / 128 samples
+02:32.516  render           | Fra: 159 | Rendering 125 / 128 samples
+02:32.563  render           | Fra: 159 | Rendering 128 / 128 samples
+02:32.688  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0159.jpg'
+02:32.688  render           | Time: 00:02.41 (Saving: 00:00.06)
+02:32.688  render           | Rendering frame 160
+02:32.688  render           | Start rendering: Scene, ViewLayer
+02:32.688  render           | Engine: EEVEE
+02:32.735  render           | Fra: 160 | Rendering 1 / 128 samples
+02:33.125  render           | Fra: 160 | Rendering 25 / 128 samples
+02:33.563  render           | Fra: 160 | Rendering 50 / 128 samples
+02:33.985  render           | Fra: 160 | Rendering 75 / 128 samples
+02:34.422  render           | Fra: 160 | Rendering 100 / 128 samples
+02:34.860  render           | Fra: 160 | Rendering 125 / 128 samples
+02:34.922  render           | Fra: 160 | Rendering 128 / 128 samples
+02:35.047  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0160.jpg'
+02:35.047  render           | Time: 00:02.35 (Saving: 00:00.05)
+02:35.047  render           | Rendering frame 161
+02:35.047  render           | Start rendering: Scene, ViewLayer
+02:35.047  render           | Engine: EEVEE
+02:35.094  render           | Fra: 161 | Rendering 1 / 128 samples
+02:35.469  render           | Fra: 161 | Rendering 25 / 128 samples
+02:35.922  render           | Fra: 161 | Rendering 50 / 128 samples
+02:36.344  render           | Fra: 161 | Rendering 75 / 128 samples
+02:36.782  render           | Fra: 161 | Rendering 100 / 128 samples
+02:37.219  render           | Fra: 161 | Rendering 125 / 128 samples
+02:37.266  render           | Fra: 161 | Rendering 128 / 128 samples
+02:37.422  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0161.jpg'
+02:37.422  render           | Time: 00:02.38 (Saving: 00:00.07)
+02:37.422  render           | Rendering frame 162
+02:37.422  render           | Start rendering: Scene, ViewLayer
+02:37.422  render           | Engine: EEVEE
+02:37.485  render           | Fra: 162 | Rendering 1 / 128 samples
+02:37.875  render           | Fra: 162 | Rendering 25 / 128 samples
+02:38.282  render           | Fra: 162 | Rendering 50 / 128 samples
+02:38.735  render           | Fra: 162 | Rendering 75 / 128 samples
+02:39.157  render           | Fra: 162 | Rendering 100 / 128 samples
+02:39.594  render           | Fra: 162 | Rendering 125 / 128 samples
+02:39.657  render           | Fra: 162 | Rendering 128 / 128 samples
+02:39.766  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0162.jpg'
+02:39.766  render           | Time: 00:02.34 (Saving: 00:00.05)
+02:39.766  render           | Rendering frame 163
+02:39.766  render           | Start rendering: Scene, ViewLayer
+02:39.766  render           | Engine: EEVEE
+02:39.829  render           | Fra: 163 | Rendering 1 / 128 samples
+02:40.204  render           | Fra: 163 | Rendering 25 / 128 samples
+02:40.641  render           | Fra: 163 | Rendering 50 / 128 samples
+02:41.079  render           | Fra: 163 | Rendering 75 / 128 samples
+02:41.516  render           | Fra: 163 | Rendering 100 / 128 samples
+02:41.954  render           | Fra: 163 | Rendering 125 / 128 samples
+02:42.000  render           | Fra: 163 | Rendering 128 / 128 samples
+02:42.110  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0163.jpg'
+02:42.110  render           | Time: 00:02.35 (Saving: 00:00.05)
+02:42.110  render           | Rendering frame 164
+02:42.110  render           | Start rendering: Scene, ViewLayer
+02:42.110  render           | Engine: EEVEE
+02:42.172  render           | Fra: 164 | Rendering 1 / 128 samples
+02:42.563  render           | Fra: 164 | Rendering 25 / 128 samples
+02:43.000  render           | Fra: 164 | Rendering 50 / 128 samples
+02:43.438  render           | Fra: 164 | Rendering 75 / 128 samples
+02:43.875  render           | Fra: 164 | Rendering 100 / 128 samples
+02:44.313  render           | Fra: 164 | Rendering 125 / 128 samples
+02:44.360  render           | Fra: 164 | Rendering 128 / 128 samples
+02:44.485  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0164.jpg'
+02:44.485  render           | Time: 00:02.36 (Saving: 00:00.05)
+02:44.485  render           | Rendering frame 165
+02:44.485  render           | Start rendering: Scene, ViewLayer
+02:44.485  render           | Engine: EEVEE
+02:44.547  render           | Fra: 165 | Rendering 1 / 128 samples
+02:44.938  render           | Fra: 165 | Rendering 25 / 128 samples
+02:45.360  render           | Fra: 165 | Rendering 50 / 128 samples
+02:45.797  render           | Fra: 165 | Rendering 75 / 128 samples
+02:46.235  render           | Fra: 165 | Rendering 100 / 128 samples
+02:46.657  render           | Fra: 165 | Rendering 125 / 128 samples
+02:46.719  render           | Fra: 165 | Rendering 128 / 128 samples
+02:46.829  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0165.jpg'
+02:46.829  render           | Time: 00:02.34 (Saving: 00:00.05)
+02:46.829  render           | Rendering frame 166
+02:46.829  render           | Start rendering: Scene, ViewLayer
+02:46.829  render           | Engine: EEVEE
+02:46.875  render           | Fra: 166 | Rendering 1 / 128 samples
+02:47.266  render           | Fra: 166 | Rendering 25 / 128 samples
+02:47.688  render           | Fra: 166 | Rendering 50 / 128 samples
+02:48.141  render           | Fra: 166 | Rendering 75 / 128 samples
+02:48.579  render           | Fra: 166 | Rendering 100 / 128 samples
+02:49.000  render           | Fra: 166 | Rendering 125 / 128 samples
+02:49.047  render           | Fra: 166 | Rendering 128 / 128 samples
+02:49.172  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0166.jpg'
+02:49.172  render           | Time: 00:02.34 (Saving: 00:00.05)
+02:49.172  render           | Rendering frame 167
+02:49.172  render           | Start rendering: Scene, ViewLayer
+02:49.172  render           | Engine: EEVEE
+02:49.219  render           | Fra: 167 | Rendering 1 / 128 samples
+02:49.625  render           | Fra: 167 | Rendering 25 / 128 samples
+02:50.063  render           | Fra: 167 | Rendering 50 / 128 samples
+02:50.500  render           | Fra: 167 | Rendering 75 / 128 samples
+02:50.922  render           | Fra: 167 | Rendering 100 / 128 samples
+02:51.375  render           | Fra: 167 | Rendering 125 / 128 samples
+02:51.422  render           | Fra: 167 | Rendering 128 / 128 samples
+02:51.532  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0167.jpg'
+02:51.532  render           | Time: 00:02.36 (Saving: 00:00.05)
+02:51.532  render           | Rendering frame 168
+02:51.532  render           | Start rendering: Scene, ViewLayer
+02:51.532  render           | Engine: EEVEE
+02:51.579  render           | Fra: 168 | Rendering 1 / 128 samples
+02:51.969  render           | Fra: 168 | Rendering 25 / 128 samples
+02:52.391  render           | Fra: 168 | Rendering 50 / 128 samples
+02:52.829  render           | Fra: 168 | Rendering 75 / 128 samples
+02:53.250  render           | Fra: 168 | Rendering 100 / 128 samples
+02:53.688  render           | Fra: 168 | Rendering 125 / 128 samples
+02:53.735  render           | Fra: 168 | Rendering 128 / 128 samples
+02:53.860  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0168.jpg'
+02:53.860  render           | Time: 00:02.31 (Saving: 00:00.05)
+02:53.860  render           | Rendering frame 169
+02:53.860  render           | Start rendering: Scene, ViewLayer
+02:53.860  render           | Engine: EEVEE
+02:53.907  render           | Fra: 169 | Rendering 1 / 128 samples
+02:54.266  render           | Fra: 169 | Rendering 25 / 128 samples
+02:54.719  render           | Fra: 169 | Rendering 50 / 128 samples
+02:55.141  render           | Fra: 169 | Rendering 75 / 128 samples
+02:55.594  render           | Fra: 169 | Rendering 100 / 128 samples
+02:56.016  render           | Fra: 169 | Rendering 125 / 128 samples
+02:56.063  render           | Fra: 169 | Rendering 128 / 128 samples
+02:56.188  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0169.jpg'
+02:56.188  render           | Time: 00:02.32 (Saving: 00:00.05)
+02:56.188  render           | Rendering frame 170
+02:56.188  render           | Start rendering: Scene, ViewLayer
+02:56.188  render           | Engine: EEVEE
+02:56.219  render           | Fra: 170 | Rendering 1 / 128 samples
+02:56.610  render           | Fra: 170 | Rendering 25 / 128 samples
+02:57.047  render           | Fra: 170 | Rendering 50 / 128 samples
+02:57.469  render           | Fra: 170 | Rendering 75 / 128 samples
+02:57.922  render           | Fra: 170 | Rendering 100 / 128 samples
+02:58.360  render           | Fra: 170 | Rendering 125 / 128 samples
+02:58.407  render           | Fra: 170 | Rendering 128 / 128 samples
+02:58.532  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0170.jpg'
+02:58.532  render           | Time: 00:02.34 (Saving: 00:00.05)
+02:58.532  render           | Rendering frame 171
+02:58.532  render           | Start rendering: Scene, ViewLayer
+02:58.532  render           | Engine: EEVEE
+02:58.579  render           | Fra: 171 | Rendering 1 / 128 samples
+02:58.954  render           | Fra: 171 | Rendering 25 / 128 samples
+02:59.375  render           | Fra: 171 | Rendering 50 / 128 samples
+02:59.813  render           | Fra: 171 | Rendering 75 / 128 samples
+03:00.235  render           | Fra: 171 | Rendering 100 / 128 samples
+03:00.672  render           | Fra: 171 | Rendering 125 / 128 samples
+03:00.719  render           | Fra: 171 | Rendering 128 / 128 samples
+03:00.829  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0171.jpg'
+03:00.829  render           | Time: 00:02.30 (Saving: 00:00.05)
+03:00.829  render           | Rendering frame 172
+03:00.829  render           | Start rendering: Scene, ViewLayer
+03:00.829  render           | Engine: EEVEE
+03:00.875  render           | Fra: 172 | Rendering 1 / 128 samples
+03:01.250  render           | Fra: 172 | Rendering 25 / 128 samples
+03:01.672  render           | Fra: 172 | Rendering 50 / 128 samples
+03:02.125  render           | Fra: 172 | Rendering 75 / 128 samples
+03:02.532  render           | Fra: 172 | Rendering 100 / 128 samples
+03:02.969  render           | Fra: 172 | Rendering 125 / 128 samples
+03:03.016  render           | Fra: 172 | Rendering 128 / 128 samples
+03:03.141  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0172.jpg'
+03:03.141  render           | Time: 00:02.30 (Saving: 00:00.05)
+03:03.141  render           | Rendering frame 173
+03:03.141  render           | Start rendering: Scene, ViewLayer
+03:03.141  render           | Engine: EEVEE
+03:03.188  render           | Fra: 173 | Rendering 1 / 128 samples
+03:03.563  render           | Fra: 173 | Rendering 25 / 128 samples
+03:03.985  render           | Fra: 173 | Rendering 50 / 128 samples
+03:04.422  render           | Fra: 173 | Rendering 75 / 128 samples
+03:04.844  render           | Fra: 173 | Rendering 100 / 128 samples
+03:05.266  render           | Fra: 173 | Rendering 125 / 128 samples
+03:05.329  render           | Fra: 173 | Rendering 128 / 128 samples
+03:05.438  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0173.jpg'
+03:05.438  render           | Time: 00:02.30 (Saving: 00:00.05)
+03:05.438  render           | Rendering frame 174
+03:05.438  render           | Start rendering: Scene, ViewLayer
+03:05.438  render           | Engine: EEVEE
+03:05.485  render           | Fra: 174 | Rendering 1 / 128 samples
+03:05.860  render           | Fra: 174 | Rendering 25 / 128 samples
+03:06.313  render           | Fra: 174 | Rendering 50 / 128 samples
+03:06.735  render           | Fra: 174 | Rendering 75 / 128 samples
+03:07.172  render           | Fra: 174 | Rendering 100 / 128 samples
+03:07.610  render           | Fra: 174 | Rendering 125 / 128 samples
+03:07.657  render           | Fra: 174 | Rendering 128 / 128 samples
+03:07.782  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0174.jpg'
+03:07.782  render           | Time: 00:02.34 (Saving: 00:00.06)
+03:07.782  render           | Rendering frame 175
+03:07.782  render           | Start rendering: Scene, ViewLayer
+03:07.782  render           | Engine: EEVEE
+03:07.813  render           | Fra: 175 | Rendering 1 / 128 samples
+03:08.204  render           | Fra: 175 | Rendering 25 / 128 samples
+03:08.625  render           | Fra: 175 | Rendering 50 / 128 samples
+03:09.063  render           | Fra: 175 | Rendering 75 / 128 samples
+03:09.500  render           | Fra: 175 | Rendering 100 / 128 samples
+03:09.922  render           | Fra: 175 | Rendering 125 / 128 samples
+03:09.985  render           | Fra: 175 | Rendering 128 / 128 samples
+03:10.094  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0175.jpg'
+03:10.094  render           | Time: 00:02.31 (Saving: 00:00.06)
+03:10.094  render           | Rendering frame 176
+03:10.094  render           | Start rendering: Scene, ViewLayer
+03:10.094  render           | Engine: EEVEE
+03:10.141  render           | Fra: 176 | Rendering 1 / 128 samples
+03:10.532  render           | Fra: 176 | Rendering 25 / 128 samples
+03:10.969  render           | Fra: 176 | Rendering 50 / 128 samples
+03:11.391  render           | Fra: 176 | Rendering 75 / 128 samples
+03:11.844  render           | Fra: 176 | Rendering 100 / 128 samples
+03:12.266  render           | Fra: 176 | Rendering 125 / 128 samples
+03:12.313  render           | Fra: 176 | Rendering 128 / 128 samples
+03:12.438  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0176.jpg'
+03:12.438  render           | Time: 00:02.33 (Saving: 00:00.05)
+03:12.438  render           | Rendering frame 177
+03:12.438  render           | Start rendering: Scene, ViewLayer
+03:12.438  render           | Engine: EEVEE
+03:12.485  render           | Fra: 177 | Rendering 1 / 128 samples
+03:12.875  render           | Fra: 177 | Rendering 25 / 128 samples
+03:13.297  render           | Fra: 177 | Rendering 50 / 128 samples
+03:13.735  render           | Fra: 177 | Rendering 75 / 128 samples
+03:14.172  render           | Fra: 177 | Rendering 100 / 128 samples
+03:14.594  render           | Fra: 177 | Rendering 125 / 128 samples
+03:14.641  render           | Fra: 177 | Rendering 128 / 128 samples
+03:14.766  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0177.jpg'
+03:14.766  render           | Time: 00:02.32 (Saving: 00:00.05)
+03:14.766  render           | Rendering frame 178
+03:14.766  render           | Start rendering: Scene, ViewLayer
+03:14.766  render           | Engine: EEVEE
+03:14.813  render           | Fra: 178 | Rendering 1 / 128 samples
+03:15.219  render           | Fra: 178 | Rendering 25 / 128 samples
+03:15.657  render           | Fra: 178 | Rendering 50 / 128 samples
+03:16.079  render           | Fra: 178 | Rendering 75 / 128 samples
+03:16.516  render           | Fra: 178 | Rendering 100 / 128 samples
+03:16.938  render           | Fra: 178 | Rendering 125 / 128 samples
+03:16.985  render           | Fra: 178 | Rendering 128 / 128 samples
+03:17.094  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0178.jpg'
+03:17.094  render           | Time: 00:02.34 (Saving: 00:00.05)
+03:17.094  render           | Rendering frame 179
+03:17.094  render           | Start rendering: Scene, ViewLayer
+03:17.094  render           | Engine: EEVEE
+03:17.141  render           | Fra: 179 | Rendering 1 / 128 samples
+03:17.532  render           | Fra: 179 | Rendering 25 / 128 samples
+03:17.969  render           | Fra: 179 | Rendering 50 / 128 samples
+03:18.391  render           | Fra: 179 | Rendering 75 / 128 samples
+03:18.829  render           | Fra: 179 | Rendering 100 / 128 samples
+03:19.250  render           | Fra: 179 | Rendering 125 / 128 samples
+03:19.297  render           | Fra: 179 | Rendering 128 / 128 samples
+03:19.422  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0179.jpg'
+03:19.422  render           | Time: 00:02.31 (Saving: 00:00.05)
+03:19.422  render           | Rendering frame 180
+03:19.422  render           | Start rendering: Scene, ViewLayer
+03:19.422  render           | Engine: EEVEE
+03:19.454  render           | Fra: 180 | Rendering 1 / 128 samples
+03:19.844  render           | Fra: 180 | Rendering 25 / 128 samples
+03:20.266  render           | Fra: 180 | Rendering 50 / 128 samples
+03:20.719  render           | Fra: 180 | Rendering 75 / 128 samples
+03:21.157  render           | Fra: 180 | Rendering 100 / 128 samples
+03:21.579  render           | Fra: 180 | Rendering 125 / 128 samples
+03:21.625  render           | Fra: 180 | Rendering 128 / 128 samples
+03:21.750  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0180.jpg'
+03:21.750  render           | Time: 00:02.33 (Saving: 00:00.05)
+03:21.750  render           | Rendering frame 181
+03:21.750  render           | Start rendering: Scene, ViewLayer
+03:21.750  render           | Engine: EEVEE
+03:21.797  render           | Fra: 181 | Rendering 1 / 128 samples
+03:22.188  render           | Fra: 181 | Rendering 25 / 128 samples
+03:22.610  render           | Fra: 181 | Rendering 50 / 128 samples
+03:23.032  render           | Fra: 181 | Rendering 75 / 128 samples
+03:23.454  render           | Fra: 181 | Rendering 100 / 128 samples
+03:23.891  render           | Fra: 181 | Rendering 125 / 128 samples
+03:23.938  render           | Fra: 181 | Rendering 128 / 128 samples
+03:24.063  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0181.jpg'
+03:24.063  render           | Time: 00:02.30 (Saving: 00:00.05)
+03:24.063  render           | Rendering frame 182
+03:24.063  render           | Start rendering: Scene, ViewLayer
+03:24.063  render           | Engine: EEVEE
+03:24.110  render           | Fra: 182 | Rendering 1 / 128 samples
+03:24.500  render           | Fra: 182 | Rendering 25 / 128 samples
+03:24.922  render           | Fra: 182 | Rendering 50 / 128 samples
+03:25.360  render           | Fra: 182 | Rendering 75 / 128 samples
+03:25.797  render           | Fra: 182 | Rendering 100 / 128 samples
+03:26.235  render           | Fra: 182 | Rendering 125 / 128 samples
+03:26.297  render           | Fra: 182 | Rendering 128 / 128 samples
+03:26.407  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0182.jpg'
+03:26.407  render           | Time: 00:02.34 (Saving: 00:00.05)
+03:26.407  render           | Rendering frame 183
+03:26.407  render           | Start rendering: Scene, ViewLayer
+03:26.407  render           | Engine: EEVEE
+03:26.438  render           | Fra: 183 | Rendering 1 / 128 samples
+03:26.829  render           | Fra: 183 | Rendering 25 / 128 samples
+03:27.266  render           | Fra: 183 | Rendering 50 / 128 samples
+03:27.688  render           | Fra: 183 | Rendering 75 / 128 samples
+03:28.125  render           | Fra: 183 | Rendering 100 / 128 samples
+03:28.547  render           | Fra: 183 | Rendering 125 / 128 samples
+03:28.594  render           | Fra: 183 | Rendering 128 / 128 samples
+03:28.704  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0183.jpg'
+03:28.704  render           | Time: 00:02.30 (Saving: 00:00.05)
+03:28.704  render           | Rendering frame 184
+03:28.704  render           | Start rendering: Scene, ViewLayer
+03:28.704  render           | Engine: EEVEE
+03:28.766  render           | Fra: 184 | Rendering 1 / 128 samples
+03:29.141  render           | Fra: 184 | Rendering 25 / 128 samples
+03:29.563  render           | Fra: 184 | Rendering 50 / 128 samples
+03:30.000  render           | Fra: 184 | Rendering 75 / 128 samples
+03:30.422  render           | Fra: 184 | Rendering 100 / 128 samples
+03:30.875  render           | Fra: 184 | Rendering 125 / 128 samples
+03:30.922  render           | Fra: 184 | Rendering 128 / 128 samples
+03:31.047  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0184.jpg'
+03:31.047  render           | Time: 00:02.32 (Saving: 00:00.05)
+03:31.047  render           | Rendering frame 185
+03:31.047  render           | Start rendering: Scene, ViewLayer
+03:31.047  render           | Engine: EEVEE
+03:31.079  render           | Fra: 185 | Rendering 1 / 128 samples
+03:31.485  render           | Fra: 185 | Rendering 25 / 128 samples
+03:31.907  render           | Fra: 185 | Rendering 50 / 128 samples
+03:32.329  render           | Fra: 185 | Rendering 75 / 128 samples
+03:32.782  render           | Fra: 185 | Rendering 100 / 128 samples
+03:33.204  render           | Fra: 185 | Rendering 125 / 128 samples
+03:33.266  render           | Fra: 185 | Rendering 128 / 128 samples
+03:33.375  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0185.jpg'
+03:33.375  render           | Time: 00:02.33 (Saving: 00:00.05)
+03:33.375  render           | Rendering frame 186
+03:33.375  render           | Start rendering: Scene, ViewLayer
+03:33.375  render           | Engine: EEVEE
+03:33.407  render           | Fra: 186 | Rendering 1 / 128 samples
+03:33.813  render           | Fra: 186 | Rendering 25 / 128 samples
+03:34.235  render           | Fra: 186 | Rendering 50 / 128 samples
+03:34.672  render           | Fra: 186 | Rendering 75 / 128 samples
+03:35.110  render           | Fra: 186 | Rendering 100 / 128 samples
+03:35.547  render           | Fra: 186 | Rendering 125 / 128 samples
+03:35.594  render           | Fra: 186 | Rendering 128 / 128 samples
+03:35.704  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0186.jpg'
+03:35.704  render           | Time: 00:02.33 (Saving: 00:00.05)
+03:35.704  render           | Rendering frame 187
+03:35.704  render           | Start rendering: Scene, ViewLayer
+03:35.704  render           | Engine: EEVEE
+03:35.750  render           | Fra: 187 | Rendering 1 / 128 samples
+03:36.141  render           | Fra: 187 | Rendering 25 / 128 samples
+03:36.563  render           | Fra: 187 | Rendering 50 / 128 samples
+03:37.000  render           | Fra: 187 | Rendering 75 / 128 samples
+03:37.438  render           | Fra: 187 | Rendering 100 / 128 samples
+03:37.860  render           | Fra: 187 | Rendering 125 / 128 samples
+03:37.922  render           | Fra: 187 | Rendering 128 / 128 samples
+03:38.032  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0187.jpg'
+03:38.032  render           | Time: 00:02.32 (Saving: 00:00.05)
+03:38.032  render           | Rendering frame 188
+03:38.032  render           | Start rendering: Scene, ViewLayer
+03:38.032  render           | Engine: EEVEE
+03:38.079  render           | Fra: 188 | Rendering 1 / 128 samples
+03:38.469  render           | Fra: 188 | Rendering 25 / 128 samples
+03:38.891  render           | Fra: 188 | Rendering 50 / 128 samples
+03:39.329  render           | Fra: 188 | Rendering 75 / 128 samples
+03:39.766  render           | Fra: 188 | Rendering 100 / 128 samples
+03:40.188  render           | Fra: 188 | Rendering 125 / 128 samples
+03:40.235  render           | Fra: 188 | Rendering 128 / 128 samples
+03:40.360  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0188.jpg'
+03:40.360  render           | Time: 00:02.32 (Saving: 00:00.06)
+03:40.360  render           | Rendering frame 189
+03:40.360  render           | Start rendering: Scene, ViewLayer
+03:40.360  render           | Engine: EEVEE
+03:40.407  render           | Fra: 189 | Rendering 1 / 128 samples
+03:40.782  render           | Fra: 189 | Rendering 25 / 128 samples
+03:41.219  render           | Fra: 189 | Rendering 50 / 128 samples
+03:41.641  render           | Fra: 189 | Rendering 75 / 128 samples
+03:42.079  render           | Fra: 189 | Rendering 100 / 128 samples
+03:42.500  render           | Fra: 189 | Rendering 125 / 128 samples
+03:42.563  render           | Fra: 189 | Rendering 128 / 128 samples
+03:42.688  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0189.jpg'
+03:42.688  render           | Time: 00:02.31 (Saving: 00:00.05)
+03:42.688  render           | Rendering frame 190
+03:42.688  render           | Start rendering: Scene, ViewLayer
+03:42.688  render           | Engine: EEVEE
+03:42.719  render           | Fra: 190 | Rendering 1 / 128 samples
+03:43.110  render           | Fra: 190 | Rendering 25 / 128 samples
+03:43.532  render           | Fra: 190 | Rendering 50 / 128 samples
+03:43.954  render           | Fra: 190 | Rendering 75 / 128 samples
+03:44.375  render           | Fra: 190 | Rendering 100 / 128 samples
+03:44.797  render           | Fra: 190 | Rendering 125 / 128 samples
+03:44.844  render           | Fra: 190 | Rendering 128 / 128 samples
+03:44.954  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0190.jpg'
+03:44.954  render           | Time: 00:02.27 (Saving: 00:00.05)
+03:44.954  render           | Rendering frame 191
+03:44.954  render           | Start rendering: Scene, ViewLayer
+03:44.954  render           | Engine: EEVEE
+03:45.000  render           | Fra: 191 | Rendering 1 / 128 samples
+03:45.375  render           | Fra: 191 | Rendering 25 / 128 samples
+03:45.797  render           | Fra: 191 | Rendering 50 / 128 samples
+03:46.235  render           | Fra: 191 | Rendering 75 / 128 samples
+03:46.657  render           | Fra: 191 | Rendering 100 / 128 samples
+03:47.079  render           | Fra: 191 | Rendering 125 / 128 samples
+03:47.141  render           | Fra: 191 | Rendering 128 / 128 samples
+03:47.250  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0191.jpg'
+03:47.250  render           | Time: 00:02.28 (Saving: 00:00.05)
+03:47.250  render           | Rendering frame 192
+03:47.250  render           | Start rendering: Scene, ViewLayer
+03:47.250  render           | Engine: EEVEE
+03:47.282  render           | Fra: 192 | Rendering 1 / 128 samples
+03:47.672  render           | Fra: 192 | Rendering 25 / 128 samples
+03:48.094  render           | Fra: 192 | Rendering 50 / 128 samples
+03:48.532  render           | Fra: 192 | Rendering 75 / 128 samples
+03:48.954  render           | Fra: 192 | Rendering 100 / 128 samples
+03:49.375  render           | Fra: 192 | Rendering 125 / 128 samples
+03:49.438  render           | Fra: 192 | Rendering 128 / 128 samples
+03:49.547  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-counterweight-short\final-r3\frames\frame-0192.jpg'
+03:49.547  render           | Time: 00:02.30 (Saving: 00:00.05)
+
+Blender quit

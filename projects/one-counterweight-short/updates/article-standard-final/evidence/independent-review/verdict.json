@@ -1,0 +1,682 @@
+{
+  "review_date": "2026-11-29",
+  "reviewer": "Fresh independent visual reviewer",
+  "scope": "Exact delivered 12-second film, supplied actual images/inventory/rubric/references only; no source, builder account, tests, logs, history or earlier reviews read.",
+  "bindings": {
+    "packet_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\review-inputs.json",
+    "packet_sha256": "20d5a6c8c127158e656d9ffe3587e34c672aefe056bf80e31dc008efe4eec995",
+    "movie_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\film.mp4",
+    "movie_sha256": "c6544cfeb9b4f8495a13dc68bf72c2e29fd47e593ae7e41db6e8f0ddd83e4d69",
+    "native_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\scene.blend",
+    "native_sha256": "f3558616ca236c0cefb2e51a41f875a31672a60559db7306ca46bb119e92a125",
+    "inventory_sha256": "6f6d2ca74f26d93041b4700fca5b5fa6b54ae9589e140025d3e122cd143f6402",
+    "native_access": "hash bytes only"
+  },
+  "hash_verification": {
+    "files": 63,
+    "all_match": true,
+    "evidence": "hash-verification.json"
+  },
+  "observed_media": {
+    "duration_s": 12.0,
+    "fps": 24,
+    "frames": 288,
+    "size": [
+      1280,
+      720
+    ],
+    "video_codec": "h264",
+    "audio_stream": "AAC present; not perceptually assessed"
+  },
+  "unaided_story_record": "unaided-story.txt",
+  "unaided_story": "Three small penguins move outward one by one on a seesaw, reversing the balance and lifting the large penguin into the hanging bell; then they celebrate. Bell contact inferred visually, not heard.",
+  "inspection": {
+    "decoded_movie_frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288
+    ],
+    "all_frame_sheet_tile_size": [
+      480,
+      270
+    ],
+    "dense_interval": [
+      181,
+      228
+    ],
+    "dense_sheet_tile_size": [
+      640,
+      360
+    ],
+    "full_size_keys": [
+      1,
+      25,
+      39,
+      49,
+      73,
+      97,
+      121,
+      145,
+      162,
+      169,
+      181,
+      193,
+      204,
+      217,
+      228,
+      235,
+      241,
+      265,
+      288
+    ],
+    "neutral_views": 32,
+    "physical_family_views": 28,
+    "story_context_views": 4,
+    "references": [
+      "woodland RIGHT",
+      "pelican RIGHT",
+      "museum both panels with delivered RIGHT considered",
+      "storm actual decoded times 0-15s",
+      "volcano actual decoded times 0-6.291s"
+    ],
+    "playback": "Computer-use initialization failed once with invalid-directory helper error; no repeat. Frame-based inspection only.",
+    "listening": "None; no perceptual audio acceptance."
+  },
+  "scale": {
+    "0": "broken",
+    "1": "generic",
+    "2": "developing",
+    "3": "resolved below strongest comparable reference",
+    "4": "matches strongest comparable article example",
+    "5": "demonstrably exceeds it with located film/reference evidence"
+  },
+  "scoring_rule": "Five independent whole-film axes; no average, total or cross-axis cap. Construction appendix does not set film Form.",
+  "axes": [
+    {
+      "axis": "Identity",
+      "score": 4,
+      "film_evidence": [
+        "f1/0.000s: three scarf-coded chicks versus one large penguin, a seesaw and suspended bell on an icy miniature stage.",
+        "f25/1.000s: Captain gestures upward; f204/8.458s and f235/9.750s: counterweight lift becomes a bell/head gag and shared celebration.",
+        "f1-288: apricot sky, blue bodies, ivory patches, gold stars and red/teal/yellow accents remain consistent."
+      ],
+      "reference_evidence": [
+        "pelican.webp RIGHT: a bird operating a human-scale mechanism becomes a coherent carved collectible, especially the bill, swept wings, articulated legs and bicycle.",
+        "woodland.webp RIGHT: the pool, stump, ferns and salamander belong to one specific miniature ecosystem."
+      ],
+      "judgment": "The polar playground and cooperative bell gag give this work a describable character and match the coherent bird/mechanism conceit of the pelican.",
+      "remaining_gap": "No demonstrated exceedance: the three chicks share nearly the same face, torso and wing vocabulary; color and size do much of their differentiation. Their individual intentions remain restrained."
+    },
+    {
+      "axis": "Form",
+      "score": 3,
+      "film_evidence": [
+        "f1/0.000s and f193/8.000s: board, circular pivot, paired trestle legs and end stops explain the primary load path at 1280x720.",
+        "f25/1.000s, f97/4.000s and f235/9.750s: rounded head/body silhouettes and attached paddle wings are readable, but shoulder transitions and small terminal lobes have a blunt assembled quality.",
+        "f39/1.583s and f97/4.000s: wide foot stance and bobbing oval torso leave the support anatomy visually weak during movement.",
+        "f1, f162/6.708s and f235: large dark triangular ridge faces and narrow vertical ribs make the backdrop read as layered scenery more than consistently designed carved ice."
+      ],
+      "reference_evidence": [
+        "pelican.webp RIGHT: head-to-neck S-curve, ordered wing feather overlaps, leg articulations, handlebar contacts and crank/pedal relationships explain secondary form at the displayed size.",
+        "woodland.webp RIGHT: broken stump fibers and varied fern branching develop primary masses into specific, coherent secondary shapes."
+      ],
+      "judgment": "The film has resolved primary shapes and a readable mechanism, but its delivered silhouettes and secondary transitions do not match the refinement of the strongest comparable sculpture. This is a film-visible judgment, not a score inherited from the construction appendix.",
+      "remaining_gap": "More specific contour transitions, clearer moving foot/body support and cleaner ridge shapes would be needed for 4; 5 requires located evidence beyond the strongest reference."
+    },
+    {
+      "axis": "Composition",
+      "score": 4,
+      "film_evidence": [
+        "f1/0.000s: opposing bird groups, centered pivot and bell above Captain establish the entire causal diagram in one frame.",
+        "f97/4.000s and f169/7.000s: leftward travel remains visible with clear spacing and a quiet central gap; no camera cut is needed to explain leverage.",
+        "f193-204/8.000-8.458s: the board passes through level and reverses its diagonal without cropping any performer or the bell.",
+        "f235/9.750s and f288/11.958s: final up-right board and spread-wing Captain preserve a readable resolved pose."
+      ],
+      "reference_evidence": [
+        "woodland.webp RIGHT: quiet dark pool balances the tall broken stump and broad fern fan while small creatures remain locatable.",
+        "pelican.webp RIGHT: uncluttered background and entire plinth/bicycle silhouette keep the bird and mechanism legible.",
+        "museum-gallery.webp RIGHT: roof repetitions, floor lines and central suspended object create a clear depth hierarchy."
+      ],
+      "judgment": "The locked wide frame guides the viewer from counterweights through fulcrum to payoff with clarity comparable to the references. It earns 4 on its own spatial merits.",
+      "remaining_gap": "No demonstrated exceedance: ridge diagonals occasionally run directly behind heads/wings, and the stage has less refined depth separation than the museum or woodland."
+    },
+    {
+      "axis": "Surface and light",
+      "score": 3,
+      "film_evidence": [
+        "f1/0.000s and f25/1.000s: broad blue-body highlights, ivory face patches, warm plank and pale bell support a consistent miniature finish; foot and trestle shadows ground the action.",
+        "f97/4.000s and f204/8.458s: the body shading stays rounded and the board edge binding remains distinct.",
+        "f1, f162/6.708s and f235/9.750s: speckled dark ridge triangles contrast abruptly with the clean ivory snow strips; bib/scarf edges and small decorative marks are less controlled than the large color masses."
+      ],
+      "reference_evidence": [
+        "woodland.webp RIGHT: rough stump fibers, soft crevice moss, shiny mushroom caps, wet stone and dark water produce distinct material scales and locally appropriate marks.",
+        "pelican.webp RIGHT: carved feather/tool marks follow the forms; warm wooden plinth, pale feathers and thin metallic fittings have differentiated response.",
+        "museum-gallery.webp RIGHT: reflected warm sunlight provides coherent scale and material separation.",
+        "storm-to-sunrise-v2.webp f120/12.000s: visible rectangular sky patches are a defect of that supplied reference, not a reason to lower the comparison standard to the weakest asset."
+      ],
+      "judgment": "The palette and broad illumination are coherent, but local finish and surface-directed detail fall below the strongest comparable article examples. This does not require copying their materials or density.",
+      "remaining_gap": "Resolve the rough dark ridge transitions and improve the intentional hierarchy of fine surface marks; prove more controlled material response within this toy world before claiming 4 or 5."
+    },
+    {
+      "axis": "Choreography",
+      "score": 4,
+      "film_evidence": [
+        "f1-32/0.000-1.292s: readable setup and Captain gesture.",
+        "f33-181/1.333-7.500s: the chicks travel left sequentially, making the changing lever arm legible.",
+        "Every f181-228/7.500-9.458s inspected at denser scale: the board rotates through level, raises Captain, and brings the crown to the clapper around f203-204/8.417-8.458s.",
+        "f205-210/8.500-8.708s: the clapper changes lateral position; f211-215/8.750-8.917s: Captain blinks; f217-235/9.000-9.750s: wings open into the payoff pose.",
+        "f235-288/9.750-11.958s: small wing changes continue during an extended ending hold."
+      ],
+      "reference_evidence": [
+        "storm-to-sunrise-v2.webp, decoded timestamps: calm at 0-1s; rougher waves, boat pitch, rain and lighthouse beam build around 2.5-8s; rain subsides and warm sky returns around 9.5-12s; residual image patches persist.",
+        "volcano-wide-v2.webp, decoded timestamps: quiet vent at 0-0.5s; emission evident by 1.0s; bright plume at 1.5-2.5s; gray cooling cloud at 3.0s; almost cleared at 3.5-4.0s; quiet through the 6.291s end."
+      ],
+      "judgment": "The setup, ordered effort, reversal, contact response and celebration form a coordinated event comparable in temporal coherence to the strongest animated references. A story adds value, but story alone does not earn 5.",
+      "remaining_gap": "The chicks move largely front-facing with repetitive bob/foot behavior, little differentiated anticipation and a long final hold. The contact is small and would benefit from a stronger visual response. No runtime playback or perceptual audio assessment was available."
+    }
+  ],
+  "all_five_target_met": false,
+  "stranger_questions": {
+    "What is it?": "A stylized miniature penguin counterweight comedy on a seesaw.",
+    "How is it built: what supports it and what joins to what?": "Visible board pivots on a capped axle between paired trestles on the ice shelf; feet meet the board; the bell hangs from a link on a braced mast. Neutral views clarify external assembly but not every hidden join or physical validity.",
+    "How is it used: what does a person or organism do with it?": "The three chicks shift their mass farther from the fulcrum, lowering their side and lifting Captain toward the bell. Flippers signal and balance. No human use is shown."
+  },
+  "construction_appendix": {
+    "scope": "Visual construction Form only, separate from film axes; seven physical families, story context is not an eighth asset.",
+    "families": [
+      {
+        "family": "Pip",
+        "construction_form_score": 3,
+        "named_inventory_entries": 38,
+        "views_inspected": [
+          "front",
+          "oblique",
+          "support-detail",
+          "underside"
+        ],
+        "evidence": "Four views show joined bill/face masses, shoulder paddles, a tail fan and two webbed feet; support-detail and underside reveal the rump and soles.",
+        "remaining_gaps": "Shoulder/body boundary is abrupt, terminal lobes read as added pieces and the belly-to-foot transition remains weak; the full concealed joins are not proved."
+      },
+      {
+        "family": "Dot",
+        "construction_form_score": 3,
+        "named_inventory_entries": 38,
+        "views_inspected": [
+          "front",
+          "oblique",
+          "support-detail",
+          "underside"
+        ],
+        "evidence": "Four views show a coherent oval bird, rooted bill, paired paddles, rump fan and foot soles.",
+        "remaining_gaps": "The shoulder outline and separate pointed end lobes remain coarse compared with the pelican; layered bib/scarf geometry has abrupt facets."
+      },
+      {
+        "family": "Kit",
+        "construction_form_score": 3,
+        "named_inventory_entries": 38,
+        "views_inspected": [
+          "front",
+          "oblique",
+          "support-detail",
+          "underside"
+        ],
+        "evidence": "Front/oblique establish the silhouette and face/bill, while support-detail/underside expose the tail root region and feet.",
+        "remaining_gaps": "The repeated paddle/tail assembly is legible but lacks the sculptural flow and controlled overlapping shapes of the strongest sculpture; concealed contacts remain unverified."
+      },
+      {
+        "family": "Captain",
+        "construction_form_score": 3,
+        "named_inventory_entries": 38,
+        "views_inspected": [
+          "front",
+          "oblique",
+          "support-detail",
+          "underside"
+        ],
+        "evidence": "Four isolated views show the same clear bird construction; story f235 additionally exposes the spread-wing pose.",
+        "remaining_gaps": "Paddle-to-body transitions and terminal lobes remain blunt. The isolated frame204 pose does not prove concealed contacts in every animated pose."
+      },
+      {
+        "family": "bell",
+        "construction_form_score": 4,
+        "named_inventory_entries": 26,
+        "views_inspected": [
+          "front",
+          "oblique",
+          "support-detail",
+          "underside"
+        ],
+        "evidence": "Front/oblique explain mast, cantilever, diagonal brace, suspension and bell; underside visibly shows a hollow bell, internal pivot/support, stem and clapper.",
+        "remaining_gaps": "The four small mast anchor pins are not individually readable, the crown/link area is partly clipped in support-detail, and hidden bearing engagement is unverified."
+      },
+      {
+        "family": "polar-stage",
+        "construction_form_score": 2,
+        "named_inventory_entries": 52,
+        "views_inspected": [
+          "front",
+          "oblique",
+          "support-detail",
+          "underside"
+        ],
+        "evidence": "All four views establish layered ridge volumes, snow cornices, front shelf, drift plates and a broad base/context surface.",
+        "remaining_gaps": "Support-detail shows long dark triangular/speckled ridge surfaces and sharp folds meeting clean strips; front/oblique show repeated shallow ribbed walls. These weaken continuity even as stylized scenery. Back faces, every fold/cap and support of every separated plate cannot be certified."
+      },
+      {
+        "family": "seesaw-retained",
+        "construction_form_score": 4,
+        "named_inventory_entries": 33,
+        "views_inspected": [
+          "front",
+          "oblique",
+          "support-detail",
+          "underside"
+        ],
+        "evidence": "Four views expose plank, edge strips, circular pivot/caps, paired triangulated trestles, end cushions and fixed stops; support-detail shows the connected trestle load path.",
+        "remaining_gaps": "Far-side axle retention and the deck-to-axle interface remain partly occluded; all sixteen named rivets are not individually resolved. These views do not prove load capacity or collision safety."
+      }
+    ],
+    "minimum": 2,
+    "weakest_three": [
+      "polar-stage",
+      "Pip",
+      "Dot"
+    ],
+    "tie_note": "Pip, Dot, Kit and Captain all score3; Pip/Dot are listed as two representatives of the tied bird families, not a unique strict ranking.",
+    "inventory_summary": {
+      "stage-context-sky-sun": {
+        "count": 2,
+        "types": {
+          "MESH": 2
+        }
+      },
+      "bell": {
+        "count": 26,
+        "types": {
+          "MESH": 25,
+          "EMPTY": 1
+        }
+      },
+      "Pip": {
+        "count": 38,
+        "types": {
+          "CURVE": 3,
+          "MESH": 29,
+          "EMPTY": 6
+        }
+      },
+      "Dot": {
+        "count": 38,
+        "types": {
+          "CURVE": 3,
+          "MESH": 29,
+          "EMPTY": 6
+        }
+      },
+      "Kit": {
+        "count": 38,
+        "types": {
+          "CURVE": 3,
+          "MESH": 29,
+          "EMPTY": 6
+        }
+      },
+      "Captain": {
+        "count": 38,
+        "types": {
+          "CURVE": 3,
+          "MESH": 29,
+          "EMPTY": 6
+        }
+      },
+      "seesaw-retained": {
+        "count": 33,
+        "types": {
+          "MESH": 32,
+          "EMPTY": 1
+        }
+      },
+      "nonphysical-camera-light": {
+        "count": 4,
+        "types": {
+          "LIGHT": 3,
+          "CAMERA": 1
+        }
+      },
+      "polar-stage": {
+        "count": 52,
+        "types": {
+          "MESH": 52
+        }
+      }
+    },
+    "inventory_total": 269,
+    "physical_family_entries": 263,
+    "physical_family_drawable_entries": 237,
+    "context_sky_sun_drawables": 2,
+    "empty_controllers": 26,
+    "camera_lights": 4,
+    "drawable_total": 239,
+    "coverage_reconciliation": "All seven physical families have four supplied views each, plus four story-camera context views. Names/parent relationships classify all269 inventory entries exactly once. A rendered family is not proof every named component is separately visible. Sky and sun are visible in film/story context but lack isolated neutral coverage; camera/lights/controllers have no independent physical form score.",
+    "missing_or_unverified_parts": [
+      "Bird brow curves and every layered face/bib/scarf element are not separately resolved in all neutral views.",
+      "Full concealed shoulder, tail-root and belly-to-foot attachments across motion remain unverified.",
+      "Bell anchor pins, all crown/clevis sides and concealed bearing engagement are not individually proved.",
+      "Seesaw far-side cap, concealed axle/deck interface and all sixteen rivets lack individual proof.",
+      "Polar-stage rear geometry, every snow-cap/fold connection and every separated plate support are unverified.",
+      "No native topology, manifoldness, structural strength, rig or all-scene collision certification is implied."
+    ]
+  },
+  "remaining_gaps": [
+    "Film Form and Surface and light are below the strongest comparable references.",
+    "Distinct character acting, gait/contact mechanics and final-hold timing have room to develop.",
+    "A successful frame-based visual judgment is not full audiovisual acceptance.",
+    "Inventory accounting is complete; per-component construction verification is incomplete.",
+    "Packet hashes bind the supplied diagnostics exactly; without source inspection they do not independently prove the diagnostics were generated from the bound native."
+  ],
+  "future_discussion": [
+    "How to give each chick a distinct movement intention through anticipation, gaze and a different recovery beat.",
+    "How to retain the geometric miniature style while replacing the dark ridge transitions with coherent carved planes.",
+    "How to make head/clapper contact readable without sound and sharpen the end hold.",
+    "Which concealed joins deserve isolated close-up views before any construction certification."
+  ],
+  "evidence_files": [
+    "hash-verification.json",
+    "inventory-reconciliation.json",
+    "reference-timing.json",
+    "unaided-story.txt",
+    "timeline-001-024.jpg through timeline-265-288.jpg",
+    "dense-181-192.jpg through dense-217-228.jpg",
+    "seven family neutral mosaics plus story-neutral.jpg",
+    "woodland-right.png",
+    "pelican-right.png",
+    "storm-to-sunrise-v2-timed.jpg",
+    "volcano-wide-v2-timed.jpg",
+    "bell-contact-detail.jpg"
+  ]
+}

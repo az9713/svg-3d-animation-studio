@@ -1,0 +1,10 @@
+{
+  "native": "source/FINAL-SCENE.blend",
+  "public_sha256": "4801252095dbcba5421c52f130bb83307f5613f482f37f4bd90c05a4a65f0522",
+  "evaluated_original_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "film": "film.mp4",
+  "film_sha256": "ded1a1514a7dc927c334efa442cf733e41f64fee756ecdc5caab28360e74c274",
+  "audio": "audio/final-mix.wav",
+  "equivalence_receipt": "receipts/public-native-equivalence.json",
+  "source_build_instructions": "Edition-specific source/ README, SOURCE, rebuild scripts and FINAL-CHANGELOG.md. Preserve original folder structure; use fresh output directories."
+}

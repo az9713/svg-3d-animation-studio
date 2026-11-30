@@ -1,0 +1,412 @@
+{
+  "native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+  "scope": "Current texture-free Workbench geometry and original-camera context, including uncropped actor views. No old source/native image is reused.",
+  "renders": [
+    {
+      "family": "ADA",
+      "view": "ada-family-front",
+      "frame": 378,
+      "path": "checks/r7-final/ada-family-front.png",
+      "sha256": "3d14f5764ec916e192019e4c95a65d352e76859fd17b81dd3098f25337f5bbd7"
+    },
+    {
+      "family": "ADA",
+      "view": "ada-family-side",
+      "frame": 378,
+      "path": "checks/r7-final/ada-family-side.png",
+      "sha256": "9a21c6fdfb72161c81e034c3dd9e42bd565344bf8306ffecbabbc9ba64df2b42"
+    },
+    {
+      "family": "ADA",
+      "view": "ada-family-rear",
+      "frame": 378,
+      "path": "checks/r7-final/ada-family-rear.png",
+      "sha256": "919294ede0f991536881395881d24f869f21da735620649b330e95e8bf9814f4"
+    },
+    {
+      "family": "ADA",
+      "view": "ada-family-three-quarter",
+      "frame": 378,
+      "path": "checks/r7-final/ada-family-three-quarter.png",
+      "sha256": "83d1e6e1b985806626908537916fc9d913da4eb61800516fd769c52dc7d8ef3f"
+    },
+    {
+      "family": "ADA",
+      "view": "ada-shoulder-join",
+      "frame": 378,
+      "path": "checks/r7-final/ada-shoulder-join.png",
+      "sha256": "ea64df1bb194b021c66dd7609cc915810a6cfdcc612f1d3e3c64423229957f45"
+    },
+    {
+      "family": "ADA",
+      "view": "ada-pelvis-join",
+      "frame": 378,
+      "path": "checks/r7-final/ada-pelvis-join.png",
+      "sha256": "ee6a4e2edf8b55dbd1906000d5ecf559f5f9bfc61279390651dc54f8924121d0"
+    },
+    {
+      "family": "JO",
+      "view": "jo-family-front",
+      "frame": 378,
+      "path": "checks/r7-final/jo-family-front.png",
+      "sha256": "7119af1fe43bec8884845aec405bd08b270f8cbfc4d1128eb8953aeb3fb493e7"
+    },
+    {
+      "family": "JO",
+      "view": "jo-family-side",
+      "frame": 378,
+      "path": "checks/r7-final/jo-family-side.png",
+      "sha256": "063f301c2a2a045f35814b744c47e31e182533414cd3907780cc45f77811597e"
+    },
+    {
+      "family": "JO",
+      "view": "jo-family-rear",
+      "frame": 378,
+      "path": "checks/r7-final/jo-family-rear.png",
+      "sha256": "a8440791d2827e5c65c2f17bb45d2b886824db02cf2654b760eca06d74e47631"
+    },
+    {
+      "family": "JO",
+      "view": "jo-family-three-quarter",
+      "frame": 378,
+      "path": "checks/r7-final/jo-family-three-quarter.png",
+      "sha256": "0b72cb6fd2541c81e5d025a8c264a87ca6bcaca186b1b9e6e23d1a8f0efe431e"
+    },
+    {
+      "family": "JO",
+      "view": "jo-shoulder-join",
+      "frame": 378,
+      "path": "checks/r7-final/jo-shoulder-join.png",
+      "sha256": "4ebd687b6cc9a0cd32b723892a6c9484798de6218533651ddf1ca8cda639835f"
+    },
+    {
+      "family": "JO",
+      "view": "jo-pelvis-join",
+      "frame": 378,
+      "path": "checks/r7-final/jo-pelvis-join.png",
+      "sha256": "4f0d0d9d585e46945cd472bb4ef18211a48055206fe0fa4b283d920de40194f6"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-306-front",
+      "frame": 306,
+      "path": "checks/r7-final/transfer-306-front.png",
+      "sha256": "7b188479cff255792b75880759a58f99e67a855d907bc24252444393dca4a556"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-306-side",
+      "frame": 306,
+      "path": "checks/r7-final/transfer-306-side.png",
+      "sha256": "61b4a1dff9ff57426232e5dcb0c6d7238067370fb1e5ce5c2261f905116806e7"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-306-rear",
+      "frame": 306,
+      "path": "checks/r7-final/transfer-306-rear.png",
+      "sha256": "5164a1567e57e8333301b1c3824921eab285447f35249e1988a305bbb9081009"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-316-front",
+      "frame": 316,
+      "path": "checks/r7-final/transfer-316-front.png",
+      "sha256": "f640a1b7d3040e649a8ab1b2b70cd1b19b4f94be4e06780ea2dc15c09c079252"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-316-side",
+      "frame": 316,
+      "path": "checks/r7-final/transfer-316-side.png",
+      "sha256": "105959b350b20334f10261df460591f404c7dc0a1356e48be4ab020d09f73767"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-316-rear",
+      "frame": 316,
+      "path": "checks/r7-final/transfer-316-rear.png",
+      "sha256": "ac9d0cf3a9c0877e7331b61882b041901082ce1f3b09ff221930d581fd755b2c"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-323-front",
+      "frame": 323,
+      "path": "checks/r7-final/transfer-323-front.png",
+      "sha256": "a4075e43111f9802635408659c1dcdce88a05822c9b88198f11dfa102956d9cf"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-323-side",
+      "frame": 323,
+      "path": "checks/r7-final/transfer-323-side.png",
+      "sha256": "d5b38c454019ee80cdd041c8ae7e174b9cf67f0b75eb0f21109760537413d7de"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-323-rear",
+      "frame": 323,
+      "path": "checks/r7-final/transfer-323-rear.png",
+      "sha256": "c66dfc40334132936eaee03511b86398265311618bcc615a271eea723226c991"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-330-front",
+      "frame": 330,
+      "path": "checks/r7-final/transfer-330-front.png",
+      "sha256": "cdbe2d255519c924679c76154fa5d45c2f55c5f8e877a2229882ee4d1bf513ac"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-330-side",
+      "frame": 330,
+      "path": "checks/r7-final/transfer-330-side.png",
+      "sha256": "63d7112e5cdbb75e7446ebce1f50161db95a1e60ce25bea2c9ea2b4c335843fc"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-330-rear",
+      "frame": 330,
+      "path": "checks/r7-final/transfer-330-rear.png",
+      "sha256": "d4b996fb666f942c2a2a84d3c5c9d0d8bc2ae7a3b8a510af4874dd1c26a7c756"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-337-front",
+      "frame": 337,
+      "path": "checks/r7-final/transfer-337-front.png",
+      "sha256": "95575f11851d22592fad7f319279e8a4cb3979b7203ebd54ee938226c7ee93bf"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-337-side",
+      "frame": 337,
+      "path": "checks/r7-final/transfer-337-side.png",
+      "sha256": "98c074a27d82d4a9c70d8a74a252cdf2c8b60ab0276d8bfb26904c05ed25fe3e"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-337-rear",
+      "frame": 337,
+      "path": "checks/r7-final/transfer-337-rear.png",
+      "sha256": "5b77cec29563d6c563518e8819a5f40900a046683d050beeb2fefdffcdc6fdf3"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-344-front",
+      "frame": 344,
+      "path": "checks/r7-final/transfer-344-front.png",
+      "sha256": "12094da19c42f3ef6ba5f0b42eb76e2d2341045c5fa771f622bc8533fec26d5e"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-344-side",
+      "frame": 344,
+      "path": "checks/r7-final/transfer-344-side.png",
+      "sha256": "54e46921cc4767da4cf3591ec0be2de5f5fe795e9202de75359b67afb27360a2"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-344-rear",
+      "frame": 344,
+      "path": "checks/r7-final/transfer-344-rear.png",
+      "sha256": "5145dba0c32352d9a7b9c2666ab58255371812c3ed7037e024448475b3d4630d"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-356-front",
+      "frame": 356,
+      "path": "checks/r7-final/transfer-356-front.png",
+      "sha256": "7987cc679f7273476708813eec81c824a491f6b86e89fa9ffe91d4386d712ca5"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-356-side",
+      "frame": 356,
+      "path": "checks/r7-final/transfer-356-side.png",
+      "sha256": "f330b76ea4c9a88b07e8a5657eb9ede8302106122a2e4ca4ad691b2d967e79b5"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "transfer-356-rear",
+      "frame": 356,
+      "path": "checks/r7-final/transfer-356-rear.png",
+      "sha256": "4117b643f8735a67bf03fad3adb4c1c797199414eb7b56ea9f78e0bc08ee0e34"
+    },
+    {
+      "family": "Ladder/deck",
+      "view": "ladder-join-detail",
+      "frame": 316,
+      "path": "checks/r7-final/ladder-join-detail.png",
+      "sha256": "020ee0b409dc45365d899ac087baf21ff6dbc06033978801050a945c35d075d4"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "story-024",
+      "frame": 24,
+      "path": "checks/r7-final/story-024.png",
+      "sha256": "fc2fd0c02171e14969b62f23cd7c66a44817f45f67c6325bd4f3cc96cb50f9ae"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "story-108",
+      "frame": 108,
+      "path": "checks/r7-final/story-108.png",
+      "sha256": "8b01a91f3000befc40ad76c2ba85e848a048840574e187a4daa10e2b9dfe8f83"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "story-154",
+      "frame": 154,
+      "path": "checks/r7-final/story-154.png",
+      "sha256": "a59b698835a8716f506861a7f0261511b990bf1f534b1dbe51d6dfa61c2500b6"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "story-223",
+      "frame": 223,
+      "path": "checks/r7-final/story-223.png",
+      "sha256": "c21a789018139352761686d6b97bdd0c6819292215399e18030de971595ec66b"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "story-254",
+      "frame": 254,
+      "path": "checks/r7-final/story-254.png",
+      "sha256": "0f13a5ed1576037f9a3c95a82d2fcfeac4fc0a087bebf3823057b653b8c64f48"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "story-316",
+      "frame": 316,
+      "path": "checks/r7-final/story-316.png",
+      "sha256": "1270d315eb616e90469c24033a6739364a75e22ef8a77ff2c34b56b1b9b650a1"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "story-344",
+      "frame": 344,
+      "path": "checks/r7-final/story-344.png",
+      "sha256": "8093ca86b5ac8b3ec4969119c6a526d923485891143c91acce97e1b9e59207b7"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "story-370",
+      "frame": 370,
+      "path": "checks/r7-final/story-370.png",
+      "sha256": "e2506b3de77ca6a4d23bec81625d4ca20aaa352a2d97b47c144d6d96fec25cd1"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "story-378",
+      "frame": 378,
+      "path": "checks/r7-final/story-378.png",
+      "sha256": "951b241d08484b5776983bc8c2d58ec5129fd9a07d1b9d7b9f9757fa34eca5a5"
+    },
+    {
+      "family": "ADA",
+      "view": "Workbench diagnostic",
+      "frame": 378,
+      "path": "checks/r7-final/ada-family-full-front.png",
+      "sha256": "dc02a2bc7298d6b69710aa71ccf03bc38c73a1cf5e951e2e9752b1f3d8365440"
+    },
+    {
+      "family": "ADA",
+      "view": "Workbench diagnostic",
+      "frame": 378,
+      "path": "checks/r7-final/ada-family-full-side.png",
+      "sha256": "f88a967cdaba235977dd4c5c5f5b273b9a0ea053b8fe4ea4ec9f84c302db0d3e"
+    },
+    {
+      "family": "ADA",
+      "view": "Workbench diagnostic",
+      "frame": 378,
+      "path": "checks/r7-final/ada-family-full-rear.png",
+      "sha256": "81c3cf20dbd5be7df78082c68377a732c85603e6ac571bfb0671871732055cdc"
+    },
+    {
+      "family": "JO",
+      "view": "Workbench diagnostic",
+      "frame": 378,
+      "path": "checks/r7-final/jo-family-full-front.png",
+      "sha256": "8f338bf8dc28a9b9328fee1815c56e7f9a043a22f9f28b343e8e76bfc95f82a1"
+    },
+    {
+      "family": "JO",
+      "view": "Workbench diagnostic",
+      "frame": 378,
+      "path": "checks/r7-final/jo-family-full-side.png",
+      "sha256": "87c28da023444ecff99fa05b3b108e1b61362ad64dcc192e43729f66d417abbb"
+    },
+    {
+      "family": "JO",
+      "view": "Workbench diagnostic",
+      "frame": 378,
+      "path": "checks/r7-final/jo-family-full-rear.png",
+      "sha256": "6345d1ea8f4424233e88122324257d498aef073cf058b7666192187f00b47653"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 24,
+      "path": "checks/r7-final/full-story-original-camera-024.png",
+      "sha256": "939200de6d37308ec719abb7d975aabc64da7c5f367933fe9fc14d993a4dae03"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 108,
+      "path": "checks/r7-final/full-story-original-camera-108.png",
+      "sha256": "696ef841f34c05306c5f83bda6a4c115747e43edbec52199284a47322b0c90bf"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 154,
+      "path": "checks/r7-final/full-story-original-camera-154.png",
+      "sha256": "a46b815df0a9d0384aca42c7619306babed2606ec0c7c022bb5510bfc3fa9b2b"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 223,
+      "path": "checks/r7-final/full-story-original-camera-223.png",
+      "sha256": "9bc24b4ff3ef61e7b3744b9a5257dd0e22c7e1f0f0f47785d7b0ebb63872a1b2"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 254,
+      "path": "checks/r7-final/full-story-original-camera-254.png",
+      "sha256": "b6923f22e5dcba363e24a182d92652eadc5ea783262ea4ae2afca16f26d58cb6"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 316,
+      "path": "checks/r7-final/full-story-original-camera-316.png",
+      "sha256": "49ef15746c9b4cffe2fbe9487623696cbdb344998a69e75642abe8975e3211bb"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 344,
+      "path": "checks/r7-final/full-story-original-camera-344.png",
+      "sha256": "601bc8ac5da6400323178a13dfbde556c7a7d4074bfa095bd60e00f9fbe1dcfa"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 370,
+      "path": "checks/r7-final/full-story-original-camera-370.png",
+      "sha256": "c9fa54d2b51cb9d2082a70e163fbdb094e6e4973c2d72414392a4d2595a098b2"
+    },
+    {
+      "family": "story/transition/context",
+      "view": "Workbench diagnostic",
+      "frame": 378,
+      "path": "checks/r7-final/full-story-original-camera-378.png",
+      "sha256": "69aacb0ef4da3c1f81d49ce1b04ef3aa998623830d12c6b4ebe8f7a535f67c1c"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "all_127_packet_hashes_still_match": true,
+  "changed_paths": [],
+  "markdown_local_links": 10,
+  "missing_links": [],
+  "diagnostic_family_images": 87,
+  "paired_witness_images": 3,
+  "decoded_frame_files": 384,
+  "axes_exactly_five": true,
+  "target_consistent": true,
+  "report_sha256": "4ea6f6b40a7f6704b55020c6f4267770aef1c7d098458afeb08644168921a1c0",
+  "json_sha256": "92226d84f577bd8c7c0ad1b41a9ad132596a3e1de4f40e1cf1c0d31d911614b7"
+}

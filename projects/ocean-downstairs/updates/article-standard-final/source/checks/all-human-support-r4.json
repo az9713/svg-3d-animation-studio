@@ -1,0 +1,135 @@
+{
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "sample_times": 6461,
+  "mode": "full sixteenth frames plus support events",
+  "per_actor": {
+    "Guide": {
+      "planted_foot_samples": 8436,
+      "maximum_support_gap_m": 4.410743713378906e-06,
+      "maximum_plant_vertex_slide_m": 0.0,
+      "worst": {
+        "frame": 182.0,
+        "foot": "Guide shoe left",
+        "lowest_actual_vertex_world_m": [
+          -5.683112621307373,
+          1.528451681137085,
+          1.4850000143051147
+        ],
+        "actual_support_hit_world_m": [
+          -5.683112621307373,
+          1.528451681137085,
+          1.4850044250488281
+        ]
+      },
+      "support": "actual grounded risers/museum floor",
+      "passed": true
+    },
+    "Child 1": {
+      "planted_foot_samples": 8872,
+      "maximum_support_gap_m": 3.516674041748047e-06,
+      "maximum_plant_vertex_slide_m": 0.0,
+      "worst": {
+        "frame": 25.125,
+        "foot": "Child 1 shoe left",
+        "lowest_actual_vertex_world_m": [
+          -4.444399833679199,
+          0.75,
+          0.9900000691413879
+        ],
+        "actual_support_hit_world_m": [
+          -4.444399833679199,
+          0.75,
+          0.9900035858154297
+        ]
+      },
+      "support": "actual grounded risers/museum floor",
+      "passed": true
+    },
+    "Child 2": {
+      "planted_foot_samples": 8125,
+      "maximum_support_gap_m": 3.818422555923462e-06,
+      "maximum_plant_vertex_slide_m": 0.0,
+      "worst": {
+        "frame": 256.90625,
+        "foot": "Child 2 shoe left",
+        "lowest_actual_vertex_world_m": [
+          -4.65625,
+          -1.842150092124939,
+          -3.725290298461914e-09
+        ],
+        "actual_support_hit_world_m": [
+          -4.65625,
+          -1.842150092124939,
+          3.814697265625e-06
+        ]
+      },
+      "support": "actual grounded risers/museum floor",
+      "passed": true
+    },
+    "Child 3": {
+      "planted_foot_samples": 8506,
+      "maximum_support_gap_m": 1.996755599975586e-06,
+      "maximum_plant_vertex_slide_m": 0.0,
+      "worst": {
+        "frame": 1.0,
+        "foot": "Child 3 shoe left",
+        "lowest_actual_vertex_world_m": [
+          -4.435999870300293,
+          -0.33000001311302185,
+          0.33000001311302185
+        ],
+        "actual_support_hit_world_m": [
+          -4.435999870300293,
+          -0.33000001311302185,
+          0.3299980163574219
+        ]
+      },
+      "support": "actual grounded risers/museum floor",
+      "passed": true
+    },
+    "Girl red coat": {
+      "planted_foot_samples": 12922,
+      "maximum_support_gap_m": 1.9669532775878906e-06,
+      "maximum_plant_vertex_slide_m": 0.0,
+      "worst": {
+        "frame": 1.0,
+        "foot": "Girl polished shoe",
+        "lowest_actual_vertex_world_m": [
+          -0.8979475498199463,
+          -1.337110996246338,
+          0.1285000443458557
+        ],
+        "actual_support_hit_world_m": [
+          -0.8979475498199463,
+          -1.337110996246338,
+          0.12849807739257812
+        ]
+      },
+      "support": "wheelchair footplates",
+      "passed": true
+    },
+    "Cleaner": {
+      "planted_foot_samples": 12922,
+      "maximum_support_gap_m": 3.874301910400391e-06,
+      "maximum_plant_vertex_slide_m": 0.0,
+      "worst": {
+        "frame": 1.0,
+        "foot": "Cleaner shoe right",
+        "lowest_actual_vertex_world_m": [
+          0.5244514346122742,
+          -2.0093472003936768,
+          -5.960464477539063e-08
+        ],
+        "actual_support_hit_world_m": [
+          0.5244514346122742,
+          -2.0093472003936768,
+          3.814697265625e-06
+        ]
+      },
+      "support": "actual museum floor; static standing Cleaner, both feet planted",
+      "passed": true
+    }
+  },
+  "passed": true,
+  "scope": "Actual evaluated shoe vertices and lowest contact point against evaluated native support surfaces. Every sixteenth frame plus authored support times. Girl supports are wheelchair footplates, not floor. Cleaner both soles must contact floor with no static planted surface sliding. Four walkers use native evaluated sole points and authored support-state intervals; planted displacement covers every evaluated shoe vertex at every shared sixteenth-frame/support time when the sole target remains unchanged. Complete all-vertex terrain clearance is additionally physical.py, bound to the same native SHA. This report does not conflate those coverages."
+}

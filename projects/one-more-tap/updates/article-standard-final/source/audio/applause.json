@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "Warm applause from an intimate theatre audience, gently swelling appreciative hand clapping and one happy cheer, no words, no music.",
+    "duration_seconds": 5,
+    "prompt_influence": 0.8
+  },
+  "request_id": null,
+  "sha256": "1d1e485df7f4dfaea5827d145139de1ca3bf48efcb1f1b9189ccac3fb336576f"
+}

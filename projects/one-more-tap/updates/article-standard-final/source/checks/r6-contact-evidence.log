@@ -1,0 +1,27 @@
+00:04.828  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\One More Tap-r6-contact.blend"
+R6_CHECK_PROGRESS 0 1016
+R6_CHECK_PROGRESS 150 1016
+R6_CHECK_PROGRESS 300 1016
+R6_CHECK_PROGRESS 450 1016
+R6_CHECK_PROGRESS 600 1016
+R6_CHECK_PROGRESS 750 1016
+R6_CHECK_PROGRESS 900 1016
+R6_CONTACT_CHECK True failures 0 ankle (0.00033981757507559843, (261.665, 1)) length (3.5709088097579667e-07, (265.445, -1, 'shin', 0.5399996429091191))
+00:50.515  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-316-front.png'
+00:59.906  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-316-side.png'
+01:08.844  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-323-front.png'
+01:18.359  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-323-side.png'
+01:26.875  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-330-front.png'
+01:33.844  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-330-side.png'
+01:40.390  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-337-front.png'
+01:46.922  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-337-side.png'
+01:53.453  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-344-front.png'
+02:00.250  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-344-side.png'
+02:06.781  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-366-front.png'
+02:13.265  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-366-side.png'
+02:20.281  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-378-front.png'
+02:27.390  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\checks\r6-contact-trial\transfer-378-side.png'
+R6_EVIDENCE_COMPLETE 14
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

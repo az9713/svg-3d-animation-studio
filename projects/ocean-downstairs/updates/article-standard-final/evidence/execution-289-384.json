@@ -1,0 +1,23 @@
+{
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "engine": "CYCLES",
+  "cycles_samples": 20,
+  "eevee_samples": 64,
+  "device": "GPU",
+  "denoiser": "OPENIMAGEDENOISE",
+  "denoising_gpu": true,
+  "denoising_quality": "HIGH",
+  "denoising_prefilter": "ACCURATE",
+  "threads": 4,
+  "persistent_data": true,
+  "animation_operator": true,
+  "size": [
+    1280,
+    720
+  ],
+  "frames": [
+    289,
+    384
+  ],
+  "scope": "Read-only execution of frozen candidate; no saving, model, pose, camera or timing edit."
+}

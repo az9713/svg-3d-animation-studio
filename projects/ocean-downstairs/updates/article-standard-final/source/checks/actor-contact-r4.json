@@ -1,0 +1,828 @@
+{
+  "frames": 384,
+  "evaluated_times": 3441,
+  "mode": "full",
+  "subframe_grid": "quarter frames1-384 plus every authored support boundary",
+  "fps": 24,
+  "duration_seconds": 16.0,
+  "actors": [
+    "Guide",
+    "Child 1",
+    "Child 2",
+    "Child 3",
+    "Girl red coat",
+    "Cleaner"
+  ],
+  "scope": "Evaluated Blender meshes and curves in world space, modifiers included; all descendants including hands, shoes and Guide pennant. Conservative evaluated-local-box-corner world AABB broadphase; lazy exact world BVH narrowphase, no root-distance exclusion for actor pairs. Local evaluated topology cached for rigid parent-animated objects; every frame applies current evaluated world matrices. Static wheelchair BVH. Global sampled actor-vertex/chair distance uses a conservative AABB distance lower bound to skip only samples that cannot improve the current minimum; it is not triangle-to-triangle or continuous clearance. Surface crossing plus individual closed-part solid containment by actual mesh vertex ray parity when no surfaces cross. Open target curves have no containment claim. Not dynamics or continuous swept geometry. Chair tested against four walking actors and Cleaner; seated girl-chair internal joins excluded and her arm/chair contacts tested separately by arm_self_contacts_r4.py.",
+  "mesh_objects_per_actor": {
+    "Guide": 49,
+    "Child 1": 47,
+    "Child 2": 47,
+    "Child 3": 47,
+    "Girl red coat": 76,
+    "Cleaner": 51
+  },
+  "wheelchair_objects": 67,
+  "closest_child3_girl_sample": {
+    "frame": 309.0,
+    "distance_m": 0.6156174540519714
+  },
+  "overlaps": [
+    {
+      "frame": 355.125,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 4
+    },
+    {
+      "frame": 355.203125,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 10
+    },
+    {
+      "frame": 355.25,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 14
+    },
+    {
+      "frame": 355.375,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 46
+    },
+    {
+      "frame": 355.40625,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 50
+    },
+    {
+      "frame": 355.5,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 70
+    },
+    {
+      "frame": 355.59375,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 84
+    },
+    {
+      "frame": 355.625,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 92
+    },
+    {
+      "frame": 355.75,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide coat sleeve",
+          "Child 1 coat torso"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 122
+    },
+    {
+      "frame": 355.875,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide coat sleeve",
+          "Child 1 coat torso"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 144
+    },
+    {
+      "frame": 356.0,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide coat sleeve",
+          "Child 1 coat torso"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 158
+    },
+    {
+      "frame": 356.125,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide coat sleeve",
+          "Child 1 coat torso"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 166
+    },
+    {
+      "frame": 356.25,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide coat sleeve",
+          "Child 1 coat torso"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 175
+    },
+    {
+      "frame": 356.375,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide coat sleeve",
+          "Child 1 coat torso"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 171
+    },
+    {
+      "frame": 356.5,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide coat sleeve",
+          "Child 1 coat torso"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 167
+    },
+    {
+      "frame": 356.625,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide coat sleeve",
+          "Child 1 coat torso"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 162
+    },
+    {
+      "frame": 356.75,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide coat sleeve",
+          "Child 1 coat torso"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 141
+    },
+    {
+      "frame": 356.875,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide coat sleeve",
+          "Child 1 coat torso"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 118
+    },
+    {
+      "frame": 357.0,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat sleeve"
+        ],
+        [
+          "Guide coat sleeve",
+          "Child 1 coat torso"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 88
+    },
+    {
+      "frame": 357.125,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 coat torso"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 coat sleeve"
+        ]
+      ],
+      "triangle_pairs": 60
+    },
+    {
+      "frame": 380.5,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.003"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.004"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 hand.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 hand.001"
+        ]
+      ],
+      "triangle_pairs": 111
+    },
+    {
+      "frame": 380.625,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.003"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.004"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.005"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 hand.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 hand.001"
+        ]
+      ],
+      "triangle_pairs": 230
+    },
+    {
+      "frame": 380.75,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 hand.001"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.004"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.005"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 hand.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 hand.001"
+        ]
+      ],
+      "triangle_pairs": 239
+    },
+    {
+      "frame": 380.875,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 hand.001"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 hand.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 hand.001"
+        ]
+      ],
+      "triangle_pairs": 229
+    },
+    {
+      "frame": 381.0,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide coat sleeve",
+          "Child 1 hand.001"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 hand.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 hand.001"
+        ]
+      ],
+      "triangle_pairs": 264
+    },
+    {
+      "frame": 381.125,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.005"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 hand.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 hand.001"
+        ]
+      ],
+      "triangle_pairs": 294
+    },
+    {
+      "frame": 381.25,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.003"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.004"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.005"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 hand.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 hand.001"
+        ]
+      ],
+      "triangle_pairs": 376
+    },
+    {
+      "frame": 381.375,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.003"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.004"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 finger.005"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 hand.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 hand.001"
+        ]
+      ],
+      "triangle_pairs": 364
+    },
+    {
+      "frame": 381.5,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 hand.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide tailored elbow left",
+          "Child 1 hand.001"
+        ]
+      ],
+      "triangle_pairs": 217
+    },
+    {
+      "frame": 381.625,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 hand.001"
+        ]
+      ],
+      "triangle_pairs": 119
+    },
+    {
+      "frame": 381.75,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 hand.001"
+        ]
+      ],
+      "triangle_pairs": 113
+    },
+    {
+      "frame": 381.875,
+      "actors": [
+        "Guide",
+        "Child 1"
+      ],
+      "surface_pairs": [
+        [
+          "Guide forearm sleeve",
+          "Child 1 forearm sleeve.001"
+        ],
+        [
+          "Guide forearm sleeve",
+          "Child 1 hand.001"
+        ]
+      ],
+      "triangle_pairs": 75
+    }
+  ],
+  "wheelchair_overlaps": [],
+  "closest_wheelchair_sample": {
+    "frame": 342.875,
+    "actor": "Guide",
+    "distance_m": 0.4722718298435211
+  },
+  "maximum_root_displacement_per_evaluation_interval_m": {
+    "Guide": 0.013395063435725984,
+    "Child 1": 0.009403258091280429,
+    "Child 2": 0.009525723363981855,
+    "Child 3": 0.009608400179371236,
+    "Girl red coat": 0.0,
+    "Cleaner": 0.0
+  },
+  "maximum_root_rotation_per_evaluation_interval_degrees": {
+    "Guide": 1.7214209008113646,
+    "Child 1": 1.7843808375286017,
+    "Child 2": 2.0401992763107883,
+    "Child 3": 1.7214209008113646,
+    "Girl red coat": 0.0,
+    "Cleaner": 0.0
+  },
+  "scene_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "passed": false
+}

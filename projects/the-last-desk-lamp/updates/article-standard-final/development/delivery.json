@@ -1,0 +1,89 @@
+{
+  "film": "the-last-desk-lamp",
+  "files": {
+    "film.mp4": {
+      "bytes": 1707260,
+      "sha256": "eb342cdae097bd795518a5a0d3791fb55cce6362ff2c607b4450e16514444856"
+    },
+    "proof.mp4": {
+      "bytes": 340913,
+      "sha256": "ac89fa22a67f2fd464a38e9f50115e488b1ec973bc817e4660b1e83190691e15"
+    },
+    "editable-source.zip": {
+      "bytes": 4326065,
+      "sha256": "f65dcff3a2420c0d40a09d83b7cddee4c650d5ac8d98d47288ab36353d4b48a4"
+    },
+    "screening.jpg": {
+      "bytes": 75413,
+      "sha256": "3395428a212680fa8e8ed5bcc1f20fd3d88198c6f278e62a1e7c4ed73ea5b096"
+    }
+  },
+  "isolated_source_reopen": "passed",
+  "restored_scene_checks_match": true,
+  "archive_members_checked": 42,
+  "vector_budget": {
+    "svg_bytes": 1213,
+    "png_bytes": 11204,
+    "svg_to_png_ratio": 0.1083,
+    "png_width": 640,
+    "png_height": 400,
+    "expected_width": 640,
+    "expected_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true
+  },
+  "scene": {
+    "max_hinge_separation": 0.00019189752181249378,
+    "max_moth_root_displacement": 0.0,
+    "max_abs_foot_to_page_gap": 2.7045607559061935e-08,
+    "min_shade_to_wing_vertical_clearance": 0.15838372707366943,
+    "head_translation_per_half_frame": 0.02302845379327372,
+    "samples": 575,
+    "frames": 288,
+    "material_edit": "Bell shade with visible ivory lining",
+    "static_camera": true,
+    "blender": "5.3.0",
+    "scope": "Fixed supports, selected contacts and screen continuity. The dynamic model is authored and does not solve general whole-scene collisions."
+  },
+  "playback": {
+    "film_sha256": "eb342cdae097bd795518a5a0d3791fb55cce6362ff2c607b4450e16514444856",
+    "bytes": 1707260,
+    "frames": 288,
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration_seconds": 12,
+    "video": "h264",
+    "audio": "aac",
+    "channels": 2,
+    "rate": 48000,
+    "decoded_rms": [
+      0.029012147337198257,
+      0.03049192577600479
+    ],
+    "decoded_peak": 0.548894464969635,
+    "aac_to_source_pcm_correlation": 0.999193,
+    "browser": {
+      "ended": true,
+      "time": 12,
+      "muted": false,
+      "peak": 0.5194066762924194,
+      "presented": 288,
+      "quality": 288,
+      "dropped": 0
+    },
+    "source_comparison_frames": [
+      1,
+      153,
+      235
+    ],
+    "source_to_decoded_jpeg_psnr_db": [
+      47.32,
+      45.25,
+      46.81
+    ],
+    "maximum_interframe_change_8bit": 0.657,
+    "two_second_excerpt_sha256": "ac89fa22a67f2fd464a38e9f50115e488b1ec973bc817e4660b1e83190691e15"
+  }
+}

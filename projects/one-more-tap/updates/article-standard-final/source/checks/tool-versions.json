@@ -1,0 +1,16 @@
+{
+  "python": "3.13.5",
+  "blender": "5.3.0 / 02f0899d78e3",
+  "ffmpeg": "ffmpeg version 7.1.1-essentials_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.16.0",
+    "Pillow": "11.0.0",
+    "requests": "2.32.3",
+    "python-dotenv": "1.2.1",
+    "opencv-python": "4.13.0.92",
+    "playwright": "1.57.0"
+  },
+  "plugin": "svg-3d-design 0.1.2",
+  "render": "BLENDER_EEVEE; ray tracing enabled; 64 temporal samples; four render CPU threads"
+}

@@ -1,0 +1,39 @@
+{
+  "units": "1280\u00d7720 design pixels, exact orthographic stage units",
+  "frames_tested": 384,
+  "arm_endpoint_to_hand_max_error_px": 8.038873388460929e-14,
+  "two_hand_shaft_grip_spacing_px": 60,
+  "shaft_locked_grip_frames": [
+    133,
+    248
+  ],
+  "boot_to_lower_tooth_max_error_px": 0.0,
+  "boot_brace_frames": [
+    139,
+    215
+  ],
+  "boot_contact_point_px": [
+    674,
+    443
+  ],
+  "leg_endpoint_to_ankle_max_error_px": 1.1368683772161603e-13,
+  "lance_first_fully_clear_frame": 212,
+  "lance_first_fully_clear_seconds": 8.791666666666666,
+  "lance_shaft_fill_thickness_px": 10,
+  "lance_extraction_angle_degrees": -8,
+  "rear_upper_tooth_tip_y": 390,
+  "rear_lower_tooth_tip_y": 402,
+  "upper_fill_clearance_px": 0.9508621374069097,
+  "lower_fill_clearance_px": 0.9508621374069097,
+  "fixed_plantar_support_y": 575,
+  "proof_frames": [
+    181,
+    228
+  ],
+  "proof_duration_seconds": 2,
+  "limitations": [
+    "These are measured kinematic constraints of layered manuscript artwork, not 3D collision dynamics, material forces or fabricated dimensions.",
+    "Boot and hand contacts are exact in the orthographic picture plane.",
+    "The dragon backs out of the illuminated picture window to let the second patient through."
+  ]
+}

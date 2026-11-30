@@ -1,0 +1,636 @@
+{
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "scope": "Current six actor geometry, seated visibility cutaways and colored paired-actor context only. Raw images have no angle overlays. Museum/mirror/set construction is not equivalently isolated or accepted by implication.",
+  "renders": [
+    {
+      "family": "Guide",
+      "view": "neutral actor front",
+      "frame": 25.875,
+      "path": "checks/anatomy-views-ec79/Guide-25.87500-front.png",
+      "sha256": "d38c9c82f64f265ab6d7438eab82ad5b7c68621b5480cb134c787d25b9d96507"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor side",
+      "frame": 25.875,
+      "path": "checks/anatomy-views-ec79/Guide-25.87500-side.png",
+      "sha256": "196cdd92ef039a814c41db0a3c46199c539842b8137dcb2adb5d3042efda0545"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor rear",
+      "frame": 25.875,
+      "path": "checks/anatomy-views-ec79/Guide-25.87500-rear.png",
+      "sha256": "48d81a4e6039ecfbc5fdea1cc1971183b56770c92f478828b6bda29b391a831c"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor front",
+      "frame": 40.375,
+      "path": "checks/anatomy-views-ec79/Guide-40.37500-front.png",
+      "sha256": "af7e03285a656e021964503b7fc779678cfe10ad4f6fb1534cb90a658c3965d5"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor side",
+      "frame": 40.375,
+      "path": "checks/anatomy-views-ec79/Guide-40.37500-side.png",
+      "sha256": "b03b54e6785d3e01022af1a2ce8fd674e43c992937d9b9cb5126e0d08b4f5a5a"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor rear",
+      "frame": 40.375,
+      "path": "checks/anatomy-views-ec79/Guide-40.37500-rear.png",
+      "sha256": "1f568c889fc84a0abb471438a805e0d416237b92004d3f96bc32b522e1768ca0"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor front",
+      "frame": 318.859375,
+      "path": "checks/anatomy-views-ec79/Guide-318.85938-front.png",
+      "sha256": "934fadaf5befa1de02f003b9d56db3ad9f09c8c6979b3f3f14bfdb7ff52350d5"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor side",
+      "frame": 318.859375,
+      "path": "checks/anatomy-views-ec79/Guide-318.85938-side.png",
+      "sha256": "9f48fc54c0063c7c51b2885484140072fc8b5036c0a4fe4aac44f2b8c2af2c6b"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor rear",
+      "frame": 318.859375,
+      "path": "checks/anatomy-views-ec79/Guide-318.85938-rear.png",
+      "sha256": "92fdbcc902dc6343f6b6b23b237bec6d12dfdcc86078df12e6ba98235c7c5676"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor front",
+      "frame": 336.5625,
+      "path": "checks/anatomy-views-ec79/Guide-336.56250-front.png",
+      "sha256": "2965205308feccfa28ed9db675ca1abd7423615d092e78c83760491f0421dced"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor side",
+      "frame": 336.5625,
+      "path": "checks/anatomy-views-ec79/Guide-336.56250-side.png",
+      "sha256": "6d9ed60d3f66cc5079c26bb538be4c18c66c5e7c300616f25855617c49c1b36c"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor rear",
+      "frame": 336.5625,
+      "path": "checks/anatomy-views-ec79/Guide-336.56250-rear.png",
+      "sha256": "76faf0105392abaa3dcca4b68293afde6e19deb52fadc7caeefed2fb0b9dc2e3"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor front",
+      "frame": 383.21875,
+      "path": "checks/anatomy-views-ec79/Guide-383.21875-front.png",
+      "sha256": "afe6b75cb94635832577e4038b41a5cb4005257d901c8c1c7984695298f9423c"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor side",
+      "frame": 383.21875,
+      "path": "checks/anatomy-views-ec79/Guide-383.21875-side.png",
+      "sha256": "371f638dc0a6643bcb943e1091456f6dfd247784faf7d587414747e984a575fe"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor rear",
+      "frame": 383.21875,
+      "path": "checks/anatomy-views-ec79/Guide-383.21875-rear.png",
+      "sha256": "87e934e5b71135ee0cd2724984068e24ecb910c6ec18bc4358cb150cca8be804"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor front",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Guide-384.00000-front.png",
+      "sha256": "d401e22ecd4f888151aaac7da1f87ff48da6212913b6e3f7ebd451fc11fe52bf"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor side",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Guide-384.00000-side.png",
+      "sha256": "9169ff7a9b0ea54f2d7b578423b346cefc79d025128d78e7a240b93b61071b24"
+    },
+    {
+      "family": "Guide",
+      "view": "neutral actor rear",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Guide-384.00000-rear.png",
+      "sha256": "36efa131e84f8797e480bb8a9108e2031670773013289e336461867d0a28da50"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor front",
+      "frame": 231.375,
+      "path": "checks/anatomy-views-ec79/Child-1-231.37500-front.png",
+      "sha256": "230a008f073fa201721375e0b1898ab711c5c12d620366a1b191c30206960d85"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor side",
+      "frame": 231.375,
+      "path": "checks/anatomy-views-ec79/Child-1-231.37500-side.png",
+      "sha256": "35381dbe81ad351a18b0641a051880cd8a594f6624cdab0b2903eed6608953ce"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor rear",
+      "frame": 231.375,
+      "path": "checks/anatomy-views-ec79/Child-1-231.37500-rear.png",
+      "sha256": "63def025d28a32d6b7cd5fbcb74fe80edc64a5d40ccd3dbbac49429805dbf709"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor front",
+      "frame": 239.875,
+      "path": "checks/anatomy-views-ec79/Child-1-239.87500-front.png",
+      "sha256": "df1687a3b9828348f3094a5bb71e4412c561cde08fb5f51eb83d3f6f8efb3732"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor side",
+      "frame": 239.875,
+      "path": "checks/anatomy-views-ec79/Child-1-239.87500-side.png",
+      "sha256": "39fdfb5900e7eb90a7239d20685ffd0e4ff9094d69c819257a44180ee73885da"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor rear",
+      "frame": 239.875,
+      "path": "checks/anatomy-views-ec79/Child-1-239.87500-rear.png",
+      "sha256": "a07ec9a1992e236e033f87c6b43bec598673a207dd7ffc92921c2212291ca604"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor front",
+      "frame": 263.125,
+      "path": "checks/anatomy-views-ec79/Child-1-263.12500-front.png",
+      "sha256": "2511ffa4913c33367d29d5ca3e1663ee3de18ccd8549922ce2428862288451fe"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor side",
+      "frame": 263.125,
+      "path": "checks/anatomy-views-ec79/Child-1-263.12500-side.png",
+      "sha256": "e54379754d07e8f6ee2375d7801f8402f8adf0695be18c2e0634752df4610d35"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor rear",
+      "frame": 263.125,
+      "path": "checks/anatomy-views-ec79/Child-1-263.12500-rear.png",
+      "sha256": "08f706a990b307be97857943525c95eaa0b4a938a3063dbb786056ebe0d4dd60"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor front",
+      "frame": 350.25,
+      "path": "checks/anatomy-views-ec79/Child-1-350.25000-front.png",
+      "sha256": "9e5a022f5fe78c844f4cc8910ba14f89c2e8a4afff854fdb1de360c8cfe61347"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor side",
+      "frame": 350.25,
+      "path": "checks/anatomy-views-ec79/Child-1-350.25000-side.png",
+      "sha256": "a23cd66586f477703b3ad2cc6c9153d0fb5c0f908ac5ab1da52d74a7494b1c7b"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor rear",
+      "frame": 350.25,
+      "path": "checks/anatomy-views-ec79/Child-1-350.25000-rear.png",
+      "sha256": "090c4f8bf72bfea9b368c5f3816d60b35b0f001999021915fb6bc8447e5c8b4d"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor front",
+      "frame": 379.875,
+      "path": "checks/anatomy-views-ec79/Child-1-379.87500-front.png",
+      "sha256": "8097ac35cba1aa326aa53793e69032bee3b72b0c63caaf51a683bd03b5eb63e9"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor side",
+      "frame": 379.875,
+      "path": "checks/anatomy-views-ec79/Child-1-379.87500-side.png",
+      "sha256": "a81dec9aacdcaf694d3a71f4a88845796acedd777a79acdd794d93c935e7502b"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor rear",
+      "frame": 379.875,
+      "path": "checks/anatomy-views-ec79/Child-1-379.87500-rear.png",
+      "sha256": "a7720e4e7bf4c5ece6ee2033cbb25bda7b2b868a6a107ef69a3e2a8e28f09628"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor front",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Child-1-384.00000-front.png",
+      "sha256": "d748b80c4a69fcb47d53d7350d26915d71e1587c2a8b1427770fee1529415882"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor side",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Child-1-384.00000-side.png",
+      "sha256": "fed25bbdf46c7cc7815414960bf68099288288b12b00ee3b1d194676cc707826"
+    },
+    {
+      "family": "Child 1",
+      "view": "neutral actor rear",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Child-1-384.00000-rear.png",
+      "sha256": "44596184f81160fb22d924a5c08293a375d8862728b6776539a92326d96b9f90"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor front",
+      "frame": 21.125,
+      "path": "checks/anatomy-views-ec79/Child-2-21.12500-front.png",
+      "sha256": "5a5c2fd5be1611398e46d13d380b26a10439a19bc55296c3bb855dfec44032ca"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor side",
+      "frame": 21.125,
+      "path": "checks/anatomy-views-ec79/Child-2-21.12500-side.png",
+      "sha256": "68afe96de59e22653b03add3032c82f58efe6c6a2eaf4315e7832c784766774d"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor rear",
+      "frame": 21.125,
+      "path": "checks/anatomy-views-ec79/Child-2-21.12500-rear.png",
+      "sha256": "374e9b6890b1895ad84890be7237da6b464070c3717a7c18b1f2d3e99066b448"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor front",
+      "frame": 214.625,
+      "path": "checks/anatomy-views-ec79/Child-2-214.62500-front.png",
+      "sha256": "4e01294a1b8e754e3950983a9a3db07c480e68e32a969e96a2bb6f6caea663df"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor side",
+      "frame": 214.625,
+      "path": "checks/anatomy-views-ec79/Child-2-214.62500-side.png",
+      "sha256": "0d3b3653694cf592d5d94f98b0f474f62ddd3f363a0c40ae3f55eca7715aac65"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor rear",
+      "frame": 214.625,
+      "path": "checks/anatomy-views-ec79/Child-2-214.62500-rear.png",
+      "sha256": "afd821a5917bf61063da72a3a78a63097e03097b7af0bef357cdbe45a78e7488"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor front",
+      "frame": 319.125,
+      "path": "checks/anatomy-views-ec79/Child-2-319.12500-front.png",
+      "sha256": "f3968a631b1a68f8401619bd2c51f221b620a01e404364f53c5da985c145f796"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor side",
+      "frame": 319.125,
+      "path": "checks/anatomy-views-ec79/Child-2-319.12500-side.png",
+      "sha256": "8d977517931e2175ef8247608b12fe08ac357dd94f4afbe98f53bf0ee36f1017"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor rear",
+      "frame": 319.125,
+      "path": "checks/anatomy-views-ec79/Child-2-319.12500-rear.png",
+      "sha256": "fe20a1043f9e2c7f4b56c840583433c95cb31bed5496ce06887304eb01c95513"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor front",
+      "frame": 383.625,
+      "path": "checks/anatomy-views-ec79/Child-2-383.62500-front.png",
+      "sha256": "13ce2f00eeac65ecb115880adad9adf86d07340750a3d72ad89fed87dbd4e8a8"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor side",
+      "frame": 383.625,
+      "path": "checks/anatomy-views-ec79/Child-2-383.62500-side.png",
+      "sha256": "d0eca971451570b24844040904b6fa2da8d1fd7896c272d6f9d475bd7ae578f0"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor rear",
+      "frame": 383.625,
+      "path": "checks/anatomy-views-ec79/Child-2-383.62500-rear.png",
+      "sha256": "483ec57f0e78bbc84b23522cd469d9b2e64c769b7579c27529b7816441a129cf"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor front",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Child-2-384.00000-front.png",
+      "sha256": "0bb49d13115c91e5363ea386aa3b01bbd6904c77bc9d5ff530e87d0c0b5c966e"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor side",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Child-2-384.00000-side.png",
+      "sha256": "5be0a99828949d0b30e310505c08a46ceb0e682b3f004b754e6918e0edcba990"
+    },
+    {
+      "family": "Child 2",
+      "view": "neutral actor rear",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Child-2-384.00000-rear.png",
+      "sha256": "90acfaf1735cc2a4f34a1c77d3967de60d9362494607dcfe84be7ae6178516ee"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor front",
+      "frame": 190.125,
+      "path": "checks/anatomy-views-ec79/Child-3-190.12500-front.png",
+      "sha256": "eaa814f54770cccba20611abe520efaddc398d84c63330710d09280d808b1336"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor side",
+      "frame": 190.125,
+      "path": "checks/anatomy-views-ec79/Child-3-190.12500-side.png",
+      "sha256": "f4959fb233d22ca6a83cbab37b9d696943b94e9d9ed72ad18d2ac1f0cf24408b"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor rear",
+      "frame": 190.125,
+      "path": "checks/anatomy-views-ec79/Child-3-190.12500-rear.png",
+      "sha256": "43a3222cfc82ce913cf31930c419e9cc76fb81716bc3b250c8763c4ec7d12781"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor front",
+      "frame": 197.875,
+      "path": "checks/anatomy-views-ec79/Child-3-197.87500-front.png",
+      "sha256": "9f0ccace047a17638d665a42b1fbcc750cba1308a1120aa72f3c15de1314a05a"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor side",
+      "frame": 197.875,
+      "path": "checks/anatomy-views-ec79/Child-3-197.87500-side.png",
+      "sha256": "e197d788779b1cd7c98358147498b0d84d48caa173a4758da3314b3fea71dce2"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor rear",
+      "frame": 197.875,
+      "path": "checks/anatomy-views-ec79/Child-3-197.87500-rear.png",
+      "sha256": "120699d3b826364d3c3b94a5cb0db97cb2e246c8d3c706817c7fd852e96faf44"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor front",
+      "frame": 212.125,
+      "path": "checks/anatomy-views-ec79/Child-3-212.12500-front.png",
+      "sha256": "6e7690cb7e0d6aa4379bd7c2995f2d46b9272db3051a4f142db95c4921d69bbd"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor side",
+      "frame": 212.125,
+      "path": "checks/anatomy-views-ec79/Child-3-212.12500-side.png",
+      "sha256": "0652cba50806713b82ee6fca76e7a9b577747807f12aabe886b01f819fe622d8"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor rear",
+      "frame": 212.125,
+      "path": "checks/anatomy-views-ec79/Child-3-212.12500-rear.png",
+      "sha256": "59b8ede22c980c416400a8e80a3ad764b7a4349ac3106ee9a39eec8723c89625"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor front",
+      "frame": 347.203125,
+      "path": "checks/anatomy-views-ec79/Child-3-347.20312-front.png",
+      "sha256": "57462eb88a3af14f7beed823295ab8dccbc89de6fa743314641d45bc1f4d2d8e"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor side",
+      "frame": 347.203125,
+      "path": "checks/anatomy-views-ec79/Child-3-347.20312-side.png",
+      "sha256": "cceb023fab9ed928842dec9082ae62ffb410a547fff60d5294a6e4e91ff194a7"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor rear",
+      "frame": 347.203125,
+      "path": "checks/anatomy-views-ec79/Child-3-347.20312-rear.png",
+      "sha256": "db23fd6a50309472178b7ef187dc4212fa77fb7824ba225309a6447698be1969"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor front",
+      "frame": 375.375,
+      "path": "checks/anatomy-views-ec79/Child-3-375.37500-front.png",
+      "sha256": "39c02fd247537839cbc5d7122067a98b3842d42876bfe1b4005a62361b8e26d5"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor side",
+      "frame": 375.375,
+      "path": "checks/anatomy-views-ec79/Child-3-375.37500-side.png",
+      "sha256": "a2bd2aad3e05c533905781430f097521917c8b5027f92493dfdd1b2c3246bd13"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor rear",
+      "frame": 375.375,
+      "path": "checks/anatomy-views-ec79/Child-3-375.37500-rear.png",
+      "sha256": "3608941ceb70e013b729dbddabc04b4639cddf22fe25859b6decffd255f992f5"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor front",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Child-3-384.00000-front.png",
+      "sha256": "822a8f2efbe0193c2c55e8f4aeab8c229366873e4e8e22c29195631ed3d55f35"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor side",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Child-3-384.00000-side.png",
+      "sha256": "502f833f04fdffcfcd9c0f0064b1eb7b51b501d80cc1cd8e7457fafde146c503"
+    },
+    {
+      "family": "Child 3",
+      "view": "neutral actor rear",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Child-3-384.00000-rear.png",
+      "sha256": "bd68303411c73cd8f53c99fdcf1f8e33d5c1b497c1c82e2efb8c96c9fa67aa3c"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "neutral actor front",
+      "frame": 1.0,
+      "path": "checks/anatomy-views-ec79/Girl-red-coat-1.00000-front.png",
+      "sha256": "87419ed03c7b8609be56c764bf7f8f38b6d5e364efe224982c0fd1b5cf010624"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "neutral actor side",
+      "frame": 1.0,
+      "path": "checks/anatomy-views-ec79/Girl-red-coat-1.00000-side.png",
+      "sha256": "af565b29f84a83bdc7a84ecf295986f6ab96d13446b1757ee6d977ddd55606c0"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "neutral actor rear",
+      "frame": 1.0,
+      "path": "checks/anatomy-views-ec79/Girl-red-coat-1.00000-rear.png",
+      "sha256": "f97e5f5219cb5af32439429d20eaf95280e559e1b3c5b0b6f8ad370db8ecd503"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "neutral actor front",
+      "frame": 120.5,
+      "path": "checks/anatomy-views-ec79/Girl-red-coat-120.50000-front.png",
+      "sha256": "b446f4f29f750f7bf80da5cca711928fc9aca1699c7384b41bb969f265e1576f"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "neutral actor side",
+      "frame": 120.5,
+      "path": "checks/anatomy-views-ec79/Girl-red-coat-120.50000-side.png",
+      "sha256": "6a90ba705e61b7b4ac42d6df91a7b199456710c50662166883204b961c01057d"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "neutral actor rear",
+      "frame": 120.5,
+      "path": "checks/anatomy-views-ec79/Girl-red-coat-120.50000-rear.png",
+      "sha256": "d80d7025c6e730d9b2ab9bbb621216ab2ad1d9779b9820c77cfd34abc59435fe"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "neutral actor front",
+      "frame": 227.25,
+      "path": "checks/anatomy-views-ec79/Girl-red-coat-227.25000-front.png",
+      "sha256": "605893e09e318d4711eda8cb3042ec41d51243ddac470651b377e49216f0e612"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "neutral actor side",
+      "frame": 227.25,
+      "path": "checks/anatomy-views-ec79/Girl-red-coat-227.25000-side.png",
+      "sha256": "5411434deb1712788160ab4c7e4b9793c42af658038ac8e4b3e62ea8ceca9c66"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "neutral actor rear",
+      "frame": 227.25,
+      "path": "checks/anatomy-views-ec79/Girl-red-coat-227.25000-rear.png",
+      "sha256": "72c6826496903d623a4f3869e899c59d779b79ecbe760f77851672b1ae1005c2"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "neutral actor front",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Girl-red-coat-384.00000-front.png",
+      "sha256": "cbdc2c3ed648cc527ce9b031d3c88a0fc924a67608e743d7733fdc27a2f6b96d"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "neutral actor side",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Girl-red-coat-384.00000-side.png",
+      "sha256": "77aa055ce9f9fede0424e96989447807be1786f5462441be3eb696bef9f6a115"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "neutral actor rear",
+      "frame": 384.0,
+      "path": "checks/anatomy-views-ec79/Girl-red-coat-384.00000-rear.png",
+      "sha256": "f30adcfc939518ca5317871d8119f5a2e2bb6206d44181354fc636043957ebf8"
+    },
+    {
+      "family": "Cleaner",
+      "view": "neutral actor front",
+      "frame": 1.0,
+      "path": "checks/anatomy-views-ec79/Cleaner-1.00000-front.png",
+      "sha256": "a4a41d009b5b4452b67f9a4f5bcb141567652c16ed315a396864a728b1bb5443"
+    },
+    {
+      "family": "Cleaner",
+      "view": "neutral actor side",
+      "frame": 1.0,
+      "path": "checks/anatomy-views-ec79/Cleaner-1.00000-side.png",
+      "sha256": "65d3928c951ad047796cb6f4355e4d0f7231b233802c54f2f88fae2ded110528"
+    },
+    {
+      "family": "Cleaner",
+      "view": "neutral actor rear",
+      "frame": 1.0,
+      "path": "checks/anatomy-views-ec79/Cleaner-1.00000-rear.png",
+      "sha256": "527fe3fa7c5129afecdb8cf11001d4b3724b80a9732611c9bc0b32c1c7236e7d"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "visibility cutaway; selected original occluders hidden front",
+      "frame": 1,
+      "path": "checks/seated-chain-ec79/Girl-red-coat-1.00000-front.png",
+      "sha256": "988a83f85f7f60f8f38b3755f59e6e66f70e5f9844e2fbb0b9b6faa4cdce39f4"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "visibility cutaway; selected original occluders hidden side",
+      "frame": 1,
+      "path": "checks/seated-chain-ec79/Girl-red-coat-1.00000-side.png",
+      "sha256": "225aff16c84bfb093f35955cbeea32eab1026c4bd2e958bce52dd28561a61a6a"
+    },
+    {
+      "family": "Girl red coat",
+      "view": "visibility cutaway; selected original occluders hidden rear",
+      "frame": 1,
+      "path": "checks/seated-chain-ec79/Girl-red-coat-1.00000-rear.png",
+      "sha256": "497ba992ab6d2ab3ac5f7e7e8823bf2fcbdcae6b8640611ad88f602a7d3c08d6"
+    },
+    {
+      "family": "paired actor context",
+      "view": "diagnostic colors; not production materials",
+      "frame": 381.25,
+      "path": "checks/evidence-ec79/contact-front.png",
+      "sha256": "afede7ba56dbafc9c682d83e356af5f320258333cf08fa6bb61a3fb359147c9e"
+    },
+    {
+      "family": "paired actor context",
+      "view": "diagnostic colors; not production materials",
+      "frame": 381.25,
+      "path": "checks/evidence-ec79/contact-side.png",
+      "sha256": "88447a7e556e1796d3a5815e1f510c825dfafbb86612d371d3e20fc47dcce496"
+    },
+    {
+      "family": "paired actor context",
+      "view": "diagnostic colors; not production materials",
+      "frame": 381.25,
+      "path": "checks/evidence-ec79/contact-rear.png",
+      "sha256": "b05e8257faa498dbd1b5bb4be532a0a002e3b045ba8a7921ba7046d6e96bf05c"
+    }
+  ]
+}

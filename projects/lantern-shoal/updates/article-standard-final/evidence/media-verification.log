@@ -1,0 +1,128 @@
+{
+  "utc": "2026-11-30T04:20:20.257820+00:00",
+  "scope": "Final user-capped native-film technical checks. No artistic, general anatomy, collision or perceptual-audio acceptance.",
+  "native": "lantern-shoal/lantern-shoal.blend",
+  "native_sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+  "film_sha256": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+  "audio_sha256": "f6f64ac9b4fb5c304b3e6a9a0836d649754a8474a43666f7193d0d577f84aded",
+  "configuration": {
+    "native": "lantern-shoal/lantern-shoal.blend",
+    "native_sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+    "audio": "lantern-shoal/audio/mix.wav",
+    "audio_sha256": "f6f64ac9b4fb5c304b3e6a9a0836d649754a8474a43666f7193d0d577f84aded",
+    "output": "lantern-shoal/final-r6",
+    "frames": 384,
+    "proof_ranges": [
+      [
+        309,
+        356
+      ]
+    ],
+    "keyframes": [
+      1,
+      110,
+      190,
+      250,
+      290,
+      309,
+      326,
+      344,
+      356,
+      384
+    ],
+    "render_execution": "native-cycles-optix",
+    "scope": "Single final capped source version; no further creative edits.",
+    "execution_flags": [
+      "--persistent",
+      "--threads4",
+      "--gpu-denoise",
+      "--animation"
+    ],
+    "denoising_execution": "Same saved denoiser/quality/prefilter, GPU execution only. Native sample count retained."
+  },
+  "verification_helper_sha256": "fd4e23e709314dc46bb1012c1a3f3620d7b87901ee86cd8be6c05579bb63ec11",
+  "frames": 384,
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "duration_s": 16.0,
+  "strict_decode": true,
+  "browser": {
+    "ended": true,
+    "time": 16,
+    "duration": 16,
+    "muted": false,
+    "volume": 1,
+    "audio_analyser_peak": 0.8553264141082764,
+    "presentedFrames": 384,
+    "totalVideoFrames": 384,
+    "droppedVideoFrames": 0,
+    "error": null
+  },
+  "audio_source_correlations": [
+    0.9994424395478921,
+    0.9993183576172017
+  ],
+  "decoded_peak": 0.8559744358062744,
+  "decoded_rms": [
+    0.08376872539520264,
+    0.08713945746421814
+  ],
+  "adjacent_frame_mean_difference_max": 41.59875,
+  "keyframe_correspondence": [
+    {
+      "frame": 1,
+      "psnr_to_native_source_frame": 39.82426034503503
+    },
+    {
+      "frame": 110,
+      "psnr_to_native_source_frame": 37.598372371397446
+    },
+    {
+      "frame": 190,
+      "psnr_to_native_source_frame": 36.208944727384164
+    },
+    {
+      "frame": 250,
+      "psnr_to_native_source_frame": 35.79220353327094
+    },
+    {
+      "frame": 290,
+      "psnr_to_native_source_frame": 35.657566394375365
+    },
+    {
+      "frame": 309,
+      "psnr_to_native_source_frame": 36.10296422333992
+    },
+    {
+      "frame": 326,
+      "psnr_to_native_source_frame": 37.27322937165536
+    },
+    {
+      "frame": 344,
+      "psnr_to_native_source_frame": 37.16266453686743
+    },
+    {
+      "frame": 356,
+      "psnr_to_native_source_frame": 37.1395176051397
+    },
+    {
+      "frame": 384,
+      "psnr_to_native_source_frame": 36.87527703224547
+    }
+  ],
+  "proofs": [
+    {
+      "file": "proof-309-356.mp4",
+      "sha256": "400226e526248c52c8a57336ab70e739d4b90d6f4550dfe1eec219a12f05bf97",
+      "source_frames": [
+        309,
+        356
+      ],
+      "audio_offset_s": 12.833333333333334,
+      "frames": 48
+    }
+  ]
+}

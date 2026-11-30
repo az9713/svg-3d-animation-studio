@@ -1,0 +1,5557 @@
+{
+  "input_sha256": "32fe52317271f7fa0ae9c8518cf1a5e13d240ad815fedb713347f7ae25af0c8c",
+  "source_native_sha256": "f1abf6ef34a50c0de8e54e694eb99de2068207fb1127bc2a90f9fc2393984e9e",
+  "solver": "local SciPy SLSQP, all 109 half-frame roots solved together",
+  "success": false,
+  "message": "Inequality constraints incompatible",
+  "minimum_constraint": -0.6017379931551228,
+  "objective": 376.77710801984927,
+  "iterations": 11,
+  "elapsed_s": 24.98959445953369,
+  "fixed_leg_lengths_m": [
+    0.54,
+    0.54
+  ],
+  "fixed_sole_world_positions": true,
+  "fixed_sole_yaws": true,
+  "continuity_terms": "second differences weight300 and first differences weight2; original motion deviation; exact endpoint continuity",
+  "thresholds": {
+    "dorsiflexion_max_deg": 45,
+    "plantarflexion_max_deg": 55,
+    "inversion_absolute_max_deg": 30,
+    "maximum_hip_ankle_reach_m": 1.079,
+    "minimum_hip_ankle_distance_m": 0.24
+  },
+  "violations": [
+    {
+      "frame": 296.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1650302049140813,
+      "ankle_dorsiflexion_deg": 8.937570454093686,
+      "ankle_inversion_deg": -2.0301980989513604
+    },
+    {
+      "frame": 296.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 1.1731526738689901,
+      "ankle_dorsiflexion_deg": 1.0225545829286526,
+      "ankle_inversion_deg": -3.948597027444362
+    },
+    {
+      "frame": 297.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.5104109024354432,
+      "ankle_dorsiflexion_deg": 24.071723107497796,
+      "ankle_inversion_deg": -36.20435453653436
+    },
+    {
+      "frame": 298.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.9034694045969791,
+      "ankle_dorsiflexion_deg": 0.3013493005200043,
+      "ankle_inversion_deg": 41.61399047234263
+    },
+    {
+      "frame": 298.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 1.1642406990122323,
+      "ankle_dorsiflexion_deg": -37.62082680061775,
+      "ankle_inversion_deg": 28.70202468649541
+    },
+    {
+      "frame": 298.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.5889602123743284,
+      "ankle_dorsiflexion_deg": -0.4851686006316065,
+      "ankle_inversion_deg": -44.77932801144276
+    },
+    {
+      "frame": 299.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.6022429340885785,
+      "ankle_dorsiflexion_deg": 2.7881038148798103,
+      "ankle_inversion_deg": -37.85199195019899
+    },
+    {
+      "frame": 300.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.5863346701788547,
+      "ankle_dorsiflexion_deg": -7.447319428442161,
+      "ankle_inversion_deg": -35.73001267871783
+    },
+    {
+      "frame": 301.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.6680427295612248,
+      "ankle_dorsiflexion_deg": -15.38265952670005,
+      "ankle_inversion_deg": -34.52570496606764
+    },
+    {
+      "frame": 302.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.4880129978798982,
+      "ankle_dorsiflexion_deg": 18.04932207087356,
+      "ankle_inversion_deg": 40.76491686660281
+    },
+    {
+      "frame": 303.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.7847439792049019,
+      "ankle_dorsiflexion_deg": -18.555928894687053,
+      "ankle_inversion_deg": 51.916824661916934
+    },
+    {
+      "frame": 304.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 1.0974021288654767,
+      "ankle_dorsiflexion_deg": -30.150964169842158,
+      "ankle_inversion_deg": 18.33397100411597
+    },
+    {
+      "frame": 305.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.6391727204409958,
+      "ankle_dorsiflexion_deg": 4.2100690615928045,
+      "ankle_inversion_deg": -33.209255747565464
+    },
+    {
+      "frame": 305.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 1.1265757470740165,
+      "ankle_dorsiflexion_deg": -26.487107001997437,
+      "ankle_inversion_deg": -15.081315292897779
+    },
+    {
+      "frame": 306.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.7197757466216972,
+      "ankle_dorsiflexion_deg": 2.0195490739071906,
+      "ankle_inversion_deg": 35.58516568176062
+    },
+    {
+      "frame": 306.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.7858906807253844,
+      "ankle_dorsiflexion_deg": -15.133144144329338,
+      "ankle_inversion_deg": -30.987169984107176
+    },
+    {
+      "frame": 306.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.6624604609361006,
+      "ankle_dorsiflexion_deg": 4.87524689669215,
+      "ankle_inversion_deg": -36.789337516053564
+    },
+    {
+      "frame": 307.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1508084107183563,
+      "ankle_dorsiflexion_deg": -5.712330577452761,
+      "ankle_inversion_deg": 20.310863068135713
+    },
+    {
+      "frame": 307.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.9518373743104624,
+      "ankle_dorsiflexion_deg": -23.31706628996233,
+      "ankle_inversion_deg": 40.06522396789016
+    },
+    {
+      "frame": 307.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.7215556820341482,
+      "ankle_dorsiflexion_deg": 1.3170323836555058,
+      "ankle_inversion_deg": 51.277603859232656
+    },
+    {
+      "frame": 308.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.135563365001648,
+      "ankle_dorsiflexion_deg": -41.00875754009089,
+      "ankle_inversion_deg": 36.05721149665806
+    },
+    {
+      "frame": 308.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.8498689703003194,
+      "ankle_dorsiflexion_deg": 3.8710604938640927,
+      "ankle_inversion_deg": 47.06538277529119
+    },
+    {
+      "frame": 308.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.9691778151849659,
+      "ankle_dorsiflexion_deg": -20.316873631342435,
+      "ankle_inversion_deg": 37.431282793283515
+    },
+    {
+      "frame": 308.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.6721271305786313,
+      "ankle_dorsiflexion_deg": 8.01181590985022,
+      "ankle_inversion_deg": 60.16551272806192
+    },
+    {
+      "frame": 309.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.092596311053423,
+      "ankle_dorsiflexion_deg": -15.724674323577519,
+      "ankle_inversion_deg": -9.458634019243906
+    },
+    {
+      "frame": 309.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.0196954225415793,
+      "ankle_dorsiflexion_deg": -23.057208067086048,
+      "ankle_inversion_deg": 30.609541873008926
+    },
+    {
+      "frame": 309.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.6566401295582217,
+      "ankle_dorsiflexion_deg": 8.222005490984708,
+      "ankle_inversion_deg": 55.074938762369555
+    },
+    {
+      "frame": 310.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.624267661962588,
+      "ankle_dorsiflexion_deg": -3.586540830023026,
+      "ankle_inversion_deg": -50.88554346211133
+    },
+    {
+      "frame": 312.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1049805088276459,
+      "ankle_dorsiflexion_deg": -36.26807690124969,
+      "ankle_inversion_deg": -13.937733062326831
+    },
+    {
+      "frame": 312.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.8100686129214765,
+      "ankle_dorsiflexion_deg": -12.690676106220135,
+      "ankle_inversion_deg": -31.227062119166238
+    },
+    {
+      "frame": 313.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.7300317048379347,
+      "ankle_dorsiflexion_deg": -19.51603206038202,
+      "ankle_inversion_deg": -46.32531800757186
+    },
+    {
+      "frame": 314.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.4692272780131834,
+      "ankle_dorsiflexion_deg": 30.85463389644106,
+      "ankle_inversion_deg": -46.15194029102585
+    },
+    {
+      "frame": 315.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1213064670466464,
+      "ankle_dorsiflexion_deg": -36.27126260344132,
+      "ankle_inversion_deg": -13.146659391429173
+    },
+    {
+      "frame": 315.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.2203801215296797,
+      "ankle_dorsiflexion_deg": -34.09738716457626,
+      "ankle_inversion_deg": 19.872571592385114
+    },
+    {
+      "frame": 315.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.8658665348010328,
+      "ankle_dorsiflexion_deg": -10.631900050276618,
+      "ankle_inversion_deg": 30.751581038038577
+    },
+    {
+      "frame": 316.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.114768976080239,
+      "ankle_dorsiflexion_deg": -10.299956443176207,
+      "ankle_inversion_deg": -6.067568501213643
+    },
+    {
+      "frame": 317.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.449235832595812,
+      "ankle_dorsiflexion_deg": 47.233815889254814,
+      "ankle_inversion_deg": -35.67916829181223
+    },
+    {
+      "frame": 317.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.6601917457134542,
+      "ankle_dorsiflexion_deg": 48.3479836903191,
+      "ankle_inversion_deg": 9.18947454792695
+    },
+    {
+      "frame": 318.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.6914544355933498,
+      "ankle_dorsiflexion_deg": -13.863827397520426,
+      "ankle_inversion_deg": -43.44023620101569
+    },
+    {
+      "frame": 319.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.2366385453228947,
+      "ankle_dorsiflexion_deg": -21.45826040520369,
+      "ankle_inversion_deg": -20.8502667908331
+    },
+    {
+      "frame": 319.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 1.1666732349080031,
+      "ankle_dorsiflexion_deg": -30.324404727870856,
+      "ankle_inversion_deg": -15.744721981803634
+    },
+    {
+      "frame": 319.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.5974479657687584,
+      "ankle_dorsiflexion_deg": 32.754196175944266,
+      "ankle_inversion_deg": -41.636698479837776
+    },
+    {
+      "frame": 319.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.5857568277761549,
+      "ankle_dorsiflexion_deg": 10.12684978504274,
+      "ankle_inversion_deg": -31.576243773861172
+    },
+    {
+      "frame": 320.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.6447218065375395,
+      "ankle_dorsiflexion_deg": 19.403534215768413,
+      "ankle_inversion_deg": -63.64587449718439
+    },
+    {
+      "frame": 320.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.6023749705743489,
+      "ankle_dorsiflexion_deg": -11.357780799497272,
+      "ankle_inversion_deg": -35.48513175043592
+    },
+    {
+      "frame": 321.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.5967352644381068,
+      "ankle_dorsiflexion_deg": 5.858691206294618,
+      "ankle_inversion_deg": -48.52078521466511
+    },
+    {
+      "frame": 322.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.7101690385600262,
+      "ankle_dorsiflexion_deg": 2.4226966300073816,
+      "ankle_inversion_deg": 51.57772788265232
+    },
+    {
+      "frame": 323.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.3967541457354828,
+      "ankle_dorsiflexion_deg": 58.83286543206124,
+      "ankle_inversion_deg": 8.433289489021135
+    },
+    {
+      "frame": 323.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1580706991604155,
+      "ankle_dorsiflexion_deg": -67.74994390104247,
+      "ankle_inversion_deg": 24.744860767046962
+    },
+    {
+      "frame": 323.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.8793526185332361,
+      "ankle_dorsiflexion_deg": -40.78365361065481,
+      "ankle_inversion_deg": 37.5066031021709
+    },
+    {
+      "frame": 324.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.0660719601168391,
+      "ankle_dorsiflexion_deg": -66.32785526966536,
+      "ankle_inversion_deg": 36.40017974559773
+    },
+    {
+      "frame": 324.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.7931245438226251,
+      "ankle_dorsiflexion_deg": -97.72270958682616,
+      "ankle_inversion_deg": -97.16836695953198
+    },
+    {
+      "frame": 324.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.093187152704518,
+      "ankle_dorsiflexion_deg": -25.46203001310325,
+      "ankle_inversion_deg": 10.394996984333748
+    },
+    {
+      "frame": 325.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.0895243154428615,
+      "ankle_dorsiflexion_deg": -27.957681386810233,
+      "ankle_inversion_deg": 15.825125750234358
+    },
+    {
+      "frame": 325.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.0934016703746212,
+      "ankle_dorsiflexion_deg": 5.67280106367951,
+      "ankle_inversion_deg": 2.913079299806085
+    },
+    {
+      "frame": 325.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.8880940687019797,
+      "ankle_dorsiflexion_deg": 6.998146347474934,
+      "ankle_inversion_deg": 44.7992570185731
+    },
+    {
+      "frame": 326.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.0888679047859262,
+      "ankle_dorsiflexion_deg": -23.78277850685006,
+      "ankle_inversion_deg": 11.71852617795632
+    },
+    {
+      "frame": 326.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.4933005942956802,
+      "ankle_dorsiflexion_deg": 47.12470333216799,
+      "ankle_inversion_deg": 17.06947478952144
+    },
+    {
+      "frame": 326.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.7217808911607441,
+      "ankle_dorsiflexion_deg": -146.95927566726272,
+      "ankle_inversion_deg": 114.06543281067957
+    },
+    {
+      "frame": 327.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 0.4717720730328883,
+      "ankle_dorsiflexion_deg": 57.98551860990261,
+      "ankle_inversion_deg": 9.378060457134028
+    },
+    {
+      "frame": 327.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.8213262393197001,
+      "ankle_dorsiflexion_deg": -139.00055313127822,
+      "ankle_inversion_deg": 104.18737675426497
+    },
+    {
+      "frame": 327.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.0880807105048902,
+      "ankle_dorsiflexion_deg": -42.50671562420888,
+      "ankle_inversion_deg": -6.89930175129542
+    },
+    {
+      "frame": 328.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.2111919130408089,
+      "ankle_dorsiflexion_deg": -33.879066805811256,
+      "ankle_inversion_deg": 15.11492427879105
+    },
+    {
+      "frame": 328.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1074804130633988,
+      "ankle_dorsiflexion_deg": -63.85255154399217,
+      "ankle_inversion_deg": 16.56740179788476
+    },
+    {
+      "frame": 328.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.5827481277865856,
+      "ankle_dorsiflexion_deg": -152.4730411876224,
+      "ankle_inversion_deg": -107.71313609342344
+    },
+    {
+      "frame": 329.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.202527257442679,
+      "ankle_dorsiflexion_deg": -34.27032891895415,
+      "ankle_inversion_deg": 14.551377103474962
+    },
+    {
+      "frame": 329.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1072082383988524,
+      "ankle_dorsiflexion_deg": -44.928892565247345,
+      "ankle_inversion_deg": -19.78939121254824
+    },
+    {
+      "frame": 329.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.4028795997717097,
+      "ankle_dorsiflexion_deg": 36.99292909619761,
+      "ankle_inversion_deg": 35.22149194944458
+    },
+    {
+      "frame": 330.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1171870494283074,
+      "ankle_dorsiflexion_deg": -61.283570089775225,
+      "ankle_inversion_deg": 26.182319093587967
+    },
+    {
+      "frame": 330.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.7212342328010897,
+      "ankle_dorsiflexion_deg": -55.13085165336715,
+      "ankle_inversion_deg": -65.35398831662846
+    },
+    {
+      "frame": 330.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1465611305225216,
+      "ankle_dorsiflexion_deg": -50.79485550922201,
+      "ankle_inversion_deg": -19.29980371750359
+    },
+    {
+      "frame": 331.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.0877377434156006,
+      "ankle_dorsiflexion_deg": -49.502465868079454,
+      "ankle_inversion_deg": 20.53025771227539
+    },
+    {
+      "frame": 331.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.2302455245464592,
+      "ankle_dorsiflexion_deg": -38.22167489037107,
+      "ankle_inversion_deg": -10.712479872929288
+    },
+    {
+      "frame": 332.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.5249508412950665,
+      "ankle_dorsiflexion_deg": 20.29720254795835,
+      "ankle_inversion_deg": 33.843313270076635
+    },
+    {
+      "frame": 332.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1349598352444654,
+      "ankle_dorsiflexion_deg": -51.30697730087549,
+      "ankle_inversion_deg": -18.242229788047652
+    },
+    {
+      "frame": 332.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.3953728736148543,
+      "ankle_dorsiflexion_deg": 51.26950861420889,
+      "ankle_inversion_deg": 11.941464295492596
+    },
+    {
+      "frame": 333.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.5022826504229536,
+      "ankle_dorsiflexion_deg": 56.77606707171961,
+      "ankle_inversion_deg": 36.88048410268008
+    },
+    {
+      "frame": 333.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1142237656936944,
+      "ankle_dorsiflexion_deg": -60.608976286529675,
+      "ankle_inversion_deg": -20.582279056478157
+    },
+    {
+      "frame": 333.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.3270564730630496,
+      "ankle_dorsiflexion_deg": 61.24252463686634,
+      "ankle_inversion_deg": 13.31194270760732
+    },
+    {
+      "frame": 334.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.8844658744087703,
+      "ankle_dorsiflexion_deg": 45.24771270935656,
+      "ankle_inversion_deg": 37.91263653513315
+    },
+    {
+      "frame": 334.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1017139355395504,
+      "ankle_dorsiflexion_deg": -25.371356708910945,
+      "ankle_inversion_deg": 8.491847135766765
+    },
+    {
+      "frame": 334.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 1.066271369650299,
+      "ankle_dorsiflexion_deg": 22.14068435422152,
+      "ankle_inversion_deg": 34.42427410213623
+    },
+    {
+      "frame": 335.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.123082501314625,
+      "ankle_dorsiflexion_deg": -31.983541368260024,
+      "ankle_inversion_deg": -4.744649435740095
+    },
+    {
+      "frame": 335.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.721165342621811,
+      "ankle_dorsiflexion_deg": 48.30399955274609,
+      "ankle_inversion_deg": 11.574055006473108
+    },
+    {
+      "frame": 336.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.079026154729043,
+      "ankle_dorsiflexion_deg": -28.75502273692508,
+      "ankle_inversion_deg": 0.5503469816884424
+    },
+    {
+      "frame": 336.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.115742806652981,
+      "ankle_dorsiflexion_deg": -46.93156291906092,
+      "ankle_inversion_deg": -18.138825096358403
+    },
+    {
+      "frame": 337.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.124691016999983,
+      "ankle_dorsiflexion_deg": -47.52040147182399,
+      "ankle_inversion_deg": -15.808227559526301
+    },
+    {
+      "frame": 338.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1958108770119567,
+      "ankle_dorsiflexion_deg": -59.87340652835741,
+      "ankle_inversion_deg": -19.661802121088204
+    },
+    {
+      "frame": 339.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1065203961215884,
+      "ankle_dorsiflexion_deg": -46.792016288806394,
+      "ankle_inversion_deg": -11.516233452101718
+    },
+    {
+      "frame": 341.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 1.1047940059827492,
+      "ankle_dorsiflexion_deg": 11.800441444321672,
+      "ankle_inversion_deg": 13.117902201257667
+    },
+    {
+      "frame": 341.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.235009932947615,
+      "ankle_dorsiflexion_deg": -63.22385691732169,
+      "ankle_inversion_deg": -0.20597396173285482
+    },
+    {
+      "frame": 342.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.0843535174554655,
+      "ankle_dorsiflexion_deg": -45.81232589537895,
+      "ankle_inversion_deg": 11.410417079786459
+    },
+    {
+      "frame": 343.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.149674485350352,
+      "ankle_dorsiflexion_deg": -45.663196511768376,
+      "ankle_inversion_deg": 11.786332967321803
+    },
+    {
+      "frame": 344.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.2931438455012292,
+      "ankle_dorsiflexion_deg": -46.305981607092875,
+      "ankle_inversion_deg": 13.335123930134793
+    },
+    {
+      "frame": 345.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.904905301992247,
+      "ankle_dorsiflexion_deg": 47.39225010041233,
+      "ankle_inversion_deg": -2.231050242936851
+    },
+    {
+      "frame": 345.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.3182539645429001,
+      "ankle_dorsiflexion_deg": -46.867883450232426,
+      "ankle_inversion_deg": 0.3726760259214358
+    },
+    {
+      "frame": 346.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 0.7228070609500451,
+      "ankle_dorsiflexion_deg": 65.62253428000503,
+      "ankle_inversion_deg": 7.870101595869354
+    },
+    {
+      "frame": 347.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.5239212473805863,
+      "ankle_dorsiflexion_deg": -53.989716185201964,
+      "ankle_inversion_deg": 38.42805037037833
+    },
+    {
+      "frame": 347.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 1.242282865501505,
+      "ankle_dorsiflexion_deg": -41.5786611926837,
+      "ankle_inversion_deg": 36.65381990297694
+    },
+    {
+      "frame": 348.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.3971770788550841,
+      "ankle_dorsiflexion_deg": -52.9696541989149,
+      "ankle_inversion_deg": 4.988105319957385
+    },
+    {
+      "frame": 348.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 1.1145086581300139,
+      "ankle_dorsiflexion_deg": -41.03790558901851,
+      "ankle_inversion_deg": 2.2720191544798753
+    },
+    {
+      "frame": 349.0,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.1924241412970777,
+      "ankle_dorsiflexion_deg": -9.402013758642225,
+      "ankle_inversion_deg": 20.482395244537713
+    },
+    {
+      "frame": 349.0,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 1.1810792789164846,
+      "ankle_dorsiflexion_deg": 9.999835021307375,
+      "ankle_inversion_deg": 18.639107511101013
+    },
+    {
+      "frame": 349.5,
+      "raw_side": -1,
+      "anatomical_side": "RIGHT",
+      "hip_ankle_distance_m": 1.5331895204144133,
+      "ankle_dorsiflexion_deg": -53.06141865713161,
+      "ankle_inversion_deg": 37.79256806116307
+    },
+    {
+      "frame": 349.5,
+      "raw_side": 1,
+      "anatomical_side": "LEFT",
+      "hip_ankle_distance_m": 1.2697845416198008,
+      "ankle_dorsiflexion_deg": -41.493130524828565,
+      "ankle_inversion_deg": 36.03871285594416
+    }
+  ],
+  "passed": false,
+  "samples": [
+    {
+      "frame": 296.0,
+      "root": [
+        1.5199999809265137,
+        0.5600000023841858,
+        -1.656599998474121
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.7400000095367432,
+            -1.33651602268219
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2649999856948853
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000262260437,
+            -3.5840059808833757e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 296.5,
+      "root": [
+        1.5807722944802374,
+        0.9208663729855106,
+        -1.2248173651732923
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.7400000095367432,
+            -1.2450001239776611
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            2.877472304874118e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2650001049041748
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            -1.760743373324658e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 297.0,
+      "root": [
+        1.3935176414667578,
+        0.24622329052798114,
+        -1.569680573792979
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.7400000095367432,
+            -1.1534839868545532
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            3.622530186930817e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2649999856948853
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.15999998152256012,
+            -3.163084727475507e-08,
+            1.130000114440918
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 297.5,
+      "root": [
+        1.7641378505961893,
+        0.39864216880105974,
+        -1.8932932160716938
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.7400000095367432,
+            -1.06948983669281
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            1.3873563631250363e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2649999856948853
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -1.6717024209356168e-08,
+            1.130000114440918
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 298.0,
+      "root": [
+        1.0367821719951997,
+        0.2479675104586047,
+        -1.5489863477478703
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.7400000095367432,
+            -0.9854956269264221
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            -8.478178159521121e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2649999856948853
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -1.8031727222478366e-09,
+            1.130000114440918
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 298.5,
+      "root": [
+        1.7641378505961893,
+        0.24440068244779223,
+        -1.8281960351399238
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.7400000095367432,
+            -0.9240670204162598
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            6.422982146148115e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2649999856948853
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            4.758717864206119e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 299.0,
+      "root": [
+        1.7641378505961893,
+        0.5342464006688319,
+        -1.454662163687158
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.7400000095367432,
+            -0.8626384735107422
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2649999856948853
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            1.1320636872369505e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 299.5,
+      "root": [
+        1.7577085081365662,
+        0.2533588502795414,
+        -1.6886765096137697
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.7400000095367432,
+            -0.8388192653656006
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2649999856948853
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            3.8700278537362465e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 300.0,
+      "root": [
+        1.4394940697804293,
+        0.5167858553021205,
+        -1.433933676231419
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.7400000095367432,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2649999856948853
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            -3.5805385323328665e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 300.5,
+      "root": [
+        1.6945098589676582,
+        0.25675796372813725,
+        -1.730214431127832
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.7799999713897705,
+            -0.815000057220459
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            2.131810816763391e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2650001049041748
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            3.8700278537362465e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 301.0,
+      "root": [
+        1.4584972407967607,
+        0.5895455785117307,
+        -1.4120125671031425
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8199999928474426,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999996662139893,
+            2.1312073883450466e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2649999856948853
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            1.1320636872369505e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 301.5,
+      "root": [
+        1.7026456803359333,
+        0.2567327332189192,
+        -1.7085764546485214
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8600000143051147,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            6.416946973786253e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2649999856948853
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            1.8758541386887373e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 302.0,
+      "root": [
+        1.3320915177370563,
+        0.5301739831326401,
+        -1.7038372405586635
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            -8.478178159521121e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -1.2649999856948853
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            2.619644590140524e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-1.365"
+        }
+      ]
+    },
+    {
+      "frame": 302.5,
+      "root": [
+        1.444758828682086,
+        0.7178127379000779,
+        -1.3108779849942804
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.815000057220459
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            3.3330564974676236e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8600000143051147,
+            -1.2450001239776611
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            2.6209107772956486e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 303.0,
+      "root": [
+        1.1865451449087316,
+        0.2564343223447189,
+        -1.6680236161518809
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            1.514429115445637e-08,
+            1.130000114440918
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8199999928474426,
+            -1.225000023841858
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            2.6221783855362446e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 303.5,
+      "root": [
+        1.3689857187880994,
+        0.7476147111561974,
+        -1.3025059621225932
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            2.431335133223911e-10,
+            1.130000114440918
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7800000309944153,
+            -1.2011806964874268
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            3.8700278537362465e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 304.0,
+      "root": [
+        1.7577591791111202,
+        0.25361968041529304,
+        -1.521099542578745
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            -1.4658031233238944e-08,
+            1.130000114440918
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -1.1773614883422852
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            -1.8481699726180523e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 304.5,
+      "root": [
+        1.1977156209535267,
+        0.21010350458266755,
+        -1.3337239410829953
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            3.3330564974676236e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -1.1159329414367676
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -3.5932146147388266e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 305.0,
+      "root": [
+        1.7641378505961893,
+        0.4090133919699594,
+        -1.6026022897484407
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -1.05450439453125
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            1.129527049670287e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 305.5,
+      "root": [
+        1.7641378505961893,
+        0.2515389655995788,
+        -1.1203011207613547
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.815000057220459
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.1599999964237213,
+            3.1870680317069855e-08,
+            1.1299998760223389
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -0.9705102443695068
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            3.844689899779041e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 306.0,
+      "root": [
+        1.252019488810533,
+        0.3773485399849945,
+        -1.5425327723432227
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.1599999964237213,
+            4.24172199586792e-08,
+            1.1299998760223389
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -0.8865160346031189
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -3.605890697144787e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 306.5,
+      "root": [
+        1.7641378505961893,
+        0.24571004228004978,
+        -1.5717827382050036
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.815000057220459
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            3.186464425652957e-08,
+            1.1299998760223389
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -0.7950000762939453
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            3.8573659821850015e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 307.0,
+      "root": [
+        1.1422858473909945,
+        0.7924934728879929,
+        -0.8704648669929549
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999996662139893,
+            2.1312073883450466e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -0.7034839391708374
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            1.1320636872369505e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 307.5,
+      "root": [
+        1.1179061938809236,
+        0.21010350458266755,
+        -1.4431294130172938
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999380111694
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            6.416946973786253e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -0.6194897294044495
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            2.981352054121089e-09,
+            1.1299998760223389
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 308.0,
+      "root": [
+        0.9932100999245332,
+        0.24692771699447408,
+        -1.1939863162667232
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            -8.478178159521121e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -0.5354956388473511
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            -5.357904342417896e-09,
+            1.1299998760223389
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 308.5,
+      "root": [
+        1.1061535756857341,
+        0.2443981020956569,
+        -1.3781939234004241
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999380111694
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            6.422982146148115e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -0.47406697273254395
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            -4.469228542802739e-09,
+            1.1299998760223389
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 309.0,
+      "root": [
+        1.7130034830868266,
+        0.6076063655708198,
+        -0.9065672849375809
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -0.41263848543167114
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            -3.5805385323328665e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 309.5,
+      "root": [
+        1.1385400496563138,
+        0.2533577799988046,
+        -1.2664261210653156
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            -1.0275975625972933e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -0.38881921768188477
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -3.5932146147388266e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 310.0,
+      "root": [
+        1.7060674709313686,
+        0.5388790809210146,
+        -0.9513329057973786
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            -2.3379339353368778e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7400000095367432,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -3.605890697144787e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 310.5,
+      "root": [
+        1.7641378505961893,
+        0.25672638935132003,
+        -1.2802303363284033
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            2.6976927358646208e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.7800000309944153,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -3.5932146147388266e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 311.0,
+      "root": [
+        1.6871085978395006,
+        0.6506634217271114,
+        -0.9354638075590292
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            2.877472304874118e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8199999928474426,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            -3.5805385323328665e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 311.5,
+      "root": [
+        1.419269238277998,
+        0.5621652723273566,
+        -1.2593459894703707
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.815000057220459
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            1.7598853929712277e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8600000143051147,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -2.7045388151236693e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 312.0,
+      "root": [
+        1.7567979066146182,
+        0.2590220710031032,
+        -1.0714280404220358
+      ],
+      "root_yaw": 3.1415927410125732,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            6.422982146148115e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.15999998152256012,
+            -1.828524887059757e-09,
+            1.130000114440918
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 312.5,
+      "root": [
+        1.4493158616024109,
+        0.6855579323359432,
+        -1.2081778341286926
+      ],
+      "root_yaw": 3.1370866298675537,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000048160552979,
+            0.9000070095062256,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653124132,
+          "hip_local": [
+            -0.15999998152256012,
+            3.250001512355993e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.3400084972381592,
+            0.9000070691108704,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653124132,
+          "hip_local": [
+            0.1599999964237213,
+            -1.6717024209356168e-08,
+            1.130000114440918
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 313.0,
+      "root": [
+        1.7541642247102003,
+        0.2586737300479826,
+        -1.2523241232811082
+      ],
+      "root_yaw": 3.132580518722534,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            5.857704721279333e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -3.160549510994315e-08,
+            1.130000114440918
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 313.5,
+      "root": [
+        1.4415433990142048,
+        0.6886882724623116,
+        -0.9468142083541239
+      ],
+      "root_yaw": 3.11944580078125,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000322341918945,
+            0.9000570178031921,
+            -0.8149999976158142
+          ],
+          "yaw": -3.141592651727148,
+          "hip_local": [
+            -0.15999998152256012,
+            5.857704721279333e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340063214302063,
+            0.9000569581985474,
+            -0.36500000953674316
+          ],
+          "yaw": -3.141592651727148,
+          "hip_local": [
+            0.1599999964237213,
+            -1.6704333916095493e-08,
+            1.130000114440918
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 314.0,
+      "root": [
+        1.752301532293687,
+        0.5818091213121902,
+        -1.2525494582703018
+      ],
+      "root_yaw": 3.106311082839966,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            5.857704721279333e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -1.8031727222478366e-09,
+            1.130000114440918
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 314.5,
+      "root": [
+        1.4390188755477515,
+        0.68352877358838,
+        -0.9491863181052326
+      ],
+      "root_yaw": 3.085123062133789,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.700055480003357,
+            0.900139570236206,
+            -0.8149999976158142
+          ],
+          "yaw": -3.141592538105794,
+          "hip_local": [
+            -0.15999998152256012,
+            5.4845720853791136e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.3401362895965576,
+            0.900139570236206,
+            -0.36500000953674316
+          ],
+          "yaw": -3.141592538105794,
+          "hip_local": [
+            0.1600000113248825,
+            -2.691848521862994e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 315.0,
+      "root": [
+        1.747982269067418,
+        0.2604792753440341,
+        -1.056599946706343
+      ],
+      "root_yaw": 3.063934803009033,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999996662139893,
+            5.111439094207526e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            -3.5805385323328665e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 315.5,
+      "root": [
+        1.1910120783671052,
+        0.2617840468909573,
+        -0.9768679828453543
+      ],
+      "root_yaw": 3.035268545150757,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000433206558228,
+            0.9002381563186646,
+            -0.8149999976158142
+          ],
+          "yaw": 3.1415926461392125,
+          "hip_local": [
+            -0.15999998152256012,
+            3.994455965994348e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340191125869751,
+            0.9002381563186646,
+            -0.36500000953674316
+          ],
+          "yaw": 3.1415926461392125,
+          "hip_local": [
+            0.1600000113248825,
+            -1.7593023926565365e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 316.0,
+      "root": [
+        1.6574095789165326,
+        0.7232721234596897,
+        -0.8541483938631518
+      ],
+      "root_yaw": 3.0066022872924805,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.7000000476837158,
+            0.8999999761581421,
+            -0.8149999976158142
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            -0.15999998152256012,
+            2.877472304874118e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.915"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -3.160549510994315e-08,
+            1.130000114440918
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 316.5,
+      "root": [
+        1.413268928334242,
+        0.6830256174222514,
+        -1.2523635183657031
+      ],
+      "root_yaw": 2.9710330963134766,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.6976895332336426,
+            0.8602304458618164,
+            -0.7949999570846558
+          ],
+          "yaw": 3.126635368858997,
+          "hip_local": [
+            -0.15999998152256012,
+            1.0142237272248167e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340196132659912,
+            0.9003368616104126,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -1.6704333916095493e-08,
+            1.130000114440918
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 317.0,
+      "root": [
+        1.7357341765260852,
+        0.6836052446481552,
+        -1.1619722423431984
+      ],
+      "root_yaw": 2.9354639053344727,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.6925926208496094,
+            0.8199999928474426,
+            -0.7749999761581421
+          ],
+          "yaw": 3.1116780602914837,
+          "hip_local": [
+            -0.15999996662139893,
+            -8.490246727888007e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -1.8031727222478366e-09,
+            1.130000114440918
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 317.5,
+      "root": [
+        1.3900971379693836,
+        0.8112144001324503,
+        -0.8451476697595258
+      ],
+      "root_yaw": 2.8935670852661133,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.6848312616348267,
+            0.7801367044448853,
+            -0.7218518257141113
+          ],
+          "yaw": 3.049035045358941,
+          "hip_local": [
+            -0.15999998152256012,
+            1.3867527570710081e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.3401238918304443,
+            0.9004192352294922,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            -1.7593023926565365e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 318.0,
+      "root": [
+        1.7285215953390145,
+        0.25333949947899287,
+        -1.246633655826191
+      ],
+      "root_yaw": 2.851670265197754,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.6740740537643433,
+            0.7400000095367432,
+            -0.6687036752700806
+          ],
+          "yaw": 2.9863920175551955,
+          "hip_local": [
+            -0.15999998152256012,
+            3.622530186930817e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000113248825,
+            -3.338286092002818e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 318.5,
+      "root": [
+        1.3261066701443431,
+        0.4340513261393851,
+        -0.7591491115617842
+      ],
+      "root_yaw": 2.804020881652832,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.661787986755371,
+            0.7400804758071899,
+            -0.5699999928474426
+          ],
+          "yaw": 2.908080475905364,
+          "hip_local": [
+            -0.15999998152256012,
+            2.5684798288239108e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.3401166200637817,
+            0.9004722237586975,
+            -0.36500000953674316
+          ],
+          "yaw": 3.1415925343805036,
+          "hip_local": [
+            0.1599999964237213,
+            -2.5944970616365026e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 319.0,
+      "root": [
+        1.7641378505961893,
+        0.2675164354425312,
+        -0.5165173110999586
+      ],
+      "root_yaw": 2.7563717365264893,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.649999976158142,
+            0.7400000095367432,
+            -0.4712963104248047
+          ],
+          "yaw": 2.8297691458720666,
+          "hip_local": [
+            -0.15999998152256012,
+            1.514429115445637e-08,
+            1.130000114440918
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            -1.8507051890992443e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 319.5,
+      "root": [
+        1.6883066100940487,
+        0.39389628016156386,
+        -1.1643505097992493
+      ],
+      "root_yaw": 2.703545093536377,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.6377328634262085,
+            0.7400772571563721,
+            -0.4181481599807739
+          ],
+          "yaw": 2.741866382223085,
+          "hip_local": [
+            -0.15999998152256012,
+            3.333058273824463e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.3401856422424316,
+            0.9004896879196167,
+            -0.36500000953674316
+          ],
+          "yaw": 3.1415925343804965,
+          "hip_local": [
+            0.15999998152256012,
+            -1.105473756979336e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 320.0,
+      "root": [
+        1.2272996587926726,
+        0.683037616287349,
+        -0.5780954930165597
+      ],
+      "root_yaw": 2.6507186889648438,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.625925898551941,
+            0.7400000095367432,
+            -0.36500000953674316
+          ],
+          "yaw": 2.653963935569498,
+          "hip_local": [
+            -0.15999998152256012,
+            -8.478178159521121e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.15999998152256012,
+            -3.6024232485942775e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 320.5,
+      "root": [
+        1.6223196222147718,
+        0.2694160547423961,
+        -1.2907267273037477
+      ],
+      "root_yaw": 2.593290328979492,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.614061951637268,
+            0.7801311016082764,
+            -0.36500000953674316
+          ],
+          "yaw": 2.640653069814763,
+          "hip_local": [
+            -0.15999998152256012,
+            6.422982146148115e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.3401472568511963,
+            0.9004647135734558,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1599999964237213,
+            2.968675971715129e-09,
+            1.1299998760223389
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 321.0,
+      "root": [
+        1.4793612027137228,
+        0.3648618031679623,
+        -1.2547776952063796
+      ],
+      "root_yaw": 2.5358619689941406,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.6074074506759644,
+            0.8199999928474426,
+            -0.36500000953674316
+          ],
+          "yaw": 2.627342130681087,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592653589793,
+          "hip_local": [
+            0.1600000262260437,
+            9.539803613733966e-09,
+            1.1299998760223389
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 321.5,
+      "root": [
+        1.192857312206464,
+        0.7797500526029376,
+        -0.5750881438228889
+      ],
+      "root_yaw": 2.4744067192077637,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.6007288694381714,
+            0.8602332472801208,
+            -0.36500000953674316
+          ],
+          "yaw": 2.6285085606491267,
+          "hip_local": [
+            -0.15999998152256012,
+            2.4414067212319424e-08,
+            1.1299998760223389
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.339979648590088,
+            0.9003852605819702,
+            -0.36500000953674316
+          ],
+          "yaw": 3.141592564182826,
+          "hip_local": [
+            0.1600000113248825,
+            3.868294129460992e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 322.0,
+      "root": [
+        1.082623922691306,
+        0.270881529241672,
+        -1.1961540802301023
+      ],
+      "root_yaw": 2.412951707839966,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.600000023841858,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 2.6296752007649657,
+          "hip_local": [
+            -0.15999998152256012,
+            2.7503993749178335e-08,
+            1.1299998760223389
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.340000033378601,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": -3.1415926237874707,
+          "hip_local": [
+            0.1599999964237213,
+            -1.8031727222478366e-09,
+            1.130000114440918
+          ],
+          "support": "rung@-0.465"
+        }
+      ]
+    },
+    {
+      "frame": 322.5,
+      "root": [
+        1.2089985782062131,
+        0.8120956671621283,
+        -0.574926421770244
+      ],
+      "root_yaw": 2.3480453491210938,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.594826579093933,
+            0.9017442464828491,
+            -0.36500000953674316
+          ],
+          "yaw": 2.539495082218698,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.3262674808502197,
+            0.8923251032829285,
+            -0.31929683685302734
+          ],
+          "yaw": 2.896155814060474,
+          "hip_local": [
+            0.1600000113248825,
+            -2.691848521862994e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 323.0,
+      "root": [
+        1.3313908057668264,
+        0.7282094010522294,
+        -1.0169623985872824
+      ],
+      "root_yaw": 2.2831387519836426,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.5888888835906982,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 2.449314698614015,
+          "hip_local": [
+            -0.15999998152256012,
+            1.514429115445637e-08,
+            1.130000114440918
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.3094922304153442,
+            0.8823828101158142,
+            -0.2735937237739563
+          ],
+          "yaw": 2.650718805832875,
+          "hip_local": [
+            0.1600000113248825,
+            -3.5805385323328665e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 323.5,
+      "root": [
+        0.5663970824360512,
+        0.4665527804699641,
+        -1.0630425709154896
+      ],
+      "root_yaw": 2.21535587310791,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.5766087770462036,
+            0.9034597873687744,
+            -0.36500000953674316
+          ],
+          "yaw": 2.3106339193214636,
+          "hip_local": [
+            -0.1599999964237213,
+            1.8240251975498722e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.2731611728668213,
+            0.8609306216239929,
+            -0.17304688692092896
+          ],
+          "yaw": 2.110757549335894,
+          "hip_local": [
+            0.1600000113248825,
+            -1.1032838642677234e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 324.0,
+      "root": [
+        0.5257832587402786,
+        0.6382378065013038,
+        -1.2104968125155695
+      ],
+      "root_yaw": 2.1475729942321777,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.5611110925674438,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 2.1719531591587624,
+          "hip_local": [
+            -0.1599999964237213,
+            2.1336212796541076e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.229062557220459,
+            0.8359375,
+            -0.07249999046325684
+          ],
+          "yaw": 1.5707963267948966,
+          "hip_local": [
+            0.1600000262260437,
+            -1.8485167174731032e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 324.5,
+      "root": [
+        0.9740399900439645,
+        0.978918531540789,
+        -0.5212675050125076
+      ],
+      "root_yaw": 2.0774893760681152,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.5444153547286987,
+            0.9032179117202759,
+            -0.3649999797344208
+          ],
+          "yaw": 2.068068454547251,
+          "hip_local": [
+            -0.1599999964237213,
+            2.1330178512357634e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.17677640914917,
+            0.803844153881073,
+            0.028046905994415283
+          ],
+          "yaw": 1.0308351553785076,
+          "hip_local": [
+            0.1600000262260437,
+            -7.312763727895799e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 325.0,
+      "root": [
+        0.8982461574813455,
+        1.0994479527292829,
+        -0.5614526576560571
+      ],
+      "root_yaw": 2.0074055194854736,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.524999976158142,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 1.9641835503537997,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.1153515577316284,
+            0.7702734470367432,
+            0.12859374284744263
+          ],
+          "yaw": 0.4908737652787512,
+          "hip_local": [
+            0.1600000411272049,
+            3.859625508084719e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 325.5,
+      "root": [
+        1.531100464963603,
+        1.1398964954173323,
+        -0.40834346390147225
+      ],
+      "root_yaw": 1.9355961084365845,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.5065933465957642,
+            0.900714635848999,
+            -0.36500000953674316
+          ],
+          "yaw": 1.9300721783171415,
+          "hip_local": [
+            -0.15999998152256012,
+            6.422982146148115e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            1.0537022352218628,
+            0.7304019331932068,
+            0.17429691553115845
+          ],
+          "yaw": 0.24543689734768867,
+          "hip_local": [
+            0.1600000113248825,
+            7.577440896966436e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 326.0,
+      "root": [
+        0.9689934271920337,
+        1.1077703181663163,
+        -0.516084235134445
+      ],
+      "root_yaw": 1.8637866973876953,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.4888888597488403,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 1.8959607920010684,
+          "hip_local": [
+            -0.15999998152256012,
+            -8.478178159521121e-09,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.9850000143051147,
+            0.6949999928474426,
+            0.2200000286102295
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1599999964237213,
+            1.129527049670287e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 326.5,
+      "root": [
+        1.2573146777302662,
+        1.1398964954173323,
+        -1.0440006996239009
+      ],
+      "root_yaw": 1.7908267974853516,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.4733004570007324,
+            0.8991315364837646,
+            -0.3649999797344208
+          ],
+          "yaw": 1.8990840235541857,
+          "hip_local": [
+            -0.15999998152256012,
+            9.512906018471767e-09,
+            1.1299998760223389
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.9223452806472778,
+            0.6534017324447632,
+            0.2200000286102295
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -1.8499576981412247e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 327.0,
+      "root": [
+        1.3626158247747193,
+        1.113230322359855,
+        -1.0324890905083286
+      ],
+      "root_yaw": 1.7178667783737183,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.461111068725586,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 1.9022070740210737,
+          "hip_local": [
+            -0.15999998152256012,
+            2.7503993749178335e-08,
+            1.1299998760223389
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.8546484112739563,
+            0.6197265386581421,
+            0.21999996900558472
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000411272049,
+            -4.829442445952736e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 327.5,
+      "root": [
+        0.778228038962872,
+        0.7361983456084531,
+        -0.6960544700808424
+      ],
+      "root_yaw": 1.6443315744400024,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.4538321495056152,
+            0.9005293250083923,
+            -0.3649999797344208
+          ],
+          "yaw": 1.8934707475522432,
+          "hip_local": [
+            -0.15999998152256012,
+            2.4414067212319424e-08,
+            1.1299998760223389
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.8002591729164124,
+            0.5845011472702026,
+            0.2200000286102295
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000262260437,
+            -2.8775829719052126e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 328.0,
+      "root": [
+        0.741536660121309,
+        1.1086129706507588,
+        -0.513826098998344
+      ],
+      "root_yaw": 1.5707963705062866,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.4500000476837158,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 1.8847344065015779,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.7409374713897705,
+            0.5540624856948853,
+            0.2200000286102295
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -9.257220767722174e-09,
+            1.130000114440918
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 328.5,
+      "root": [
+        0.46825100863128544,
+        0.9045696612608217,
+        -1.0111104062815692
+      ],
+      "root_yaw": 1.4972611665725708,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.4404032230377197,
+            0.900855302810669,
+            -0.36500000953674316
+          ],
+          "yaw": 1.8729079906784265,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.7026481628417969,
+            0.5303122401237488,
+            0.1899999976158142
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000262260437,
+            -1.759647716426116e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 329.0,
+      "root": [
+        0.7512359425543735,
+        1.1104253290054047,
+        -0.5233577687752908
+      ],
+      "root_yaw": 1.423725962638855,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.4343750476837158,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 1.861081541646672,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6605077981948853,
+            0.507617175579071,
+            0.15999996662139893
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000262260437,
+            -2.593574777165486e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 329.5,
+      "root": [
+        0.7980350927903765,
+        0.5836615942112818,
+        -0.7353873321812655
+      ],
+      "root_yaw": 1.3507659435272217,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.4153821468353271,
+            0.90021812915802,
+            -0.36500000953674316
+          ],
+          "yaw": 1.8517379207555196,
+          "hip_local": [
+            -0.1599999964237213,
+            2.1330178512357634e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6461442708969116,
+            0.5002350807189941,
+            0.12999999523162842
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -7.456719686160795e-10,
+            1.1299998760223389
+          ],
+          "support": null
+        }
+      ]
+    },
+    {
+      "frame": 330.0,
+      "root": [
+        0.4587138619779771,
+        1.0448028072904387,
+        -0.9726142597417637
+      ],
+      "root_yaw": 1.277806043624878,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.399999976158142,
+            0.8999999761581421,
+            -0.36500000953674316
+          ],
+          "yaw": 1.8423943871202757,
+          "hip_local": [
+            -0.1599999964237213,
+            2.1336212796541076e-08,
+            1.1299999952316284
+          ],
+          "support": "rung@-0.465"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.49000000953674316,
+            0.10000002384185791
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            2.4444418045277416e-08,
+            1.1299998760223389
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 330.5,
+      "root": [
+        0.6087791906402666,
+        0.5873717867402638,
+        -0.774834471850512
+      ],
+      "root_yaw": 1.2059965133666992,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.3899785280227661,
+            0.7713568806648254,
+            -0.35243165493011475
+          ],
+          "yaw": 1.6711510046593878,
+          "hip_local": [
+            -0.1599999964237213,
+            -1.0215632784138506e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6298345923423767,
+            0.492536336183548,
+            0.10000002384185791
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            1.7880793734548206e-08,
+            1.1299998760223389
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 331.0,
+      "root": [
+        0.649769214940597,
+        1.0995608509743553,
+        -0.7834901473627093
+      ],
+      "root_yaw": 1.13418710231781,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.3656251430511475,
+            0.6412500143051147,
+            -0.33986327052116394
+          ],
+          "yaw": 1.499907701102609,
+          "hip_local": [
+            -0.15999998152256012,
+            -2.3379339353368778e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.48969516158103943,
+            0.10000002384185791
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000262260437,
+            1.131715521296428e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 331.5,
+      "root": [
+        0.6766277692473446,
+        0.6085361153163842,
+        -0.48073224020246846
+      ],
+      "root_yaw": 1.064103364944458,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.3713140487670898,
+            0.413161039352417,
+            -0.3067285120487213
+          ],
+          "yaw": 1.2633467826675326,
+          "hip_local": [
+            -0.15999998152256012,
+            -1.592875875644495e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6291698813438416,
+            0.492135614156723,
+            0.10000002384185791
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000262260437,
+            3.866560405185737e-09,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 332.0,
+      "root": [
+        0.7536140354578122,
+        0.718294227939415,
+        -0.7155265432338622
+      ],
+      "root_yaw": 0.9940195679664612,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.350000023841858,
+            0.18000000715255737,
+            -0.2735937535762787
+          ],
+          "yaw": 1.0267858419700766,
+          "hip_local": [
+            -0.15999998152256012,
+            -8.478178159521121e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.4887959063053131,
+            0.10000002384185791
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000262260437,
+            -3.5840059808833757e-09,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 332.5,
+      "root": [
+        0.6104532766355821,
+        0.4832051293054233,
+        -0.661843569511326
+      ],
+      "root_yaw": 0.9262367486953735,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.3364472389221191,
+            -0.004338681697845459,
+            -0.2267480492591858
+          ],
+          "yaw": 0.9003263788665252,
+          "hip_local": [
+            -0.15999998152256012,
+            -8.478178159521121e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6287276744842529,
+            0.48978471755981445,
+            0.10000002384185791
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1599999964237213,
+            3.8573659821850015e-09,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 333.0,
+      "root": [
+        0.8207130968692883,
+        0.4672013888016472,
+        -0.6364309706574519
+      ],
+      "root_yaw": 0.8584539890289307,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.3035937547683716,
+            -0.1912500262260437,
+            -0.1799023449420929
+          ],
+          "yaw": 0.7738668668037462,
+          "hip_local": [
+            -0.15999998152256012,
+            -8.478178159521121e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.48732510209083557,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.15999998152256012,
+            1.1298737945253379e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 333.5,
+      "root": [
+        0.5900679572430326,
+        0.43907659822256756,
+        -0.7184488875923508
+      ],
+      "root_yaw": 0.7935473918914795,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.2451026439666748,
+            -0.2780131697654724,
+            -0.12620118260383606
+          ],
+          "yaw": 0.696229444195463,
+          "hip_local": [
+            -0.15999998152256012,
+            6.422982146148115e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6285631656646729,
+            0.48629051446914673,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1599999964237213,
+            1.8758541386887373e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 334.0,
+      "root": [
+        1.0530859965644408,
+        0.3248874026893962,
+        -0.3334979310278881
+      ],
+      "root_yaw": 0.7286408543586731,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.1812500953674316,
+            -0.35999995470046997,
+            -0.07249999046325684
+          ],
+          "yaw": 0.6185920648294699,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.4853056073188782,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000262260437,
+            2.6218316406811937e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 334.5,
+      "root": [
+        1.097612031988685,
+        0.21010350458266755,
+        -0.162290526489637
+      ],
+      "root_yaw": 0.6671857833862305,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.0924396514892578,
+            -0.3643484115600586,
+            -0.018798828125
+          ],
+          "yaw": 0.5532590718706624,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6286294460296631,
+            0.4834027588367462,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000262260437,
+            -1.759647716426116e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 335.0,
+      "root": [
+        0.7919581073720425,
+        0.21829460196935027,
+        -0.14486118986725097
+      ],
+      "root_yaw": 0.6057306528091431,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            1.0082812309265137,
+            -0.36000001430511475,
+            0.034902334213256836
+          ],
+          "yaw": 0.4879259669749613,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.4827602505683899,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -6.141128494618897e-08,
+            1.130000114440918
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 335.5,
+      "root": [
+        0.6369714186117397,
+        0.402491762386132,
+        -0.3235148841493778
+      ],
+      "root_yaw": 0.5483022332191467,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.9074229001998901,
+            -0.3645327687263489,
+            0.08174803853034973
+          ],
+          "yaw": 0.40063395300326704,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6288299560546875,
+            0.4810069799423218,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -3.9946499441612104e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 336.0,
+      "root": [
+        0.7873103416220094,
+        0.24970903870561412,
+        -0.07836407563390758
+      ],
+      "root_yaw": 0.4908738434314728,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.8100000023841858,
+            -0.36000001430511475,
+            0.12859374284744263
+          ],
+          "yaw": 0.3133420186999716,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.4797119200229645,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -1.8481699726180523e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 336.5,
+      "root": [
+        0.44425973668457425,
+        0.4277197420376281,
+        -0.22475426266761564
+      ],
+      "root_yaw": 0.4380473792552948,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.7097618579864502,
+            -0.3637775182723999,
+            0.16172853112220764
+          ],
+          "yaw": 0.21875501322062754,
+          "hip_local": [
+            -0.15999998152256012,
+            -1.1574137204206636e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6291084289550781,
+            0.4782361686229706,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -1.8481699726180523e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 337.0,
+      "root": [
+        0.762060095300188,
+        0.2550976062145187,
+        -0.06966269047390412
+      ],
+      "root_yaw": 0.3852209150791168,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.6117187738418579,
+            -0.36000001430511475,
+            0.19486328959465027
+          ],
+          "yaw": 0.12416802439301623,
+          "hip_local": [
+            -0.15999996662139893,
+            -4.4472415083873784e-08,
+            1.130000114440918
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.4761835038661957,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -1.8481699726180523e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 337.5,
+      "root": [
+        0.43586214940381074,
+        0.49689605571559436,
+        -0.17656171101597293
+      ],
+      "root_yaw": 0.3375716209411621,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.5247082114219666,
+            -0.3628743886947632,
+            0.2074316442012787
+          ],
+          "yaw": 0.035274010898522015,
+          "hip_local": [
+            -0.15999998152256012,
+            -4.123553054569129e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6294498443603516,
+            0.4744887948036194,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -1.8481699726180523e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 338.0,
+      "root": [
+        0.43586214940381074,
+        0.713638442226085,
+        -0.3192484014460966
+      ],
+      "root_yaw": 0.2899223566055298,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.4387499988079071,
+            -0.3600000739097595,
+            0.2199999988079071
+          ],
+          "yaw": -0.05362006956701362,
+          "hip_local": [
+            -0.15999998152256012,
+            3.622530186930817e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.47219783067703247,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -1.8481699726180523e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 338.5,
+      "root": [
+        0.741170397307443,
+        0.249592110430988,
+        -0.052539317095711
+      ],
+      "root_yaw": 0.24802550673484802,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.3751828968524933,
+            -0.31664931774139404,
+            0.2199999839067459
+          ],
+          "yaw": -0.09850425964216268,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6293606162071228,
+            0.47021177411079407,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -3.9944751506482135e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 339.0,
+      "root": [
+        0.43586214940381074,
+        0.5751876049736799,
+        -0.15970140019950815
+      ],
+      "root_yaw": 0.20612867176532745,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.31640625,
+            -0.2699999213218689,
+            0.2199999988079071
+          ],
+          "yaw": -0.1433884256515054,
+          "hip_local": [
+            -0.15999998152256012,
+            6.422982146148115e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.4677777886390686,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1599999964237213,
+            -6.140781749763846e-08,
+            1.130000114440918
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 339.5,
+      "root": [
+        0.43586214940381074,
+        0.2487283272100947,
+        0.02272756204327189
+      ],
+      "root_yaw": 0.17055949568748474,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.2908264994621277,
+            -0.2253010869026184,
+            0.2199999988079071
+          ],
+          "yaw": -0.13221718845792607,
+          "hip_local": [
+            -0.15999998152256012,
+            1.6963490168109274e-08,
+            1.1299998760223389
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6290965676307678,
+            0.46544939279556274,
+            0.09999999403953552
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -5.484591270032979e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 340.0,
+      "root": [
+        0.6664018897208168,
+        0.5231343594051249,
+        -0.23005098472418445
+      ],
+      "root_yaw": 0.13499030470848083,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            -0.17999997735023499,
+            0.2199999988079071
+          ],
+          "yaw": -0.12104598666425596,
+          "hip_local": [
+            -0.15999998152256012,
+            2.7503993749178335e-08,
+            1.1299998760223389
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.46294620633125305,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -4.8284022113875835e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 340.5,
+      "root": [
+        0.43586214940381074,
+        0.2322846785981389,
+        -0.13047452243126959
+      ],
+      "root_yaw": 0.10632403939962387,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.2687744200229645,
+            -0.1637171506881714,
+            0.21062497794628143
+          ],
+          "yaw": -0.07699625603410287,
+          "hip_local": [
+            -0.15999998152256012,
+            1.6963490168109274e-08,
+            1.1299998760223389
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6291491985321045,
+            0.4607372283935547,
+            0.10000000894069672
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1599999964237213,
+            -2.594495640551031e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 341.0,
+      "root": [
+        0.716187946002092,
+        0.22505678897001563,
+        0.024365039763437214
+      ],
+      "root_yaw": 0.0776577740907669,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            -0.14875000715255737,
+            0.20125000178813934
+          ],
+          "yaw": -0.03294653450791508,
+          "hip_local": [
+            -0.15999998152256012,
+            6.422982146148115e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.4577259421348572,
+            0.10000000894069672
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1599999964237213,
+            -3.605890697144787e-09,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 341.5,
+      "root": [
+        0.43586214940381074,
+        0.9979932904344324,
+        -0.39301438011622414
+      ],
+      "root_yaw": 0.056469663977622986,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.2686963975429535,
+            -0.1136055588722229,
+            0.18062500655651093
+          ],
+          "yaw": -0.008544352369267823,
+          "hip_local": [
+            -0.15999998152256012,
+            1.3873562743071943e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6294030547142029,
+            0.45557457208633423,
+            0.10000000894069672
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -2.967198042824748e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 342.0,
+      "root": [
+        0.43586214940381074,
+        0.21337879264709864,
+        -0.0318916901595386
+      ],
+      "root_yaw": 0.03528155758976936,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            -0.08000001311302185,
+            0.1599999964237213
+          ],
+          "yaw": 0.015857834549955888,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.4521399140357971,
+            0.10000000894069672
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000262260437,
+            -5.573805594849546e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 342.5,
+      "root": [
+        0.5683360626001727,
+        0.7305856333538072,
+        -0.242201925736018
+      ],
+      "root_yaw": 0.02214684709906578,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.2692723274230957,
+            -0.045185387134552,
+            0.1393750011920929
+          ],
+          "yaw": 0.015493296986417715,
+          "hip_local": [
+            -0.15999998152256012,
+            1.3873562743071943e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6297316551208496,
+            0.4495723843574524,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -4.083518945208198e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 343.0,
+      "root": [
+        0.43586214940381074,
+        0.2122746487070617,
+        -0.0733636675536981
+      ],
+      "root_yaw": 0.009012137539684772,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.26999998092651367,
+            -0.011250019073486328,
+            0.11875000596046448
+          ],
+          "yaw": 0.015128761264986385,
+          "hip_local": [
+            -0.15999998152256012,
+            6.422982146148115e-09,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.44621095061302185,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -2.593228032310435e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 343.5,
+      "root": [
+        0.5896278929005493,
+        0.8200994199151128,
+        -0.22556974351807413
+      ],
+      "root_yaw": 0.004506068769842386,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.269891619682312,
+            0.004441440105438232,
+            0.109375
+          ],
+          "yaw": 0.007564379812848558,
+          "hip_local": [
+            -0.15999998152256012,
+            2.1324142451817352e-08,
+            1.1299999952316284
+          ],
+          "support": null
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299724578857422,
+            0.4431484341621399,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -1.1347659523153197e-07,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 344.0,
+      "root": [
+        0.43586214940381074,
+        0.21010350458266755,
+        -0.06778904746081149
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.02000001072883606,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999998152256012,
+            3.622530186930817e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.43996191024780273,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -2.010209243508143e-07,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 344.5,
+      "root": [
+        0.638962218467423,
+        0.942876066238769,
+        -0.14844180775059934
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.02015674114227295,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999998152256012,
+            2.6976927358646208e-09,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.43668878078460693,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -1.3955363442619273e-07,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 345.0,
+      "root": [
+        0.43586214940381074,
+        0.21010350458266755,
+        -0.15374668329253083
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.02031344175338745,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999998152256012,
+            -3.0829919950292606e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.43341565132141113,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -7.808634450157115e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 345.5,
+      "root": [
+        0.43586214940381074,
+        0.9828114080648049,
+        -0.1287557397667087
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.020772963762283325,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999998152256012,
+            -1.2209502742166478e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.43000534176826477,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -5.014666726310679e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 346.0,
+      "root": [
+        0.5644285998209074,
+        0.21010350458266755,
+        -0.34687138747187674
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.0212324857711792,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999996662139893,
+            6.41091268960281e-09,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.4265950322151184,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -2.2206990024642437e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 346.5,
+      "root": [
+        0.43586214940381074,
+        0.21010350458266755,
+        0.022530587582252966
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.021978914737701416,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999998152256012,
+            -4.758923921599489e-09,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.42305898666381836,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1599999964237213,
+            -5.574729300406034e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 347.0,
+      "root": [
+        1.0741969704914436,
+        1.1398964954173323,
+        -0.2180426006314367
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.022725313901901245,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999998152256012,
+            -1.592875875644495e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.4195229411125183,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1599999964237213,
+            -8.928756045634145e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 347.5,
+      "root": [
+        0.43586214940381074,
+        0.21237928766482617,
+        -0.016567603884047204
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.02374267578125,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999998152256012,
+            -8.484214220061403e-09,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.41587257385253906,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1599999964237213,
+            -6.506050453936041e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 348.0,
+      "root": [
+        0.5047576087522241,
+        0.2123793273349181,
+        -0.016567461936277676
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.024760007858276367,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999996662139893,
+            -1.0396661309641786e-09,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.4122222363948822,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -4.083344151695201e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 348.5,
+      "root": [
+        0.503337197382814,
+        1.1398964954173323,
+        -0.18974283720316187
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.026032328605651855,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999998152256012,
+            -1.2209502742166478e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.40846899151802063,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -7.063576390464732e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 349.0,
+      "root": [
+        0.8423204634737405,
+        0.21010350458266755,
+        0.07383503004097355
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.02730467915534973,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999998152256012,
+            -2.3379339353368778e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.40471574664115906,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -1.0043808629234263e-07,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 349.5,
+      "root": [
+        1.077623948118902,
+        1.139582564662185,
+        -0.19486456202070937
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.0288161039352417,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999998152256012,
+            -1.0336336231375753e-09,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.40087103843688965,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            -5.4431836815638235e-09,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    },
+    {
+      "frame": 350.0,
+      "root": [
+        0.44999998807907104,
+        0.30000001192092896,
+        0.0
+      ],
+      "root_yaw": 0.0,
+      "feet": [
+        {
+          "raw_side": -1,
+          "anatomical_side": "RIGHT",
+          "position": [
+            0.27000001072883606,
+            0.03032749891281128,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            -0.15999996662139893,
+            2.1312073883450466e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        },
+        {
+          "raw_side": 1,
+          "anatomical_side": "LEFT",
+          "position": [
+            0.6299999952316284,
+            0.3970263600349426,
+            0.10000000149011612
+          ],
+          "yaw": 0.0,
+          "hip_local": [
+            0.1600000113248825,
+            8.955169050750555e-08,
+            1.1299999952316284
+          ],
+          "support": "deck"
+        }
+      ]
+    }
+  ]
+}

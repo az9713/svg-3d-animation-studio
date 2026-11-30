@@ -1,0 +1,191 @@
+{
+  "edition": "final-v9",
+  "prepared_utc": "2026-11-30T02:07:49.657121+00:00",
+  "native_seed_copied": false,
+  "cost_usd": 0,
+  "environment_or_text_inputs_read": false,
+  "published_native_sha256": "9435a03fb9b634d6f3877ad6ef3e41da3d9d3060d806ffa31e9f65517b87c2e6",
+  "inputs": [
+    {
+      "role": "original source",
+      "source_relative": "scripts\\build.py",
+      "source_sha256": "8362bf4e5073e428a03f403025c3d2d0e9e7e07ec23071cee631955697fd156e",
+      "isolated_relative": "scripts\\build.py"
+    },
+    {
+      "role": "original source",
+      "source_relative": "scripts\\finalize.py",
+      "source_sha256": "c6978c8c2e2112d65f9136ba69e18e9b683509baff1b0920ed43a1e48b202d20",
+      "isolated_relative": "scripts\\finalize.py"
+    },
+    {
+      "role": "original source",
+      "source_relative": "scripts\\polish.py",
+      "source_sha256": "5447e33a64c3816f9a919e00b601d67f0b3cca5bf00d2570bcf1aabbb35c902c",
+      "isolated_relative": "scripts\\polish.py"
+    },
+    {
+      "role": "original source",
+      "source_relative": "scripts\\sleeve.py",
+      "source_sha256": "7e10d2b4c2cde088b96afa276bad3a7703870ccb56633ccc215d8515fabc8e02",
+      "isolated_relative": "scripts\\sleeve.py"
+    },
+    {
+      "role": "original source",
+      "source_relative": "scripts\\scene_qa.py",
+      "source_sha256": "2d3a735d72bf192c9b573be7b8e8e4f7a02ad402b98d508234b71f4966f5aca2",
+      "isolated_relative": "scripts\\scene_qa.py"
+    },
+    {
+      "role": "original source",
+      "source_relative": "scripts\\joint_orientation_fix.py",
+      "source_sha256": "1ec19b9c4a6555ae03b58fd53d96bce8e1f9d5b1f3bdd250eeb3bcd3c70d0bda",
+      "isolated_relative": "scripts\\joint_orientation_fix.py"
+    },
+    {
+      "role": "original source",
+      "source_relative": "scripts\\hand_r4.py",
+      "source_sha256": "fc08aeeedd5bf7fa9ac7ababb58ebb231415ff5ea06d35db39d69b895011162e",
+      "isolated_relative": "scripts\\hand_r4.py"
+    },
+    {
+      "role": "original source",
+      "source_relative": "scripts\\hand_r4_audit.py",
+      "source_sha256": "f261fc251c9063e10f2eaf02a4ddaa4d990f45c220113c862e17a8b08177cd49",
+      "isolated_relative": "scripts\\hand_r4_audit.py"
+    },
+    {
+      "role": "original source",
+      "source_relative": "scripts\\hand_r3.py",
+      "source_sha256": "45a63bcd54af4d5b2769c0d74c54c7f66f1dc6a071bd6b8e22607dfbfbe4c45a",
+      "isolated_relative": "scripts\\hand_r3.py"
+    },
+    {
+      "role": "original source",
+      "source_relative": "scripts\\hand_r3_audit.py",
+      "source_sha256": "633fcf465ac65028099b87fb68327373a3d3844f2385a7ef69cc76e22f0e4d8f",
+      "isolated_relative": "scripts\\hand_r3_audit.py"
+    },
+    {
+      "role": "frozen final v9 body source",
+      "source_relative": "checks\\joint-orientation\\rebuild-control\\grip-surface-v9-bounded\\source\\body_arm_path.py",
+      "source_sha256": "fae0accafb57cf2c6b1f454718969c75bc44f934726587fa507f1248e7c26d32",
+      "isolated_relative": "scripts\\body_arm_path.py"
+    },
+    {
+      "role": "frozen final v9 body source",
+      "source_relative": "checks\\joint-orientation\\rebuild-control\\grip-surface-v9-bounded\\source\\body_contact_instrument.py",
+      "source_sha256": "5b228ba509c6b92520ed920f7c7949f23dbbc577ee0604d0f1ec301387a76c75",
+      "isolated_relative": "scripts\\body_contact_instrument.py"
+    },
+    {
+      "role": "frozen final v9 body source",
+      "source_relative": "checks\\joint-orientation\\rebuild-control\\grip-surface-v9-bounded\\source\\body_grips_authored.py",
+      "source_sha256": "c43e468d882517a28c4f3bb29ae30b9eb3b7bb579f22832b8671809c497ea424",
+      "isolated_relative": "scripts\\body_grips_authored.py"
+    },
+    {
+      "role": "frozen final v9 body source",
+      "source_relative": "checks\\joint-orientation\\rebuild-control\\grip-surface-v9-bounded\\source\\body_grips_surface.py",
+      "source_sha256": "36c535a48644bc66ac63b65ab8c7dc29d97d3390f7e3e125570c1fbb975159a1",
+      "isolated_relative": "scripts\\body_grips_surface.py"
+    },
+    {
+      "role": "frozen final v9 body source",
+      "source_relative": "checks\\joint-orientation\\rebuild-control\\grip-surface-v9-bounded\\source\\body_support_candidate.py",
+      "source_sha256": "b575e3e8fb9e22b1c9799f09b703fbcee63d94f7fcdfa11dea33cd857089d14b",
+      "isolated_relative": "scripts\\body_support_candidate.py"
+    },
+    {
+      "role": "cached svg input",
+      "source_relative": "svg\\dont-placard.svg",
+      "source_sha256": "1cd8a94df9e6edddf0b2553a5d9f294ec23d8dc90957ad1fcdac442518b794e2",
+      "isolated_relative": "svg\\dont-placard.svg"
+    },
+    {
+      "role": "cached svg input",
+      "source_relative": "svg\\station-name.svg",
+      "source_sha256": "b6cedb153e4a97fc6471edbc93e051a029c310de2ef5e4161f08c06dde439bb1",
+      "isolated_relative": "svg\\station-name.svg"
+    },
+    {
+      "role": "cached audio input",
+      "source_relative": "audio\\mix-premaster.wav",
+      "source_sha256": "a7fd027c5a09d52510599ab46a74e7a2acf44dbba78c6952295ffe91d3a43cc3",
+      "isolated_relative": "audio\\mix-premaster.wav"
+    },
+    {
+      "role": "cached audio input",
+      "source_relative": "audio\\mix.wav",
+      "source_sha256": "cebe1ea99c3eccf9364fdaf4616eeff8083d5374f73e86547ab59ee73bee407a",
+      "isolated_relative": "audio\\mix.wav"
+    }
+  ],
+  "isolated_sources": [
+    {
+      "path": "scripts\\body_arm_path.py",
+      "sha256": "fae0accafb57cf2c6b1f454718969c75bc44f934726587fa507f1248e7c26d32"
+    },
+    {
+      "path": "scripts\\body_contact_instrument.py",
+      "sha256": "5b228ba509c6b92520ed920f7c7949f23dbbc577ee0604d0f1ec301387a76c75"
+    },
+    {
+      "path": "scripts\\body_grips_authored.py",
+      "sha256": "c43e468d882517a28c4f3bb29ae30b9eb3b7bb579f22832b8671809c497ea424"
+    },
+    {
+      "path": "scripts\\body_grips_surface.py",
+      "sha256": "36c535a48644bc66ac63b65ab8c7dc29d97d3390f7e3e125570c1fbb975159a1"
+    },
+    {
+      "path": "scripts\\body_support_candidate.py",
+      "sha256": "b575e3e8fb9e22b1c9799f09b703fbcee63d94f7fcdfa11dea33cd857089d14b"
+    },
+    {
+      "path": "scripts\\build.py",
+      "sha256": "8362bf4e5073e428a03f403025c3d2d0e9e7e07ec23071cee631955697fd156e"
+    },
+    {
+      "path": "scripts\\finalize.py",
+      "sha256": "c6978c8c2e2112d65f9136ba69e18e9b683509baff1b0920ed43a1e48b202d20"
+    },
+    {
+      "path": "scripts\\hand_r3.py",
+      "sha256": "45a63bcd54af4d5b2769c0d74c54c7f66f1dc6a071bd6b8e22607dfbfbe4c45a"
+    },
+    {
+      "path": "scripts\\hand_r3_audit.py",
+      "sha256": "633fcf465ac65028099b87fb68327373a3d3844f2385a7ef69cc76e22f0e4d8f"
+    },
+    {
+      "path": "scripts\\hand_r4.py",
+      "sha256": "fc08aeeedd5bf7fa9ac7ababb58ebb231415ff5ea06d35db39d69b895011162e"
+    },
+    {
+      "path": "scripts\\hand_r4_audit.py",
+      "sha256": "f261fc251c9063e10f2eaf02a4ddaa4d990f45c220113c862e17a8b08177cd49"
+    },
+    {
+      "path": "scripts\\joint_orientation_fix.py",
+      "sha256": "1ec19b9c4a6555ae03b58fd53d96bce8e1f9d5b1f3bdd250eeb3bcd3c70d0bda"
+    },
+    {
+      "path": "scripts\\polish.py",
+      "sha256": "60a95c548c166aed7de6141f278c41f9c1d28a6c7340dfb9522548f05c9dc48d"
+    },
+    {
+      "path": "scripts\\scene_qa.py",
+      "sha256": "062fd0126dfd3bd8570f0ae3a7a7b1572093859e1139f3daa4cf0744b89bb303"
+    },
+    {
+      "path": "scripts\\sleeve.py",
+      "sha256": "7e10d2b4c2cde088b96afa276bad3a7703870ccb56633ccc215d8515fabc8e02"
+    }
+  ],
+  "changes_to_original_pipeline": [
+    "polish invokes the frozen final v9 body authoring after the existing connected-leg hook",
+    "scene_qa uses the new actual grip-frame/native prop datums; all existing numeric thresholds and R4 checks remain unchanged"
+  ],
+  "quality_policy": "This is the user-capped final iteration. Quality failures are retained and reported, never corrected by another geometry/pose iteration."
+}

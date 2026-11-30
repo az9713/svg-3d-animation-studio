@@ -1,0 +1,110 @@
+{
+  "utc": "2026-11-30T02:56:26.344987+00:00",
+  "scope": "Final user-capped native-film technical checks. No artistic, general anatomy, collision or perceptual-audio acceptance.",
+  "native": "one-counterweight-short/scene.blend",
+  "native_sha256": "f3558616ca236c0cefb2e51a41f875a31672a60559db7306ca46bb119e92a125",
+  "film_sha256": "c6544cfeb9b4f8495a13dc68bf72c2e29fd47e593ae7e41db6e8f0ddd83e4d69",
+  "audio_sha256": "3805f4a9fd075d534f6d30a34f837e5569832e71947bae69f6f2666a7c663f9a",
+  "configuration": {
+    "native": "one-counterweight-short/scene.blend",
+    "native_sha256": "f3558616ca236c0cefb2e51a41f875a31672a60559db7306ca46bb119e92a125",
+    "audio": "one-counterweight-short/audio/mix.wav",
+    "audio_sha256": "3805f4a9fd075d534f6d30a34f837e5569832e71947bae69f6f2666a7c663f9a",
+    "output": "one-counterweight-short/final-r3",
+    "frames": 288,
+    "proof_ranges": [
+      [
+        181,
+        228
+      ]
+    ],
+    "keyframes": [
+      1,
+      39,
+      162,
+      181,
+      204,
+      228,
+      235,
+      288
+    ],
+    "scope": "Single final user-capped cycle; no creative revisions after assessment."
+  },
+  "verification_helper_sha256": "fea2fe96f6407d305318b658d537f127de4380bd756c29a7b5e925de33878fdd",
+  "frames": 288,
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "duration_s": 12.0,
+  "strict_decode": true,
+  "browser": {
+    "ended": true,
+    "time": 12,
+    "duration": 12,
+    "muted": false,
+    "volume": 1,
+    "audio_analyser_peak": 0.6669626235961914,
+    "presentedFrames": 288,
+    "totalVideoFrames": 288,
+    "droppedVideoFrames": 0,
+    "error": null
+  },
+  "audio_source_correlations": [
+    0.9997281941411865,
+    0.9997121164115916
+  ],
+  "decoded_peak": 0.851453423500061,
+  "decoded_rms": [
+    0.05473494529724121,
+    0.059291061013936996
+  ],
+  "adjacent_frame_mean_difference_max": 3.303425925925926,
+  "keyframe_correspondence": [
+    {
+      "frame": 1,
+      "psnr_to_native_raw_jpeg": 43.783836172400264
+    },
+    {
+      "frame": 39,
+      "psnr_to_native_raw_jpeg": 43.210817446471765
+    },
+    {
+      "frame": 162,
+      "psnr_to_native_raw_jpeg": 43.246546632731764
+    },
+    {
+      "frame": 181,
+      "psnr_to_native_raw_jpeg": 42.65120091666299
+    },
+    {
+      "frame": 204,
+      "psnr_to_native_raw_jpeg": 43.377438974298165
+    },
+    {
+      "frame": 228,
+      "psnr_to_native_raw_jpeg": 43.10760196808487
+    },
+    {
+      "frame": 235,
+      "psnr_to_native_raw_jpeg": 43.20102589299815
+    },
+    {
+      "frame": 288,
+      "psnr_to_native_raw_jpeg": 43.65762922695137
+    }
+  ],
+  "proofs": [
+    {
+      "file": "proof-181-228.mp4",
+      "sha256": "af9c9f0a75162d70356132b651df362175311f36b1045813425a9c104fe947db",
+      "source_frames": [
+        181,
+        228
+      ],
+      "audio_offset_s": 7.5,
+      "frames": 48
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-30T03:37:01.745362+00:00",
+  "cycle_closed": true,
+  "stop": "No further creative revision authorized.",
+  "scores": {
+    "Identity": 4,
+    "Form": 3,
+    "Composition": 3,
+    "Surface and light": 3,
+    "Choreography": 3
+  },
+  "target_met": false,
+  "physical_status": "FAIL",
+  "approval": "UNAPPROVED where any target or required physical scope is unmet.",
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "film_sha256": "6dd9e776375d9b07b780a42b5a87d8c8154e71af8ceb1301d6dfc4641671cd77",
+  "review_json_sha256": "92226d84f577bd8c7c0ad1b41a9ad132596a3e1de4f40e1cf1c0d31d911614b7",
+  "portable_review_sha256": "4ea6f6b40a7f6704b55020c6f4267770aef1c7d098458afeb08644168921a1c0",
+  "changelog_sha256": "645df533fa8a93a43b7996073b43ee7f3251168c913b68d584f1c72ac19a7231",
+  "source_archive": "Ocean-final-ec79-repro-source.zip",
+  "source_archive_sha256": "88e534d54c5fcd763608e667ac9bdf9d9d7a26853879575c0853c4e75ca9cb16",
+  "source_archive_crc_pass": true,
+  "artifact_inventory_sha256": "d05a514d03800cbf93ccc30a4b5dd27502afa6a803ee7fbb76aa11c27b68569d"
+}

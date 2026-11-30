@@ -1,0 +1,1157 @@
+00:02.703  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\scene.blend"
+00:02.906  render           | Rendering animation (frames 193..288)
+00:02.906  render           | Rendering frame 193
+00:03.297  render           | Start rendering: Scene, ViewLayer
+00:03.297  render           | Engine: EEVEE
+00:04.484  render           | Fra: 193 | Rendering 1 / 128 samples
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:04.937  render           | Fra: 193 | Rendering 25 / 128 samples
+00:05.391  render           | Fra: 193 | Rendering 50 / 128 samples
+00:05.859  render           | Fra: 193 | Rendering 75 / 128 samples
+00:06.312  render           | Fra: 193 | Rendering 100 / 128 samples
+00:06.750  render           | Fra: 193 | Rendering 125 / 128 samples
+00:06.812  render           | Fra: 193 | Rendering 128 / 128 samples
+00:07.062  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0193.jpg'
+00:07.062  render           | Time: 00:04.15 (Saving: 00:00.21)
+00:07.062  render           | Rendering frame 194
+00:07.062  render           | Start rendering: Scene, ViewLayer
+00:07.062  render           | Engine: EEVEE
+00:07.141  render           | Fra: 194 | Rendering 1 / 128 samples
+00:07.641  render           | Fra: 194 | Rendering 25 / 128 samples
+00:08.156  render           | Fra: 194 | Rendering 50 / 128 samples
+00:08.656  render           | Fra: 194 | Rendering 75 / 128 samples
+00:09.172  render           | Fra: 194 | Rendering 100 / 128 samples
+00:09.672  render           | Fra: 194 | Rendering 125 / 128 samples
+00:09.750  render           | Fra: 194 | Rendering 128 / 128 samples
+00:09.875  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0194.jpg'
+00:09.875  render           | Time: 00:02.81 (Saving: 00:00.09)
+00:09.875  render           | Rendering frame 195
+00:09.875  render           | Start rendering: Scene, ViewLayer
+00:09.875  render           | Engine: EEVEE
+00:09.969  render           | Fra: 195 | Rendering 1 / 128 samples
+00:10.531  render           | Fra: 195 | Rendering 25 / 128 samples
+00:11.031  render           | Fra: 195 | Rendering 50 / 128 samples
+00:11.547  render           | Fra: 195 | Rendering 75 / 128 samples
+00:12.062  render           | Fra: 195 | Rendering 100 / 128 samples
+00:12.578  render           | Fra: 195 | Rendering 125 / 128 samples
+00:12.641  render           | Fra: 195 | Rendering 128 / 128 samples
+00:12.750  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0195.jpg'
+00:12.750  render           | Time: 00:02.87 (Saving: 00:00.08)
+00:12.750  render           | Rendering frame 196
+00:12.750  render           | Start rendering: Scene, ViewLayer
+00:12.750  render           | Engine: EEVEE
+00:12.812  render           | Fra: 196 | Rendering 1 / 128 samples
+00:13.328  render           | Fra: 196 | Rendering 25 / 128 samples
+00:13.859  render           | Fra: 196 | Rendering 50 / 128 samples
+00:14.375  render           | Fra: 196 | Rendering 75 / 128 samples
+00:14.906  render           | Fra: 196 | Rendering 100 / 128 samples
+00:15.484  render           | Fra: 196 | Rendering 125 / 128 samples
+00:15.547  render           | Fra: 196 | Rendering 128 / 128 samples
+00:15.703  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0196.jpg'
+00:15.703  render           | Time: 00:02.95 (Saving: 00:00.11)
+00:15.703  render           | Rendering frame 197
+00:15.703  render           | Start rendering: Scene, ViewLayer
+00:15.703  render           | Engine: EEVEE
+00:15.797  render           | Fra: 197 | Rendering 1 / 128 samples
+00:16.391  render           | Fra: 197 | Rendering 25 / 128 samples
+00:16.891  render           | Fra: 197 | Rendering 50 / 128 samples
+00:17.391  render           | Fra: 197 | Rendering 75 / 128 samples
+00:17.891  render           | Fra: 197 | Rendering 100 / 128 samples
+00:18.437  render           | Fra: 197 | Rendering 125 / 128 samples
+00:18.500  render           | Fra: 197 | Rendering 128 / 128 samples
+00:18.609  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0197.jpg'
+00:18.609  render           | Time: 00:02.90 (Saving: 00:00.08)
+00:18.609  render           | Rendering frame 198
+00:18.609  render           | Start rendering: Scene, ViewLayer
+00:18.609  render           | Engine: EEVEE
+00:18.687  render           | Fra: 198 | Rendering 1 / 128 samples
+00:19.219  render           | Fra: 198 | Rendering 25 / 128 samples
+00:19.750  render           | Fra: 198 | Rendering 50 / 128 samples
+00:20.297  render           | Fra: 198 | Rendering 75 / 128 samples
+00:20.828  render           | Fra: 198 | Rendering 100 / 128 samples
+00:21.344  render           | Fra: 198 | Rendering 125 / 128 samples
+00:21.391  render           | Fra: 198 | Rendering 128 / 128 samples
+00:21.484  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0198.jpg'
+00:21.500  render           | Time: 00:02.88 (Saving: 00:00.06)
+00:21.500  render           | Rendering frame 199
+00:21.500  render           | Start rendering: Scene, ViewLayer
+00:21.500  render           | Engine: EEVEE
+00:21.562  render           | Fra: 199 | Rendering 1 / 128 samples
+00:22.078  render           | Fra: 199 | Rendering 25 / 128 samples
+00:22.594  render           | Fra: 199 | Rendering 50 / 128 samples
+00:23.094  render           | Fra: 199 | Rendering 75 / 128 samples
+00:23.641  render           | Fra: 199 | Rendering 100 / 128 samples
+00:24.203  render           | Fra: 199 | Rendering 125 / 128 samples
+00:24.266  render           | Fra: 199 | Rendering 128 / 128 samples
+00:24.391  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0199.jpg'
+00:24.391  render           | Time: 00:02.89 (Saving: 00:00.07)
+00:24.391  render           | Rendering frame 200
+00:24.391  render           | Start rendering: Scene, ViewLayer
+00:24.391  render           | Engine: EEVEE
+00:24.469  render           | Fra: 200 | Rendering 1 / 128 samples
+00:25.047  render           | Fra: 200 | Rendering 25 / 128 samples
+00:25.594  render           | Fra: 200 | Rendering 50 / 128 samples
+00:26.172  render           | Fra: 200 | Rendering 75 / 128 samples
+00:26.687  render           | Fra: 200 | Rendering 100 / 128 samples
+00:27.203  render           | Fra: 200 | Rendering 125 / 128 samples
+00:27.250  render           | Fra: 200 | Rendering 128 / 128 samples
+00:27.344  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0200.jpg'
+00:27.344  render           | Time: 00:02.95 (Saving: 00:00.06)
+00:27.344  render           | Rendering frame 201
+00:27.344  render           | Start rendering: Scene, ViewLayer
+00:27.344  render           | Engine: EEVEE
+00:27.406  render           | Fra: 201 | Rendering 1 / 128 samples
+00:27.875  render           | Fra: 201 | Rendering 25 / 128 samples
+00:28.375  render           | Fra: 201 | Rendering 50 / 128 samples
+00:28.859  render           | Fra: 201 | Rendering 75 / 128 samples
+00:29.328  render           | Fra: 201 | Rendering 100 / 128 samples
+00:29.812  render           | Fra: 201 | Rendering 125 / 128 samples
+00:29.875  render           | Fra: 201 | Rendering 128 / 128 samples
+00:29.969  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0201.jpg'
+00:29.969  render           | Time: 00:02.62 (Saving: 00:00.06)
+00:29.969  render           | Rendering frame 202
+00:29.969  render           | Start rendering: Scene, ViewLayer
+00:29.969  render           | Engine: EEVEE
+00:30.016  render           | Fra: 202 | Rendering 1 / 128 samples
+00:30.500  render           | Fra: 202 | Rendering 25 / 128 samples
+00:31.000  render           | Fra: 202 | Rendering 50 / 128 samples
+00:31.500  render           | Fra: 202 | Rendering 75 / 128 samples
+00:32.016  render           | Fra: 202 | Rendering 100 / 128 samples
+00:32.594  render           | Fra: 202 | Rendering 125 / 128 samples
+00:32.656  render           | Fra: 202 | Rendering 128 / 128 samples
+00:32.797  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0202.jpg'
+00:32.797  render           | Time: 00:02.82 (Saving: 00:00.10)
+00:32.797  render           | Rendering frame 203
+00:32.797  render           | Start rendering: Scene, ViewLayer
+00:32.797  render           | Engine: EEVEE
+00:32.875  render           | Fra: 203 | Rendering 1 / 128 samples
+00:33.406  render           | Fra: 203 | Rendering 25 / 128 samples
+00:33.906  render           | Fra: 203 | Rendering 50 / 128 samples
+00:34.406  render           | Fra: 203 | Rendering 75 / 128 samples
+00:34.891  render           | Fra: 203 | Rendering 100 / 128 samples
+00:35.375  render           | Fra: 203 | Rendering 125 / 128 samples
+00:35.422  render           | Fra: 203 | Rendering 128 / 128 samples
+00:35.516  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0203.jpg'
+00:35.516  render           | Time: 00:02.72 (Saving: 00:00.06)
+00:35.516  render           | Rendering frame 204
+00:35.516  render           | Start rendering: Scene, ViewLayer
+00:35.516  render           | Engine: EEVEE
+00:35.578  render           | Fra: 204 | Rendering 1 / 128 samples
+00:36.062  render           | Fra: 204 | Rendering 25 / 128 samples
+00:36.562  render           | Fra: 204 | Rendering 50 / 128 samples
+00:37.047  render           | Fra: 204 | Rendering 75 / 128 samples
+00:37.516  render           | Fra: 204 | Rendering 100 / 128 samples
+00:38.000  render           | Fra: 204 | Rendering 125 / 128 samples
+00:38.047  render           | Fra: 204 | Rendering 128 / 128 samples
+00:38.141  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0204.jpg'
+00:38.141  render           | Time: 00:02.61 (Saving: 00:00.06)
+00:38.141  render           | Rendering frame 205
+00:38.141  render           | Start rendering: Scene, ViewLayer
+00:38.141  render           | Engine: EEVEE
+00:38.187  render           | Fra: 205 | Rendering 1 / 128 samples
+00:38.672  render           | Fra: 205 | Rendering 25 / 128 samples
+00:39.156  render           | Fra: 205 | Rendering 50 / 128 samples
+00:39.641  render           | Fra: 205 | Rendering 75 / 128 samples
+00:40.125  render           | Fra: 205 | Rendering 100 / 128 samples
+00:40.609  render           | Fra: 205 | Rendering 125 / 128 samples
+00:40.672  render           | Fra: 205 | Rendering 128 / 128 samples
+00:40.750  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0205.jpg'
+00:40.750  render           | Time: 00:02.61 (Saving: 00:00.05)
+00:40.750  render           | Rendering frame 206
+00:40.750  render           | Start rendering: Scene, ViewLayer
+00:40.750  render           | Engine: EEVEE
+00:40.812  render           | Fra: 206 | Rendering 1 / 128 samples
+00:41.297  render           | Fra: 206 | Rendering 25 / 128 samples
+00:41.797  render           | Fra: 206 | Rendering 50 / 128 samples
+00:42.297  render           | Fra: 206 | Rendering 75 / 128 samples
+00:42.797  render           | Fra: 206 | Rendering 100 / 128 samples
+00:43.297  render           | Fra: 206 | Rendering 125 / 128 samples
+00:43.375  render           | Fra: 206 | Rendering 128 / 128 samples
+00:43.453  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0206.jpg'
+00:43.453  render           | Time: 00:02.70 (Saving: 00:00.06)
+00:43.453  render           | Rendering frame 207
+00:43.453  render           | Start rendering: Scene, ViewLayer
+00:43.453  render           | Engine: EEVEE
+00:43.516  render           | Fra: 207 | Rendering 1 / 128 samples
+00:44.016  render           | Fra: 207 | Rendering 25 / 128 samples
+00:44.531  render           | Fra: 207 | Rendering 50 / 128 samples
+00:45.031  render           | Fra: 207 | Rendering 75 / 128 samples
+00:45.531  render           | Fra: 207 | Rendering 100 / 128 samples
+00:46.016  render           | Fra: 207 | Rendering 125 / 128 samples
+00:46.078  render           | Fra: 207 | Rendering 128 / 128 samples
+00:46.172  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0207.jpg'
+00:46.172  render           | Time: 00:02.70 (Saving: 00:00.06)
+00:46.172  render           | Rendering frame 208
+00:46.172  render           | Start rendering: Scene, ViewLayer
+00:46.172  render           | Engine: EEVEE
+00:46.234  render           | Fra: 208 | Rendering 1 / 128 samples
+00:46.719  render           | Fra: 208 | Rendering 25 / 128 samples
+00:47.203  render           | Fra: 208 | Rendering 50 / 128 samples
+00:47.703  render           | Fra: 208 | Rendering 75 / 128 samples
+00:48.250  render           | Fra: 208 | Rendering 100 / 128 samples
+00:48.781  render           | Fra: 208 | Rendering 125 / 128 samples
+00:48.828  render           | Fra: 208 | Rendering 128 / 128 samples
+00:48.922  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0208.jpg'
+00:48.922  render           | Time: 00:02.76 (Saving: 00:00.06)
+00:48.922  render           | Rendering frame 209
+00:48.922  render           | Start rendering: Scene, ViewLayer
+00:48.922  render           | Engine: EEVEE
+00:48.984  render           | Fra: 209 | Rendering 1 / 128 samples
+00:49.484  render           | Fra: 209 | Rendering 25 / 128 samples
+00:50.016  render           | Fra: 209 | Rendering 50 / 128 samples
+00:50.547  render           | Fra: 209 | Rendering 75 / 128 samples
+00:51.047  render           | Fra: 209 | Rendering 100 / 128 samples
+00:51.547  render           | Fra: 209 | Rendering 125 / 128 samples
+00:51.609  render           | Fra: 209 | Rendering 128 / 128 samples
+00:51.703  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0209.jpg'
+00:51.703  render           | Time: 00:02.78 (Saving: 00:00.06)
+00:51.703  render           | Rendering frame 210
+00:51.703  render           | Start rendering: Scene, ViewLayer
+00:51.703  render           | Engine: EEVEE
+00:51.781  render           | Fra: 210 | Rendering 1 / 128 samples
+00:52.281  render           | Fra: 210 | Rendering 25 / 128 samples
+00:52.766  render           | Fra: 210 | Rendering 50 / 128 samples
+00:53.266  render           | Fra: 210 | Rendering 75 / 128 samples
+00:53.766  render           | Fra: 210 | Rendering 100 / 128 samples
+00:54.406  render           | Fra: 210 | Rendering 125 / 128 samples
+00:54.469  render           | Fra: 210 | Rendering 128 / 128 samples
+00:54.562  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0210.jpg'
+00:54.562  render           | Time: 00:02.84 (Saving: 00:00.06)
+00:54.562  render           | Rendering frame 211
+00:54.562  render           | Start rendering: Scene, ViewLayer
+00:54.562  render           | Engine: EEVEE
+00:54.625  render           | Fra: 211 | Rendering 1 / 128 samples
+00:55.109  render           | Fra: 211 | Rendering 25 / 128 samples
+00:55.594  render           | Fra: 211 | Rendering 50 / 128 samples
+00:56.078  render           | Fra: 211 | Rendering 75 / 128 samples
+00:56.547  render           | Fra: 211 | Rendering 100 / 128 samples
+00:57.031  render           | Fra: 211 | Rendering 125 / 128 samples
+00:57.094  render           | Fra: 211 | Rendering 128 / 128 samples
+00:57.172  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0211.jpg'
+00:57.172  render           | Time: 00:02.62 (Saving: 00:00.06)
+00:57.172  render           | Rendering frame 212
+00:57.172  render           | Start rendering: Scene, ViewLayer
+00:57.172  render           | Engine: EEVEE
+00:57.234  render           | Fra: 212 | Rendering 1 / 128 samples
+00:57.734  render           | Fra: 212 | Rendering 25 / 128 samples
+00:58.234  render           | Fra: 212 | Rendering 50 / 128 samples
+00:58.734  render           | Fra: 212 | Rendering 75 / 128 samples
+00:59.219  render           | Fra: 212 | Rendering 100 / 128 samples
+00:59.703  render           | Fra: 212 | Rendering 125 / 128 samples
+00:59.766  render           | Fra: 212 | Rendering 128 / 128 samples
+00:59.859  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0212.jpg'
+00:59.859  render           | Time: 00:02.68 (Saving: 00:00.06)
+00:59.859  render           | Rendering frame 213
+00:59.859  render           | Start rendering: Scene, ViewLayer
+00:59.859  render           | Engine: EEVEE
+00:59.922  render           | Fra: 213 | Rendering 1 / 128 samples
+01:00.406  render           | Fra: 213 | Rendering 25 / 128 samples
+01:00.891  render           | Fra: 213 | Rendering 50 / 128 samples
+01:01.375  render           | Fra: 213 | Rendering 75 / 128 samples
+01:01.859  render           | Fra: 213 | Rendering 100 / 128 samples
+01:02.328  render           | Fra: 213 | Rendering 125 / 128 samples
+01:02.391  render           | Fra: 213 | Rendering 128 / 128 samples
+01:02.484  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0213.jpg'
+01:02.484  render           | Time: 00:02.61 (Saving: 00:00.06)
+01:02.484  render           | Rendering frame 214
+01:02.484  render           | Start rendering: Scene, ViewLayer
+01:02.484  render           | Engine: EEVEE
+01:02.531  render           | Fra: 214 | Rendering 1 / 128 samples
+01:03.000  render           | Fra: 214 | Rendering 25 / 128 samples
+01:03.484  render           | Fra: 214 | Rendering 50 / 128 samples
+01:03.969  render           | Fra: 214 | Rendering 75 / 128 samples
+01:04.500  render           | Fra: 214 | Rendering 100 / 128 samples
+01:04.984  render           | Fra: 214 | Rendering 125 / 128 samples
+01:05.031  render           | Fra: 214 | Rendering 128 / 128 samples
+01:05.125  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0214.jpg'
+01:05.125  render           | Time: 00:02.64 (Saving: 00:00.06)
+01:05.125  render           | Rendering frame 215
+01:05.125  render           | Start rendering: Scene, ViewLayer
+01:05.125  render           | Engine: EEVEE
+01:05.187  render           | Fra: 215 | Rendering 1 / 128 samples
+01:05.656  render           | Fra: 215 | Rendering 25 / 128 samples
+01:06.141  render           | Fra: 215 | Rendering 50 / 128 samples
+01:06.609  render           | Fra: 215 | Rendering 75 / 128 samples
+01:07.094  render           | Fra: 215 | Rendering 100 / 128 samples
+01:07.578  render           | Fra: 215 | Rendering 125 / 128 samples
+01:07.641  render           | Fra: 215 | Rendering 128 / 128 samples
+01:07.719  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0215.jpg'
+01:07.719  render           | Time: 00:02.60 (Saving: 00:00.06)
+01:07.719  render           | Rendering frame 216
+01:07.719  render           | Start rendering: Scene, ViewLayer
+01:07.719  render           | Engine: EEVEE
+01:07.781  render           | Fra: 216 | Rendering 1 / 128 samples
+01:08.250  render           | Fra: 216 | Rendering 25 / 128 samples
+01:08.734  render           | Fra: 216 | Rendering 50 / 128 samples
+01:09.219  render           | Fra: 216 | Rendering 75 / 128 samples
+01:09.703  render           | Fra: 216 | Rendering 100 / 128 samples
+01:10.187  render           | Fra: 216 | Rendering 125 / 128 samples
+01:10.250  render           | Fra: 216 | Rendering 128 / 128 samples
+01:10.328  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0216.jpg'
+01:10.328  render           | Time: 00:02.60 (Saving: 00:00.06)
+01:10.328  render           | Rendering frame 217
+01:10.328  render           | Start rendering: Scene, ViewLayer
+01:10.328  render           | Engine: EEVEE
+01:10.391  render           | Fra: 217 | Rendering 1 / 128 samples
+01:10.859  render           | Fra: 217 | Rendering 25 / 128 samples
+01:11.359  render           | Fra: 217 | Rendering 50 / 128 samples
+01:11.844  render           | Fra: 217 | Rendering 75 / 128 samples
+01:12.344  render           | Fra: 217 | Rendering 100 / 128 samples
+01:12.828  render           | Fra: 217 | Rendering 125 / 128 samples
+01:12.891  render           | Fra: 217 | Rendering 128 / 128 samples
+01:12.984  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0217.jpg'
+01:12.984  render           | Time: 00:02.65 (Saving: 00:00.07)
+01:12.984  render           | Rendering frame 218
+01:12.984  render           | Start rendering: Scene, ViewLayer
+01:12.984  render           | Engine: EEVEE
+01:13.047  render           | Fra: 218 | Rendering 1 / 128 samples
+01:13.547  render           | Fra: 218 | Rendering 25 / 128 samples
+01:14.047  render           | Fra: 218 | Rendering 50 / 128 samples
+01:14.547  render           | Fra: 218 | Rendering 75 / 128 samples
+01:15.047  render           | Fra: 218 | Rendering 100 / 128 samples
+01:15.547  render           | Fra: 218 | Rendering 125 / 128 samples
+01:15.594  render           | Fra: 218 | Rendering 128 / 128 samples
+01:15.687  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0218.jpg'
+01:15.687  render           | Time: 00:02.70 (Saving: 00:00.06)
+01:15.687  render           | Rendering frame 219
+01:15.687  render           | Start rendering: Scene, ViewLayer
+01:15.687  render           | Engine: EEVEE
+01:15.750  render           | Fra: 219 | Rendering 1 / 128 samples
+01:16.234  render           | Fra: 219 | Rendering 25 / 128 samples
+01:16.719  render           | Fra: 219 | Rendering 50 / 128 samples
+01:17.203  render           | Fra: 219 | Rendering 75 / 128 samples
+01:17.687  render           | Fra: 219 | Rendering 100 / 128 samples
+01:18.187  render           | Fra: 219 | Rendering 125 / 128 samples
+01:18.250  render           | Fra: 219 | Rendering 128 / 128 samples
+01:18.344  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0219.jpg'
+01:18.344  render           | Time: 00:02.65 (Saving: 00:00.06)
+01:18.344  render           | Rendering frame 220
+01:18.344  render           | Start rendering: Scene, ViewLayer
+01:18.344  render           | Engine: EEVEE
+01:18.406  render           | Fra: 220 | Rendering 1 / 128 samples
+01:18.891  render           | Fra: 220 | Rendering 25 / 128 samples
+01:19.391  render           | Fra: 220 | Rendering 50 / 128 samples
+01:19.906  render           | Fra: 220 | Rendering 75 / 128 samples
+01:20.437  render           | Fra: 220 | Rendering 100 / 128 samples
+01:20.937  render           | Fra: 220 | Rendering 125 / 128 samples
+01:21.000  render           | Fra: 220 | Rendering 128 / 128 samples
+01:21.094  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0220.jpg'
+01:21.094  render           | Time: 00:02.74 (Saving: 00:00.06)
+01:21.094  render           | Rendering frame 221
+01:21.094  render           | Start rendering: Scene, ViewLayer
+01:21.094  render           | Engine: EEVEE
+01:21.156  render           | Fra: 221 | Rendering 1 / 128 samples
+01:21.641  render           | Fra: 221 | Rendering 25 / 128 samples
+01:22.125  render           | Fra: 221 | Rendering 50 / 128 samples
+01:22.625  render           | Fra: 221 | Rendering 75 / 128 samples
+01:23.109  render           | Fra: 221 | Rendering 100 / 128 samples
+01:23.594  render           | Fra: 221 | Rendering 125 / 128 samples
+01:23.656  render           | Fra: 221 | Rendering 128 / 128 samples
+01:23.766  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0221.jpg'
+01:23.766  render           | Time: 00:02.66 (Saving: 00:00.07)
+01:23.766  render           | Rendering frame 222
+01:23.766  render           | Start rendering: Scene, ViewLayer
+01:23.766  render           | Engine: EEVEE
+01:23.812  render           | Fra: 222 | Rendering 1 / 128 samples
+01:24.297  render           | Fra: 222 | Rendering 25 / 128 samples
+01:24.781  render           | Fra: 222 | Rendering 50 / 128 samples
+01:25.281  render           | Fra: 222 | Rendering 75 / 128 samples
+01:25.766  render           | Fra: 222 | Rendering 100 / 128 samples
+01:26.266  render           | Fra: 222 | Rendering 125 / 128 samples
+01:26.328  render           | Fra: 222 | Rendering 128 / 128 samples
+01:26.406  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0222.jpg'
+01:26.406  render           | Time: 00:02.64 (Saving: 00:00.06)
+01:26.406  render           | Rendering frame 223
+01:26.406  render           | Start rendering: Scene, ViewLayer
+01:26.406  render           | Engine: EEVEE
+01:26.469  render           | Fra: 223 | Rendering 1 / 128 samples
+01:26.953  render           | Fra: 223 | Rendering 25 / 128 samples
+01:27.453  render           | Fra: 223 | Rendering 50 / 128 samples
+01:27.937  render           | Fra: 223 | Rendering 75 / 128 samples
+01:28.422  render           | Fra: 223 | Rendering 100 / 128 samples
+01:28.922  render           | Fra: 223 | Rendering 125 / 128 samples
+01:28.984  render           | Fra: 223 | Rendering 128 / 128 samples
+01:29.062  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0223.jpg'
+01:29.062  render           | Time: 00:02.65 (Saving: 00:00.06)
+01:29.062  render           | Rendering frame 224
+01:29.062  render           | Start rendering: Scene, ViewLayer
+01:29.062  render           | Engine: EEVEE
+01:29.125  render           | Fra: 224 | Rendering 1 / 128 samples
+01:29.609  render           | Fra: 224 | Rendering 25 / 128 samples
+01:30.109  render           | Fra: 224 | Rendering 50 / 128 samples
+01:30.594  render           | Fra: 224 | Rendering 75 / 128 samples
+01:31.094  render           | Fra: 224 | Rendering 100 / 128 samples
+01:31.578  render           | Fra: 224 | Rendering 125 / 128 samples
+01:31.641  render           | Fra: 224 | Rendering 128 / 128 samples
+01:31.750  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0224.jpg'
+01:31.750  render           | Time: 00:02.67 (Saving: 00:00.07)
+01:31.750  render           | Rendering frame 225
+01:31.750  render           | Start rendering: Scene, ViewLayer
+01:31.750  render           | Engine: EEVEE
+01:31.812  render           | Fra: 225 | Rendering 1 / 128 samples
+01:32.297  render           | Fra: 225 | Rendering 25 / 128 samples
+01:32.797  render           | Fra: 225 | Rendering 50 / 128 samples
+01:33.297  render           | Fra: 225 | Rendering 75 / 128 samples
+01:33.781  render           | Fra: 225 | Rendering 100 / 128 samples
+01:34.266  render           | Fra: 225 | Rendering 125 / 128 samples
+01:34.328  render           | Fra: 225 | Rendering 128 / 128 samples
+01:34.422  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0225.jpg'
+01:34.422  render           | Time: 00:02.67 (Saving: 00:00.05)
+01:34.422  render           | Rendering frame 226
+01:34.422  render           | Start rendering: Scene, ViewLayer
+01:34.422  render           | Engine: EEVEE
+01:34.484  render           | Fra: 226 | Rendering 1 / 128 samples
+01:34.953  render           | Fra: 226 | Rendering 25 / 128 samples
+01:35.453  render           | Fra: 226 | Rendering 50 / 128 samples
+01:35.937  render           | Fra: 226 | Rendering 75 / 128 samples
+01:36.422  render           | Fra: 226 | Rendering 100 / 128 samples
+01:36.922  render           | Fra: 226 | Rendering 125 / 128 samples
+01:36.984  render           | Fra: 226 | Rendering 128 / 128 samples
+01:37.062  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0226.jpg'
+01:37.062  render           | Time: 00:02.64 (Saving: 00:00.06)
+01:37.062  render           | Rendering frame 227
+01:37.062  render           | Start rendering: Scene, ViewLayer
+01:37.062  render           | Engine: EEVEE
+01:37.125  render           | Fra: 227 | Rendering 1 / 128 samples
+01:37.609  render           | Fra: 227 | Rendering 25 / 128 samples
+01:38.094  render           | Fra: 227 | Rendering 50 / 128 samples
+01:38.594  render           | Fra: 227 | Rendering 75 / 128 samples
+01:39.094  render           | Fra: 227 | Rendering 100 / 128 samples
+01:39.578  render           | Fra: 227 | Rendering 125 / 128 samples
+01:39.641  render           | Fra: 227 | Rendering 128 / 128 samples
+01:39.734  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0227.jpg'
+01:39.734  render           | Time: 00:02.67 (Saving: 00:00.06)
+01:39.734  render           | Rendering frame 228
+01:39.734  render           | Start rendering: Scene, ViewLayer
+01:39.734  render           | Engine: EEVEE
+01:39.797  render           | Fra: 228 | Rendering 1 / 128 samples
+01:40.281  render           | Fra: 228 | Rendering 25 / 128 samples
+01:40.797  render           | Fra: 228 | Rendering 50 / 128 samples
+01:41.297  render           | Fra: 228 | Rendering 75 / 128 samples
+01:41.797  render           | Fra: 228 | Rendering 100 / 128 samples
+01:42.297  render           | Fra: 228 | Rendering 125 / 128 samples
+01:42.359  render           | Fra: 228 | Rendering 128 / 128 samples
+01:42.453  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0228.jpg'
+01:42.453  render           | Time: 00:02.71 (Saving: 00:00.06)
+01:42.453  render           | Rendering frame 229
+01:42.453  render           | Start rendering: Scene, ViewLayer
+01:42.453  render           | Engine: EEVEE
+01:42.500  render           | Fra: 229 | Rendering 1 / 128 samples
+01:42.984  render           | Fra: 229 | Rendering 25 / 128 samples
+01:43.469  render           | Fra: 229 | Rendering 50 / 128 samples
+01:43.969  render           | Fra: 229 | Rendering 75 / 128 samples
+01:44.469  render           | Fra: 229 | Rendering 100 / 128 samples
+01:44.969  render           | Fra: 229 | Rendering 125 / 128 samples
+01:45.031  render           | Fra: 229 | Rendering 128 / 128 samples
+01:45.109  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0229.jpg'
+01:45.109  render           | Time: 00:02.66 (Saving: 00:00.06)
+01:45.109  render           | Rendering frame 230
+01:45.109  render           | Start rendering: Scene, ViewLayer
+01:45.109  render           | Engine: EEVEE
+01:45.172  render           | Fra: 230 | Rendering 1 / 128 samples
+01:45.656  render           | Fra: 230 | Rendering 25 / 128 samples
+01:46.156  render           | Fra: 230 | Rendering 50 / 128 samples
+01:46.641  render           | Fra: 230 | Rendering 75 / 128 samples
+01:47.141  render           | Fra: 230 | Rendering 100 / 128 samples
+01:47.641  render           | Fra: 230 | Rendering 125 / 128 samples
+01:47.703  render           | Fra: 230 | Rendering 128 / 128 samples
+01:47.781  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0230.jpg'
+01:47.781  render           | Time: 00:02.67 (Saving: 00:00.06)
+01:47.781  render           | Rendering frame 231
+01:47.781  render           | Start rendering: Scene, ViewLayer
+01:47.781  render           | Engine: EEVEE
+01:47.844  render           | Fra: 231 | Rendering 1 / 128 samples
+01:48.328  render           | Fra: 231 | Rendering 25 / 128 samples
+01:48.844  render           | Fra: 231 | Rendering 50 / 128 samples
+01:49.328  render           | Fra: 231 | Rendering 75 / 128 samples
+01:49.828  render           | Fra: 231 | Rendering 100 / 128 samples
+01:50.328  render           | Fra: 231 | Rendering 125 / 128 samples
+01:50.391  render           | Fra: 231 | Rendering 128 / 128 samples
+01:50.484  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0231.jpg'
+01:50.484  render           | Time: 00:02.69 (Saving: 00:00.06)
+01:50.484  render           | Rendering frame 232
+01:50.484  render           | Start rendering: Scene, ViewLayer
+01:50.484  render           | Engine: EEVEE
+01:50.547  render           | Fra: 232 | Rendering 1 / 128 samples
+01:51.016  render           | Fra: 232 | Rendering 25 / 128 samples
+01:51.531  render           | Fra: 232 | Rendering 50 / 128 samples
+01:52.047  render           | Fra: 232 | Rendering 75 / 128 samples
+01:52.562  render           | Fra: 232 | Rendering 100 / 128 samples
+01:53.062  render           | Fra: 232 | Rendering 125 / 128 samples
+01:53.125  render           | Fra: 232 | Rendering 128 / 128 samples
+01:53.203  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0232.jpg'
+01:53.203  render           | Time: 00:02.72 (Saving: 00:00.06)
+01:53.203  render           | Rendering frame 233
+01:53.203  render           | Start rendering: Scene, ViewLayer
+01:53.203  render           | Engine: EEVEE
+01:53.266  render           | Fra: 233 | Rendering 1 / 128 samples
+01:53.750  render           | Fra: 233 | Rendering 25 / 128 samples
+01:54.266  render           | Fra: 233 | Rendering 50 / 128 samples
+01:54.750  render           | Fra: 233 | Rendering 75 / 128 samples
+01:55.250  render           | Fra: 233 | Rendering 100 / 128 samples
+01:55.750  render           | Fra: 233 | Rendering 125 / 128 samples
+01:55.812  render           | Fra: 233 | Rendering 128 / 128 samples
+01:55.906  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0233.jpg'
+01:55.906  render           | Time: 00:02.69 (Saving: 00:00.06)
+01:55.906  render           | Rendering frame 234
+01:55.906  render           | Start rendering: Scene, ViewLayer
+01:55.906  render           | Engine: EEVEE
+01:55.953  render           | Fra: 234 | Rendering 1 / 128 samples
+01:56.437  render           | Fra: 234 | Rendering 25 / 128 samples
+01:56.922  render           | Fra: 234 | Rendering 50 / 128 samples
+01:57.422  render           | Fra: 234 | Rendering 75 / 128 samples
+01:57.937  render           | Fra: 234 | Rendering 100 / 128 samples
+01:58.453  render           | Fra: 234 | Rendering 125 / 128 samples
+01:58.516  render           | Fra: 234 | Rendering 128 / 128 samples
+01:58.625  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0234.jpg'
+01:58.625  render           | Time: 00:02.72 (Saving: 00:00.07)
+01:58.625  render           | Rendering frame 235
+01:58.625  render           | Start rendering: Scene, ViewLayer
+01:58.625  render           | Engine: EEVEE
+01:58.703  render           | Fra: 235 | Rendering 1 / 128 samples
+01:59.187  render           | Fra: 235 | Rendering 25 / 128 samples
+01:59.687  render           | Fra: 235 | Rendering 50 / 128 samples
+02:00.187  render           | Fra: 235 | Rendering 75 / 128 samples
+02:00.687  render           | Fra: 235 | Rendering 100 / 128 samples
+02:01.172  render           | Fra: 235 | Rendering 125 / 128 samples
+02:01.234  render           | Fra: 235 | Rendering 128 / 128 samples
+02:01.328  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0235.jpg'
+02:01.328  render           | Time: 00:02.70 (Saving: 00:00.06)
+02:01.328  render           | Rendering frame 236
+02:01.328  render           | Start rendering: Scene, ViewLayer
+02:01.328  render           | Engine: EEVEE
+02:01.406  render           | Fra: 236 | Rendering 1 / 128 samples
+02:01.891  render           | Fra: 236 | Rendering 25 / 128 samples
+02:02.391  render           | Fra: 236 | Rendering 50 / 128 samples
+02:02.891  render           | Fra: 236 | Rendering 75 / 128 samples
+02:03.391  render           | Fra: 236 | Rendering 100 / 128 samples
+02:03.891  render           | Fra: 236 | Rendering 125 / 128 samples
+02:03.953  render           | Fra: 236 | Rendering 128 / 128 samples
+02:04.031  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0236.jpg'
+02:04.031  render           | Time: 00:02.70 (Saving: 00:00.06)
+02:04.031  render           | Rendering frame 237
+02:04.031  render           | Start rendering: Scene, ViewLayer
+02:04.031  render           | Engine: EEVEE
+02:04.094  render           | Fra: 237 | Rendering 1 / 128 samples
+02:04.578  render           | Fra: 237 | Rendering 25 / 128 samples
+02:05.078  render           | Fra: 237 | Rendering 50 / 128 samples
+02:05.578  render           | Fra: 237 | Rendering 75 / 128 samples
+02:06.078  render           | Fra: 237 | Rendering 100 / 128 samples
+02:06.578  render           | Fra: 237 | Rendering 125 / 128 samples
+02:06.625  render           | Fra: 237 | Rendering 128 / 128 samples
+02:06.719  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0237.jpg'
+02:06.719  render           | Time: 00:02.68 (Saving: 00:00.06)
+02:06.719  render           | Rendering frame 238
+02:06.719  render           | Start rendering: Scene, ViewLayer
+02:06.719  render           | Engine: EEVEE
+02:06.781  render           | Fra: 238 | Rendering 1 / 128 samples
+02:07.250  render           | Fra: 238 | Rendering 25 / 128 samples
+02:07.750  render           | Fra: 238 | Rendering 50 / 128 samples
+02:08.250  render           | Fra: 238 | Rendering 75 / 128 samples
+02:08.766  render           | Fra: 238 | Rendering 100 / 128 samples
+02:09.266  render           | Fra: 238 | Rendering 125 / 128 samples
+02:09.312  render           | Fra: 238 | Rendering 128 / 128 samples
+02:09.406  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0238.jpg'
+02:09.406  render           | Time: 00:02.68 (Saving: 00:00.06)
+02:09.406  render           | Rendering frame 239
+02:09.406  render           | Start rendering: Scene, ViewLayer
+02:09.406  render           | Engine: EEVEE
+02:09.469  render           | Fra: 239 | Rendering 1 / 128 samples
+02:09.937  render           | Fra: 239 | Rendering 25 / 128 samples
+02:10.437  render           | Fra: 239 | Rendering 50 / 128 samples
+02:10.937  render           | Fra: 239 | Rendering 75 / 128 samples
+02:11.437  render           | Fra: 239 | Rendering 100 / 128 samples
+02:11.937  render           | Fra: 239 | Rendering 125 / 128 samples
+02:11.984  render           | Fra: 239 | Rendering 128 / 128 samples
+02:12.078  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0239.jpg'
+02:12.078  render           | Time: 00:02.67 (Saving: 00:00.06)
+02:12.078  render           | Rendering frame 240
+02:12.078  render           | Start rendering: Scene, ViewLayer
+02:12.078  render           | Engine: EEVEE
+02:12.141  render           | Fra: 240 | Rendering 1 / 128 samples
+02:12.609  render           | Fra: 240 | Rendering 25 / 128 samples
+02:13.109  render           | Fra: 240 | Rendering 50 / 128 samples
+02:13.609  render           | Fra: 240 | Rendering 75 / 128 samples
+02:14.094  render           | Fra: 240 | Rendering 100 / 128 samples
+02:14.578  render           | Fra: 240 | Rendering 125 / 128 samples
+02:14.641  render           | Fra: 240 | Rendering 128 / 128 samples
+02:14.734  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0240.jpg'
+02:14.734  render           | Time: 00:02.64 (Saving: 00:00.06)
+02:14.734  render           | Rendering frame 241
+02:14.734  render           | Start rendering: Scene, ViewLayer
+02:14.734  render           | Engine: EEVEE
+02:14.781  render           | Fra: 241 | Rendering 1 / 128 samples
+02:15.266  render           | Fra: 241 | Rendering 25 / 128 samples
+02:15.766  render           | Fra: 241 | Rendering 50 / 128 samples
+02:16.266  render           | Fra: 241 | Rendering 75 / 128 samples
+02:16.766  render           | Fra: 241 | Rendering 100 / 128 samples
+02:17.266  render           | Fra: 241 | Rendering 125 / 128 samples
+02:17.312  render           | Fra: 241 | Rendering 128 / 128 samples
+02:17.406  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0241.jpg'
+02:17.406  render           | Time: 00:02.67 (Saving: 00:00.06)
+02:17.406  render           | Rendering frame 242
+02:17.406  render           | Start rendering: Scene, ViewLayer
+02:17.406  render           | Engine: EEVEE
+02:17.469  render           | Fra: 242 | Rendering 1 / 128 samples
+02:17.937  render           | Fra: 242 | Rendering 25 / 128 samples
+02:18.437  render           | Fra: 242 | Rendering 50 / 128 samples
+02:18.937  render           | Fra: 242 | Rendering 75 / 128 samples
+02:19.437  render           | Fra: 242 | Rendering 100 / 128 samples
+02:19.937  render           | Fra: 242 | Rendering 125 / 128 samples
+02:20.000  render           | Fra: 242 | Rendering 128 / 128 samples
+02:20.109  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0242.jpg'
+02:20.109  render           | Time: 00:02.69 (Saving: 00:00.07)
+02:20.109  render           | Rendering frame 243
+02:20.109  render           | Start rendering: Scene, ViewLayer
+02:20.109  render           | Engine: EEVEE
+02:20.156  render           | Fra: 243 | Rendering 1 / 128 samples
+02:20.641  render           | Fra: 243 | Rendering 25 / 128 samples
+02:21.141  render           | Fra: 243 | Rendering 50 / 128 samples
+02:21.625  render           | Fra: 243 | Rendering 75 / 128 samples
+02:22.141  render           | Fra: 243 | Rendering 100 / 128 samples
+02:22.672  render           | Fra: 243 | Rendering 125 / 128 samples
+02:22.734  render           | Fra: 243 | Rendering 128 / 128 samples
+02:22.828  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0243.jpg'
+02:22.828  render           | Time: 00:02.72 (Saving: 00:00.06)
+02:22.828  render           | Rendering frame 244
+02:22.828  render           | Start rendering: Scene, ViewLayer
+02:22.828  render           | Engine: EEVEE
+02:22.875  render           | Fra: 244 | Rendering 1 / 128 samples
+02:23.359  render           | Fra: 244 | Rendering 25 / 128 samples
+02:23.859  render           | Fra: 244 | Rendering 50 / 128 samples
+02:24.344  render           | Fra: 244 | Rendering 75 / 128 samples
+02:24.844  render           | Fra: 244 | Rendering 100 / 128 samples
+02:25.344  render           | Fra: 244 | Rendering 125 / 128 samples
+02:25.406  render           | Fra: 244 | Rendering 128 / 128 samples
+02:25.500  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0244.jpg'
+02:25.500  render           | Time: 00:02.67 (Saving: 00:00.06)
+02:25.500  render           | Rendering frame 245
+02:25.500  render           | Start rendering: Scene, ViewLayer
+02:25.500  render           | Engine: EEVEE
+02:25.562  render           | Fra: 245 | Rendering 1 / 128 samples
+02:26.047  render           | Fra: 245 | Rendering 25 / 128 samples
+02:26.547  render           | Fra: 245 | Rendering 50 / 128 samples
+02:27.062  render           | Fra: 245 | Rendering 75 / 128 samples
+02:27.562  render           | Fra: 245 | Rendering 100 / 128 samples
+02:28.094  render           | Fra: 245 | Rendering 125 / 128 samples
+02:28.156  render           | Fra: 245 | Rendering 128 / 128 samples
+02:28.250  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0245.jpg'
+02:28.250  render           | Time: 00:02.75 (Saving: 00:00.07)
+02:28.250  render           | Rendering frame 246
+02:28.250  render           | Start rendering: Scene, ViewLayer
+02:28.250  render           | Engine: EEVEE
+02:28.312  render           | Fra: 246 | Rendering 1 / 128 samples
+02:28.828  render           | Fra: 246 | Rendering 25 / 128 samples
+02:29.344  render           | Fra: 246 | Rendering 50 / 128 samples
+02:29.859  render           | Fra: 246 | Rendering 75 / 128 samples
+02:30.422  render           | Fra: 246 | Rendering 100 / 128 samples
+02:30.922  render           | Fra: 246 | Rendering 125 / 128 samples
+02:30.984  render           | Fra: 246 | Rendering 128 / 128 samples
+02:31.078  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0246.jpg'
+02:31.078  render           | Time: 00:02.82 (Saving: 00:00.06)
+02:31.078  render           | Rendering frame 247
+02:31.078  render           | Start rendering: Scene, ViewLayer
+02:31.078  render           | Engine: EEVEE
+02:31.141  render           | Fra: 247 | Rendering 1 / 128 samples
+02:31.625  render           | Fra: 247 | Rendering 25 / 128 samples
+02:32.125  render           | Fra: 247 | Rendering 50 / 128 samples
+02:32.625  render           | Fra: 247 | Rendering 75 / 128 samples
+02:33.125  render           | Fra: 247 | Rendering 100 / 128 samples
+02:33.641  render           | Fra: 247 | Rendering 125 / 128 samples
+02:33.687  render           | Fra: 247 | Rendering 128 / 128 samples
+02:33.781  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0247.jpg'
+02:33.781  render           | Time: 00:02.70 (Saving: 00:00.06)
+02:33.781  render           | Rendering frame 248
+02:33.781  render           | Start rendering: Scene, ViewLayer
+02:33.781  render           | Engine: EEVEE
+02:33.844  render           | Fra: 248 | Rendering 1 / 128 samples
+02:34.359  render           | Fra: 248 | Rendering 25 / 128 samples
+02:34.859  render           | Fra: 248 | Rendering 50 / 128 samples
+02:35.375  render           | Fra: 248 | Rendering 75 / 128 samples
+02:35.875  render           | Fra: 248 | Rendering 100 / 128 samples
+02:36.391  render           | Fra: 248 | Rendering 125 / 128 samples
+02:36.453  render           | Fra: 248 | Rendering 128 / 128 samples
+02:36.562  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0248.jpg'
+02:36.562  render           | Time: 00:02.77 (Saving: 00:00.07)
+02:36.562  render           | Rendering frame 249
+02:36.562  render           | Start rendering: Scene, ViewLayer
+02:36.562  render           | Engine: EEVEE
+02:36.625  render           | Fra: 249 | Rendering 1 / 128 samples
+02:37.125  render           | Fra: 249 | Rendering 25 / 128 samples
+02:37.625  render           | Fra: 249 | Rendering 50 / 128 samples
+02:38.141  render           | Fra: 249 | Rendering 75 / 128 samples
+02:38.656  render           | Fra: 249 | Rendering 100 / 128 samples
+02:39.187  render           | Fra: 249 | Rendering 125 / 128 samples
+02:39.250  render           | Fra: 249 | Rendering 128 / 128 samples
+02:39.359  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0249.jpg'
+02:39.359  render           | Time: 00:02.80 (Saving: 00:00.08)
+02:39.359  render           | Rendering frame 250
+02:39.359  render           | Start rendering: Scene, ViewLayer
+02:39.359  render           | Engine: EEVEE
+02:39.422  render           | Fra: 250 | Rendering 1 / 128 samples
+02:39.984  render           | Fra: 250 | Rendering 25 / 128 samples
+02:40.531  render           | Fra: 250 | Rendering 50 / 128 samples
+02:41.047  render           | Fra: 250 | Rendering 75 / 128 samples
+02:41.562  render           | Fra: 250 | Rendering 100 / 128 samples
+02:42.078  render           | Fra: 250 | Rendering 125 / 128 samples
+02:42.141  render           | Fra: 250 | Rendering 128 / 128 samples
+02:42.219  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0250.jpg'
+02:42.219  render           | Time: 00:02.86 (Saving: 00:00.06)
+02:42.219  render           | Rendering frame 251
+02:42.219  render           | Start rendering: Scene, ViewLayer
+02:42.219  render           | Engine: EEVEE
+02:42.281  render           | Fra: 251 | Rendering 1 / 128 samples
+02:42.781  render           | Fra: 251 | Rendering 25 / 128 samples
+02:43.266  render           | Fra: 251 | Rendering 50 / 128 samples
+02:43.781  render           | Fra: 251 | Rendering 75 / 128 samples
+02:44.281  render           | Fra: 251 | Rendering 100 / 128 samples
+02:44.781  render           | Fra: 251 | Rendering 125 / 128 samples
+02:44.844  render           | Fra: 251 | Rendering 128 / 128 samples
+02:44.937  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0251.jpg'
+02:44.937  render           | Time: 00:02.71 (Saving: 00:00.06)
+02:44.937  render           | Rendering frame 252
+02:44.937  render           | Start rendering: Scene, ViewLayer
+02:44.937  render           | Engine: EEVEE
+02:45.000  render           | Fra: 252 | Rendering 1 / 128 samples
+02:45.500  render           | Fra: 252 | Rendering 25 / 128 samples
+02:45.984  render           | Fra: 252 | Rendering 50 / 128 samples
+02:46.500  render           | Fra: 252 | Rendering 75 / 128 samples
+02:47.062  render           | Fra: 252 | Rendering 100 / 128 samples
+02:47.578  render           | Fra: 252 | Rendering 125 / 128 samples
+02:47.641  render           | Fra: 252 | Rendering 128 / 128 samples
+02:47.734  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0252.jpg'
+02:47.734  render           | Time: 00:02.79 (Saving: 00:00.06)
+02:47.734  render           | Rendering frame 253
+02:47.734  render           | Start rendering: Scene, ViewLayer
+02:47.734  render           | Engine: EEVEE
+02:47.797  render           | Fra: 253 | Rendering 1 / 128 samples
+02:48.281  render           | Fra: 253 | Rendering 25 / 128 samples
+02:48.797  render           | Fra: 253 | Rendering 50 / 128 samples
+02:49.359  render           | Fra: 253 | Rendering 75 / 128 samples
+02:49.891  render           | Fra: 253 | Rendering 100 / 128 samples
+02:50.422  render           | Fra: 253 | Rendering 125 / 128 samples
+02:50.469  render           | Fra: 253 | Rendering 128 / 128 samples
+02:50.562  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0253.jpg'
+02:50.562  render           | Time: 00:02.83 (Saving: 00:00.06)
+02:50.562  render           | Rendering frame 254
+02:50.562  render           | Start rendering: Scene, ViewLayer
+02:50.562  render           | Engine: EEVEE
+02:50.625  render           | Fra: 254 | Rendering 1 / 128 samples
+02:51.125  render           | Fra: 254 | Rendering 25 / 128 samples
+02:51.625  render           | Fra: 254 | Rendering 50 / 128 samples
+02:52.141  render           | Fra: 254 | Rendering 75 / 128 samples
+02:52.641  render           | Fra: 254 | Rendering 100 / 128 samples
+02:53.156  render           | Fra: 254 | Rendering 125 / 128 samples
+02:53.219  render           | Fra: 254 | Rendering 128 / 128 samples
+02:53.328  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0254.jpg'
+02:53.328  render           | Time: 00:02.75 (Saving: 00:00.07)
+02:53.328  render           | Rendering frame 255
+02:53.328  render           | Start rendering: Scene, ViewLayer
+02:53.328  render           | Engine: EEVEE
+02:53.375  render           | Fra: 255 | Rendering 1 / 128 samples
+02:53.891  render           | Fra: 255 | Rendering 25 / 128 samples
+02:54.406  render           | Fra: 255 | Rendering 50 / 128 samples
+02:54.906  render           | Fra: 255 | Rendering 75 / 128 samples
+02:55.406  render           | Fra: 255 | Rendering 100 / 128 samples
+02:55.906  render           | Fra: 255 | Rendering 125 / 128 samples
+02:55.969  render           | Fra: 255 | Rendering 128 / 128 samples
+02:56.062  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0255.jpg'
+02:56.062  render           | Time: 00:02.73 (Saving: 00:00.06)
+02:56.062  render           | Rendering frame 256
+02:56.062  render           | Start rendering: Scene, ViewLayer
+02:56.062  render           | Engine: EEVEE
+02:56.125  render           | Fra: 256 | Rendering 1 / 128 samples
+02:56.594  render           | Fra: 256 | Rendering 25 / 128 samples
+02:57.125  render           | Fra: 256 | Rendering 50 / 128 samples
+02:57.625  render           | Fra: 256 | Rendering 75 / 128 samples
+02:58.125  render           | Fra: 256 | Rendering 100 / 128 samples
+02:58.625  render           | Fra: 256 | Rendering 125 / 128 samples
+02:58.687  render           | Fra: 256 | Rendering 128 / 128 samples
+02:58.781  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0256.jpg'
+02:58.781  render           | Time: 00:02.72 (Saving: 00:00.06)
+02:58.781  render           | Rendering frame 257
+02:58.781  render           | Start rendering: Scene, ViewLayer
+02:58.781  render           | Engine: EEVEE
+02:58.844  render           | Fra: 257 | Rendering 1 / 128 samples
+02:59.312  render           | Fra: 257 | Rendering 25 / 128 samples
+02:59.812  render           | Fra: 257 | Rendering 50 / 128 samples
+03:00.344  render           | Fra: 257 | Rendering 75 / 128 samples
+03:00.859  render           | Fra: 257 | Rendering 100 / 128 samples
+03:01.391  render           | Fra: 257 | Rendering 125 / 128 samples
+03:01.453  render           | Fra: 257 | Rendering 128 / 128 samples
+03:01.547  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0257.jpg'
+03:01.547  render           | Time: 00:02.76 (Saving: 00:00.06)
+03:01.547  render           | Rendering frame 258
+03:01.547  render           | Start rendering: Scene, ViewLayer
+03:01.547  render           | Engine: EEVEE
+03:01.609  render           | Fra: 258 | Rendering 1 / 128 samples
+03:02.094  render           | Fra: 258 | Rendering 25 / 128 samples
+03:02.625  render           | Fra: 258 | Rendering 50 / 128 samples
+03:03.172  render           | Fra: 258 | Rendering 75 / 128 samples
+03:03.734  render           | Fra: 258 | Rendering 100 / 128 samples
+03:04.297  render           | Fra: 258 | Rendering 125 / 128 samples
+03:04.359  render           | Fra: 258 | Rendering 128 / 128 samples
+03:04.469  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0258.jpg'
+03:04.469  render           | Time: 00:02.92 (Saving: 00:00.08)
+03:04.469  render           | Rendering frame 259
+03:04.469  render           | Start rendering: Scene, ViewLayer
+03:04.469  render           | Engine: EEVEE
+03:04.531  render           | Fra: 259 | Rendering 1 / 128 samples
+03:05.031  render           | Fra: 259 | Rendering 25 / 128 samples
+03:05.547  render           | Fra: 259 | Rendering 50 / 128 samples
+03:06.047  render           | Fra: 259 | Rendering 75 / 128 samples
+03:06.547  render           | Fra: 259 | Rendering 100 / 128 samples
+03:07.062  render           | Fra: 259 | Rendering 125 / 128 samples
+03:07.125  render           | Fra: 259 | Rendering 128 / 128 samples
+03:07.219  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0259.jpg'
+03:07.219  render           | Time: 00:02.74 (Saving: 00:00.06)
+03:07.219  render           | Rendering frame 260
+03:07.219  render           | Start rendering: Scene, ViewLayer
+03:07.219  render           | Engine: EEVEE
+03:07.281  render           | Fra: 260 | Rendering 1 / 128 samples
+03:07.766  render           | Fra: 260 | Rendering 25 / 128 samples
+03:08.266  render           | Fra: 260 | Rendering 50 / 128 samples
+03:08.781  render           | Fra: 260 | Rendering 75 / 128 samples
+03:09.281  render           | Fra: 260 | Rendering 100 / 128 samples
+03:09.781  render           | Fra: 260 | Rendering 125 / 128 samples
+03:09.844  render           | Fra: 260 | Rendering 128 / 128 samples
+03:09.937  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0260.jpg'
+03:09.937  render           | Time: 00:02.72 (Saving: 00:00.06)
+03:09.937  render           | Rendering frame 261
+03:09.937  render           | Start rendering: Scene, ViewLayer
+03:09.937  render           | Engine: EEVEE
+03:09.984  render           | Fra: 261 | Rendering 1 / 128 samples
+03:10.484  render           | Fra: 261 | Rendering 25 / 128 samples
+03:10.984  render           | Fra: 261 | Rendering 50 / 128 samples
+03:11.500  render           | Fra: 261 | Rendering 75 / 128 samples
+03:12.000  render           | Fra: 261 | Rendering 100 / 128 samples
+03:12.516  render           | Fra: 261 | Rendering 125 / 128 samples
+03:12.578  render           | Fra: 261 | Rendering 128 / 128 samples
+03:12.672  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0261.jpg'
+03:12.672  render           | Time: 00:02.73 (Saving: 00:00.06)
+03:12.672  render           | Rendering frame 262
+03:12.672  render           | Start rendering: Scene, ViewLayer
+03:12.672  render           | Engine: EEVEE
+03:12.734  render           | Fra: 262 | Rendering 1 / 128 samples
+03:13.234  render           | Fra: 262 | Rendering 25 / 128 samples
+03:13.750  render           | Fra: 262 | Rendering 50 / 128 samples
+03:14.250  render           | Fra: 262 | Rendering 75 / 128 samples
+03:14.750  render           | Fra: 262 | Rendering 100 / 128 samples
+03:15.266  render           | Fra: 262 | Rendering 125 / 128 samples
+03:15.312  render           | Fra: 262 | Rendering 128 / 128 samples
+03:15.406  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0262.jpg'
+03:15.406  render           | Time: 00:02.74 (Saving: 00:00.06)
+03:15.406  render           | Rendering frame 263
+03:15.406  render           | Start rendering: Scene, ViewLayer
+03:15.406  render           | Engine: EEVEE
+03:15.469  render           | Fra: 263 | Rendering 1 / 128 samples
+03:15.953  render           | Fra: 263 | Rendering 25 / 128 samples
+03:16.469  render           | Fra: 263 | Rendering 50 / 128 samples
+03:16.984  render           | Fra: 263 | Rendering 75 / 128 samples
+03:17.500  render           | Fra: 263 | Rendering 100 / 128 samples
+03:18.016  render           | Fra: 263 | Rendering 125 / 128 samples
+03:18.078  render           | Fra: 263 | Rendering 128 / 128 samples
+03:18.203  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0263.jpg'
+03:18.203  render           | Time: 00:02.78 (Saving: 00:00.08)
+03:18.203  render           | Rendering frame 264
+03:18.203  render           | Start rendering: Scene, ViewLayer
+03:18.203  render           | Engine: EEVEE
+03:18.250  render           | Fra: 264 | Rendering 1 / 128 samples
+03:18.750  render           | Fra: 264 | Rendering 25 / 128 samples
+03:19.250  render           | Fra: 264 | Rendering 50 / 128 samples
+03:19.766  render           | Fra: 264 | Rendering 75 / 128 samples
+03:20.266  render           | Fra: 264 | Rendering 100 / 128 samples
+03:20.766  render           | Fra: 264 | Rendering 125 / 128 samples
+03:20.828  render           | Fra: 264 | Rendering 128 / 128 samples
+03:20.922  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0264.jpg'
+03:20.922  render           | Time: 00:02.72 (Saving: 00:00.06)
+03:20.922  render           | Rendering frame 265
+03:20.922  render           | Start rendering: Scene, ViewLayer
+03:20.922  render           | Engine: EEVEE
+03:20.984  render           | Fra: 265 | Rendering 1 / 128 samples
+03:21.484  render           | Fra: 265 | Rendering 25 / 128 samples
+03:22.000  render           | Fra: 265 | Rendering 50 / 128 samples
+03:22.484  render           | Fra: 265 | Rendering 75 / 128 samples
+03:23.000  render           | Fra: 265 | Rendering 100 / 128 samples
+03:23.500  render           | Fra: 265 | Rendering 125 / 128 samples
+03:23.562  render           | Fra: 265 | Rendering 128 / 128 samples
+03:23.656  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0265.jpg'
+03:23.656  render           | Time: 00:02.73 (Saving: 00:00.07)
+03:23.656  render           | Rendering frame 266
+03:23.656  render           | Start rendering: Scene, ViewLayer
+03:23.656  render           | Engine: EEVEE
+03:23.719  render           | Fra: 266 | Rendering 1 / 128 samples
+03:24.219  render           | Fra: 266 | Rendering 25 / 128 samples
+03:24.734  render           | Fra: 266 | Rendering 50 / 128 samples
+03:25.266  render           | Fra: 266 | Rendering 75 / 128 samples
+03:25.766  render           | Fra: 266 | Rendering 100 / 128 samples
+03:26.266  render           | Fra: 266 | Rendering 125 / 128 samples
+03:26.328  render           | Fra: 266 | Rendering 128 / 128 samples
+03:26.422  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0266.jpg'
+03:26.422  render           | Time: 00:02.76 (Saving: 00:00.06)
+03:26.422  render           | Rendering frame 267
+03:26.422  render           | Start rendering: Scene, ViewLayer
+03:26.422  render           | Engine: EEVEE
+03:26.484  render           | Fra: 267 | Rendering 1 / 128 samples
+03:26.969  render           | Fra: 267 | Rendering 25 / 128 samples
+03:27.469  render           | Fra: 267 | Rendering 50 / 128 samples
+03:27.969  render           | Fra: 267 | Rendering 75 / 128 samples
+03:28.484  render           | Fra: 267 | Rendering 100 / 128 samples
+03:28.984  render           | Fra: 267 | Rendering 125 / 128 samples
+03:29.047  render           | Fra: 267 | Rendering 128 / 128 samples
+03:29.141  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0267.jpg'
+03:29.141  render           | Time: 00:02.72 (Saving: 00:00.06)
+03:29.141  render           | Rendering frame 268
+03:29.141  render           | Start rendering: Scene, ViewLayer
+03:29.141  render           | Engine: EEVEE
+03:29.203  render           | Fra: 268 | Rendering 1 / 128 samples
+03:29.687  render           | Fra: 268 | Rendering 25 / 128 samples
+03:30.187  render           | Fra: 268 | Rendering 50 / 128 samples
+03:30.703  render           | Fra: 268 | Rendering 75 / 128 samples
+03:31.203  render           | Fra: 268 | Rendering 100 / 128 samples
+03:31.703  render           | Fra: 268 | Rendering 125 / 128 samples
+03:31.766  render           | Fra: 268 | Rendering 128 / 128 samples
+03:31.859  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0268.jpg'
+03:31.859  render           | Time: 00:02.71 (Saving: 00:00.06)
+03:31.859  render           | Rendering frame 269
+03:31.859  render           | Start rendering: Scene, ViewLayer
+03:31.859  render           | Engine: EEVEE
+03:31.906  render           | Fra: 269 | Rendering 1 / 128 samples
+03:32.406  render           | Fra: 269 | Rendering 25 / 128 samples
+03:32.906  render           | Fra: 269 | Rendering 50 / 128 samples
+03:33.406  render           | Fra: 269 | Rendering 75 / 128 samples
+03:33.906  render           | Fra: 269 | Rendering 100 / 128 samples
+03:34.406  render           | Fra: 269 | Rendering 125 / 128 samples
+03:34.469  render           | Fra: 269 | Rendering 128 / 128 samples
+03:34.562  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0269.jpg'
+03:34.562  render           | Time: 00:02.70 (Saving: 00:00.06)
+03:34.562  render           | Rendering frame 270
+03:34.562  render           | Start rendering: Scene, ViewLayer
+03:34.562  render           | Engine: EEVEE
+03:34.625  render           | Fra: 270 | Rendering 1 / 128 samples
+03:35.094  render           | Fra: 270 | Rendering 25 / 128 samples
+03:35.641  render           | Fra: 270 | Rendering 50 / 128 samples
+03:36.141  render           | Fra: 270 | Rendering 75 / 128 samples
+03:36.656  render           | Fra: 270 | Rendering 100 / 128 samples
+03:37.172  render           | Fra: 270 | Rendering 125 / 128 samples
+03:37.234  render           | Fra: 270 | Rendering 128 / 128 samples
+03:37.391  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0270.jpg'
+03:37.391  render           | Time: 00:02.82 (Saving: 00:00.11)
+03:37.391  render           | Rendering frame 271
+03:37.391  render           | Start rendering: Scene, ViewLayer
+03:37.391  render           | Engine: EEVEE
+03:37.453  render           | Fra: 271 | Rendering 1 / 128 samples
+03:37.937  render           | Fra: 271 | Rendering 25 / 128 samples
+03:38.453  render           | Fra: 271 | Rendering 50 / 128 samples
+03:38.953  render           | Fra: 271 | Rendering 75 / 128 samples
+03:39.469  render           | Fra: 271 | Rendering 100 / 128 samples
+03:39.969  render           | Fra: 271 | Rendering 125 / 128 samples
+03:40.031  render           | Fra: 271 | Rendering 128 / 128 samples
+03:40.141  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0271.jpg'
+03:40.141  render           | Time: 00:02.75 (Saving: 00:00.07)
+03:40.141  render           | Rendering frame 272
+03:40.141  render           | Start rendering: Scene, ViewLayer
+03:40.141  render           | Engine: EEVEE
+03:40.203  render           | Fra: 272 | Rendering 1 / 128 samples
+03:40.687  render           | Fra: 272 | Rendering 25 / 128 samples
+03:41.187  render           | Fra: 272 | Rendering 50 / 128 samples
+03:41.703  render           | Fra: 272 | Rendering 75 / 128 samples
+03:42.219  render           | Fra: 272 | Rendering 100 / 128 samples
+03:42.719  render           | Fra: 272 | Rendering 125 / 128 samples
+03:42.781  render           | Fra: 272 | Rendering 128 / 128 samples
+03:42.875  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0272.jpg'
+03:42.875  render           | Time: 00:02.72 (Saving: 00:00.06)
+03:42.875  render           | Rendering frame 273
+03:42.875  render           | Start rendering: Scene, ViewLayer
+03:42.875  render           | Engine: EEVEE
+03:42.922  render           | Fra: 273 | Rendering 1 / 128 samples
+03:43.422  render           | Fra: 273 | Rendering 25 / 128 samples
+03:43.922  render           | Fra: 273 | Rendering 50 / 128 samples
+03:44.437  render           | Fra: 273 | Rendering 75 / 128 samples
+03:44.953  render           | Fra: 273 | Rendering 100 / 128 samples
+03:45.469  render           | Fra: 273 | Rendering 125 / 128 samples
+03:45.531  render           | Fra: 273 | Rendering 128 / 128 samples
+03:45.625  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0273.jpg'
+03:45.625  render           | Time: 00:02.74 (Saving: 00:00.06)
+03:45.625  render           | Rendering frame 274
+03:45.625  render           | Start rendering: Scene, ViewLayer
+03:45.625  render           | Engine: EEVEE
+03:45.672  render           | Fra: 274 | Rendering 1 / 128 samples
+03:46.172  render           | Fra: 274 | Rendering 25 / 128 samples
+03:46.687  render           | Fra: 274 | Rendering 50 / 128 samples
+03:47.203  render           | Fra: 274 | Rendering 75 / 128 samples
+03:47.719  render           | Fra: 274 | Rendering 100 / 128 samples
+03:48.234  render           | Fra: 274 | Rendering 125 / 128 samples
+03:48.297  render           | Fra: 274 | Rendering 128 / 128 samples
+03:48.406  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0274.jpg'
+03:48.406  render           | Time: 00:02.78 (Saving: 00:00.08)
+03:48.406  render           | Rendering frame 275
+03:48.406  render           | Start rendering: Scene, ViewLayer
+03:48.406  render           | Engine: EEVEE
+03:48.469  render           | Fra: 275 | Rendering 1 / 128 samples
+03:48.953  render           | Fra: 275 | Rendering 25 / 128 samples
+03:49.469  render           | Fra: 275 | Rendering 50 / 128 samples
+03:50.047  render           | Fra: 275 | Rendering 75 / 128 samples
+03:50.703  render           | Fra: 275 | Rendering 100 / 128 samples
+03:51.234  render           | Fra: 275 | Rendering 125 / 128 samples
+03:51.297  render           | Fra: 275 | Rendering 128 / 128 samples
+03:51.406  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0275.jpg'
+03:51.406  render           | Time: 00:02.99 (Saving: 00:00.07)
+03:51.406  render           | Rendering frame 276
+03:51.406  render           | Start rendering: Scene, ViewLayer
+03:51.406  render           | Engine: EEVEE
+03:51.469  render           | Fra: 276 | Rendering 1 / 128 samples
+03:51.969  render           | Fra: 276 | Rendering 25 / 128 samples
+03:52.469  render           | Fra: 276 | Rendering 50 / 128 samples
+03:52.969  render           | Fra: 276 | Rendering 75 / 128 samples
+03:53.500  render           | Fra: 276 | Rendering 100 / 128 samples
+03:54.000  render           | Fra: 276 | Rendering 125 / 128 samples
+03:54.062  render           | Fra: 276 | Rendering 128 / 128 samples
+03:54.156  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0276.jpg'
+03:54.156  render           | Time: 00:02.75 (Saving: 00:00.06)
+03:54.156  render           | Rendering frame 277
+03:54.156  render           | Start rendering: Scene, ViewLayer
+03:54.156  render           | Engine: EEVEE
+03:54.203  render           | Fra: 277 | Rendering 1 / 128 samples
+03:54.703  render           | Fra: 277 | Rendering 25 / 128 samples
+03:55.219  render           | Fra: 277 | Rendering 50 / 128 samples
+03:55.719  render           | Fra: 277 | Rendering 75 / 128 samples
+03:56.234  render           | Fra: 277 | Rendering 100 / 128 samples
+03:56.750  render           | Fra: 277 | Rendering 125 / 128 samples
+03:56.812  render           | Fra: 277 | Rendering 128 / 128 samples
+03:56.891  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0277.jpg'
+03:56.891  render           | Time: 00:02.74 (Saving: 00:00.06)
+03:56.891  render           | Rendering frame 278
+03:56.891  render           | Start rendering: Scene, ViewLayer
+03:56.891  render           | Engine: EEVEE
+03:56.953  render           | Fra: 278 | Rendering 1 / 128 samples
+03:57.437  render           | Fra: 278 | Rendering 25 / 128 samples
+03:57.953  render           | Fra: 278 | Rendering 50 / 128 samples
+03:58.469  render           | Fra: 278 | Rendering 75 / 128 samples
+03:58.953  render           | Fra: 278 | Rendering 100 / 128 samples
+03:59.469  render           | Fra: 278 | Rendering 125 / 128 samples
+03:59.531  render           | Fra: 278 | Rendering 128 / 128 samples
+03:59.641  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0278.jpg'
+03:59.641  render           | Time: 00:02.74 (Saving: 00:00.08)
+03:59.641  render           | Rendering frame 279
+03:59.641  render           | Start rendering: Scene, ViewLayer
+03:59.641  render           | Engine: EEVEE
+03:59.703  render           | Fra: 279 | Rendering 1 / 128 samples
+04:00.234  render           | Fra: 279 | Rendering 25 / 128 samples
+04:00.750  render           | Fra: 279 | Rendering 50 / 128 samples
+04:01.266  render           | Fra: 279 | Rendering 75 / 128 samples
+04:01.766  render           | Fra: 279 | Rendering 100 / 128 samples
+04:02.297  render           | Fra: 279 | Rendering 125 / 128 samples
+04:02.344  render           | Fra: 279 | Rendering 128 / 128 samples
+04:02.437  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0279.jpg'
+04:02.437  render           | Time: 00:02.79 (Saving: 00:00.06)
+04:02.437  render           | Rendering frame 280
+04:02.437  render           | Start rendering: Scene, ViewLayer
+04:02.437  render           | Engine: EEVEE
+04:02.500  render           | Fra: 280 | Rendering 1 / 128 samples
+04:02.984  render           | Fra: 280 | Rendering 25 / 128 samples
+04:03.500  render           | Fra: 280 | Rendering 50 / 128 samples
+04:04.000  render           | Fra: 280 | Rendering 75 / 128 samples
+04:04.516  render           | Fra: 280 | Rendering 100 / 128 samples
+04:05.016  render           | Fra: 280 | Rendering 125 / 128 samples
+04:05.078  render           | Fra: 280 | Rendering 128 / 128 samples
+04:05.172  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0280.jpg'
+04:05.172  render           | Time: 00:02.72 (Saving: 00:00.06)
+04:05.172  render           | Rendering frame 281
+04:05.172  render           | Start rendering: Scene, ViewLayer
+04:05.172  render           | Engine: EEVEE
+04:05.219  render           | Fra: 281 | Rendering 1 / 128 samples
+04:05.719  render           | Fra: 281 | Rendering 25 / 128 samples
+04:06.219  render           | Fra: 281 | Rendering 50 / 128 samples
+04:06.734  render           | Fra: 281 | Rendering 75 / 128 samples
+04:07.234  render           | Fra: 281 | Rendering 100 / 128 samples
+04:07.734  render           | Fra: 281 | Rendering 125 / 128 samples
+04:07.797  render           | Fra: 281 | Rendering 128 / 128 samples
+04:07.891  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0281.jpg'
+04:07.891  render           | Time: 00:02.72 (Saving: 00:00.06)
+04:07.891  render           | Rendering frame 282
+04:07.891  render           | Start rendering: Scene, ViewLayer
+04:07.891  render           | Engine: EEVEE
+04:07.953  render           | Fra: 282 | Rendering 1 / 128 samples
+04:08.437  render           | Fra: 282 | Rendering 25 / 128 samples
+04:08.953  render           | Fra: 282 | Rendering 50 / 128 samples
+04:09.453  render           | Fra: 282 | Rendering 75 / 128 samples
+04:09.953  render           | Fra: 282 | Rendering 100 / 128 samples
+04:10.469  render           | Fra: 282 | Rendering 125 / 128 samples
+04:10.531  render           | Fra: 282 | Rendering 128 / 128 samples
+04:10.625  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0282.jpg'
+04:10.625  render           | Time: 00:02.73 (Saving: 00:00.06)
+04:10.625  render           | Rendering frame 283
+04:10.625  render           | Start rendering: Scene, ViewLayer
+04:10.625  render           | Engine: EEVEE
+04:10.687  render           | Fra: 283 | Rendering 1 / 128 samples
+04:11.156  render           | Fra: 283 | Rendering 25 / 128 samples
+04:11.672  render           | Fra: 283 | Rendering 50 / 128 samples
+04:12.187  render           | Fra: 283 | Rendering 75 / 128 samples
+04:12.687  render           | Fra: 283 | Rendering 100 / 128 samples
+04:13.187  render           | Fra: 283 | Rendering 125 / 128 samples
+04:13.250  render           | Fra: 283 | Rendering 128 / 128 samples
+04:13.328  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0283.jpg'
+04:13.328  render           | Time: 00:02.70 (Saving: 00:00.06)
+04:13.328  render           | Rendering frame 284
+04:13.328  render           | Start rendering: Scene, ViewLayer
+04:13.328  render           | Engine: EEVEE
+04:13.391  render           | Fra: 284 | Rendering 1 / 128 samples
+04:13.906  render           | Fra: 284 | Rendering 25 / 128 samples
+04:14.453  render           | Fra: 284 | Rendering 50 / 128 samples
+04:14.984  render           | Fra: 284 | Rendering 75 / 128 samples
+04:15.500  render           | Fra: 284 | Rendering 100 / 128 samples
+04:16.016  render           | Fra: 284 | Rendering 125 / 128 samples
+04:16.062  render           | Fra: 284 | Rendering 128 / 128 samples
+04:16.156  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0284.jpg'
+04:16.156  render           | Time: 00:02.83 (Saving: 00:00.06)
+04:16.156  render           | Rendering frame 285
+04:16.156  render           | Start rendering: Scene, ViewLayer
+04:16.156  render           | Engine: EEVEE
+04:16.219  render           | Fra: 285 | Rendering 1 / 128 samples
+04:16.703  render           | Fra: 285 | Rendering 25 / 128 samples
+04:17.219  render           | Fra: 285 | Rendering 50 / 128 samples
+04:17.750  render           | Fra: 285 | Rendering 75 / 128 samples
+04:18.297  render           | Fra: 285 | Rendering 100 / 128 samples
+04:18.812  render           | Fra: 285 | Rendering 125 / 128 samples
+04:18.891  render           | Fra: 285 | Rendering 128 / 128 samples
+04:19.000  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0285.jpg'
+04:19.000  render           | Time: 00:02.83 (Saving: 00:00.08)
+04:19.000  render           | Rendering frame 286
+04:19.000  render           | Start rendering: Scene, ViewLayer
+04:19.000  render           | Engine: EEVEE
+04:19.062  render           | Fra: 286 | Rendering 1 / 128 samples
+04:19.578  render           | Fra: 286 | Rendering 25 / 128 samples
+04:20.109  render           | Fra: 286 | Rendering 50 / 128 samples
+04:20.625  render           | Fra: 286 | Rendering 75 / 128 samples
+04:21.141  render           | Fra: 286 | Rendering 100 / 128 samples
+04:21.641  render           | Fra: 286 | Rendering 125 / 128 samples
+04:21.703  render           | Fra: 286 | Rendering 128 / 128 samples
+04:21.797  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0286.jpg'
+04:21.797  render           | Time: 00:02.80 (Saving: 00:00.06)
+04:21.797  render           | Rendering frame 287
+04:21.797  render           | Start rendering: Scene, ViewLayer
+04:21.797  render           | Engine: EEVEE
+04:21.859  render           | Fra: 287 | Rendering 1 / 128 samples
+04:22.344  render           | Fra: 287 | Rendering 25 / 128 samples
+04:22.875  render           | Fra: 287 | Rendering 50 / 128 samples
+04:23.391  render           | Fra: 287 | Rendering 75 / 128 samples
+04:23.891  render           | Fra: 287 | Rendering 100 / 128 samples
+04:24.391  render           | Fra: 287 | Rendering 125 / 128 samples
+04:24.453  render           | Fra: 287 | Rendering 128 / 128 samples
+04:24.531  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0287.jpg'
+04:24.547  render           | Time: 00:02.73 (Saving: 00:00.06)
+04:24.547  render           | Rendering frame 288
+04:24.547  render           | Start rendering: Scene, ViewLayer
+04:24.547  render           | Engine: EEVEE
+04:24.594  render           | Fra: 288 | Rendering 1 / 128 samples
+04:25.078  render           | Fra: 288 | Rendering 25 / 128 samples
+04:25.562  render           | Fra: 288 | Rendering 50 / 128 samples
+04:26.078  render           | Fra: 288 | Rendering 75 / 128 samples
+04:26.578  render           | Fra: 288 | Rendering 100 / 128 samples
+04:27.078  render           | Fra: 288 | Rendering 125 / 128 samples
+04:27.141  render           | Fra: 288 | Rendering 128 / 128 samples
+04:27.250  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\the-last-desk-lamp\final-cycle-r6\frames\frame-0288.jpg'
+04:27.250  render           | Time: 00:02.71 (Saving: 00:00.08)
+
+Blender quit

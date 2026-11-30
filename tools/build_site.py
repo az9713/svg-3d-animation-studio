@@ -14,6 +14,14 @@ SCREENING_FILES = {
     "index.html", "README.md", "film.mp4", "proof.mp4",
     "screening/poster.jpg", "screening/decoded-storyboard.jpg",
 }
+FINAL_EDITION_FILES = {
+    'index.html', 'README.md', 'FINAL-CHANGELOG.md', 'film.mp4',
+    'half-second-sequence.jpg', 'all-frames.jpg', 'FINAL_ITERATION_CHANGELOG.md',
+    'proof-309-356.mp4', 'proof-144-191.mp4', 'proof-205-252.mp4',
+    'proof-286-333.mp4', 'proof-337-384.mp4', 'proof-133-180.mp4',
+    'proof-305-352.mp4', 'proof-024-071.mp4', 'proof-141-188.mp4',
+    'proof-181-228.mp4',
+}
 
 def write_utf8(path,text):
     path.write_bytes(text.encode('utf8'))
@@ -74,7 +82,10 @@ def main():
             if folder == "production" and relative.parts[0] == "five-film-screening":
                 if relative.as_posix() != "five-film-screening/Screening-notes.md":
                     continue
-            if folder == "projects" and relative.parts[0] in SCREENING_PROJECTS:
+            is_final = folder == 'projects' and relative.parts[1:3] == ('updates', 'article-standard-final')
+            if is_final and '/'.join(relative.parts[3:]) not in FINAL_EDITION_FILES:
+                continue
+            if folder == "projects" and relative.parts[0] in SCREENING_PROJECTS and not is_final:
                 # The project pages link to GitHub for source and bulk render downloads.
                 if "/".join(relative.parts[1:]) not in SCREENING_FILES:
                     continue

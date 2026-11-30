@@ -1,0 +1,3337 @@
+{
+  "native_sha256": "a859db29c2a91743268fdae1807e79c5ed83516e38e471565476f96e45b9880f",
+  "entries": [
+    {
+      "name": "01 Proscenium",
+      "type": "CAMERA",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "02 The floor answers",
+      "type": "CAMERA",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "03 Honest underside",
+      "type": "CAMERA",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "04 Trading rhythm",
+      "type": "CAMERA",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "05 A first curtain call",
+      "type": "CAMERA",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA MASTER",
+      "type": "EMPTY",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA bob hair",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA bob rear shell",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 125,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA bodice princess seam",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA bodice princess seam.001",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA bound neckline",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA bound neckline.001",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA catchlight",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA catchlight.001",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA cheek",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA cheek.001",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA combed bob groove",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA combed bob groove.001",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA combed bob groove.002",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA combed bob groove.003",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA combed bob groove.004",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA combed bob groove.005",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA combed bob groove.006",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA ear",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA ear.001",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA expressive head",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA eyebrow",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA eyebrow.001",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA eyelid",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA eyelid.001",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA face",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 432,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA fan feather",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA fan feather.001",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA fan feather.002",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA feather rib",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA feather rib.001",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA feather rib.002",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA fluted silver skirt",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA forearm-1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA forearm1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA glove-1",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA glove1",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA gloved finger",
+      "type": "CURVE",
+      "parent": "ADA glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA gloved finger.001",
+      "type": "CURVE",
+      "parent": "ADA glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA gloved finger.002",
+      "type": "CURVE",
+      "parent": "ADA glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA gloved finger.003",
+      "type": "CURVE",
+      "parent": "ADA glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA gloved finger.004",
+      "type": "CURVE",
+      "parent": "ADA glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA gloved finger.005",
+      "type": "CURVE",
+      "parent": "ADA glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA gloved finger.006",
+      "type": "CURVE",
+      "parent": "ADA glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA gloved finger.007",
+      "type": "CURVE",
+      "parent": "ADA glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA hip",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA hip beaded chevron",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA hip beaded chevron.001",
+      "type": "CURVE",
+      "parent": "ADA torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neck",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 144,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neckline pearl",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neckline pearl.001",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neckline pearl.002",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neckline pearl.003",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neckline pearl.004",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neckline pearl.005",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neckline pearl.006",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neckline pearl.007",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neckline pearl.008",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neckline pearl.009",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neckline pearl.010",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA neutral mouth",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA nose",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA nose bridge",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 72,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA palm",
+      "type": "MESH",
+      "parent": "ADA glove-1",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA palm.001",
+      "type": "MESH",
+      "parent": "ADA glove1",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA pupil",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA pupil.001",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sclera",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sclera.001",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.001",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.002",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.003",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.004",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.005",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.006",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.007",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.008",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.009",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.010",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.011",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.012",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.013",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.014",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.015",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.016",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.017",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.018",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.019",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.020",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.021",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.022",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.023",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.024",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.025",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.026",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.027",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.028",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.029",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.030",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.031",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.032",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.033",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.034",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA sewn pearl hem.035",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA shaped leather upper",
+      "type": "MESH",
+      "parent": "ADA tap shoe-1",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA shaped leather upper.001",
+      "type": "MESH",
+      "parent": "ADA tap shoe1",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA shin-1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA shin1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA shoe heel",
+      "type": "MESH",
+      "parent": "ADA tap shoe-1",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA shoe heel.001",
+      "type": "MESH",
+      "parent": "ADA tap shoe1",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA silver headband",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA silver tap plate-1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA silver tap plate1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA skirt stitched flute",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA skirt stitched flute.001",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA skirt stitched flute.002",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA skirt stitched flute.003",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA skirt stitched flute.004",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA skirt stitched flute.005",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA skirt stitched flute.006",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA skirt stitched flute.007",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA skirt stitched flute.008",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA skirt stitched flute.009",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA skirt stitched flute.010",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA skirt stitched flute.011",
+      "type": "CURVE",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA smile stroke 0",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA smile stroke 1",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA smile stroke 2",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA smile stroke 3",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA smile stroke 4",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA smile stroke 5",
+      "type": "MESH",
+      "parent": "ADA expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA stitched vamp",
+      "type": "CURVE",
+      "parent": "ADA tap shoe-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA stitched vamp.001",
+      "type": "CURVE",
+      "parent": "ADA tap shoe1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA swept bob lock",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA swept bob lock.001",
+      "type": "CURVE",
+      "parent": "ADA expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA tailored torso",
+      "type": "MESH",
+      "parent": "ADA torso",
+      "vertices": 336,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA tap shoe-1",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA tap shoe1",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA thigh-1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA thigh1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA thumb",
+      "type": "CURVE",
+      "parent": "ADA glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA thumb.001",
+      "type": "CURVE",
+      "parent": "ADA glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA torso",
+      "type": "EMPTY",
+      "parent": "ADA MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA upperarm-1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA upperarm1",
+      "type": "MESH",
+      "parent": "ADA MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA wrist cuff",
+      "type": "MESH",
+      "parent": "ADA glove-1",
+      "vertices": 72,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "ADA wrist cuff.001",
+      "type": "MESH",
+      "parent": "ADA glove1",
+      "vertices": 72,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Ash hammer handle",
+      "type": "MESH",
+      "parent": "HAMMER grip",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fascia silver trim",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fascia silver trim.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fixed stage plank",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fixed stage plank.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fixed stage plank.002",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fixed stage plank.003",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fixed stage plank.004",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fixed stage plank.005",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fixed stage plank.006",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fixed stage plank.007",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fixed stage plank.008",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fixed stage plank.009",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fixed stage plank.010",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Fixed stage plank.011",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Front fascia",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Front softbox",
+      "type": "LIGHT",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "HAMMER grip",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "HATCH hinge",
+      "type": "EMPTY",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Hatch ladder rail",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Hatch ladder rail.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Hatch ladder rung",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Hatch ladder rung.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Hatch ladder rung.002",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Hatch ladder rung.003",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Hatch ladder rung.004",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Hatch lid",
+      "type": "MESH",
+      "parent": "HATCH hinge",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Hatch pull knob",
+      "type": "MESH",
+      "parent": "HATCH hinge",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Hatch spring housing",
+      "type": "MESH",
+      "parent": "HATCH hinge",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO MASTER",
+      "type": "EMPTY",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO belt buckle",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO bob hair",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO bob rear shell",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 125,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO brass button",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO brass button.001",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO cap band",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO cap visor",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO catchlight",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO catchlight.001",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO cheek",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO cheek.001",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO combed bob groove",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO combed bob groove.001",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO combed bob groove.002",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO combed bob groove.003",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO combed bob groove.004",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO combed bob groove.005",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO combed bob groove.006",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO curled grip finger",
+      "type": "CURVE",
+      "parent": "JO glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO curled grip finger.001",
+      "type": "CURVE",
+      "parent": "JO glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO curled grip finger.002",
+      "type": "CURVE",
+      "parent": "JO glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO curled grip finger.003",
+      "type": "CURVE",
+      "parent": "JO glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO curled grip finger.004",
+      "type": "CURVE",
+      "parent": "JO glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO curled grip finger.005",
+      "type": "CURVE",
+      "parent": "JO glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO curled grip finger.006",
+      "type": "CURVE",
+      "parent": "JO glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO curled grip finger.007",
+      "type": "CURVE",
+      "parent": "JO glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO ear",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO ear.001",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO expressive head",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO eyebrow",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO eyebrow.001",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO eyelid",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO eyelid.001",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO face",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 432,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO folded shirt collar",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO folded shirt collar.001",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO forearm-1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO forearm1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO glove-1",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO glove1",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO hammer belt loop",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO hanger fixing rivet",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO hanger fixing rivet.001",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO hip",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO neck",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 144,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO neutral mouth",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO nose",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO nose bridge",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 72,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO overall bib",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO overall strap",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO overall strap.001",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO palm",
+      "type": "MESH",
+      "parent": "JO glove-1",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO palm.001",
+      "type": "MESH",
+      "parent": "JO glove1",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO patch pocket",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO pinned bob curl",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO pinned bob curl.001",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO pocket stitched U",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO pocket welt",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO pupil",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO pupil.001",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO sclera",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO sclera.001",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO shaped leather upper",
+      "type": "MESH",
+      "parent": "JO tap shoe-1",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO shaped leather upper.001",
+      "type": "MESH",
+      "parent": "JO tap shoe1",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO shin-1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO shin1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO shoe heel",
+      "type": "MESH",
+      "parent": "JO tap shoe-1",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO shoe heel.001",
+      "type": "MESH",
+      "parent": "JO tap shoe1",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO silver tap plate-1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO silver tap plate1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO smile stroke 0",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO smile stroke 1",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO smile stroke 2",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO smile stroke 3",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO smile stroke 4",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO smile stroke 5",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO stitched vamp",
+      "type": "CURVE",
+      "parent": "JO tap shoe-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO stitched vamp.001",
+      "type": "CURVE",
+      "parent": "JO tap shoe1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO swept bob lock",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO swept bob lock.001",
+      "type": "CURVE",
+      "parent": "JO expressive head",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO tailored torso",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 336,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO tap shoe-1",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO tap shoe1",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO thigh-1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO thigh1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO thumb",
+      "type": "CURVE",
+      "parent": "JO glove-1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO thumb.001",
+      "type": "CURVE",
+      "parent": "JO glove1",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO tool hanger bridge",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO tool hanger mounting link",
+      "type": "CURVE",
+      "parent": "JO torso",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO torso",
+      "type": "EMPTY",
+      "parent": "JO MASTER",
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO upperarm-1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO upperarm1",
+      "type": "MESH",
+      "parent": "JO MASTER",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO waistband",
+      "type": "MESH",
+      "parent": "JO torso",
+      "vertices": 192,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO work cap",
+      "type": "MESH",
+      "parent": "JO expressive head",
+      "vertices": 240,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO wrist cuff",
+      "type": "MESH",
+      "parent": "JO glove-1",
+      "vertices": 72,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "JO wrist cuff.001",
+      "type": "MESH",
+      "parent": "JO glove1",
+      "vertices": 72,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Pearl theatre lamp",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Pearl theatre lamp.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Pearl theatre lamp.002",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Pearl theatre lamp.003",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Pearl theatre lamp.004",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Pearl theatre lamp.005",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Rear lacquer wall",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "STOOL",
+      "type": "EMPTY",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG marquee",
+      "type": "FONT",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG proscenium 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG proscenium 1",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG proscenium 2",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG proscenium 3",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG proscenium 4",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-00 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-01 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-02 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-03 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-04 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-05 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-06 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-07 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-08 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-09 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-10 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-11 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "SVG silver-ray-12 0",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Silver hammer head",
+      "type": "MESH",
+      "parent": "HAMMER grip",
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Silver rim",
+      "type": "LIGHT",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stage joists",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stage joists.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stage joists.002",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stage side supports",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stage side supports.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stepped Deco column",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stepped Deco column.001",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stepped Deco column.002",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stepped Deco column.003",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stepped Deco column.004",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stepped Deco column.005",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stepped Deco column.006",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stepped Deco column.007",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stepped Deco column.008",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stepped Deco column.009",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stool crossbar",
+      "type": "MESH",
+      "parent": "STOOL",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stool leg",
+      "type": "MESH",
+      "parent": "STOOL",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stool leg.001",
+      "type": "MESH",
+      "parent": "STOOL",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stool leg.002",
+      "type": "MESH",
+      "parent": "STOOL",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stool leg.003",
+      "type": "MESH",
+      "parent": "STOOL",
+      "vertices": 222,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Stool upholstered seat",
+      "type": "MESH",
+      "parent": "STOOL",
+      "vertices": 96,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Theatre subtitle",
+      "type": "FONT",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Understage floor",
+      "type": "MESH",
+      "parent": null,
+      "vertices": 8,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Understage practical",
+      "type": "LIGHT",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    },
+    {
+      "name": "Warm key",
+      "type": "LIGHT",
+      "parent": null,
+      "vertices": null,
+      "collections": [
+        "Collection"
+      ],
+      "hidden_render": false
+    }
+  ],
+  "object_count": 333,
+  "generated_by": "root read-only Blender inventory; no native save"
+}

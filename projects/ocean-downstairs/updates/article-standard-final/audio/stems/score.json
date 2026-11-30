@@ -1,0 +1,13 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "music",
+  "request": {
+    "model_id": "music_v2",
+    "music_length_ms": 16000,
+    "force_instrumental": true,
+    "prompt": "Sixteen second warm luminous chamber miniature inside a grand natural history museum. Gentle harp, softly bowed cello and a playful airy flute. Opening wistful isolated high notes; from six seconds an ascending phrase reveals underwater wonder, from ten seconds the tune opens into a joyful lilting shared flight, warm elegant final cadence at sixteen seconds. Instrumental only, no voice or sound effects. Light intimate acoustic texture, not an epic trailer."
+  },
+  "request_id": null,
+  "bytes": 384812,
+  "sha256": "0934a1531b3aa5d192046ac48eeb6171064212be42dcc4c761f7f98c5204e8a9"
+}

@@ -1,0 +1,9 @@
+{
+  "frames_audited": 384,
+  "frames_where_old_wrist_end_would_be_visible": 0,
+  "failures": [],
+  "minimum_sleeve_to_glass_horizontal_clearance_fraction": 1,
+  "sampled_crossings": [],
+  "passed": true,
+  "visibility_note": "The enlarged wrist may remain fully outside the film crop; the audit checks every frame in which its terminal plane would appear."
+}

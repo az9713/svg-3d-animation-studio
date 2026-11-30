@@ -1,0 +1,35 @@
+{
+  "acquired_utc": "2026-11-29T20:14:35.046341+00:00",
+  "origin": "Locally installed official MPFB extension2.0.18; core hm08 base mesh and associated default rig/weight asset data. No addon code copied or enabled.",
+  "license": "CC0 1.0 Universal for core graphical assets; code license is separate.",
+  "license_sources": [
+    "https://www.makehumancommunity.org/about/license.html",
+    "https://github.com/makehumancommunity/mpfb2/blob/master/LICENSE.md",
+    "https://raw.githubusercontent.com/makehumancommunity/mpfb2/master/LICENSE.ASSETS.md"
+  ],
+  "base_header_confirms_cc0_release": true,
+  "scope": "Source anatomical scaffold for a future hand-only Blender derivative, not an accepted asset or new film. Existing SVG/native animation workflow remains.",
+  "files": [
+    {
+      "file": "base.obj",
+      "bytes": 1749303,
+      "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c"
+    },
+    {
+      "file": "rig.default.json",
+      "bytes": 126355,
+      "sha256": "8b949de35c2dd70dbb5094e57a8586c3b9a9f650775a293212581a8f67be6797"
+    },
+    {
+      "file": "weights.default.json",
+      "bytes": 5034981,
+      "sha256": "154b866774a8c2b055a8e86419f22a87b76c60440fdcb70bcb78345f00924e89"
+    },
+    {
+      "file": "LICENSE.ASSETS.md",
+      "bytes": 6962,
+      "sha256": "f6089cba01cb570a24712b41ab8a586ccd3cc5ef53dc266ca50b95c288956d2c",
+      "source_url": "https://raw.githubusercontent.com/makehumancommunity/mpfb2/master/LICENSE.ASSETS.md"
+    }
+  ]
+}

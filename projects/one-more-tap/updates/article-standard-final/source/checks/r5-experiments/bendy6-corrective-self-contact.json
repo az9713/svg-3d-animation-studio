@@ -1,0 +1,6637 @@
+[
+  {
+    "frame": 108,
+    "mesh": "ADA continuous pelvis articulated legs",
+    "raw_nonadjacent_pairs": 589,
+    "located_pairs": [
+      {
+        "polygon_pair": [
+          26361,
+          26373
+        ],
+        "local_center": [
+          0.05295154079794884,
+          -0.15438434481620789,
+          0.9686577320098877
+        ],
+        "world_center": [
+          -0.9470484852790833,
+          0.8456156253814697,
+          0.9686577320098877
+        ],
+        "centroid_separation_m": 0.002528370373089084,
+        "nearest_actual_native_bones": [
+          [
+            0.17109772302530415,
+            "body"
+          ],
+          [
+            0.2722989886268551,
+            "thigh1"
+          ],
+          [
+            0.3067275094293879,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 2,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          26361,
+          26372
+        ],
+        "local_center": [
+          0.0515899695456028,
+          -0.14767572283744812,
+          0.9641451835632324
+        ],
+        "world_center": [
+          -0.9484100341796875,
+          0.8523242473602295,
+          0.9641451835632324
+        ],
+        "centroid_separation_m": 0.013884876146904496,
+        "nearest_actual_native_bones": [
+          [
+            0.16610062050268573,
+            "body"
+          ],
+          [
+            0.272375053966516,
+            "thigh1"
+          ],
+          [
+            0.3145155222807929,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 2,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          26364,
+          26382
+        ],
+        "local_center": [
+          0.053003937005996704,
+          -0.15132248401641846,
+          0.9668400287628174
+        ],
+        "world_center": [
+          -0.9469960927963257,
+          0.8486775159835815,
+          0.9668400287628174
+        ],
+        "centroid_separation_m": 0.005508687969146209,
+        "nearest_actual_native_bones": [
+          [
+            0.16891981494752906,
+            "body"
+          ],
+          [
+            0.2718406747382469,
+            "thigh1"
+          ],
+          [
+            0.3098848246440913,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 4,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          26364,
+          26373
+        ],
+        "local_center": [
+          0.05308359116315842,
+          -0.15447397530078888,
+          0.9689287543296814
+        ],
+        "world_center": [
+          -0.946916401386261,
+          0.8455260396003723,
+          0.9689287543296814
+        ],
+        "centroid_separation_m": 0.0020618814046449974,
+        "nearest_actual_native_bones": [
+          [
+            0.17113842054424167,
+            "body"
+          ],
+          [
+            0.2721027118098142,
+            "thigh1"
+          ],
+          [
+            0.30648938476606546,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 3,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          26364,
+          26379
+        ],
+        "local_center": [
+          0.053803011775016785,
+          -0.15794053673744202,
+          0.9716430902481079
+        ],
+        "world_center": [
+          -0.946196973323822,
+          0.8420594930648804,
+          0.9716430902481079
+        ],
+        "centroid_separation_m": 0.010943720892181914,
+        "nearest_actual_native_bones": [
+          [
+            0.17371924746310557,
+            "body"
+          ],
+          [
+            0.27189204769563563,
+            "thigh1"
+          ],
+          [
+            0.30231660658214204,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          26374,
+          26378
+        ],
+        "local_center": [
+          0.05460315942764282,
+          -0.16851067543029785,
+          0.9801042079925537
+        ],
+        "world_center": [
+          -0.9453968405723572,
+          0.8314893245697021,
+          0.9801042079925537
+        ],
+        "centroid_separation_m": 0.01831790969444449,
+        "nearest_actual_native_bones": [
+          [
+            0.1815737747415263,
+            "body"
+          ],
+          [
+            0.2721668283077966,
+            "thigh1"
+          ],
+          [
+            0.29022325421279455,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 2,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          26374,
+          26379
+        ],
+        "local_center": [
+          0.05423787981271744,
+          -0.16196462512016296,
+          0.9744828939437866
+        ],
+        "world_center": [
+          -0.9457620978355408,
+          0.8380353450775146,
+          0.9744828939437866
+        ],
+        "centroid_separation_m": 0.0011689984718630474,
+        "nearest_actual_native_bones": [
+          [
+            0.17676567618649947,
+            "body"
+          ],
+          [
+            0.2721213186147101,
+            "thigh1"
+          ],
+          [
+            0.2977861395104284,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 1,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          26363,
+          26373
+        ],
+        "local_center": [
+          0.05388426408171654,
+          -0.15927264094352722,
+          0.9723317623138428
+        ],
+        "world_center": [
+          -0.9461157321929932,
+          0.8407273292541504,
+          0.9723317623138428
+        ],
+        "centroid_separation_m": 0.009848163404042033,
+        "nearest_actual_native_bones": [
+          [
+            0.1747671545214989,
+            "body"
+          ],
+          [
+            0.2721580681507414,
+            "thigh1"
+          ],
+          [
+            0.3009420729747223,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 1,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          26363,
+          26368
+        ],
+        "local_center": [
+          0.05473792552947998,
+          -0.16585202515125275,
+          0.9774515628814697
+        ],
+        "world_center": [
+          -0.94526207447052,
+          0.8341479897499084,
+          0.9774515628814697
+        ],
+        "centroid_separation_m": 0.006964534177923016,
+        "nearest_actual_native_bones": [
+          [
+            0.17975959517125822,
+            "body"
+          ],
+          [
+            0.272242874128112,
+            "thigh1"
+          ],
+          [
+            0.29329877861219705,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 1,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          26363,
+          26379
+        ],
+        "local_center": [
+          0.054603684693574905,
+          -0.16273920238018036,
+          0.9750460982322693
+        ],
+        "world_center": [
+          -0.9453963041305542,
+          0.8372607827186584,
+          0.9750460982322693
+        ],
+        "centroid_separation_m": 0.0009579717215284085,
+        "nearest_actual_native_bones": [
+          [
+            0.17744428021376712,
+            "body"
+          ],
+          [
+            0.27204468593414505,
+            "thigh1"
+          ],
+          [
+            0.2967804158896841,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 2,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          26365,
+          26376
+        ],
+        "local_center": [
+          0.05502858757972717,
+          -0.15826426446437836,
+          0.9720762968063354
+        ],
+        "world_center": [
+          -0.9449714422225952,
+          0.8417357206344604,
+          0.9720762968063354
+        ],
+        "centroid_separation_m": 0.005676979537260605,
+        "nearest_actual_native_bones": [
+          [
+            0.17427683228782462,
+            "body"
+          ],
+          [
+            0.27125878532417386,
+            "thigh1"
+          ],
+          [
+            0.30133657157775656,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          26365,
+          26379
+        ],
+        "local_center": [
+          0.054785504937171936,
+          -0.16143730282783508,
+          0.9742984771728516
+        ],
+        "world_center": [
+          -0.9452145099639893,
+          0.8385627269744873,
+          0.9742984771728516
+        ],
+        "centroid_separation_m": 0.0021394509960157193,
+        "nearest_actual_native_bones": [
+          [
+            0.17649955284137822,
+            "body"
+          ],
+          [
+            0.27170101962336973,
+            "thigh1"
+          ],
+          [
+            0.2980314415126808,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 4,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          26366,
+          26377
+        ],
+        "local_center": [
+          0.055623508989810944,
+          -0.16627618670463562,
+          0.9791021347045898
+        ],
+        "world_center": [
+          -0.9443764686584473,
+          0.833723783493042,
+          0.9791021347045898
+        ],
+        "centroid_separation_m": 0.0074028984139313395,
+        "nearest_actual_native_bones": [
+          [
+            0.18003996554133944,
+            "body"
+          ],
+          [
+            0.2710236131596541,
+            "thigh1"
+          ],
+          [
+            0.2919203309404872,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          26365,
+          26377
+        ],
+        "local_center": [
+          0.055430635809898376,
+          -0.16496898233890533,
+          0.9774303436279297
+        ],
+        "world_center": [
+          -0.9445693492889404,
+          0.8350310325622559,
+          0.9774303436279297
+        ],
+        "centroid_separation_m": 0.011520017798517133,
+        "nearest_actual_native_bones": [
+          [
+            0.17916334745568988,
+            "body"
+          ],
+          [
+            0.27142695293076174,
+            "thigh1"
+          ],
+          [
+            0.2936958572528359,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          26321,
+          26372
+        ],
+        "local_center": [
+          0.05072939395904541,
+          -0.144943505525589,
+          0.9623233079910278
+        ],
+        "world_center": [
+          -0.9492706060409546,
+          0.8550565242767334,
+          0.9623233079910278
+        ],
+        "centroid_separation_m": 0.00713591812589726,
+        "nearest_actual_native_bones": [
+          [
+            0.16403872666799432,
+            "body"
+          ],
+          [
+            0.27259893238446475,
+            "thigh1"
+          ],
+          [
+            0.3178208101877776,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 2,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          26321,
+          26375
+        ],
+        "local_center": [
+          0.050844140350818634,
+          -0.14743980765342712,
+          0.9638193845748901
+        ],
+        "world_center": [
+          -0.949155867099762,
+          0.8525601625442505,
+          0.9638193845748901
+        ],
+        "centroid_separation_m": 0.0013882706561821434,
+        "nearest_actual_native_bones": [
+          [
+            0.16577061497006648,
+            "body"
+          ],
+          [
+            0.2728066251063205,
+            "thigh1"
+          ],
+          [
+            0.3151642181247828,
+            "shin1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 1,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          17569,
+          17612
+        ],
+        "local_center": [
+          -0.055039387196302414,
+          -0.15838438272476196,
+          0.9721411466598511
+        ],
+        "world_center": [
+          -1.055039405822754,
+          0.841615617275238,
+          0.9721411466598511
+        ],
+        "centroid_separation_m": 0.005878202268583057,
+        "nearest_actual_native_bones": [
+          [
+            0.17437151897815853,
+            "body"
+          ],
+          [
+            0.2712794000073444,
+            "thigh-1"
+          ],
+          [
+            0.3012097900733865,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          17613,
+          17623
+        ],
+        "local_center": [
+          -0.05302226543426514,
+          -0.15148797631263733,
+          0.966930091381073
+        ],
+        "world_center": [
+          -1.0530222654342651,
+          0.8485120534896851,
+          0.966930091381073
+        ],
+        "centroid_separation_m": 0.005746385901131473,
+        "nearest_actual_native_bones": [
+          [
+            0.16904553916096418,
+            "body"
+          ],
+          [
+            0.27186098322964625,
+            "thigh-1"
+          ],
+          [
+            0.3097078487156671,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 4,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          17613,
+          17616
+        ],
+        "local_center": [
+          -0.05310454219579697,
+          -0.15465623140335083,
+          0.9690263867378235
+        ],
+        "world_center": [
+          -1.0531045198440552,
+          0.8453437685966492,
+          0.9690263867378235
+        ],
+        "centroid_separation_m": 0.001861488361684961,
+        "nearest_actual_native_bones": [
+          [
+            0.1712803619310762,
+            "body"
+          ],
+          [
+            0.27212869561335823,
+            "thigh-1"
+          ],
+          [
+            0.30629515169072696,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 3,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          17570,
+          17612
+        ],
+        "local_center": [
+          -0.05479913949966431,
+          -0.16156552731990814,
+          0.974367618560791
+        ],
+        "world_center": [
+          -1.0547990798950195,
+          0.8384344577789307,
+          0.974367618560791
+        ],
+        "centroid_separation_m": 0.0019654966871006647,
+        "nearest_actual_native_bones": [
+          [
+            0.17660319760723064,
+            "body"
+          ],
+          [
+            0.27172420906157013,
+            "thigh-1"
+          ],
+          [
+            0.29789555490517755,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 4,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          17570,
+          17613
+        ],
+        "local_center": [
+          -0.05381814390420914,
+          -0.1580994427204132,
+          0.9717292785644531
+        ],
+        "world_center": [
+          -1.0538181066513062,
+          0.8419005870819092,
+          0.9717292785644531
+        ],
+        "centroid_separation_m": 0.010691744074291692,
+        "nearest_actual_native_bones": [
+          [
+            0.17384446528066627,
+            "body"
+          ],
+          [
+            0.2719182365802941,
+            "thigh-1"
+          ],
+          [
+            0.3021485474776775,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          17570,
+          17619
+        ],
+        "local_center": [
+          -0.054252803325653076,
+          -0.16205935180187225,
+          0.9745203256607056
+        ],
+        "world_center": [
+          -1.0542528629302979,
+          0.8379406332969666,
+          0.9745203256607056
+        ],
+        "centroid_separation_m": 0.0010888113703622201,
+        "nearest_actual_native_bones": [
+          [
+            0.17684742002429488,
+            "body"
+          ],
+          [
+            0.2721458530782408,
+            "thigh-1"
+          ],
+          [
+            0.2976889275713434,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 1,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          17579,
+          17615
+        ],
+        "local_center": [
+          -0.05620233714580536,
+          -0.16324995458126068,
+          0.976639986038208
+        ],
+        "world_center": [
+          -1.0562022924423218,
+          0.8367500305175781,
+          0.976639986038208
+        ],
+        "centroid_separation_m": 0.0018679243443681542,
+        "nearest_actual_native_bones": [
+          [
+            0.17801502818700907,
+            "body"
+          ],
+          [
+            0.2705944538800061,
+            "thigh-1"
+          ],
+          [
+            0.295028141594367,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          17610,
+          17616
+        ],
+        "local_center": [
+          -0.053905144333839417,
+          -0.1594085395336151,
+          0.9723942279815674
+        ],
+        "world_center": [
+          -1.0539051294326782,
+          0.8405914306640625,
+          0.9723942279815674
+        ],
+        "centroid_separation_m": 0.009932150126588513,
+        "nearest_actual_native_bones": [
+          [
+            0.17488043358722555,
+            "body"
+          ],
+          [
+            0.2721856565582751,
+            "thigh-1"
+          ],
+          [
+            0.30079926864107975,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 1,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          17604,
+          17618
+        ],
+        "local_center": [
+          -0.05086994916200638,
+          -0.14768195152282715,
+          0.963943362236023
+        ],
+        "world_center": [
+          -1.0508699417114258,
+          0.8523180484771729,
+          0.963943362236023
+        ],
+        "centroid_separation_m": 0.001521244405667285,
+        "nearest_actual_native_bones": [
+          [
+            0.16595200343359565,
+            "body"
+          ],
+          [
+            0.272837206422566,
+            "thigh-1"
+          ],
+          [
+            0.31490875193139634,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 1,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          17608,
+          17616
+        ],
+        "local_center": [
+          -0.052974916994571686,
+          -0.15456539392471313,
+          0.9687507748603821
+        ],
+        "world_center": [
+          -1.0529749393463135,
+          0.8454346060752869,
+          0.9687507748603821
+        ],
+        "centroid_separation_m": 0.00233535852808975,
+        "nearest_actual_native_bones": [
+          [
+            0.17124046500250018,
+            "body"
+          ],
+          [
+            0.27232628232842604,
+            "thigh-1"
+          ],
+          [
+            0.30653498585427563,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 2,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          17608,
+          17617
+        ],
+        "local_center": [
+          -0.05161767452955246,
+          -0.14786919951438904,
+          0.9642434120178223
+        ],
+        "world_center": [
+          -1.0516176223754883,
+          0.8521307706832886,
+          0.9642434120178223
+        ],
+        "centroid_separation_m": 0.014049444400967646,
+        "nearest_actual_native_bones": [
+          [
+            0.1662482889278276,
+            "body"
+          ],
+          [
+            0.2723973586305372,
+            "thigh-1"
+          ],
+          [
+            0.3143084827207329,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 2,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          17608,
+          17619
+        ],
+        "local_center": [
+          -0.05341348052024841,
+          -0.1577119529247284,
+          0.9710893630981445
+        ],
+        "world_center": [
+          -1.0534135103225708,
+          0.8422880172729492,
+          0.9710893630981445
+        ],
+        "centroid_separation_m": 0.010223792846762721,
+        "nearest_actual_native_bones": [
+          [
+            0.17354630277231425,
+            "body"
+          ],
+          [
+            0.2723099587630322,
+            "thigh-1"
+          ],
+          [
+            0.3028926804625061,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 1,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          17608,
+          17618
+        ],
+        "local_center": [
+          -0.05173312872648239,
+          -0.15039515495300293,
+          0.965754508972168
+        ],
+        "world_center": [
+          -1.051733136177063,
+          0.8496048450469971,
+          0.965754508972168
+        ],
+        "centroid_separation_m": 0.008260132870202707,
+        "nearest_actual_native_bones": [
+          [
+            0.1680404841200045,
+            "body"
+          ],
+          [
+            0.27264825643883583,
+            "thigh-1"
+          ],
+          [
+            0.31162482438444017,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 1,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          17604,
+          17616
+        ],
+        "local_center": [
+          -0.05211174115538597,
+          -0.15185219049453735,
+          0.9669396877288818
+        ],
+        "world_center": [
+          -1.0521117448806763,
+          0.8481478095054626,
+          0.9669396877288818
+        ],
+        "centroid_separation_m": 0.00905779648364624,
+        "nearest_actual_native_bones": [
+          [
+            0.16908615503859858,
+            "body"
+          ],
+          [
+            0.27245002984530525,
+            "thigh-1"
+          ],
+          [
+            0.3098153248828019,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 3,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          17604,
+          17617
+        ],
+        "local_center": [
+          -0.05075450241565704,
+          -0.14515598118305206,
+          0.9624323844909668
+        ],
+        "world_center": [
+          -1.0507545471191406,
+          0.8548440337181091,
+          0.9624323844909668
+        ],
+        "centroid_separation_m": 0.007345292079148029,
+        "nearest_actual_native_bones": [
+          [
+            0.16419598139138247,
+            "body"
+          ],
+          [
+            0.2726219344200678,
+            "thigh-1"
+          ],
+          [
+            0.3175951408857619,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 2,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          26475,
+          26513
+        ],
+        "local_center": [
+          0.04571976140141487,
+          -0.23696261644363403,
+          1.0882694721221924
+        ],
+        "world_center": [
+          -0.9542802572250366,
+          0.763037383556366,
+          1.0882694721221924
+        ],
+        "centroid_separation_m": 0.01822608755951557,
+        "nearest_actual_native_bones": [
+          [
+            0.2018866583189656,
+            "shin1"
+          ],
+          [
+            0.24133292050087507,
+            "body"
+          ],
+          [
+            0.254387709000792,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 4,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          26444,
+          26513
+        ],
+        "local_center": [
+          0.04545526206493378,
+          -0.23889560997486115,
+          1.0935168266296387
+        ],
+        "world_center": [
+          -0.954544723033905,
+          0.7611044049263,
+          1.0935168266296387
+        ],
+        "centroid_separation_m": 0.02928133349905852,
+        "nearest_actual_native_bones": [
+          [
+            0.19863311388711186,
+            "shin1"
+          ],
+          [
+            0.24318160478288509,
+            "body"
+          ],
+          [
+            0.2525809140498292,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          26475,
+          26514
+        ],
+        "local_center": [
+          0.044268347322940826,
+          -0.2378888726234436,
+          1.0930852890014648
+        ],
+        "world_center": [
+          -0.9557316303253174,
+          0.7621111273765564,
+          1.0930852890014648
+        ],
+        "centroid_separation_m": 0.008085112788201997,
+        "nearest_actual_native_bones": [
+          [
+            0.2002095322094644,
+            "shin1"
+          ],
+          [
+            0.24197273095357852,
+            "body"
+          ],
+          [
+            0.2525667897408586,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 3,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          26472,
+          26514
+        ],
+        "local_center": [
+          0.044548992067575455,
+          -0.23613306879997253,
+          1.0887830257415771
+        ],
+        "world_center": [
+          -0.9554510116577148,
+          0.7638669013977051,
+          1.0887830257415771
+        ],
+        "centroid_separation_m": 0.0015210263571272871,
+        "nearest_actual_native_bones": [
+          [
+            0.2029628828854781,
+            "shin1"
+          ],
+          [
+            0.24029864589304156,
+            "body"
+          ],
+          [
+            0.2539098427591695,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 2,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          26472,
+          26493
+        ],
+        "local_center": [
+          0.043333835899829865,
+          -0.23685616254806519,
+          1.0933808088302612
+        ],
+        "world_center": [
+          -0.9566661715507507,
+          0.7631438374519348,
+          1.0933808088302612
+        ],
+        "centroid_separation_m": 0.010650339556294524,
+        "nearest_actual_native_bones": [
+          [
+            0.20138054275254721,
+            "shin1"
+          ],
+          [
+            0.24078758874792264,
+            "body"
+          ],
+          [
+            0.252001179319013,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 1,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          26449,
+          26513
+        ],
+        "local_center": [
+          0.047889888286590576,
+          -0.23534561693668365,
+          1.0802637338638306
+        ],
+        "world_center": [
+          -0.9521101117134094,
+          0.7646543979644775,
+          1.0802637338638306
+        ],
+        "centroid_separation_m": 0.0016913368125823199,
+        "nearest_actual_native_bones": [
+          [
+            0.2048809966015051,
+            "shin1"
+          ],
+          [
+            0.24016869430217722,
+            "body"
+          ],
+          [
+            0.2574508308454979,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          26472,
+          26492
+        ],
+        "local_center": [
+          0.045593295246362686,
+          -0.23276501893997192,
+          1.0801905393600464
+        ],
+        "world_center": [
+          -0.9544066786766052,
+          0.7672349810600281,
+          1.0801905393600464
+        ],
+        "centroid_separation_m": 0.017368929534515437,
+        "nearest_actual_native_bones": [
+          [
+            0.2080954112035161,
+            "shin1"
+          ],
+          [
+            0.23718832493077568,
+            "body"
+          ],
+          [
+            0.256517444875772,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": 1,
+        "classification": "local surface fold"
+      },
+      {
+        "polygon_pair": [
+          26455,
+          26534
+        ],
+        "local_center": [
+          0.05773782730102539,
+          -0.20865678787231445,
+          1.026435375213623
+        ],
+        "world_center": [
+          -0.9422621726989746,
+          0.7913432121276855,
+          1.026435375213623
+        ],
+        "centroid_separation_m": 0.007279098776199352,
+        "nearest_actual_native_bones": [
+          [
+            0.21649783093243985,
+            "body"
+          ],
+          [
+            0.2399357358381238,
+            "shin1"
+          ],
+          [
+            0.26869325357534,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          26452,
+          26534
+        ],
+        "local_center": [
+          0.05755741521716118,
+          -0.20624898374080658,
+          1.0216295719146729
+        ],
+        "world_center": [
+          -0.9424425959587097,
+          0.7937510013580322,
+          1.0216295719146729
+        ],
+        "centroid_separation_m": 0.003505926404132126,
+        "nearest_actual_native_bones": [
+          [
+            0.21412963093004989,
+            "body"
+          ],
+          [
+            0.24367645580111363,
+            "shin1"
+          ],
+          [
+            0.27007890948633256,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      }
+    ]
+  },
+  {
+    "frame": 254,
+    "mesh": "JO continuous pelvis articulated legs",
+    "raw_nonadjacent_pairs": 774,
+    "located_pairs": [
+      {
+        "polygon_pair": [
+          4515,
+          50240
+        ],
+        "local_center": [
+          0.1465582549571991,
+          -0.01750290021300316,
+          0.8325033783912659
+        ],
+        "world_center": [
+          1.614593267440796,
+          0.6170539855957031,
+          -1.8174967765808105
+        ],
+        "centroid_separation_m": 0.002557338828209861,
+        "nearest_actual_native_bones": [
+          [
+            0.09927828367948947,
+            "thigh-1"
+          ],
+          [
+            0.13870509011779275,
+            "thigh1"
+          ],
+          [
+            0.16351367382953774,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4514,
+          50240
+        ],
+        "local_center": [
+          0.14542022347450256,
+          -0.019756224006414413,
+          0.8322582840919495
+        ],
+        "world_center": [
+          1.615861415863037,
+          0.6148712635040283,
+          -1.817741870880127
+        ],
+        "centroid_separation_m": 0.006396012878057402,
+        "nearest_actual_native_bones": [
+          [
+            0.09925642546653311,
+            "thigh-1"
+          ],
+          [
+            0.13687733410615285,
+            "thigh1"
+          ],
+          [
+            0.16394270501689026,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4514,
+          50243
+        ],
+        "local_center": [
+          0.14364996552467346,
+          -0.022144414484500885,
+          0.8297683000564575
+        ],
+        "world_center": [
+          1.6168979406356812,
+          0.6120850443840027,
+          -1.8202317953109741
+        ],
+        "centroid_separation_m": 0.0037232266394070144,
+        "nearest_actual_native_bones": [
+          [
+            0.09783488624536166,
+            "thigh-1"
+          ],
+          [
+            0.13574868467960005,
+            "thigh1"
+          ],
+          [
+            0.16232596237246275,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4514,
+          50242
+        ],
+        "local_center": [
+          0.14515268802642822,
+          -0.025370556861162186,
+          0.8296103477478027
+        ],
+        "world_center": [
+          1.6204216480255127,
+          0.6115853786468506,
+          -1.820389747619629
+        ],
+        "centroid_separation_m": 0.006170541051432481,
+        "nearest_actual_native_bones": [
+          [
+            0.10043473244210303,
+            "thigh-1"
+          ],
+          [
+            0.13516918689630983,
+            "thigh1"
+          ],
+          [
+            0.16329259097105864,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4446,
+          50242
+        ],
+        "local_center": [
+          0.1438191682100296,
+          -0.027471717447042465,
+          0.8297766447067261
+        ],
+        "world_center": [
+          1.6214556694030762,
+          0.6093217730522156,
+          -1.8202234506607056
+        ],
+        "centroid_separation_m": 0.0047770311046178016,
+        "nearest_actual_native_bones": [
+          [
+            0.10058381717261844,
+            "thigh-1"
+          ],
+          [
+            0.13310687315571493,
+            "thigh1"
+          ],
+          [
+            0.1641714699394698,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4443,
+          50242
+        ],
+        "local_center": [
+          0.14387473464012146,
+          -0.02871546894311905,
+          0.8276443481445312
+        ],
+        "world_center": [
+          1.6225284337997437,
+          0.6086901426315308,
+          -1.8223557472229004
+        ],
+        "centroid_separation_m": 0.003550133422409031,
+        "nearest_actual_native_bones": [
+          [
+            0.10031273808592175,
+            "thigh-1"
+          ],
+          [
+            0.1336437884531348,
+            "thigh1"
+          ],
+          [
+            0.16263979406284082,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4443,
+          50237
+        ],
+        "local_center": [
+          0.14216265082359314,
+          -0.030780166387557983,
+          0.8252184987068176
+        ],
+        "world_center": [
+          1.6233254671096802,
+          0.6061290502548218,
+          -1.8247816562652588
+        ],
+        "centroid_separation_m": 0.0047986788335931145,
+        "nearest_actual_native_bones": [
+          [
+            0.09913181437221294,
+            "thigh-1"
+          ],
+          [
+            0.13271212115382816,
+            "thigh1"
+          ],
+          [
+            0.16116497891234838,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4442,
+          50237
+        ],
+        "local_center": [
+          0.1417323499917984,
+          -0.032242365181446075,
+          0.8237448930740356
+        ],
+        "world_center": [
+          1.6243165731430054,
+          0.6049709916114807,
+          -1.826255202293396
+        ],
+        "centroid_separation_m": 0.001097225228887183,
+        "nearest_actual_native_bones": [
+          [
+            0.09901411997393375,
+            "thigh-1"
+          ],
+          [
+            0.13246783771221002,
+            "thigh1"
+          ],
+          [
+            0.160382198255172,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4371,
+          50237
+        ],
+        "local_center": [
+          0.1418188363313675,
+          -0.033005014061927795,
+          0.8221309781074524
+        ],
+        "world_center": [
+          1.6250029802322388,
+          0.6046276092529297,
+          -1.827869176864624
+        ],
+        "centroid_separation_m": 0.0028510809728245798,
+        "nearest_actual_native_bones": [
+          [
+            0.09882568631536999,
+            "thigh-1"
+          ],
+          [
+            0.1330035147343688,
+            "thigh1"
+          ],
+          [
+            0.15920938041115984,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4371,
+          50238
+        ],
+        "local_center": [
+          0.14006921648979187,
+          -0.034980881959199905,
+          0.8196245431900024
+        ],
+        "world_center": [
+          1.6257050037384033,
+          0.6020835638046265,
+          -1.8303755521774292
+        ],
+        "centroid_separation_m": 0.004717175255761036,
+        "nearest_actual_native_bones": [
+          [
+            0.09774663199760684,
+            "thigh-1"
+          ],
+          [
+            0.1321382112602859,
+            "thigh1"
+          ],
+          [
+            0.157755676745617,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4368,
+          50238
+        ],
+        "local_center": [
+          0.1386026293039322,
+          -0.036574557423591614,
+          0.820065438747406
+        ],
+        "world_center": [
+          1.6262412071228027,
+          0.5999851822853088,
+          -1.8299345970153809
+        ],
+        "centroid_separation_m": 0.0036915670603137893,
+        "nearest_actual_native_bones": [
+          [
+            0.09791353903207213,
+            "thigh-1"
+          ],
+          [
+            0.13010929374318925,
+            "thigh1"
+          ],
+          [
+            0.15885725580084878,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4369,
+          50238
+        ],
+        "local_center": [
+          0.13944554328918457,
+          -0.03685852885246277,
+          0.817298948764801
+        ],
+        "world_center": [
+          1.626938819885254,
+          0.6005368232727051,
+          -1.8327012062072754
+        ],
+        "centroid_separation_m": 0.00303124241318958,
+        "nearest_actual_native_bones": [
+          [
+            0.09754140060870381,
+            "thigh-1"
+          ],
+          [
+            0.13201774846966516,
+            "thigh1"
+          ],
+          [
+            0.15646965365176857,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4375,
+          50233
+        ],
+        "local_center": [
+          0.1363602876663208,
+          -0.04033861681818962,
+          0.8145079612731934
+        ],
+        "world_center": [
+          1.6281734704971313,
+          0.5960529446601868,
+          -1.8354921340942383
+        ],
+        "centroid_separation_m": 0.0037128200017475313,
+        "nearest_actual_native_bones": [
+          [
+            0.0966968021512701,
+            "thigh-1"
+          ],
+          [
+            0.1296483905475505,
+            "thigh1"
+          ],
+          [
+            0.15562273000175747,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4375,
+          50276
+        ],
+        "local_center": [
+          0.13789013028144836,
+          -0.04307667165994644,
+          0.814643144607544
+        ],
+        "world_center": [
+          1.631302833557129,
+          0.595842182636261,
+          -1.8353569507598877
+        ],
+        "centroid_separation_m": 0.005036943082062198,
+        "nearest_actual_native_bones": [
+          [
+            0.09956550450163419,
+            "thigh-1"
+          ],
+          [
+            0.1294026858081443,
+            "thigh1"
+          ],
+          [
+            0.15697497526021445,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4375,
+          50238
+        ],
+        "local_center": [
+          0.13807262480258942,
+          -0.038494955748319626,
+          0.8170242309570312
+        ],
+        "world_center": [
+          1.6275618076324463,
+          0.5984936356544495,
+          -1.8329758644104004
+        ],
+        "centroid_separation_m": 0.005397347271061783,
+        "nearest_actual_native_bones": [
+          [
+            0.09756507849596444,
+            "thigh-1"
+          ],
+          [
+            0.13041349410881167,
+            "thigh1"
+          ],
+          [
+            0.15697435554522382,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4374,
+          50276
+        ],
+        "local_center": [
+          0.13652603328227997,
+          -0.04465694725513458,
+          0.8141765594482422
+        ],
+        "world_center": [
+          1.6318836212158203,
+          0.5938369631767273,
+          -1.8358235359191895
+        ],
+        "centroid_separation_m": 0.003767649681365089,
+        "nearest_actual_native_bones": [
+          [
+            0.09962216171303534,
+            "thigh-1"
+          ],
+          [
+            0.12794640573796323,
+            "thigh1"
+          ],
+          [
+            0.15736556609420696,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4365,
+          50276
+        ],
+        "local_center": [
+          0.13731534779071808,
+          -0.044833019375801086,
+          0.8114992380142212
+        ],
+        "world_center": [
+          1.632461667060852,
+          0.594402551651001,
+          -1.8385008573532104
+        ],
+        "centroid_separation_m": 0.0044658563169939595,
+        "nearest_actual_native_bones": [
+          [
+            0.09925902452220543,
+            "thigh-1"
+          ],
+          [
+            0.12983828692069668,
+            "thigh1"
+          ],
+          [
+            0.15508969612391862,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4365,
+          50279
+        ],
+        "local_center": [
+          0.135743647813797,
+          -0.04637082666158676,
+          0.8090956211090088
+        ],
+        "world_center": [
+          1.6328935623168945,
+          0.5922465324401855,
+          -1.8409044742584229
+        ],
+        "centroid_separation_m": 0.0043519331259769915,
+        "nearest_actual_native_bones": [
+          [
+            0.09854108019470129,
+            "thigh-1"
+          ],
+          [
+            0.1292648691428242,
+            "thigh1"
+          ],
+          [
+            0.15383240260281147,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4283,
+          50279
+        ],
+        "local_center": [
+          0.13416501879692078,
+          -0.04794039577245712,
+          0.8087587356567383
+        ],
+        "world_center": [
+          1.6333483457565308,
+          0.5900673866271973,
+          -1.8412413597106934
+        ],
+        "centroid_separation_m": 0.0019290754510405714,
+        "nearest_actual_native_bones": [
+          [
+            0.09863237933262045,
+            "thigh-1"
+          ],
+          [
+            0.12759351331086013,
+            "thigh1"
+          ],
+          [
+            0.15441687555678812,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4283,
+          50272
+        ],
+        "local_center": [
+          0.1327749490737915,
+          -0.049294840544462204,
+          0.8065375089645386
+        ],
+        "world_center": [
+          1.633725643157959,
+          0.5881635546684265,
+          -1.843462586402893
+        ],
+        "centroid_separation_m": 0.0059023670236855305,
+        "nearest_actual_native_bones": [
+          [
+            0.09809702344948616,
+            "thigh-1"
+          ],
+          [
+            0.1271394252146785,
+            "thigh1"
+          ],
+          [
+            0.15330724967579026,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          4282,
+          50272
+        ],
+        "local_center": [
+          0.13363486528396606,
+          -0.049394622445106506,
+          0.8037211894989014
+        ],
+        "world_center": [
+          1.6342781782150269,
+          0.5888299345970154,
+          -1.8462789058685303
+        ],
+        "centroid_separation_m": 0.0045275442093616865,
+        "nearest_actual_native_bones": [
+          [
+            0.09774387064685061,
+            "thigh-1"
+          ],
+          [
+            0.1291923986452819,
+            "thigh1"
+          ],
+          [
+            0.15092947022061684,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8175,
+          44715
+        ],
+        "local_center": [
+          -0.0025849444791674614,
+          -0.03819414973258972,
+          0.7489716410636902
+        ],
+        "world_center": [
+          1.5506056547164917,
+          0.4807550311088562,
+          -1.9010283946990967
+        ],
+        "centroid_separation_m": 0.004652693642211933,
+        "nearest_actual_native_bones": [
+          [
+            0.10107610650073438,
+            "thigh-1"
+          ],
+          [
+            0.10953158556795645,
+            "thigh1"
+          ],
+          [
+            0.17615697891840104,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8175,
+          44714
+        ],
+        "local_center": [
+          -0.003433927660807967,
+          -0.03967095538973808,
+          0.7462338209152222
+        ],
+        "world_center": [
+          1.5513805150985718,
+          0.4792380630970001,
+          -1.9037662744522095
+        ],
+        "centroid_separation_m": 0.00206843442926225,
+        "nearest_actual_native_bones": [
+          [
+            0.10380206536141984,
+            "thigh-1"
+          ],
+          [
+            0.1091909366422586,
+            "thigh1"
+          ],
+          [
+            0.1763421170738582,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8187,
+          32931
+        ],
+        "local_center": [
+          -0.0140075059607625,
+          -0.038191214203834534,
+          0.7586624622344971
+        ],
+        "world_center": [
+          1.5443741083145142,
+          0.4711819589138031,
+          -1.8913376331329346
+        ],
+        "centroid_separation_m": 0.002765865441280688,
+        "nearest_actual_native_bones": [
+          [
+            0.10390023316265068,
+            "thigh-1"
+          ],
+          [
+            0.10729827828238371,
+            "thigh1"
+          ],
+          [
+            0.18964273756519018,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8186,
+          32930
+        ],
+        "local_center": [
+          -0.012443575076758862,
+          -0.037542857229709625,
+          0.7549559473991394
+        ],
+        "world_center": [
+          1.544683575630188,
+          0.47284644842147827,
+          -1.8950440883636475
+        ],
+        "centroid_separation_m": 0.0017821536652430443,
+        "nearest_actual_native_bones": [
+          [
+            0.10427056634387966,
+            "thigh-1"
+          ],
+          [
+            0.10886737405478604,
+            "thigh1"
+          ],
+          [
+            0.1865306435935609,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8186,
+          32931
+        ],
+        "local_center": [
+          -0.013245712965726852,
+          -0.03704724460840225,
+          0.7567718029022217
+        ],
+        "world_center": [
+          1.5438306331634521,
+          0.4724443554878235,
+          -1.89322829246521
+        ],
+        "centroid_separation_m": 0.0037600945429264445,
+        "nearest_actual_native_bones": [
+          [
+            0.10364331723298938,
+            "thigh-1"
+          ],
+          [
+            0.10885565080923328,
+            "thigh1"
+          ],
+          [
+            0.18778220436957005,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8177,
+          32924
+        ],
+        "local_center": [
+          -0.006941363215446472,
+          -0.03928130120038986,
+          0.7516804933547974
+        ],
+        "world_center": [
+          1.54914128780365,
+          0.47651052474975586,
+          -1.8983196020126343
+        ],
+        "centroid_separation_m": 0.002020581665230534,
+        "nearest_actual_native_bones": [
+          [
+            0.10326048158871722,
+            "thigh-1"
+          ],
+          [
+            0.10778314373511431,
+            "thigh1"
+          ],
+          [
+            0.18128221411572762,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8182,
+          32924
+        ],
+        "local_center": [
+          -0.008661137893795967,
+          -0.039337158203125,
+          0.7533884048461914
+        ],
+        "world_center": [
+          1.5482501983642578,
+          0.4750384986400604,
+          -1.8966116905212402
+        ],
+        "centroid_separation_m": 0.004846304002545011,
+        "nearest_actual_native_bones": [
+          [
+            0.10359854233813279,
+            "thigh-1"
+          ],
+          [
+            0.10728706545577872,
+            "thigh1"
+          ],
+          [
+            0.18342928291864985,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8182,
+          32930
+        ],
+        "local_center": [
+          -0.010844999924302101,
+          -0.0391663983464241,
+          0.7550802826881409
+        ],
+        "world_center": [
+          1.546916127204895,
+          0.4733010530471802,
+          -1.8949198722839355
+        ],
+        "centroid_separation_m": 0.0028710937973422303,
+        "nearest_actual_native_bones": [
+          [
+            0.10411204729009828,
+            "thigh-1"
+          ],
+          [
+            0.10710931219946705,
+            "thigh1"
+          ],
+          [
+            0.18587172706314448,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8182,
+          32927
+        ],
+        "local_center": [
+          -0.010762045159935951,
+          -0.03986940532922745,
+          0.7534002065658569
+        ],
+        "world_center": [
+          1.5475506782531738,
+          0.47298723459243774,
+          -1.8965998888015747
+        ],
+        "centroid_separation_m": 0.0039055422253097796,
+        "nearest_actual_native_bones": [
+          [
+            0.10527227786810849,
+            "thigh-1"
+          ],
+          [
+            0.10699906131911928,
+            "thigh1"
+          ],
+          [
+            0.18536903366336427,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8172,
+          44715
+        ],
+        "local_center": [
+          -0.004387673921883106,
+          -0.037149980664253235,
+          0.7496488690376282
+        ],
+        "world_center": [
+          1.5487473011016846,
+          0.4798133671283722,
+          -1.9003512859344482
+        ],
+        "centroid_separation_m": 0.005397960512184871,
+        "nearest_actual_native_bones": [
+          [
+            0.10129328612809324,
+            "thigh-1"
+          ],
+          [
+            0.1103325314579905,
+            "thigh1"
+          ],
+          [
+            0.17751170321075113,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8172,
+          32924
+        ],
+        "local_center": [
+          -0.0069642867892980576,
+          -0.03758711367845535,
+          0.7498960494995117
+        ],
+        "world_center": [
+          1.5477086305618286,
+          0.47741520404815674,
+          -1.90010404586792
+        ],
+        "centroid_separation_m": 0.0038582291039741673,
+        "nearest_actual_native_bones": [
+          [
+            0.10311388385710929,
+            "thigh-1"
+          ],
+          [
+            0.10999154198557222,
+            "thigh1"
+          ],
+          [
+            0.17991201741474475,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8194,
+          32714
+        ],
+        "local_center": [
+          -0.023284368216991425,
+          -0.039278388023376465,
+          0.7665871381759644
+        ],
+        "world_center": [
+          1.5402265787124634,
+          0.46281301975250244,
+          -1.8834129571914673
+        ],
+        "centroid_separation_m": 0.0030064736349998014,
+        "nearest_actual_native_bones": [
+          [
+            0.10588116308319907,
+            "thigh1"
+          ],
+          [
+            0.10685274799985109,
+            "thigh-1"
+          ],
+          [
+            0.20115599639040108,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8189,
+          32713
+        ],
+        "local_center": [
+          -0.018723271787166595,
+          -0.03869592770934105,
+          0.7639657258987427
+        ],
+        "world_center": [
+          1.5422255992889404,
+          0.4669538736343384,
+          -1.886034369468689
+        ],
+        "centroid_separation_m": 0.0038025439798286577,
+        "nearest_actual_native_bones": [
+          [
+            0.10475834923995807,
+            "thigh-1"
+          ],
+          [
+            0.10609070167942898,
+            "thigh1"
+          ],
+          [
+            0.19603209376377798,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8194,
+          32713
+        ],
+        "local_center": [
+          -0.020549852401018143,
+          -0.03844887390732765,
+          0.7655091881752014
+        ],
+        "world_center": [
+          1.5410224199295044,
+          0.4655575156211853,
+          -1.884490966796875
+        ],
+        "centroid_separation_m": 0.00450151130494129,
+        "nearest_actual_native_bones": [
+          [
+            0.10508243133626445,
+            "thigh-1"
+          ],
+          [
+            0.10628663439064386,
+            "thigh1"
+          ],
+          [
+            0.1981339887556502,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8184,
+          32708
+        ],
+        "local_center": [
+          -0.019631478935480118,
+          -0.03856373578310013,
+          0.7593672275543213
+        ],
+        "world_center": [
+          1.5416195392608643,
+          0.46626466512680054,
+          -1.8906328678131104
+        ],
+        "centroid_separation_m": 0.004237276863154449,
+        "nearest_actual_native_bones": [
+          [
+            0.10750312658374916,
+            "thigh-1"
+          ],
+          [
+            0.10772890232537453,
+            "thigh1"
+          ],
+          [
+            0.1947311929785441,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8184,
+          32904
+        ],
+        "local_center": [
+          -0.017605185508728027,
+          -0.03833015263080597,
+          0.7578859329223633
+        ],
+        "world_center": [
+          1.542528748512268,
+          0.4680905342102051,
+          -1.8921141624450684
+        ],
+        "centroid_separation_m": 0.004632769643627539,
+        "nearest_actual_native_bones": [
+          [
+            0.10673530147787288,
+            "thigh-1"
+          ],
+          [
+            0.1080045905837692,
+            "thigh1"
+          ],
+          [
+            0.19233584193668868,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8184,
+          32713
+        ],
+        "local_center": [
+          -0.01861182600259781,
+          -0.03708408400416374,
+          0.7622225284576416
+        ],
+        "world_center": [
+          1.5409352779388428,
+          0.4679262638092041,
+          -1.88777756690979
+        ],
+        "centroid_separation_m": 0.004845881163650179,
+        "nearest_actual_native_bones": [
+          [
+            0.10460317924710817,
+            "thigh-1"
+          ],
+          [
+            0.10807818388933853,
+            "thigh1"
+          ],
+          [
+            0.19459572158400956,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8187,
+          32904
+        ],
+        "local_center": [
+          -0.015933606773614883,
+          -0.039406176656484604,
+          0.7572906017303467
+        ],
+        "world_center": [
+          1.544342279434204,
+          0.46890491247177124,
+          -1.892709493637085
+        ],
+        "centroid_separation_m": 0.003670348054898058,
+        "nearest_actual_native_bones": [
+          [
+            0.1065307698490773,
+            "thigh-1"
+          ],
+          [
+            0.10689217873714608,
+            "thigh1"
+          ],
+          [
+            0.19109362743370636,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8125,
+          44763
+        ],
+        "local_center": [
+          0.01145482249557972,
+          -0.04353370517492294,
+          0.7356479167938232
+        ],
+        "world_center": [
+          1.5627375841140747,
+          0.4896117150783539,
+          -1.9143521785736084
+        ],
+        "centroid_separation_m": 0.0030258278142022196,
+        "nearest_actual_native_bones": [
+          [
+            0.10185751455745001,
+            "thigh-1"
+          ],
+          [
+            0.11055742044896598,
+            "thigh1"
+          ],
+          [
+            0.16181946448254605,
+            "shin-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      }
+    ]
+  },
+  {
+    "frame": 280,
+    "mesh": "JO continuous shoulder elbow anatomy",
+    "raw_nonadjacent_pairs": 397,
+    "located_pairs": [
+      {
+        "polygon_pair": [
+          8913,
+          29351
+        ],
+        "local_center": [
+          -0.21137824654579163,
+          0.0711498111486435,
+          1.6304031610488892
+        ],
+        "world_center": [
+          1.731378197669983,
+          0.4888502061367035,
+          -0.674636721611023
+        ],
+        "centroid_separation_m": 0.004262571618948513,
+        "nearest_actual_native_bones": [
+          [
+            0.10603687087587327,
+            "upperarm-1"
+          ],
+          [
+            0.2230315193545717,
+            "body"
+          ],
+          [
+            0.374140816887826,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8913,
+          29348
+        ],
+        "local_center": [
+          -0.2128927856683731,
+          0.07284989953041077,
+          1.6287720203399658
+        ],
+        "world_center": [
+          1.7328927516937256,
+          0.4871501326560974,
+          -0.6762678623199463
+        ],
+        "centroid_separation_m": 0.0022602176112768834,
+        "nearest_actual_native_bones": [
+          [
+            0.10608542615489483,
+            "upperarm-1"
+          ],
+          [
+            0.22501210202512814,
+            "body"
+          ],
+          [
+            0.37538944575653466,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8912,
+          29344
+        ],
+        "local_center": [
+          -0.20739832520484924,
+          0.06792581081390381,
+          1.631676197052002
+        ],
+        "world_center": [
+          1.7273982763290405,
+          0.49207422137260437,
+          -0.6733636856079102
+        ],
+        "centroid_separation_m": 0.005110613709602934,
+        "nearest_actual_native_bones": [
+          [
+            0.1069567266486672,
+            "upperarm-1"
+          ],
+          [
+            0.21823835674595185,
+            "body"
+          ],
+          [
+            0.37285088838303515,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8912,
+          29351
+        ],
+        "local_center": [
+          -0.2089460790157318,
+          0.06957124918699265,
+          1.6303164958953857
+        ],
+        "world_center": [
+          1.7289460897445679,
+          0.49042877554893494,
+          -0.6747233867645264
+        ],
+        "centroid_separation_m": 0.002305694146489065,
+        "nearest_actual_native_bones": [
+          [
+            0.10681749007044777,
+            "upperarm-1"
+          ],
+          [
+            0.22022403139626615,
+            "body"
+          ],
+          [
+            0.37392638294353875,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8923,
+          29358
+        ],
+        "local_center": [
+          -0.22213293612003326,
+          0.08484095335006714,
+          1.6132497787475586
+        ],
+        "world_center": [
+          1.7421329021453857,
+          0.47515907883644104,
+          -0.6917901039123535
+        ],
+        "centroid_separation_m": 0.006590882045789794,
+        "nearest_actual_native_bones": [
+          [
+            0.10992939628584936,
+            "upperarm-1"
+          ],
+          [
+            0.23778357673285727,
+            "body"
+          ],
+          [
+            0.3864327924399395,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8923,
+          29107
+        ],
+        "local_center": [
+          -0.22392606735229492,
+          0.08478131890296936,
+          1.6114319562911987
+        ],
+        "world_center": [
+          1.7439260482788086,
+          0.4752187132835388,
+          -0.6936079263687134
+        ],
+        "centroid_separation_m": 0.00353750894314667,
+        "nearest_actual_native_bones": [
+          [
+            0.10907971780751927,
+            "upperarm-1"
+          ],
+          [
+            0.23943841890603834,
+            "body"
+          ],
+          [
+            0.3862234011267473,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8923,
+          29361
+        ],
+        "local_center": [
+          -0.22466079890727997,
+          0.08499995619058609,
+          1.6098028421401978
+        ],
+        "world_center": [
+          1.74466073513031,
+          0.4750000536441803,
+          -0.6952370405197144
+        ],
+        "centroid_separation_m": 0.0040478099495914015,
+        "nearest_actual_native_bones": [
+          [
+            0.10909676912767016,
+            "upperarm-1"
+          ],
+          [
+            0.24020297244537409,
+            "body"
+          ],
+          [
+            0.38662358037732375,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8923,
+          29362
+        ],
+        "local_center": [
+          -0.22612562775611877,
+          0.08450305461883545,
+          1.6079673767089844
+        ],
+        "world_center": [
+          1.74612557888031,
+          0.47549697756767273,
+          -0.6970725059509277
+        ],
+        "centroid_separation_m": 0.007788695749778469,
+        "nearest_actual_native_bones": [
+          [
+            0.10819479609768258,
+            "upperarm-1"
+          ],
+          [
+            0.2413991809399448,
+            "body"
+          ],
+          [
+            0.38618510808194706,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8917,
+          29352
+        ],
+        "local_center": [
+          -0.22003015875816345,
+          0.08115574717521667,
+          1.61954665184021
+        ],
+        "world_center": [
+          1.7400301694869995,
+          0.4788442850112915,
+          -0.6854932308197021
+        ],
+        "centroid_separation_m": 0.007350021876623295,
+        "nearest_actual_native_bones": [
+          [
+            0.10766282652653662,
+            "upperarm-1"
+          ],
+          [
+            0.23451977470453045,
+            "body"
+          ],
+          [
+            0.3821969216207735,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8917,
+          29363
+        ],
+        "local_center": [
+          -0.21999946236610413,
+          0.08242444694042206,
+          1.6194899082183838
+        ],
+        "world_center": [
+          1.7399994134902954,
+          0.4775755703449249,
+          -0.6855499744415283
+        ],
+        "centroid_separation_m": 0.007023917420017407,
+        "nearest_actual_native_bones": [
+          [
+            0.10864761600707903,
+            "upperarm-1"
+          ],
+          [
+            0.2349330853881887,
+            "body"
+          ],
+          [
+            0.38331696421483463,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8918,
+          29348
+        ],
+        "local_center": [
+          -0.21526125073432922,
+          0.07559599727392197,
+          1.6255545616149902
+        ],
+        "world_center": [
+          1.7352612018585205,
+          0.4844040274620056,
+          -0.6794853210449219
+        ],
+        "centroid_separation_m": 0.008057257080516493,
+        "nearest_actual_native_bones": [
+          [
+            0.10639725492500053,
+            "upperarm-1"
+          ],
+          [
+            0.22814942834975524,
+            "body"
+          ],
+          [
+            0.377646023113098,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8918,
+          29355
+        ],
+        "local_center": [
+          -0.21664537489414215,
+          0.07732214033603668,
+          1.6238210201263428
+        ],
+        "world_center": [
+          1.7366453409194946,
+          0.4826778769493103,
+          -0.6812188625335693
+        ],
+        "centroid_separation_m": 0.002673507499520369,
+        "nearest_actual_native_bones": [
+          [
+            0.10676035104821448,
+            "upperarm-1"
+          ],
+          [
+            0.2300302862568362,
+            "body"
+          ],
+          [
+            0.3790434522572137,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8918,
+          29352
+        ],
+        "local_center": [
+          -0.2175540030002594,
+          0.0789368599653244,
+          1.6225461959838867
+        ],
+        "world_center": [
+          1.7375539541244507,
+          0.4810631573200226,
+          -0.6824936866760254
+        ],
+        "centroid_separation_m": 0.0028051448800804667,
+        "nearest_actual_native_bones": [
+          [
+            0.10740106010820505,
+            "upperarm-1"
+          ],
+          [
+            0.23143199890409802,
+            "body"
+          ],
+          [
+            0.38042153720564176,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8923,
+          29359
+        ],
+        "local_center": [
+          -0.22791489958763123,
+          0.08519981801509857,
+          1.6058650016784668
+        ],
+        "world_center": [
+          1.7479149103164673,
+          0.4748001992702484,
+          -0.6991748809814453
+        ],
+        "centroid_separation_m": 0.013367994230225574,
+        "nearest_actual_native_bones": [
+          [
+            0.10814824178851648,
+            "upperarm-1"
+          ],
+          [
+            0.24331915459515824,
+            "body"
+          ],
+          [
+            0.3867485355215851,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8922,
+          29363
+        ],
+        "local_center": [
+          -0.22251024842262268,
+          0.08413601666688919,
+          1.6168107986450195
+        ],
+        "world_center": [
+          1.742510199546814,
+          0.4758639931678772,
+          -0.6882290840148926
+        ],
+        "centroid_separation_m": 0.01463088872516375,
+        "nearest_actual_native_bones": [
+          [
+            0.10866309532102372,
+            "upperarm-1"
+          ],
+          [
+            0.23788585454482866,
+            "body"
+          ],
+          [
+            0.38458365043809256,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8922,
+          29115
+        ],
+        "local_center": [
+          -0.2279874086380005,
+          0.08636631071567535,
+          1.611896276473999
+        ],
+        "world_center": [
+          1.7479873895645142,
+          0.47363370656967163,
+          -0.6931436061859131
+        ],
+        "centroid_separation_m": 0.0015193767330244797,
+        "nearest_actual_native_bones": [
+          [
+            0.10785371180178183,
+            "upperarm-1"
+          ],
+          [
+            0.24379786654129343,
+            "body"
+          ],
+          [
+            0.38586324289170926,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8922,
+          29107
+        ],
+        "local_center": [
+          -0.22631734609603882,
+          0.08563188463449478,
+          1.612308382987976
+        ],
+        "world_center": [
+          1.7463173866271973,
+          0.4743681252002716,
+          -0.692731499671936
+        ],
+        "centroid_separation_m": 0.002981455788119977,
+        "nearest_actual_native_bones": [
+          [
+            0.10817241005744185,
+            "upperarm-1"
+          ],
+          [
+            0.2419759514775415,
+            "body"
+          ],
+          [
+            0.385748156972158,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8922,
+          29104
+        ],
+        "local_center": [
+          -0.22743183374404907,
+          0.08566740155220032,
+          1.6117515563964844
+        ],
+        "world_center": [
+          1.7474318742752075,
+          0.47433263063430786,
+          -0.6932883262634277
+        ],
+        "centroid_separation_m": 0.000773194770376431,
+        "nearest_actual_native_bones": [
+          [
+            0.10764135688711535,
+            "upperarm-1"
+          ],
+          [
+            0.24303115521674745,
+            "body"
+          ],
+          [
+            0.38551665122888523,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8922,
+          29362
+        ],
+        "local_center": [
+          -0.22851690649986267,
+          0.08535361289978027,
+          1.6088438034057617
+        ],
+        "world_center": [
+          1.7485169172286987,
+          0.4746464192867279,
+          -0.6961960792541504
+        ],
+        "centroid_separation_m": 0.006414505995534587,
+        "nearest_actual_native_bones": [
+          [
+            0.10729851236422258,
+            "upperarm-1"
+          ],
+          [
+            0.2439369076517113,
+            "body"
+          ],
+          [
+            0.38572588898232546,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8925,
+          29108
+        ],
+        "local_center": [
+          -0.24285170435905457,
+          0.09129688143730164,
+          1.5991382598876953
+        ],
+        "world_center": [
+          1.7628517150878906,
+          0.46870315074920654,
+          -0.7059016227722168
+        ],
+        "centroid_separation_m": 0.0016250486480815565,
+        "nearest_actual_native_bones": [
+          [
+            0.10728702398527228,
+            "upperarm-1"
+          ],
+          [
+            0.2594457033032586,
+            "body"
+          ],
+          [
+            0.38877796397757186,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8920,
+          29361
+        ],
+        "local_center": [
+          -0.2273692637681961,
+          0.0864831954240799,
+          1.6071795225143433
+        ],
+        "world_center": [
+          1.7473692893981934,
+          0.4735168218612671,
+          -0.6978603601455688
+        ],
+        "centroid_separation_m": 0.004986403438948763,
+        "nearest_actual_native_bones": [
+          [
+            0.1091911266314829,
+            "upperarm-1"
+          ],
+          [
+            0.2432614317287298,
+            "body"
+          ],
+          [
+            0.3876660189383678,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8920,
+          29356
+        ],
+        "local_center": [
+          -0.22785931825637817,
+          0.08671781420707703,
+          1.606534719467163
+        ],
+        "world_center": [
+          1.7478593587875366,
+          0.47328221797943115,
+          -0.698505163192749
+        ],
+        "centroid_separation_m": 0.0033718715585301937,
+        "nearest_actual_native_bones": [
+          [
+            0.10923387185428508,
+            "upperarm-1"
+          ],
+          [
+            0.24380289082395815,
+            "body"
+          ],
+          [
+            0.38788171942361566,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8920,
+          29359
+        ],
+        "local_center": [
+          -0.23062336444854736,
+          0.08668304979801178,
+          1.6032416820526123
+        ],
+        "world_center": [
+          1.750623345375061,
+          0.4733169674873352,
+          -0.7017982006072998
+        ],
+        "centroid_separation_m": 0.005626754907971744,
+        "nearest_actual_native_bones": [
+          [
+            0.10842287023441503,
+            "upperarm-1"
+          ],
+          [
+            0.24637590517648808,
+            "body"
+          ],
+          [
+            0.38782778933992257,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8921,
+          29115
+        ],
+        "local_center": [
+          -0.2305120825767517,
+          0.08762730658054352,
+          1.609578251838684
+        ],
+        "world_center": [
+          1.7505121231079102,
+          0.47237271070480347,
+          -0.695461630821228
+        ],
+        "centroid_separation_m": 0.006548209778783385,
+        "nearest_actual_native_bones": [
+          [
+            0.10786279212278459,
+            "upperarm-1"
+          ],
+          [
+            0.24660568690374557,
+            "body"
+          ],
+          [
+            0.3867141851001617,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8921,
+          29112
+        ],
+        "local_center": [
+          -0.23078542947769165,
+          0.08902274072170258,
+          1.6098737716674805
+        ],
+        "world_center": [
+          1.75078547000885,
+          0.4709772765636444,
+          -0.6951661109924316
+        ],
+        "centroid_separation_m": 0.006756478082693683,
+        "nearest_actual_native_bones": [
+          [
+            0.10879547712969068,
+            "upperarm-1"
+          ],
+          [
+            0.24735998429346312,
+            "body"
+          ],
+          [
+            0.3877346681850846,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8926,
+          29112
+        ],
+        "local_center": [
+          -0.23334483802318573,
+          0.08991791307926178,
+          1.607886552810669
+        ],
+        "world_center": [
+          1.7533447742462158,
+          0.4700821042060852,
+          -0.6971533298492432
+        ],
+        "centroid_separation_m": 0.012920919852627813,
+        "nearest_actual_native_bones": [
+          [
+            0.10855422660047567,
+            "upperarm-1"
+          ],
+          [
+            0.2500700759277588,
+            "body"
+          ],
+          [
+            0.38818163721323273,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8926,
+          29113
+        ],
+        "local_center": [
+          -0.24017778038978577,
+          0.08927005529403687,
+          1.6003981828689575
+        ],
+        "world_center": [
+          1.760177731513977,
+          0.4707299768924713,
+          -0.7046416997909546
+        ],
+        "centroid_separation_m": 0.007523731427906524,
+        "nearest_actual_native_bones": [
+          [
+            0.10643138816297709,
+            "upperarm-1"
+          ],
+          [
+            0.2562313615312484,
+            "body"
+          ],
+          [
+            0.3875174354564611,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8926,
+          29108
+        ],
+        "local_center": [
+          -0.24025753140449524,
+          0.09069369733333588,
+          1.600860595703125
+        ],
+        "world_center": [
+          1.7602574825286865,
+          0.4693063199520111,
+          -0.7041792869567871
+        ],
+        "centroid_separation_m": 0.006954066204899887,
+        "nearest_actual_native_bones": [
+          [
+            0.10746507074197882,
+            "upperarm-1"
+          ],
+          [
+            0.25680543080158175,
+            "body"
+          ],
+          [
+            0.38859539861064774,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8931,
+          29108
+        ],
+        "local_center": [
+          -0.2436908334493637,
+          0.09145849198102951,
+          1.5955758094787598
+        ],
+        "world_center": [
+          1.7636908292770386,
+          0.46854153275489807,
+          -0.7094640731811523
+        ],
+        "centroid_separation_m": 0.0060371803254833465,
+        "nearest_actual_native_bones": [
+          [
+            0.10813970069041716,
+            "upperarm-1"
+          ],
+          [
+            0.2602880663040488,
+            "body"
+          ],
+          [
+            0.38977825660063836,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8931,
+          29111
+        ],
+        "local_center": [
+          -0.24339653551578522,
+          0.09275655448436737,
+          1.596370816230774
+        ],
+        "world_center": [
+          1.7633965015411377,
+          0.4672434628009796,
+          -0.7086690664291382
+        ],
+        "centroid_separation_m": 0.008140208507828605,
+        "nearest_actual_native_bones": [
+          [
+            0.10911717851810414,
+            "upperarm-1"
+          ],
+          [
+            0.2604719772808278,
+            "body"
+          ],
+          [
+            0.3907698696436297,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8930,
+          29108
+        ],
+        "local_center": [
+          -0.24543902277946472,
+          0.09166347980499268,
+          1.5976006984710693
+        ],
+        "world_center": [
+          1.7654390335083008,
+          0.4683365523815155,
+          -0.7074391841888428
+        ],
+        "centroid_separation_m": 0.0059406233619998935,
+        "nearest_actual_native_bones": [
+          [
+            0.10694655248427644,
+            "upperarm-1"
+          ],
+          [
+            0.2619971513341918,
+            "body"
+          ],
+          [
+            0.3887167142757542,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8928,
+          29111
+        ],
+        "local_center": [
+          -0.2459198236465454,
+          0.09299194812774658,
+          1.5949161052703857
+        ],
+        "world_center": [
+          1.765919804573059,
+          0.4670080840587616,
+          -0.7101237773895264
+        ],
+        "centroid_separation_m": 0.012971216836137847,
+        "nearest_actual_native_bones": [
+          [
+            0.10872635450882563,
+            "upperarm-1"
+          ],
+          [
+            0.26291455369681904,
+            "body"
+          ],
+          [
+            0.3905981269175814,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8928,
+          29086
+        ],
+        "local_center": [
+          -0.25252431631088257,
+          0.0915549099445343,
+          1.5882924795150757
+        ],
+        "world_center": [
+          1.772524356842041,
+          0.4684451222419739,
+          -0.7167474031448364
+        ],
+        "centroid_separation_m": 0.006257898943319381,
+        "nearest_actual_native_bones": [
+          [
+            0.10736023857724716,
+            "upperarm-1"
+          ],
+          [
+            0.26860906570603144,
+            "body"
+          ],
+          [
+            0.3893324471798817,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8935,
+          29095
+        ],
+        "local_center": [
+          -0.2537398338317871,
+          0.09272348880767822,
+          1.588714599609375
+        ],
+        "world_center": [
+          1.7737398147583008,
+          0.46727654337882996,
+          -0.7163252830505371
+        ],
+        "centroid_separation_m": 0.003356200224113537,
+        "nearest_actual_native_bones": [
+          [
+            0.10778174754306781,
+            "upperarm-1"
+          ],
+          [
+            0.27015097007589206,
+            "body"
+          ],
+          [
+            0.3898539312004079,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8935,
+          29086
+        ],
+        "local_center": [
+          -0.2548048496246338,
+          0.09160931408405304,
+          1.5870246887207031
+        ],
+        "world_center": [
+          1.7748048305511475,
+          0.46839070320129395,
+          -0.718015193939209
+        ],
+        "centroid_separation_m": 0.0013479812004250865,
+        "nearest_actual_native_bones": [
+          [
+            0.10713457844078574,
+            "upperarm-1"
+          ],
+          [
+            0.2707725616812269,
+            "body"
+          ],
+          [
+            0.3890833749015942,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8932,
+          29095
+        ],
+        "local_center": [
+          -0.2558608651161194,
+          0.09262914955615997,
+          1.5875744819641113
+        ],
+        "world_center": [
+          1.7758609056472778,
+          0.467370867729187,
+          -0.7174654006958008
+        ],
+        "centroid_separation_m": 0.007680531711268458,
+        "nearest_actual_native_bones": [
+          [
+            0.10745017805907939,
+            "upperarm-1"
+          ],
+          [
+            0.27211199740280595,
+            "body"
+          ],
+          [
+            0.3894873419913514,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8932,
+          29094
+        ],
+        "local_center": [
+          -0.26247715950012207,
+          0.09067068994045258,
+          1.5814573764801025
+        ],
+        "world_center": [
+          1.7824771404266357,
+          0.4693293273448944,
+          -0.7235825061798096
+        ],
+        "centroid_separation_m": 0.0107639914243038,
+        "nearest_actual_native_bones": [
+          [
+            0.10646615732023329,
+            "upperarm-1"
+          ],
+          [
+            0.2776966569669156,
+            "body"
+          ],
+          [
+            0.3877843543166741,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          8939,
+          29094
+        ],
+        "local_center": [
+          -0.26466190814971924,
+          0.09044355899095535,
+          1.580421805381775
+        ],
+        "world_center": [
+          1.784661889076233,
+          0.4695564806461334,
+          -0.7246180772781372
+        ],
+        "centroid_separation_m": 0.006374764508027972,
+        "nearest_actual_native_bones": [
+          [
+            0.1062074845728873,
+            "upperarm-1"
+          ],
+          [
+            0.27968904665300875,
+            "body"
+          ],
+          [
+            0.38729865131493313,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          9094,
+          9890
+        ],
+        "local_center": [
+          -0.18581049144268036,
+          0.04784826189279556,
+          1.6355915069580078
+        ],
+        "world_center": [
+          1.7058104276657104,
+          0.5121517777442932,
+          -0.6694483757019043
+        ],
+        "centroid_separation_m": 0.012606334625316056,
+        "nearest_actual_native_bones": [
+          [
+            0.11478742290496363,
+            "upperarm-1"
+          ],
+          [
+            0.1918723424793862,
+            "body"
+          ],
+          [
+            0.36580210562519255,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          9052,
+          9889
+        ],
+        "local_center": [
+          -0.18824033439159393,
+          0.05086815357208252,
+          1.6340665817260742
+        ],
+        "world_center": [
+          1.708240270614624,
+          0.5091318488121033,
+          -0.6709733009338379
+        ],
+        "centroid_separation_m": 0.017001946623778758,
+        "nearest_actual_native_bones": [
+          [
+            0.11383810000827518,
+            "upperarm-1"
+          ],
+          [
+            0.19499229170238877,
+            "body"
+          ],
+          [
+            0.367399365094299,
+            "forearm-1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      }
+    ]
+  },
+  {
+    "frame": 328,
+    "mesh": "JO continuous pelvis articulated legs",
+    "raw_nonadjacent_pairs": 777,
+    "located_pairs": [
+      {
+        "polygon_pair": [
+          25555,
+          51858
+        ],
+        "local_center": [
+          -0.2533373236656189,
+          0.04444915056228638,
+          1.0789613723754883
+        ],
+        "world_center": [
+          0.758750855922699,
+          0.596662700176239,
+          0.3875551223754883
+        ],
+        "centroid_separation_m": 0.005462015657708201,
+        "nearest_actual_native_bones": [
+          [
+            0.04750563062398467,
+            "shin1"
+          ],
+          [
+            0.11529321602813088,
+            "thigh-1"
+          ],
+          [
+            0.2396271482430059,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25555,
+          51855
+        ],
+        "local_center": [
+          -0.253683865070343,
+          0.04577977955341339,
+          1.0765615701675415
+        ],
+        "world_center": [
+          0.7574202418327332,
+          0.5963161587715149,
+          0.3851553201675415
+        ],
+        "centroid_separation_m": 0.0006940091226253231,
+        "nearest_actual_native_bones": [
+          [
+            0.0476725782357236,
+            "shin1"
+          ],
+          [
+            0.11716706773335507,
+            "thigh-1"
+          ],
+          [
+            0.23958883158276476,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25555,
+          51852
+        ],
+        "local_center": [
+          -0.2528267502784729,
+          0.04431780427694321,
+          1.0753414630889893
+        ],
+        "world_center": [
+          0.7588822245597839,
+          0.597173273563385,
+          0.38393521308898926
+        ],
+        "centroid_separation_m": 0.00370422949105858,
+        "nearest_actual_native_bones": [
+          [
+            0.04733044053248058,
+            "shin1"
+          ],
+          [
+            0.11648360288902661,
+            "thigh-1"
+          ],
+          [
+            0.23751342093982955,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25554,
+          51852
+        ],
+        "local_center": [
+          -0.2526966333389282,
+          0.04384227097034454,
+          1.0725581645965576
+        ],
+        "world_center": [
+          0.759357750415802,
+          0.5973033905029297,
+          0.3811519145965576
+        ],
+        "centroid_separation_m": 0.003748503739979534,
+        "nearest_actual_native_bones": [
+          [
+            0.04679602359388679,
+            "shin1"
+          ],
+          [
+            0.11753457201778555,
+            "thigh-1"
+          ],
+          [
+            0.2357108570982653,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25554,
+          51853
+        ],
+        "local_center": [
+          -0.2531192898750305,
+          0.04530520737171173,
+          1.0701406002044678
+        ],
+        "world_center": [
+          0.7578948140144348,
+          0.5968807339668274,
+          0.3787343502044678
+        ],
+        "centroid_separation_m": 0.0020100964013616035,
+        "nearest_actual_native_bones": [
+          [
+            0.0469396982574185,
+            "shin1"
+          ],
+          [
+            0.1196115062671372,
+            "thigh-1"
+          ],
+          [
+            0.23581173336340197,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25551,
+          51891
+        ],
+        "local_center": [
+          -0.25192880630493164,
+          0.0428822860121727,
+          1.0658396482467651
+        ],
+        "world_center": [
+          0.7603177428245544,
+          0.5980712175369263,
+          0.37443339824676514
+        ],
+        "centroid_separation_m": 0.002036730632915442,
+        "nearest_actual_native_bones": [
+          [
+            0.04610174376561821,
+            "shin1"
+          ],
+          [
+            0.12002644367658327,
+            "thigh-1"
+          ],
+          [
+            0.23134168284648324,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25551,
+          51884
+        ],
+        "local_center": [
+          -0.2521381974220276,
+          0.04410544037818909,
+          1.0627870559692383
+        ],
+        "world_center": [
+          0.7590945959091187,
+          0.5978618264198303,
+          0.3713808059692383
+        ],
+        "centroid_separation_m": 0.005371072636452407,
+        "nearest_actual_native_bones": [
+          [
+            0.04617882013212594,
+            "shin1"
+          ],
+          [
+            0.12227966857122007,
+            "thigh-1"
+          ],
+          [
+            0.23087825399425585,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25551,
+          51853
+        ],
+        "local_center": [
+          -0.25283995270729065,
+          0.044730402529239655,
+          1.0673606395721436
+        ],
+        "world_center": [
+          0.7584696412086487,
+          0.5971600413322449,
+          0.37595438957214355
+        ],
+        "centroid_separation_m": 0.004644213757163541,
+        "nearest_actual_native_bones": [
+          [
+            0.046483007327200836,
+            "shin1"
+          ],
+          [
+            0.12059749546027333,
+            "thigh-1"
+          ],
+          [
+            0.23388406875478884,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25550,
+          51884
+        ],
+        "local_center": [
+          -0.25175362825393677,
+          0.04347137361764908,
+          1.0600335597991943
+        ],
+        "world_center": [
+          0.7597286701202393,
+          0.5982463955879211,
+          0.36862730979919434
+        ],
+        "centroid_separation_m": 0.0024006235935395883,
+        "nearest_actual_native_bones": [
+          [
+            0.045880352685834076,
+            "shin1"
+          ],
+          [
+            0.12330365682702421,
+            "thigh-1"
+          ],
+          [
+            0.2288881295928324,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25550,
+          51885
+        ],
+        "local_center": [
+          -0.25075235962867737,
+          0.04093460366129875,
+          1.059098720550537
+        ],
+        "world_center": [
+          0.7622653841972351,
+          0.5992476344108582,
+          0.3676924705505371
+        ],
+        "centroid_separation_m": 0.003725675585849791,
+        "nearest_actual_native_bones": [
+          [
+            0.045514351607833535,
+            "shin1"
+          ],
+          [
+            0.12222366523265245,
+            "thigh-1"
+          ],
+          [
+            0.22605876375435108,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25547,
+          51886
+        ],
+        "local_center": [
+          -0.25038406252861023,
+          0.04135756567120552,
+          1.0534358024597168
+        ],
+        "world_center": [
+          0.7618424296379089,
+          0.5996159315109253,
+          0.3620295524597168
+        ],
+        "centroid_separation_m": 0.0024280256859949816,
+        "nearest_actual_native_bones": [
+          [
+            0.04550501280465935,
+            "shin1"
+          ],
+          [
+            0.1254663480708983,
+            "thigh-1"
+          ],
+          [
+            0.22349865087432924,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25547,
+          51885
+        ],
+        "local_center": [
+          -0.25030869245529175,
+          0.04028456658124924,
+          1.0563974380493164
+        ],
+        "world_center": [
+          0.7629154324531555,
+          0.5996913313865662,
+          0.3649911880493164
+        ],
+        "centroid_separation_m": 0.004255925637886161,
+        "nearest_actual_native_bones": [
+          [
+            0.04540052559367753,
+            "shin1"
+          ],
+          [
+            0.12327142503155689,
+            "thigh-1"
+          ],
+          [
+            0.22406144376829018,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25546,
+          51881
+        ],
+        "local_center": [
+          -0.25009357929229736,
+          0.042019762098789215,
+          1.0480502843856812
+        ],
+        "world_center": [
+          0.7611802816390991,
+          0.5999064445495605,
+          0.35664403438568115
+        ],
+        "centroid_separation_m": 0.005208930481356154,
+        "nearest_actual_native_bones": [
+          [
+            0.04557333662690722,
+            "shin1"
+          ],
+          [
+            0.12883427219735485,
+            "thigh-1"
+          ],
+          [
+            0.2213245353313374,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25546,
+          51886
+        ],
+        "local_center": [
+          -0.24991914629936218,
+          0.040716513991355896,
+          1.0508122444152832
+        ],
+        "world_center": [
+          0.7624834775924683,
+          0.6000808477401733,
+          0.3594059944152832
+        ],
+        "centroid_separation_m": 0.003769404221977936,
+        "nearest_actual_native_bones": [
+          [
+            0.045460732498482925,
+            "shin1"
+          ],
+          [
+            0.12654638699258358,
+            "thigh-1"
+          ],
+          [
+            0.2215502892745717,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25546,
+          51923
+        ],
+        "local_center": [
+          -0.24940899014472961,
+          0.040449757128953934,
+          1.0467102527618408
+        ],
+        "world_center": [
+          0.7627502679824829,
+          0.6005910038948059,
+          0.3553040027618408
+        ],
+        "centroid_separation_m": 0.005365163253307539,
+        "nearest_actual_native_bones": [
+          [
+            0.04552925652038878,
+            "shin1"
+          ],
+          [
+            0.1287141528183823,
+            "thigh-1"
+          ],
+          [
+            0.21917945777841596,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25543,
+          51920
+        ],
+        "local_center": [
+          -0.24857410788536072,
+          0.03893226385116577,
+          1.042551040649414
+        ],
+        "world_center": [
+          0.7642677426338196,
+          0.6014258861541748,
+          0.35114479064941406
+        ],
+        "centroid_separation_m": 0.0034872982954269817,
+        "nearest_actual_native_bones": [
+          [
+            0.04557206012678908,
+            "shin1"
+          ],
+          [
+            0.13041295136848072,
+            "thigh-1"
+          ],
+          [
+            0.21567639238604908,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25543,
+          51923
+        ],
+        "local_center": [
+          -0.2489401251077652,
+          0.03983432054519653,
+          1.0441827774047852
+        ],
+        "world_center": [
+          0.7633656859397888,
+          0.6010599136352539,
+          0.35277652740478516
+        ],
+        "centroid_separation_m": 0.002736367231117251,
+        "nearest_actual_native_bones": [
+          [
+            0.0455960268675192,
+            "shin1"
+          ],
+          [
+            0.1298526687706341,
+            "thigh-1"
+          ],
+          [
+            0.21730920251382976,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25043,
+          51959
+        ],
+        "local_center": [
+          -0.24687239527702332,
+          0.03871975839138031,
+          1.0347850322723389
+        ],
+        "world_center": [
+          0.7644802331924438,
+          0.6031275987625122,
+          0.34337878227233887
+        ],
+        "centroid_separation_m": 0.00218275341074489,
+        "nearest_actual_native_bones": [
+          [
+            0.046793924284297184,
+            "shin1"
+          ],
+          [
+            0.13443880950328982,
+            "thigh-1"
+          ],
+          [
+            0.21123806194214534,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25043,
+          51958
+        ],
+        "local_center": [
+          -0.24649140238761902,
+          0.036225318908691406,
+          1.0339794158935547
+        ],
+        "world_center": [
+          0.766974687576294,
+          0.6035085916519165,
+          0.3425731658935547
+        ],
+        "centroid_separation_m": 0.004939419142595717,
+        "nearest_actual_native_bones": [
+          [
+            0.04661637721530765,
+            "shin1"
+          ],
+          [
+            0.1339333380212105,
+            "thigh-1"
+          ],
+          [
+            0.20870185521537682,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25542,
+          51920
+        ],
+        "local_center": [
+          -0.24802732467651367,
+          0.038415342569351196,
+          1.0400230884552002
+        ],
+        "world_center": [
+          0.7647846937179565,
+          0.6019726991653442,
+          0.3486168384552002
+        ],
+        "centroid_separation_m": 0.0026799334257420196,
+        "nearest_actual_native_bones": [
+          [
+            0.045823940074520675,
+            "shin1"
+          ],
+          [
+            0.13157321572270414,
+            "thigh-1"
+          ],
+          [
+            0.21386409239075255,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25542,
+          51956
+        ],
+        "local_center": [
+          -0.24772880971431732,
+          0.03708309680223465,
+          1.0391100645065308
+        ],
+        "world_center": [
+          0.7661169171333313,
+          0.6022711992263794,
+          0.34770381450653076
+        ],
+        "centroid_separation_m": 0.000810072831260002,
+        "nearest_actual_native_bones": [
+          [
+            0.045741214032319705,
+            "shin1"
+          ],
+          [
+            0.13157193630293093,
+            "thigh-1"
+          ],
+          [
+            0.21225231725818722,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25542,
+          51959
+        ],
+        "local_center": [
+          -0.2479117512702942,
+          0.03824228793382645,
+          1.0368517637252808
+        ],
+        "world_center": [
+          0.7649577260017395,
+          0.6020882725715637,
+          0.34544551372528076
+        ],
+        "centroid_separation_m": 0.0048061730456163375,
+        "nearest_actual_native_bones": [
+          [
+            0.04575271009057028,
+            "shin1"
+          ],
+          [
+            0.13357443457250093,
+            "thigh-1"
+          ],
+          [
+            0.21218425362530594,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25024,
+          51958
+        ],
+        "local_center": [
+          -0.24671654403209686,
+          0.03473444655537605,
+          1.0320614576339722
+        ],
+        "world_center": [
+          0.7684655785560608,
+          0.6032834649085999,
+          0.34065520763397217
+        ],
+        "centroid_separation_m": 0.0024209031679273056,
+        "nearest_actual_native_bones": [
+          [
+            0.04611584432258756,
+            "shin1"
+          ],
+          [
+            0.1349067230095092,
+            "thigh-1"
+          ],
+          [
+            0.20667040728352637,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25024,
+          51953
+        ],
+        "local_center": [
+          -0.24679572880268097,
+          0.03571874648332596,
+          1.0291569232940674
+        ],
+        "world_center": [
+          0.76748126745224,
+          0.6032043099403381,
+          0.3377506732940674
+        ],
+        "centroid_separation_m": 0.004145440614327588,
+        "nearest_actual_native_bones": [
+          [
+            0.046146524912364935,
+            "shin1"
+          ],
+          [
+            0.13725211295460457,
+            "thigh-1"
+          ],
+          [
+            0.2061385982743133,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25027,
+          51953
+        ],
+        "local_center": [
+          -0.24629747867584229,
+          0.03488561511039734,
+          1.0264979600906372
+        ],
+        "world_center": [
+          0.7683144211769104,
+          0.6037025451660156,
+          0.3350917100906372
+        ],
+        "centroid_separation_m": 0.003312606339232886,
+        "nearest_actual_native_bones": [
+          [
+            0.04650992632805467,
+            "shin1"
+          ],
+          [
+            0.13847427409988888,
+            "thigh-1"
+          ],
+          [
+            0.20405078671583154,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          25027,
+          51996
+        ],
+        "local_center": [
+          -0.2461124062538147,
+          0.03214507922530174,
+          1.0256626605987549
+        ],
+        "world_center": [
+          0.7710549235343933,
+          0.6038876175880432,
+          0.3342564105987549
+        ],
+        "centroid_separation_m": 0.0035940370965669775,
+        "nearest_actual_native_bones": [
+          [
+            0.046463672889138004,
+            "shin1"
+          ],
+          [
+            0.13802687566879446,
+            "thigh-1"
+          ],
+          [
+            0.20136069260491232,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24969,
+          51996
+        ],
+        "local_center": [
+          -0.24740570783615112,
+          0.030297350138425827,
+          1.025850772857666
+        ],
+        "world_center": [
+          0.7729026675224304,
+          0.6025943160057068,
+          0.334444522857666
+        ],
+        "centroid_separation_m": 0.0013014138907699252,
+        "nearest_actual_native_bones": [
+          [
+            0.0450966103586639,
+            "shin1"
+          ],
+          [
+            0.13815746717508967,
+            "thigh-1"
+          ],
+          [
+            0.20039572918397905,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24964,
+          51996
+        ],
+        "local_center": [
+          -0.24683555960655212,
+          0.0295057725161314,
+          1.0231773853302002
+        ],
+        "world_center": [
+          0.7736942172050476,
+          0.6031644344329834,
+          0.3317711353302002
+        ],
+        "centroid_separation_m": 0.005090251604566099,
+        "nearest_actual_native_bones": [
+          [
+            0.04573876420528046,
+            "shin1"
+          ],
+          [
+            0.13934019639281586,
+            "thigh-1"
+          ],
+          [
+            0.19829982826284206,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24964,
+          51999
+        ],
+        "local_center": [
+          -0.24683186411857605,
+          0.030396297574043274,
+          1.0201994180679321
+        ],
+        "world_center": [
+          0.7728037238121033,
+          0.6031681299209595,
+          0.32879316806793213
+        ],
+        "centroid_separation_m": 0.004087099588965954,
+        "nearest_actual_native_bones": [
+          [
+            0.04583108982010972,
+            "shin1"
+          ],
+          [
+            0.1416599547909238,
+            "thigh-1"
+          ],
+          [
+            0.19763524180370393,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24964,
+          51998
+        ],
+        "local_center": [
+          -0.24691075086593628,
+          0.027622999623417854,
+          1.0193226337432861
+        ],
+        "world_center": [
+          0.7755770087242126,
+          0.6030892729759216,
+          0.32791638374328613
+        ],
+        "centroid_separation_m": 0.00351330505753151,
+        "nearest_actual_native_bones": [
+          [
+            0.04590049548850593,
+            "shin1"
+          ],
+          [
+            0.14140542192111266,
+            "thigh-1"
+          ],
+          [
+            0.1949909376444189,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24965,
+          51998
+        ],
+        "local_center": [
+          -0.24630418419837952,
+          0.026788467541337013,
+          1.0166442394256592
+        ],
+        "world_center": [
+          0.7764115333557129,
+          0.603695809841156,
+          0.3252379894256592
+        ],
+        "centroid_separation_m": 0.0027541122553162312,
+        "nearest_actual_native_bones": [
+          [
+            0.046721026553362466,
+            "shin1"
+          ],
+          [
+            0.1425661055841852,
+            "thigh-1"
+          ],
+          [
+            0.19285413088024153,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24966,
+          51998
+        ],
+        "local_center": [
+          -0.24756965041160583,
+          0.024912074208259583,
+          1.016756296157837
+        ],
+        "world_center": [
+          0.778287947177887,
+          0.6024303436279297,
+          0.3253500461578369
+        ],
+        "centroid_separation_m": 0.004388074795816663,
+        "nearest_actual_native_bones": [
+          [
+            0.04568709256189716,
+            "shin1"
+          ],
+          [
+            0.1427114447996433,
+            "thigh-1"
+          ],
+          [
+            0.19181361324474186,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24966,
+          59251
+        ],
+        "local_center": [
+          -0.24792325496673584,
+          0.022214524447917938,
+          1.0158400535583496
+        ],
+        "world_center": [
+          0.7809854745864868,
+          0.6020767688751221,
+          0.3244338035583496
+        ],
+        "centroid_separation_m": 0.0016948444102373567,
+        "nearest_actual_native_bones": [
+          [
+            0.04587134636696817,
+            "shin1"
+          ],
+          [
+            0.14270969339680367,
+            "thigh-1"
+          ],
+          [
+            0.189322124002486,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24963,
+          59244
+        ],
+        "local_center": [
+          -0.24714942276477814,
+          0.022210892289876938,
+          1.010237455368042
+        ],
+        "world_center": [
+          0.7809891104698181,
+          0.602850615978241,
+          0.318831205368042
+        ],
+        "centroid_separation_m": 0.001970122486260889,
+        "nearest_actual_native_bones": [
+          [
+            0.047128183160109874,
+            "shin1"
+          ],
+          [
+            0.1460008309466516,
+            "thigh-1"
+          ],
+          [
+            0.18642253543192275,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24963,
+          59245
+        ],
+        "local_center": [
+          -0.24775657057762146,
+          0.019648799672722816,
+          1.0092546939849854
+        ],
+        "world_center": [
+          0.7835512161254883,
+          0.6022434234619141,
+          0.31784844398498535
+        ],
+        "centroid_separation_m": 0.004544258417888043,
+        "nearest_actual_native_bones": [
+          [
+            0.04729287339228407,
+            "shin1"
+          ],
+          [
+            0.1462403888096575,
+            "thigh-1"
+          ],
+          [
+            0.1840870120439663,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24949,
+          59320
+        ],
+        "local_center": [
+          -0.24987037479877472,
+          0.015250654891133308,
+          1.0085464715957642
+        ],
+        "world_center": [
+          0.7879493832588196,
+          0.6001296639442444,
+          0.31714022159576416
+        ],
+        "centroid_separation_m": 0.005860721692904344,
+        "nearest_actual_native_bones": [
+          [
+            0.04684183442525007,
+            "shin1"
+          ],
+          [
+            0.14675365889511985,
+            "thigh-1"
+          ],
+          [
+            0.18095602723865753,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24948,
+          59320
+        ],
+        "local_center": [
+          -0.25118833780288696,
+          0.013137112371623516,
+          1.0088478326797485
+        ],
+        "world_center": [
+          0.7900629043579102,
+          0.598811686038971,
+          0.31744158267974854
+        ],
+        "centroid_separation_m": 0.004819291345551137,
+        "nearest_actual_native_bones": [
+          [
+            0.04644246680649686,
+            "shin1"
+          ],
+          [
+            0.14681588053751912,
+            "thigh-1"
+          ],
+          [
+            0.17989951950795166,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24877,
+          59399
+        ],
+        "local_center": [
+          -0.2590223252773285,
+          -0.001329600578173995,
+          1.0126707553863525
+        ],
+        "world_center": [
+          0.80452960729599,
+          0.5909777283668518,
+          0.32126450538635254
+        ],
+        "centroid_separation_m": 0.0031638239148778437,
+        "nearest_actual_native_bones": [
+          [
+            0.04738752752865937,
+            "shin1"
+          ],
+          [
+            0.14619226855187425,
+            "thigh-1"
+          ],
+          [
+            0.17386194500189717,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24963,
+          59251
+        ],
+        "local_center": [
+          -0.2472357302904129,
+          0.021365292370319366,
+          1.0131443738937378
+        ],
+        "world_center": [
+          0.7818347215652466,
+          0.6027643084526062,
+          0.3217381238937378
+        ],
+        "centroid_separation_m": 0.005726363991604554,
+        "nearest_actual_native_bones": [
+          [
+            0.046964125806010885,
+            "shin1"
+          ],
+          [
+            0.14380630917348966,
+            "thigh-1"
+          ],
+          [
+            0.18712410152117034,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          24949,
+          59245
+        ],
+        "local_center": [
+          -0.2490321397781372,
+          0.0176241397857666,
+          1.009364128112793
+        ],
+        "world_center": [
+          0.7855758666992188,
+          0.6009678840637207,
+          0.31795787811279297
+        ],
+        "centroid_separation_m": 0.0025025470239514328,
+        "nearest_actual_native_bones": [
+          [
+            0.046685903841182326,
+            "shin1"
+          ],
+          [
+            0.14637460251303422,
+            "thigh-1"
+          ],
+          [
+            0.18294992706994126,
+            "forearm1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      }
+    ]
+  },
+  {
+    "frame": 328,
+    "mesh": "JO continuous shoulder elbow anatomy",
+    "raw_nonadjacent_pairs": 643,
+    "located_pairs": [
+      {
+        "polygon_pair": [
+          37011,
+          50768
+        ],
+        "local_center": [
+          0.24201107025146484,
+          -0.07706078886985779,
+          1.4015254974365234
+        ],
+        "world_center": [
+          0.8802607655525208,
+          1.0920110940933228,
+          0.7101192474365234
+        ],
+        "centroid_separation_m": 0.0017376559439332394,
+        "nearest_actual_native_bones": [
+          [
+            0.07990984923286865,
+            "upperarm1"
+          ],
+          [
+            0.2539837040506569,
+            "body"
+          ],
+          [
+            0.27764735679493424,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          37010,
+          50768
+        ],
+        "local_center": [
+          0.24061286449432373,
+          -0.07867203652858734,
+          1.4014731645584106
+        ],
+        "world_center": [
+          0.8818720579147339,
+          1.0906128883361816,
+          0.7100669145584106
+        ],
+        "centroid_separation_m": 0.004502414115203643,
+        "nearest_actual_native_bones": [
+          [
+            0.07874779507965651,
+            "upperarm1"
+          ],
+          [
+            0.2531478614696976,
+            "body"
+          ],
+          [
+            0.27716000020704745,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          37010,
+          50769
+        ],
+        "local_center": [
+          0.23819588124752045,
+          -0.08034289628267288,
+          1.398782730102539
+        ],
+        "world_center": [
+          0.8835428953170776,
+          1.0881959199905396,
+          0.7073764801025391
+        ],
+        "centroid_separation_m": 0.00415583248423412,
+        "nearest_actual_native_bones": [
+          [
+            0.07811944046780034,
+            "upperarm1"
+          ],
+          [
+            0.2513807044881721,
+            "body"
+          ],
+          [
+            0.2740455712306384,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          37005,
+          50769
+        ],
+        "local_center": [
+          0.23793555796146393,
+          -0.07998804748058319,
+          1.3959300518035889
+        ],
+        "world_center": [
+          0.8831880688667297,
+          1.0879355669021606,
+          0.7045238018035889
+        ],
+        "centroid_separation_m": 0.0028648263961847924,
+        "nearest_actual_native_bones": [
+          [
+            0.0794008235951743,
+            "upperarm1"
+          ],
+          [
+            0.2510207513952978,
+            "body"
+          ],
+          [
+            0.2715845523540262,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36973,
+          50769
+        ],
+        "local_center": [
+          0.23650039732456207,
+          -0.08157181739807129,
+          1.3959025144577026
+        ],
+        "world_center": [
+          0.8847718238830566,
+          1.0865004062652588,
+          0.7044962644577026
+        ],
+        "centroid_separation_m": 0.003380702294363851,
+        "nearest_actual_native_bones": [
+          [
+            0.07820111743504386,
+            "upperarm1"
+          ],
+          [
+            0.2501727351216819,
+            "body"
+          ],
+          [
+            0.2711137026677794,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36973,
+          50765
+        ],
+        "local_center": [
+          0.2340756356716156,
+          -0.08336406946182251,
+          1.3931927680969238
+        ],
+        "world_center": [
+          0.8865640759468079,
+          1.084075689315796,
+          0.7017865180969238
+        ],
+        "centroid_separation_m": 0.005015496166595433,
+        "nearest_actual_native_bones": [
+          [
+            0.07758038746620535,
+            "upperarm1"
+          ],
+          [
+            0.24847730326740758,
+            "body"
+          ],
+          [
+            0.26804917615399176,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36974,
+          50765
+        ],
+        "local_center": [
+          0.23259888589382172,
+          -0.08492028713226318,
+          1.3932039737701416
+        ],
+        "world_center": [
+          0.8881202936172485,
+          1.0825989246368408,
+          0.7017977237701416
+        ],
+        "centroid_separation_m": 0.003736613410609135,
+        "nearest_actual_native_bones": [
+          [
+            0.07635220543141395,
+            "upperarm1"
+          ],
+          [
+            0.24761602762531057,
+            "body"
+          ],
+          [
+            0.2676006206746122,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36975,
+          50765
+        ],
+        "local_center": [
+          0.23232176899909973,
+          -0.08457086980342865,
+          1.390277624130249
+        ],
+        "world_center": [
+          0.8877708911895752,
+          1.0823217630386353,
+          0.698871374130249
+        ],
+        "centroid_separation_m": 0.002835416093308449,
+        "nearest_actual_native_bones": [
+          [
+            0.07763046334899484,
+            "upperarm1"
+          ],
+          [
+            0.2472359899039482,
+            "body"
+          ],
+          [
+            0.2650857344234211,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36935,
+          50765
+        ],
+        "local_center": [
+          0.23079633712768555,
+          -0.08612152189016342,
+          1.3902959823608398
+        ],
+        "world_center": [
+          0.889321506023407,
+          1.0807963609695435,
+          0.6988897323608398
+        ],
+        "centroid_separation_m": 0.005720880985890974,
+        "nearest_actual_native_bones": [
+          [
+            0.07635678800525811,
+            "upperarm1"
+          ],
+          [
+            0.2463409557851256,
+            "body"
+          ],
+          [
+            0.264624704549606,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36935,
+          50766
+        ],
+        "local_center": [
+          0.22832176089286804,
+          -0.08806730061769485,
+          1.3875151872634888
+        ],
+        "world_center": [
+          0.8912672996520996,
+          1.0783218145370483,
+          0.6961089372634888
+        ],
+        "centroid_separation_m": 0.003596083675293255,
+        "nearest_actual_native_bones": [
+          [
+            0.075747463555976,
+            "upperarm1"
+          ],
+          [
+            0.24471754192949938,
+            "body"
+          ],
+          [
+            0.2615786843066875,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36934,
+          50766
+        ],
+        "local_center": [
+          0.22677093744277954,
+          -0.08956758677959442,
+          1.3875230550765991
+        ],
+        "world_center": [
+          0.892767608165741,
+          1.0767710208892822,
+          0.6961168050765991
+        ],
+        "centroid_separation_m": 0.00456717136776048,
+        "nearest_actual_native_bones": [
+          [
+            0.07448525106476948,
+            "upperarm1"
+          ],
+          [
+            0.24381839850135067,
+            "body"
+          ],
+          [
+            0.26110546472443086,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36929,
+          50766
+        ],
+        "local_center": [
+          0.22646883130073547,
+          -0.08926188200712204,
+          1.3846144676208496
+        ],
+        "world_center": [
+          0.892461895942688,
+          1.076468825340271,
+          0.6932082176208496
+        ],
+        "centroid_separation_m": 0.004241843445376503,
+        "nearest_actual_native_bones": [
+          [
+            0.07570478277669636,
+            "upperarm1"
+          ],
+          [
+            0.24342517353614165,
+            "body"
+          ],
+          [
+            0.25861630071319675,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36929,
+          50141
+        ],
+        "local_center": [
+          0.22394704818725586,
+          -0.0913357213139534,
+          1.3817594051361084
+        ],
+        "world_center": [
+          0.8945357203483582,
+          1.0739470720291138,
+          0.6903531551361084
+        ],
+        "centroid_separation_m": 0.0046556742618648825,
+        "nearest_actual_native_bones": [
+          [
+            0.07510426909781848,
+            "upperarm1"
+          ],
+          [
+            0.2418563486148085,
+            "body"
+          ],
+          [
+            0.25557735694423056,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36901,
+          50141
+        ],
+        "local_center": [
+          0.2223639190196991,
+          -0.09281361848115921,
+          1.3817901611328125
+        ],
+        "world_center": [
+          0.896013617515564,
+          1.0723639726638794,
+          0.6903839111328125
+        ],
+        "centroid_separation_m": 0.003294583782188024,
+        "nearest_actual_native_bones": [
+          [
+            0.07381275537435761,
+            "upperarm1"
+          ],
+          [
+            0.24095659128083832,
+            "body"
+          ],
+          [
+            0.25512557690993015,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36900,
+          50141
+        ],
+        "local_center": [
+          0.22206735610961914,
+          -0.0925198420882225,
+          1.3789414167404175
+        ],
+        "world_center": [
+          0.8957198262214661,
+          1.072067379951477,
+          0.6875351667404175
+        ],
+        "centroid_separation_m": 0.002923713562110081,
+        "nearest_actual_native_bones": [
+          [
+            0.07499551125320739,
+            "upperarm1"
+          ],
+          [
+            0.2405698051097939,
+            "body"
+          ],
+          [
+            0.2527022572764724,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36903,
+          50141
+        ],
+        "local_center": [
+          0.22045084834098816,
+          -0.09398660063743591,
+          1.3790477514266968
+        ],
+        "world_center": [
+          0.8971865773200989,
+          1.0704509019851685,
+          0.6876415014266968
+        ],
+        "centroid_separation_m": 0.0058618507084861665,
+        "nearest_actual_native_bones": [
+          [
+            0.07363611882989966,
+            "upperarm1"
+          ],
+          [
+            0.23964986404330127,
+            "body"
+          ],
+          [
+            0.2522972837351964,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36903,
+          50142
+        ],
+        "local_center": [
+          0.21786507964134216,
+          -0.09615500271320343,
+          1.3760786056518555
+        ],
+        "world_center": [
+          0.8993549942970276,
+          1.0678651332855225,
+          0.6846723556518555
+        ],
+        "centroid_separation_m": 0.003757112746828247,
+        "nearest_actual_native_bones": [
+          [
+            0.07306411196478241,
+            "upperarm1"
+          ],
+          [
+            0.23814067054984875,
+            "body"
+          ],
+          [
+            0.24924449552243338,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          36898,
+          50142
+        ],
+        "local_center": [
+          0.21763332188129425,
+          -0.09585100412368774,
+          1.3734230995178223
+        ],
+        "world_center": [
+          0.8990510106086731,
+          1.0676333904266357,
+          0.6820168495178223
+        ],
+        "centroid_separation_m": 0.0024614472667802176,
+        "nearest_actual_native_bones": [
+          [
+            0.07419063114517727,
+            "upperarm1"
+          ],
+          [
+            0.23780596343141527,
+            "body"
+          ],
+          [
+            0.24701578778773037,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35532,
+          50142
+        ],
+        "local_center": [
+          0.21600838005542755,
+          -0.09725718945264816,
+          1.3734431266784668
+        ],
+        "world_center": [
+          0.9004572033882141,
+          1.066008448600769,
+          0.6820368766784668
+        ],
+        "centroid_separation_m": 0.003340735593356646,
+        "nearest_actual_native_bones": [
+          [
+            0.07287679427473294,
+            "upperarm1"
+          ],
+          [
+            0.2368936039266993,
+            "body"
+          ],
+          [
+            0.24655161660588049,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35532,
+          50276
+        ],
+        "local_center": [
+          0.21354949474334717,
+          -0.09889417886734009,
+          1.3704819679260254
+        ],
+        "world_center": [
+          0.9020941853523254,
+          1.063549518585205,
+          0.6790757179260254
+        ],
+        "centroid_separation_m": 0.005131427264289981,
+        "nearest_actual_native_bones": [
+          [
+            0.07237556276540355,
+            "upperarm1"
+          ],
+          [
+            0.23533687704021783,
+            "body"
+          ],
+          [
+            0.24346717361182962,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35534,
+          50276
+        ],
+        "local_center": [
+          0.21205124258995056,
+          -0.09958302974700928,
+          1.367401123046875
+        ],
+        "world_center": [
+          0.9027830362319946,
+          1.0620512962341309,
+          0.675994873046875
+        ],
+        "centroid_separation_m": 0.0021427775108886888,
+        "nearest_actual_native_bones": [
+          [
+            0.07269060979798357,
+            "upperarm1"
+          ],
+          [
+            0.23427016178458612,
+            "body"
+          ],
+          [
+            0.24054834349290258,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35533,
+          50276
+        ],
+        "local_center": [
+          0.21174773573875427,
+          -0.10032918304204941,
+          1.3701984882354736
+        ],
+        "world_center": [
+          0.903529167175293,
+          1.0617477893829346,
+          0.6787922382354736
+        ],
+        "centroid_separation_m": 0.0038103163119963456,
+        "nearest_actual_native_bones": [
+          [
+            0.07108618434237683,
+            "upperarm1"
+          ],
+          [
+            0.23431399266649475,
+            "body"
+          ],
+          [
+            0.2427096400827763,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35507,
+          50276
+        ],
+        "local_center": [
+          0.2101973593235016,
+          -0.10094886273145676,
+          1.366640567779541
+        ],
+        "world_center": [
+          0.9041488766670227,
+          1.060197353363037,
+          0.675234317779541
+        ],
+        "centroid_separation_m": 0.005949930801393319,
+        "nearest_actual_native_bones": [
+          [
+            0.07158183657002842,
+            "upperarm1"
+          ],
+          [
+            0.23318148149919904,
+            "body"
+          ],
+          [
+            0.23939576259233183,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35507,
+          50277
+        ],
+        "local_center": [
+          0.20822331309318542,
+          -0.10196489840745926,
+          1.3641831874847412
+        ],
+        "world_center": [
+          0.905164897441864,
+          1.0582233667373657,
+          0.6727769374847412
+        ],
+        "centroid_separation_m": 0.001368711538352169,
+        "nearest_actual_native_bones": [
+          [
+            0.07119692710420579,
+            "upperarm1"
+          ],
+          [
+            0.23184863090313484,
+            "body"
+          ],
+          [
+            0.236809908394301,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35500,
+          50277
+        ],
+        "local_center": [
+          0.20805329084396362,
+          -0.10157744586467743,
+          1.3611743450164795
+        ],
+        "world_center": [
+          0.904777467250824,
+          1.0580533742904663,
+          0.6697680950164795
+        ],
+        "centroid_separation_m": 0.004762621802257908,
+        "nearest_actual_native_bones": [
+          [
+            0.07254191909019898,
+            "upperarm1"
+          ],
+          [
+            0.23152569690706967,
+            "body"
+          ],
+          [
+            0.2343572391297216,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35500,
+          50273
+        ],
+        "local_center": [
+          0.20655113458633423,
+          -0.10293954610824585,
+          1.3594164848327637
+        ],
+        "world_center": [
+          0.9061395525932312,
+          1.056551218032837,
+          0.6680102348327637
+        ],
+        "centroid_separation_m": 0.004183284399046051,
+        "nearest_actual_native_bones": [
+          [
+            0.0722321525625299,
+            "upperarm1"
+          ],
+          [
+            0.23078111517804753,
+            "body"
+          ],
+          [
+            0.23270629662214687,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35501,
+          50273
+        ],
+        "local_center": [
+          0.20466439425945282,
+          -0.10440722107887268,
+          1.3593493700027466
+        ],
+        "world_center": [
+          0.9076071977615356,
+          1.0546643733978271,
+          0.6679431200027466
+        ],
+        "centroid_separation_m": 0.0017736987131506334,
+        "nearest_actual_native_bones": [
+          [
+            0.07075572419680151,
+            "upperarm1"
+          ],
+          [
+            0.22975722490512013,
+            "body"
+          ],
+          [
+            0.232126890245156,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35501,
+          50274
+        ],
+        "local_center": [
+          0.20311984419822693,
+          -0.10652168095111847,
+          1.3577414751052856
+        ],
+        "world_center": [
+          0.9097216725349426,
+          1.0531198978424072,
+          0.6663352251052856
+        ],
+        "centroid_separation_m": 0.005077167233362594,
+        "nearest_actual_native_bones": [
+          [
+            0.07042144403297403,
+            "upperarm1"
+          ],
+          [
+            0.229356796827989,
+            "body"
+          ],
+          [
+            0.2308830622641124,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35501,
+          50275
+        ],
+        "local_center": [
+          0.20159912109375,
+          -0.10500788688659668,
+          1.3556007146835327
+        ],
+        "world_center": [
+          0.908207893371582,
+          1.051599144935608,
+          0.6641944646835327
+        ],
+        "centroid_separation_m": 0.00801498754714992,
+        "nearest_actual_native_bones": [
+          [
+            0.07004757488371233,
+            "upperarm1"
+          ],
+          [
+            0.22730785705931608,
+            "body"
+          ],
+          [
+            0.2278791370739536,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35469,
+          50275
+        ],
+        "local_center": [
+          0.19980983436107635,
+          -0.10634957253932953,
+          1.3556065559387207
+        ],
+        "world_center": [
+          0.9095495939254761,
+          1.0498098134994507,
+          0.6642003059387207
+        ],
+        "centroid_separation_m": 0.006466552644953405,
+        "nearest_actual_native_bones": [
+          [
+            0.06861051319280607,
+            "upperarm1"
+          ],
+          [
+            0.22634973277680706,
+            "body"
+          ],
+          [
+            0.22738484039149442,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35468,
+          50275
+        ],
+        "local_center": [
+          0.19944417476654053,
+          -0.10615341365337372,
+          1.3527330160140991
+        ],
+        "world_center": [
+          0.9093534350395203,
+          1.0494441986083984,
+          0.6613267660140991
+        ],
+        "centroid_separation_m": 0.0012878137893612917,
+        "nearest_actual_native_bones": [
+          [
+            0.06972415467025989,
+            "upperarm1"
+          ],
+          [
+            0.2250245320999715,
+            "thigh1"
+          ],
+          [
+            0.22593478275712292,
+            "body"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35471,
+          50275
+        ],
+        "local_center": [
+          0.19762733578681946,
+          -0.10747075080871582,
+          1.3528048992156982
+        ],
+        "world_center": [
+          0.9106707572937012,
+          1.047627329826355,
+          0.6613986492156982
+        ],
+        "centroid_separation_m": 0.004725763333077897,
+        "nearest_actual_native_bones": [
+          [
+            0.06822687715642753,
+            "upperarm1"
+          ],
+          [
+            0.2245674259984315,
+            "thigh1"
+          ],
+          [
+            0.22495894802622698,
+            "body"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35471,
+          50236
+        ],
+        "local_center": [
+          0.19563661515712738,
+          -0.10970327258110046,
+          1.3505200147628784
+        ],
+        "world_center": [
+          0.9129032492637634,
+          1.0456366539001465,
+          0.6591137647628784
+        ],
+        "centroid_separation_m": 0.00528351790174053,
+        "nearest_actual_native_bones": [
+          [
+            0.06785470513054496,
+            "upperarm1"
+          ],
+          [
+            0.2227112844280263,
+            "thigh1"
+          ],
+          [
+            0.22429554825273787,
+            "body"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35466,
+          50236
+        ],
+        "local_center": [
+          0.19531039893627167,
+          -0.10948073863983154,
+          1.3476002216339111
+        ],
+        "world_center": [
+          0.9126807451248169,
+          1.045310378074646,
+          0.6561939716339111
+        ],
+        "centroid_separation_m": 0.0015008276041904944,
+        "nearest_actual_native_bones": [
+          [
+            0.06900529108018014,
+            "upperarm1"
+          ],
+          [
+            0.22035630793297648,
+            "thigh1"
+          ],
+          [
+            0.22390217779360339,
+            "body"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          35428,
+          50236
+        ],
+        "local_center": [
+          0.19343110918998718,
+          -0.11078576743602753,
+          1.3476300239562988
+        ],
+        "world_center": [
+          0.9139857888221741,
+          1.0434311628341675,
+          0.6562237739562988
+        ],
+        "centroid_separation_m": 0.00370041125504206,
+        "nearest_actual_native_bones": [
+          [
+            0.0674897013490662,
+            "upperarm1"
+          ],
+          [
+            0.21986334040372346,
+            "thigh1"
+          ],
+          [
+            0.222910476573372,
+            "body"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          34228,
+          48635
+        ],
+        "local_center": [
+          0.11011074483394623,
+          -0.151850163936615,
+          1.396012306213379
+        ],
+        "world_center": [
+          0.9550501704216003,
+          0.9601107835769653,
+          0.7046060562133789
+        ],
+        "centroid_separation_m": 0.003546775979520977,
+        "nearest_actual_native_bones": [
+          [
+            0.053490178828639434,
+            "upperarm1"
+          ],
+          [
+            0.18757091611636123,
+            "body"
+          ],
+          [
+            0.22588293127224968,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          34229,
+          48635
+        ],
+        "local_center": [
+          0.1073693037033081,
+          -0.1525919884443283,
+          1.3958873748779297
+        ],
+        "world_center": [
+          0.9557920098304749,
+          0.957369327545166,
+          0.7044811248779297
+        ],
+        "centroid_separation_m": 0.004499932852266739,
+        "nearest_actual_native_bones": [
+          [
+            0.054904134539483986,
+            "upperarm1"
+          ],
+          [
+            0.18658103103633153,
+            "body"
+          ],
+          [
+            0.22469150451439424,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          34229,
+          48196
+        ],
+        "local_center": [
+          0.10495389997959137,
+          -0.15269677340984344,
+          1.393728494644165
+        ],
+        "world_center": [
+          0.95589679479599,
+          0.9549539089202881,
+          0.702322244644165
+        ],
+        "centroid_separation_m": 0.002778128826896527,
+        "nearest_actual_native_bones": [
+          [
+            0.05466938836471556,
+            "upperarm1"
+          ],
+          [
+            0.18528795497492678,
+            "body"
+          ],
+          [
+            0.22202851666265339,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          34230,
+          48196
+        ],
+        "local_center": [
+          0.1050746887922287,
+          -0.152467280626297,
+          1.3907341957092285
+        ],
+        "world_center": [
+          0.95566725730896,
+          0.9550747275352478,
+          0.6993279457092285
+        ],
+        "centroid_separation_m": 0.005037703662390414,
+        "nearest_actual_native_bones": [
+          [
+            0.05283493177918573,
+            "upperarm1"
+          ],
+          [
+            0.18516738884252024,
+            "body"
+          ],
+          [
+            0.22003964054133998,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      },
+      {
+        "polygon_pair": [
+          34230,
+          48192
+        ],
+        "local_center": [
+          0.10455343127250671,
+          -0.15384380519390106,
+          1.3878860473632812
+        ],
+        "world_center": [
+          0.9570438265800476,
+          0.954553484916687,
+          0.6964797973632812
+        ],
+        "centroid_separation_m": 0.003702273108041369,
+        "nearest_actual_native_bones": [
+          [
+            0.052552198552460835,
+            "upperarm1"
+          ],
+          [
+            0.1860089696641236,
+            "body"
+          ],
+          [
+            0.21868209551265327,
+            "thigh1"
+          ]
+        ],
+        "minimum_vertex_graph_edges_up_to_4": null,
+        "classification": "nonlocal overlap requires visible inspection"
+      }
+    ]
+  }
+]

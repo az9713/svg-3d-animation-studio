@@ -1,0 +1,11 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "One person settles in a tiny wood and canvas folding deck chair. Gentle wooden creak with soft cloth rustle, isolated intimate foley.",
+    "duration_seconds": 1.3
+  },
+  "sha256": "6ce13fbbf52f0699cbd4dec48112a5b913da6ee36e2a45372e653e464ac1b0af",
+  "bytes": 21358
+}

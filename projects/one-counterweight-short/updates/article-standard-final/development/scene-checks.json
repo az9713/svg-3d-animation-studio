@@ -1,0 +1,15 @@
+{
+  "max_nearest_foot_to_board_gap": 2.419948577914166e-07,
+  "min_foot_clearance": -2.646446227994037e-07,
+  "max_abs_board_angle_deg": 9.650000325453957,
+  "crown_to_clapper_distance_frame_1": 1.0483314823077854,
+  "max_angular_change_deg_per_half_frame": 0.5571974409795315,
+  "crown_to_clapper_distance_frame_204": 0.005099999721270739,
+  "crown_to_clapper_distance_frame_288": 0.005101148230321273,
+  "samples": 575,
+  "frames": 288,
+  "material_edit": "Pip / scarf",
+  "static_camera": true,
+  "blender": "5.3.0",
+  "scope": "Fixed supports, selected contacts and screen continuity. The dynamic model is authored and does not solve general whole-scene collisions."
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "design-only generated reference",
+  "tool": "built-in image generation",
+  "model_version": "not exposed",
+  "inputs_output_receipt": [
+    {
+      "file": "checks\\post-hook-r4\\film-326.png",
+      "sha256": "0471f1e56666296ffe3ac6eca4a1535dc02123cbd47130ace531b4df2b240795"
+    },
+    {
+      "file": "checks\\post-hook-r4\\film-154.png",
+      "sha256": "3646bdbf8997a8035d596ee894df5dccb3771129ac15536abf1c1466a63c20f8"
+    },
+    {
+      "file": "references\\r5\\character-design-reference.png",
+      "sha256": "08ee2c12357ec1d63d7b436ea76c845236824729d5ea79f5d503615f8e839610"
+    },
+    {
+      "file": "references\\r5\\REFERENCE-RECEIPT.md",
+      "sha256": "5557c7e2959bb888d62184889a3cd8654e0d7b045c362b4d347e2cdf3933ad32"
+    }
+  ],
+  "size": [
+    1536,
+    1024
+  ],
+  "preview_private_path_metadata_detected_and_removed": false,
+  "not_film_footage": true,
+  "not_approved_keyframe": true
+}

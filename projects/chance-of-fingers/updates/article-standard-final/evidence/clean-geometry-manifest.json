@@ -1,0 +1,153 @@
+{
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "scope": "Current Forecaster neutral views; any added focal-assembly views are explicitly labeled. Uncovered giant-hand/setting construction remains unverified, not borrowed from an earlier edition.",
+  "renders": [
+    {
+      "family": "Forecaster",
+      "view": "neutral front",
+      "frame": 12.0,
+      "path": "checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/final-review/renders/forecaster-12.0-front.png",
+      "sha256": "f088305e2b1796b81a70d5146ef136baa3502e95ebfe4867c90892573e09610c"
+    },
+    {
+      "family": "Forecaster",
+      "view": "neutral side",
+      "frame": 12.0,
+      "path": "checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/final-review/renders/forecaster-12.0-side.png",
+      "sha256": "6fa19df72ebf755f3811ab7cb479b55c412ea8213b1d3145d2c08a0d12279f31"
+    },
+    {
+      "family": "Forecaster",
+      "view": "neutral rear",
+      "frame": 12.0,
+      "path": "checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/final-review/renders/forecaster-12.0-rear.png",
+      "sha256": "5f94cb01f93b3a7eb12fa436ba7ff844319521a935a9ea2b54b86fad770952ae"
+    },
+    {
+      "family": "Forecaster",
+      "view": "neutral front",
+      "frame": 27,
+      "path": "checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/final-review/renders/forecaster-27-front.png",
+      "sha256": "5c72c9afbdf0d289d03d695b449e7b0c5124e9a22a60dc83317f18197f31dadf"
+    },
+    {
+      "family": "Forecaster",
+      "view": "neutral side",
+      "frame": 27,
+      "path": "checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/final-review/renders/forecaster-27-side.png",
+      "sha256": "f6d253ea777e7ff9c2213887065971995e6506a7923a109a9216c8dd53c01a99"
+    },
+    {
+      "family": "Forecaster",
+      "view": "neutral rear",
+      "frame": 27,
+      "path": "checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/final-review/renders/forecaster-27-rear.png",
+      "sha256": "ecd99bac87b983fbf481216a580462acd710653c3086ecb67370519a9a283730"
+    },
+    {
+      "family": "Forecaster",
+      "view": "neutral front",
+      "frame": 42,
+      "path": "checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/final-review/renders/forecaster-42-front.png",
+      "sha256": "591968dcf52ba863a1fcbccafd29918d912f0e78f931dd379b3d6b070220912d"
+    },
+    {
+      "family": "Forecaster",
+      "view": "neutral side",
+      "frame": 42,
+      "path": "checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/final-review/renders/forecaster-42-side.png",
+      "sha256": "5a9d4d0a77002d24d5e52072920f925979954927f725190eb1f76c16f7d3b2ce"
+    },
+    {
+      "family": "Forecaster",
+      "view": "neutral rear",
+      "frame": 42,
+      "path": "checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/final-review/renders/forecaster-42-rear.png",
+      "sha256": "8e8cb2dc0abe34a5efe0d8556a81b9f647f89f5fd969249cf32fdaceb1b70400"
+    },
+    {
+      "family": "Forecaster",
+      "view": "neutral front",
+      "frame": 88,
+      "path": "checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/final-review/renders/forecaster-88-front.png",
+      "sha256": "ac42ec5782fb7f6f8ca8085e5264715830c68a9a5236fc66df2209812fdf9d9a"
+    },
+    {
+      "family": "Forecaster",
+      "view": "neutral side",
+      "frame": 88,
+      "path": "checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/final-review/renders/forecaster-88-side.png",
+      "sha256": "38c6d2f9415af82aee9eedddf677a08a774f6829d78ddd86e583659c3eef36db"
+    },
+    {
+      "family": "Forecaster",
+      "view": "neutral rear",
+      "frame": 88,
+      "path": "checks/joint-orientation/rebuild-control/source-rebuild-final-v9-attempt-01/final-review/renders/forecaster-88-rear.png",
+      "sha256": "e367414f61fb632b5fbcd6eccb76f9936be1c0beceae0a8ee60f49b9b7bf6f85"
+    },
+    {
+      "family": "Giant CHILD hand",
+      "view": "neutral giant-hand-palm; visibility changes are diagnostic only",
+      "frame": 154,
+      "path": "final-cycle-v9/whole-film-geometry/giant-hand-palm.png",
+      "sha256": "3bc8a679d37c65a2aee9dc3529e85f70eabf5a508a0ffc6155f6699ac501bee7"
+    },
+    {
+      "family": "Giant CHILD hand",
+      "view": "neutral giant-hand-true-side; visibility changes are diagnostic only",
+      "frame": 154,
+      "path": "final-cycle-v9/whole-film-geometry/giant-hand-true-side.png",
+      "sha256": "d83c5f1540b4f8c28cf507339b812bb5a84ec89dc6753313e84ea0fc687c2582"
+    },
+    {
+      "family": "Giant CHILD hand",
+      "view": "neutral giant-hand-dorsal; visibility changes are diagnostic only",
+      "frame": 154,
+      "path": "final-cycle-v9/whole-film-geometry/giant-hand-dorsal.png",
+      "sha256": "a11ecb1d40ca59832a3adc09f1522fc7c9cffacb7ff625dcf9711080d1853478"
+    },
+    {
+      "family": "Globe/house assembly",
+      "view": "neutral globe-container-front-opaque; visibility changes are diagnostic only",
+      "frame": 154,
+      "path": "final-cycle-v9/whole-film-geometry/globe-container-front-opaque.png",
+      "sha256": "d1a45d07d1c0f9ecd17e99044a8606193355eec6c575ea8d54fffde3e95e3f52"
+    },
+    {
+      "family": "Globe/house assembly",
+      "view": "neutral globe-house-front-shell-hidden; visibility changes are diagnostic only",
+      "frame": 154,
+      "path": "final-cycle-v9/whole-film-geometry/globe-house-front-shell-hidden.png",
+      "sha256": "1c0bd0c3ac9bd66ce40ed5a1db5b3accef15df71331ea5d2b56523f800601dce"
+    },
+    {
+      "family": "Globe/house assembly",
+      "view": "neutral globe-house-true-side-shell-hidden; visibility changes are diagnostic only",
+      "frame": 154,
+      "path": "final-cycle-v9/whole-film-geometry/globe-house-true-side-shell-hidden.png",
+      "sha256": "f7251e9216da31ee9e13f01564693b6e238139efa1a7d3a40cfab39c441c6cd7"
+    },
+    {
+      "family": "Globe/house assembly",
+      "view": "neutral globe-house-rear-shell-hidden; visibility changes are diagnostic only",
+      "frame": 154,
+      "path": "final-cycle-v9/whole-film-geometry/globe-house-rear-shell-hidden.png",
+      "sha256": "fe6f11d6f06936ab7dc7899bc2d5a883df3baada65ea4687d5ce0621fc2a9edd"
+    },
+    {
+      "family": "story/context",
+      "view": "neutral original-camera-context-shell-hidden; visibility changes are diagnostic only",
+      "frame": 154,
+      "path": "final-cycle-v9/whole-film-geometry/original-camera-context-shell-hidden.png",
+      "sha256": "f0b62efad603ff01c8074094c93f701f944944b656b255ffde5abad880dfe2ae"
+    },
+    {
+      "family": "story/context",
+      "view": "neutral original-camera-context-shell-opaque; visibility changes are diagnostic only",
+      "frame": 154,
+      "path": "final-cycle-v9/whole-film-geometry/original-camera-context-shell-opaque.png",
+      "sha256": "a2fd6854473e25363665ce03b14d390257a2559f40719b1433391971153402a4"
+    }
+  ]
+}

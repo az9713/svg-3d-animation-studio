@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "request": {
+    "model_id": "eleven_text_to_sound_v3",
+    "duration_seconds": 1,
+    "text": "One metal spring clip snaps closed on a lantern handle, close dry foley, single crisp click.",
+    "prompt_influence": 0.8
+  },
+  "request_id": null,
+  "sha256": "aa828e3ec1f478b16a2f2210cbb5ebecd95bd7e151786aef6ccb0488cf55bfab"
+}

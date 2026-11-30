@@ -1,0 +1,105 @@
+{
+  "review_type": "fresh independent bounded actor Form review",
+  "scale": {
+    "0": "broken",
+    "1": "generic",
+    "2": "developing",
+    "3": "resolved below strong reference",
+    "4": "comparable",
+    "5": "demonstrably exceeds with located evidence"
+  },
+  "target_per_actor": 5,
+  "native_sha256": "a859db29c2a91743268fdae1807e79c5ed83516e38e471565476f96e45b9880f",
+  "scores": {
+    "ADA": {
+      "Form": 2,
+      "target_met": false,
+      "reason": "Identifiable performer and shaped garment, but detached shoulders, undeveloped hand anatomy and unbuilt joint transitions remain visible in clay."
+    },
+    "JO": {
+      "Form": 2,
+      "target_met": false,
+      "reason": "Worker/tool use reads and hanger has visible support parts, but collar, trouser/hip joins, limb articulation and glove anatomy remain unresolved at close range."
+    }
+  },
+  "actor_form_minimum": 2,
+  "effort_spread": 0,
+  "accepted": false,
+  "inventory_reconciled": true,
+  "context_assets_accepted": null,
+  "other_axis_scores": null,
+  "full_film_score": null,
+  "proof_inspection": {
+    "all_48_frames_inspected": true,
+    "native_range": [
+      300,
+      347
+    ],
+    "duration_seconds": 2,
+    "resolution": [
+      640,
+      360
+    ],
+    "continuous_visible_exit_and_turn": true,
+    "whole_self_collision_certified": false,
+    "dynamics_certified": false,
+    "audio_aesthetics_assessed": false
+  },
+  "worst_three": [
+    {
+      "id": "F1",
+      "actor": "ADA",
+      "issue": "Detached shoulders do not explain attachment",
+      "evidence": [
+        "ada-clay-join-detail.png shoulder gaps x275-315/y155-285 and x680-725/y155-285",
+        "ada-clay-face.png shoulders",
+        "ada-clay-three-quarter.png shoulders"
+      ],
+      "rebuild": "Choose continuous anatomical shoulder/deltoid-to-bodice structure or explicit inset puppet ball/pin sockets. Carry the same attachment through posed views."
+    },
+    {
+      "id": "F2",
+      "actor": "JO",
+      "issue": "Costume and lower-body articulation lack designed construction",
+      "evidence": [
+        "jo-clay-join-detail.png collar x390-685/y90-270",
+        "jo-clay-three-quarter.png waist/hips/thighs",
+        "jo-clay-turn-rear-support.png pelvis/knees",
+        "film-338.png shins/soles"
+      ],
+      "rebuild": "Build folded collar planes with edge thickness and neckline seating; extend bib garment into a connected waist/seat/crotch and shaped trouser knees, or an explicit articulated puppet pelvis with concealed or designed joint sockets."
+    },
+    {
+      "id": "F3",
+      "actor": "ADA and JO",
+      "issue": "Hand/tool interfaces resolve as tubes pressed into ovals",
+      "evidence": [
+        "ada-clay-hand-detail.png cuff/palm/digits x195-680/y190-390",
+        "jo-clay-hand-detail.png grip x405-535/y375-515",
+        "jo-clay-ladder-brace-side.png palm/thumb/rail interface"
+      ],
+      "rebuild": "Rebuild a palm with thumb web, offset digit roots and articulated bends; fit contact surfaces to hammer shaft and ladder rail, preserving visible wrap and opposing thumb clearance."
+    }
+  ],
+  "limits": [
+    "No build source content or previous verdict inspected.",
+    "No new native edits, renders, spend or publication.",
+    "Matching hashes and post-native PNG mtimes are provenance checks, not artistic credit or reproducibility proof.",
+    "No full scene/full film or other axis evaluation."
+  ],
+  "motion_visibility_finding": {
+    "native_frames": [
+      336,
+      337,
+      338,
+      339,
+      340
+    ],
+    "region_640x360": "JO lower legs and soles, approximately x319-435 / y255-342 across the interval",
+    "observation": "JO turns and translates left while the shins cross and the soles visually stack. At338-340 the two boots form an overlapping block beside the hatch edge, so a persistent planted support foot is not clearly readable.",
+    "risk": "The exit can read as a floating/crossed-leg pivot because ankle orientation, sole contact and pelvis transfer are not clearly separated.",
+    "recommendation": "Rebuild leg/ankle articulation and the exit support poses around one readable planted shoe; give the free shin clearance and keep its sole visibly separate during the pivot. Then inspect the same frames from side and rear to distinguish contact from projection.",
+    "proven_collision_or_dynamics_error": false
+  },
+  "metadata_receipts_verified": true
+}

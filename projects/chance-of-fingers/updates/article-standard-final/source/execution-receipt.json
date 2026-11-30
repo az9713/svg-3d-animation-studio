@@ -1,0 +1,366 @@
+{
+  "edition": "frozen final v9",
+  "user_cap": "One final iteration, then stop even below five. No further geometry/pose correction.",
+  "original_pipeline": [
+    "build.py",
+    "finalize.py",
+    "polish.py",
+    "sleeve.py",
+    "scene_qa.py"
+  ],
+  "native_seed_copied": false,
+  "cost_usd": 0,
+  "full_movie_rendered_by_this_runner": false,
+  "blender_sha256": "739a8167f81fc3dbcabaa448bb5335923b04c91f9a2408fd979c778e14d3d642",
+  "status": "collected_for_final_review",
+  "steps": [
+    {
+      "step": "build.py",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+        "--factory-startup",
+        "-b",
+        "-t",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scripts\\build.py"
+      ],
+      "script_sha256": "8362bf4e5073e428a03f403025c3d2d0e9e7e07ec23071cee631955697fd156e",
+      "started_utc": "2026-11-30T02:11:14.060071+00:00",
+      "log_relative": "execution-logs\\build.py.log",
+      "cpu_affinity": {
+        "set": true,
+        "mask": 3,
+        "logical_cpus": 2
+      },
+      "exit_code": 0,
+      "ended_utc": "2026-11-30T02:12:04.458608+00:00",
+      "log_sha256": "24fe103a19f47a734edd49dfb8c24c94f8d71a553f19286834733839ae7a4973",
+      "native_sha256_after_step": "e0bf56574c2bfe2471877e3104bc89f1305e10b66658551605368a9ec75d9e0e"
+    },
+    {
+      "step": "finalize.py",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+        "--factory-startup",
+        "-b",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+        "-t",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scripts\\finalize.py"
+      ],
+      "script_sha256": "c6978c8c2e2112d65f9136ba69e18e9b683509baff1b0920ed43a1e48b202d20",
+      "started_utc": "2026-11-30T02:12:04.472500+00:00",
+      "log_relative": "execution-logs\\finalize.py.log",
+      "cpu_affinity": {
+        "set": true,
+        "mask": 3,
+        "logical_cpus": 2
+      },
+      "exit_code": 0,
+      "ended_utc": "2026-11-30T02:12:20.545256+00:00",
+      "log_sha256": "fc46004ea2e0c6b81d51c5dd30df52fe7b68e437f652a36836c82652e8bfc808",
+      "native_sha256_after_step": "e783e11378ceb0230258dc2bbee08be223659986ba8d82fb722bf60851bb3ec3"
+    },
+    {
+      "step": "polish.py",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+        "--factory-startup",
+        "-b",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+        "-t",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scripts\\polish.py"
+      ],
+      "script_sha256": "60a95c548c166aed7de6141f278c41f9c1d28a6c7340dfb9522548f05c9dc48d",
+      "started_utc": "2026-11-30T02:12:20.560994+00:00",
+      "log_relative": "execution-logs\\polish.py.log",
+      "cpu_affinity": {
+        "set": true,
+        "mask": 3,
+        "logical_cpus": 2
+      },
+      "exit_code": 0,
+      "ended_utc": "2026-11-30T02:17:33.730570+00:00",
+      "log_sha256": "27a3d86693bea7416ca65daf044e6856e7fc04efb888c433cf31c8bc923f95bf",
+      "native_sha256_after_step": "6b45d6ad9dd315b609ff9547a314a290ae3c6026f174adff94d19f74e5581b22"
+    },
+    {
+      "step": "sleeve.py",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+        "--factory-startup",
+        "-b",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+        "-t",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scripts\\sleeve.py"
+      ],
+      "script_sha256": "7e10d2b4c2cde088b96afa276bad3a7703870ccb56633ccc215d8515fabc8e02",
+      "started_utc": "2026-11-30T02:17:33.746871+00:00",
+      "log_relative": "execution-logs\\sleeve.py.log",
+      "cpu_affinity": {
+        "set": true,
+        "mask": 3,
+        "logical_cpus": 2
+      },
+      "exit_code": 0,
+      "ended_utc": "2026-11-30T02:17:42.941713+00:00",
+      "log_sha256": "2ded948cd25ba70e2e69366159c283eb6fab829db910151151b9f62e44246fd1",
+      "native_sha256_after_step": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e"
+    },
+    {
+      "step": "scene_qa.py",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+        "--factory-startup",
+        "-b",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+        "-t",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scripts\\scene_qa.py"
+      ],
+      "script_sha256": "062fd0126dfd3bd8570f0ae3a7a7b1572093859e1139f3daa4cf0744b89bb303",
+      "started_utc": "2026-11-30T02:17:42.960406+00:00",
+      "log_relative": "execution-logs\\scene_qa.py.log",
+      "cpu_affinity": {
+        "set": true,
+        "mask": 3,
+        "logical_cpus": 2
+      },
+      "exit_code": 0,
+      "ended_utc": "2026-11-30T02:19:37.796722+00:00",
+      "log_sha256": "70b50c9ea84ac6b4e620666d38feb1c8311029ec3d333a1880e497fbe5e2d9e8",
+      "native_sha256_after_step": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e"
+    },
+    {
+      "step": "actual-joints-767",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+        "--factory-startup",
+        "-b",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+        "-t",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\body_actual_joint_audit.py",
+        "--",
+        "--full"
+      ],
+      "script_sha256": "0c53626f3d9af28059db67a508a607d727408b2fdfaaf6090efb248910d86f9a",
+      "started_utc": "2026-11-30T02:19:37.837773+00:00",
+      "log_relative": "execution-logs\\actual-joints-767.log",
+      "cpu_affinity": {
+        "set": true,
+        "mask": 3,
+        "logical_cpus": 2
+      },
+      "exit_code": 0,
+      "ended_utc": "2026-11-30T02:20:17.974757+00:00",
+      "log_sha256": "d8421935c5ed1b1fe701f498b18d38de84efba8c6bc2f20ece3650b45529bd69",
+      "native_sha256_after_step": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e"
+    },
+    {
+      "step": "actual-support-767",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+        "--factory-startup",
+        "-b",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+        "-t",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\body_support_audit.py",
+        "--",
+        "--full"
+      ],
+      "script_sha256": "e36cfe317d87d4fe8f5289879805424c3303c6da9f0453d1b9fd0b192fafeee5",
+      "started_utc": "2026-11-30T02:20:17.995718+00:00",
+      "log_relative": "execution-logs\\actual-support-767.log",
+      "cpu_affinity": {
+        "set": true,
+        "mask": 3,
+        "logical_cpus": 2
+      },
+      "exit_code": 0,
+      "ended_utc": "2026-11-30T02:24:21.433145+00:00",
+      "log_sha256": "e3ef2fd856f593609cab83813f93f9a4b16f9c6453c803d3d824a36112754a69",
+      "native_sha256_after_step": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e"
+    },
+    {
+      "step": "actual-inner-wall-767",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+        "--factory-startup",
+        "-b",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+        "-t",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\body_actual_glass_audit.py",
+        "--",
+        "--full"
+      ],
+      "script_sha256": "1bc463475c75e684eeed94e972b3018b583adef1dde6b11ed661de08e47ccdcd",
+      "started_utc": "2026-11-30T02:24:21.454225+00:00",
+      "log_relative": "execution-logs\\actual-inner-wall-767.log",
+      "cpu_affinity": {
+        "set": true,
+        "mask": 3,
+        "logical_cpus": 2
+      },
+      "exit_code": 0,
+      "ended_utc": "2026-11-30T02:25:23.365547+00:00",
+      "log_sha256": "be4ce520aeca395b34e91b64ef33fa2de5915d311199e9f76b5ce79641182c9c",
+      "native_sha256_after_step": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e"
+    },
+    {
+      "step": "actual-body-contacts-767",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+        "--factory-startup",
+        "-b",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+        "-t",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\body_complete_contacts.py",
+        "--",
+        "--full"
+      ],
+      "script_sha256": "b782ba33400065f5293a81e386aeacf5466977ead0604a51e7dd19c31e1c94bc",
+      "started_utc": "2026-11-30T02:25:23.382127+00:00",
+      "log_relative": "execution-logs\\actual-body-contacts-767.log",
+      "cpu_affinity": {
+        "set": true,
+        "mask": 3,
+        "logical_cpus": 2
+      },
+      "exit_code": 0,
+      "ended_utc": "2026-11-30T02:47:36.992854+00:00",
+      "log_sha256": "8c591241d6906c6aa7dc1ff7fc618a0dc173d2cd4de2af8d699bd6224bc31d5e",
+      "native_sha256_after_step": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e"
+    },
+    {
+      "step": "actual-grasp-instrument-controls",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+        "--factory-startup",
+        "-b",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+        "-t",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\actual_grasp_controls.py"
+      ],
+      "script_sha256": "d356c5ccfcbf5f7ae34e7ec6f565279132ae84c86f31d363e159b669e5c2d04b",
+      "started_utc": "2026-11-30T02:47:37.008606+00:00",
+      "log_relative": "execution-logs\\actual-grasp-instrument-controls.log",
+      "cpu_affinity": {
+        "set": true,
+        "mask": 3,
+        "logical_cpus": 2
+      },
+      "exit_code": 0,
+      "ended_utc": "2026-11-30T02:47:41.158843+00:00",
+      "log_sha256": "5f4107bd7091677a77d3dad32f31181430be06687da2ae3bcd944662bbb069cb",
+      "native_sha256_after_step": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e"
+    },
+    {
+      "step": "closed-solid-instrument-controls",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+        "--factory-startup",
+        "-b",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+        "-t",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\body_contact_controls_v2.py"
+      ],
+      "script_sha256": "dae2ec9719e9d2cafce92ab3d2c582c75edd5cc6fd0178213aea65998a6139d9",
+      "started_utc": "2026-11-30T02:47:41.185952+00:00",
+      "log_relative": "execution-logs\\closed-solid-instrument-controls.log",
+      "cpu_affinity": {
+        "set": true,
+        "mask": 3,
+        "logical_cpus": 2
+      },
+      "exit_code": 0,
+      "ended_utc": "2026-11-30T02:47:44.766190+00:00",
+      "log_sha256": "941fec31757533eb56342116666e71220d9f8a5b3440e129c917c10b7b89387e",
+      "native_sha256_after_step": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e"
+    },
+    {
+      "step": "open-sheet-instrument-controls",
+      "command": [
+        "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+        "--factory-startup",
+        "-b",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+        "-t",
+        "2",
+        "--python-exit-code",
+        "1",
+        "--python",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\sheet_contact_controls.py"
+      ],
+      "script_sha256": "83ef6273dd71d2da67d301269ec8cc16bdc29f7f0ff1733f7ee98c2698776a3f",
+      "started_utc": "2026-11-30T02:47:44.782078+00:00",
+      "log_relative": "execution-logs\\open-sheet-instrument-controls.log",
+      "cpu_affinity": {
+        "set": true,
+        "mask": 3,
+        "logical_cpus": 2
+      },
+      "exit_code": 0,
+      "ended_utc": "2026-11-30T02:47:48.028406+00:00",
+      "log_sha256": "53f246e42093f25921fd0d7ba446f9de9120bc0284e63016bbe91b1bc1bb0ae3",
+      "native_sha256_after_step": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e"
+    }
+  ],
+  "candidate_kind": "complete original-source native",
+  "candidate_path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\chance-of-fingers\\checks\\joint-orientation\\rebuild-control\\source-rebuild-final-v9-attempt-01\\scene.blend",
+  "candidate_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "original_source_bake_completed": true,
+  "quality_results": {
+    "original_scene_qa": true,
+    "actual_modeled_joints": true,
+    "remote_or_prop_failure_count": 13,
+    "hand_topology_or_landmark_failures": 0,
+    "shoulder_detachments": 0,
+    "grasp_patch_failures": 0,
+    "inner_wall_failures": 0,
+    "support_intersections": 0
+  },
+  "published_files_unchanged": true,
+  "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "approval": "UNAPPROVED; final quality verdict and all remaining failures must be reported, with no further iteration"
+}

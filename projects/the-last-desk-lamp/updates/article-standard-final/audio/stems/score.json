@@ -1,0 +1,11 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "music",
+  "request": {
+    "model_id": "music_v2",
+    "prompt": "Twelve-second intimate nocturne for felt piano and bowed glass, three curious quiet notes then a tender answering major-sixth chord at nine seconds. Tactile, sparse, warm, no voices or percussion. End with a resolved last note.",
+    "music_length_ms": 12000,
+    "force_instrumental": true
+  },
+  "sha256": "511f6a17f9c795040ef16e9f3cf1b7da8efa11ac72944cc3af8ddb63d85949e1"
+}

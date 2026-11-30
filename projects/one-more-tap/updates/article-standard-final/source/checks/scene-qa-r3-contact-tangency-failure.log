@@ -1,0 +1,14 @@
+00:06.610  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+SCENE_QA_OK
+Traceback (most recent call last):
+  File "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\scripts\scene_qa.py", line 49, in <module>
+    assert not emergence,emergence
+           ^^^^^^^^^^^^^
+AssertionError: [{'frame': 300.0, 'part': 'JO silver tap plate-1'}, {'frame': 300.5, 'part': 'JO silver tap plate-1'}, {'frame': 301.0, 'part': 'JO silver tap plate-1'}, {'frame': 301.5, 'part': 'JO silver tap plate-1'}, {'frame': 302.0, 'part': 'JO silver tap plate-1'}, {'frame': 302.5, 'part': 'JO silver tap plate-1'}, {'frame': 303.0, 'part': 'JO silver tap plate-1'}, {'frame': 303.5, 'part': 'JO silver tap plate-1'}, {'frame': 304.0, 'part': 'JO silver tap plate-1'}, {'frame': 304.5, 'part': 'JO silver tap plate-1'}, {'frame': 305.0, 'part': 'JO silver tap plate-1'}, {'frame': 305.5, 'part': 'JO silver tap plate-1'}, {'frame': 306.0, 'part': 'JO silver tap plate-1'}, {'frame': 306.5, 'part': 'JO silver tap plate-1'}, {'frame': 307.0, 'part': 'JO silver tap plate-1'}, {'frame': 307.0, 'part': 'JO silver tap plate1'}]
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

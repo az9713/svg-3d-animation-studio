@@ -1,0 +1,145 @@
+{
+  "utc": "2026-11-30T04:35:03.212621+00:00",
+  "cap_stop_condition_satisfied": true,
+  "original_all_five_target_met": false,
+  "all_five_target_count": 0,
+  "rows": [
+    {
+      "film": "Lantern Shoal",
+      "slug": "lantern-shoal",
+      "final_version": "R6 final",
+      "scores": [
+        4,
+        4,
+        3,
+        4,
+        3
+      ],
+      "extra_creative_cycle": "1 / 1",
+      "recorded_art_assessments": 5,
+      "physical_scope": "BOUNDED ONLY",
+      "movie_sha256": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+      "native_sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+      "closure": "lantern-shoal/final-r6/final-cycle-closure.json",
+      "changelog": "lantern-shoal/FINAL-CHANGELOG.md"
+    },
+    {
+      "film": "An Ocean Downstairs",
+      "slug": "ocean-downstairs",
+      "final_version": "R4 ec79 final",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "extra_creative_cycle": "1 / 1",
+      "recorded_art_assessments": 2,
+      "physical_scope": "FAIL",
+      "movie_sha256": "6dd9e776375d9b07b780a42b5a87d8c8154e71af8ceb1301d6dfc4641671cd77",
+      "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+      "closure": "ocean-downstairs/final-r4/final-cycle-closure.json",
+      "changelog": "ocean-downstairs/FINAL-CHANGELOG.md"
+    },
+    {
+      "film": "Open Wide, Your Majesty",
+      "slug": "open-wide",
+      "final_version": "R3 final",
+      "scores": [
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "extra_creative_cycle": "1 / 1",
+      "recorded_art_assessments": 3,
+      "physical_scope": "FAIL",
+      "movie_sha256": "fb0b60e3cd391f3168ceab66b87e837ae65e42823eb1fe724a56114cc37ca3b1",
+      "native_sha256": "e59e2e0c4b8ac71773eb1d396203416db7e9c2bc760954f3e328fca6bdf40fef",
+      "closure": "open-wide/final-cycle-r3/final-cycle-closure.json",
+      "changelog": "open-wide/FINAL-CHANGELOG.md"
+    },
+    {
+      "film": "One More Tap",
+      "slug": "one-more-tap",
+      "final_version": "R7 final using R6 contact plan",
+      "scores": [
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "extra_creative_cycle": "1 / 1",
+      "recorded_art_assessments": 3,
+      "physical_scope": "FAIL",
+      "movie_sha256": "1ce4b6d59ed95e7d70c6b59b8a769ad27b3c91c5162bbfb7d5569e3656b0b9ea",
+      "native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+      "closure": "one-more-tap/final-r7/final-cycle-closure.json",
+      "changelog": "one-more-tap/FINAL-CHANGELOG.md"
+    },
+    {
+      "film": "A Chance of Fingers",
+      "slug": "chance-of-fingers",
+      "final_version": "Forecaster v9 final in current film",
+      "scores": [
+        4,
+        3,
+        4,
+        4,
+        4
+      ],
+      "extra_creative_cycle": "1 / 1",
+      "recorded_art_assessments": 6,
+      "physical_scope": "FAIL",
+      "movie_sha256": "ded1a1514a7dc927c334efa442cf733e41f64fee756ecdc5caab28360e74c274",
+      "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+      "closure": "chance-of-fingers/final-cycle-v9/final-cycle-closure.json",
+      "changelog": "chance-of-fingers/FINAL-CHANGELOG.md"
+    },
+    {
+      "film": "The Last Desk Lamp",
+      "slug": "the-last-desk-lamp",
+      "final_version": "R6 c75 final",
+      "scores": [
+        4,
+        3,
+        4,
+        3,
+        3
+      ],
+      "extra_creative_cycle": "1 / 1",
+      "recorded_art_assessments": 7,
+      "physical_scope": "BOUNDED ONLY",
+      "movie_sha256": "1934b4630e09781c7c9032c307e38197eb8587c8c4d2e2281ee714840408be86",
+      "native_sha256": "c75fb6105cfdc09e8c19caefc756d177e861eb5f3032808b1c77901183220ef5",
+      "closure": "the-last-desk-lamp/final-cycle-r6/final-cycle-closure.json",
+      "changelog": "the-last-desk-lamp/FINAL-CHANGELOG.md"
+    },
+    {
+      "film": "One Counterweight Short",
+      "slug": "one-counterweight-short",
+      "final_version": "R3 final",
+      "scores": [
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "extra_creative_cycle": "1 / 1",
+      "recorded_art_assessments": 3,
+      "physical_scope": "FAIL",
+      "movie_sha256": "c6544cfeb9b4f8495a13dc68bf72c2e29fd47e593ae7e41db6e8f0ddd83e4d69",
+      "native_sha256": "f3558616ca236c0cefb2e51a41f875a31672a60559db7306ca46bb119e92a125",
+      "closure": "one-counterweight-short/final-r3/final-cycle-closure.json",
+      "changelog": "one-counterweight-short/FINAL-CHANGELOG.md"
+    }
+  ],
+  "independent_audio_scope": "No perceptual listening acceptance; technical signal/playback verified.",
+  "reference_article": "https://learn.chatgpt.com/guides/svg-3d-design",
+  "next_creative_actions": [],
+  "goal_status_action": "Apply user-requested conditional pause after final records and Space readback are saved."
+}

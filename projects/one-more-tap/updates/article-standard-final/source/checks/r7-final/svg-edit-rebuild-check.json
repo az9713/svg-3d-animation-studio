@@ -1,0 +1,42 @@
+{
+  "original_native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+  "control_native_sha256": "d7cbeaa81587cf0064789e335db4ab35e1a8f83d38c95b652bcab25affcd6c34",
+  "reopened_both": true,
+  "objects": [
+    352,
+    352
+  ],
+  "settings_equal": true,
+  "five_sampled_world_poses_compared": true,
+  "differences": [
+    {
+      "group": "poses",
+      "frame": "1",
+      "name": "SVG silver-ray-00 0"
+    },
+    {
+      "group": "poses",
+      "frame": "154",
+      "name": "SVG silver-ray-00 0"
+    },
+    {
+      "group": "poses",
+      "frame": "316",
+      "name": "SVG silver-ray-00 0"
+    },
+    {
+      "group": "poses",
+      "frame": "330",
+      "name": "SVG silver-ray-00 0"
+    },
+    {
+      "group": "poses",
+      "frame": "378",
+      "name": "SVG silver-ray-00 0"
+    }
+  ],
+  "unrelated_differences": [],
+  "actual_edited_ray_radius_ratio": 2.0,
+  "passed": true,
+  "scope": "All local mesh vertex coordinates rounded 10 micrometres; object inventory/hierarchy and five world poses; actual SVG-dependent radius doubles. Not full deformed-frame bit equivalence."
+}

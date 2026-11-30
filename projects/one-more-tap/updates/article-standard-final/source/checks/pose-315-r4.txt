@@ -1,0 +1,26 @@
+00:03.703  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\one-more-tap\One More Tap.blend"
+Higgsfield SDK account lookup failed
+Traceback (most recent call last):
+  File "__LOCAL_HOME__\AppData\Roaming\Blender Foundation\Blender\5.3\extensions\user_default\higgsfield_blender\fnf\account.py", line 553, in _sdk_account_summary
+    balance = get_sdk_client(workspace_id).account.get_balance(timeout=30)
+  File "__LOCAL_HOME__\AppData\Roaming\Blender Foundation\Blender\5.3\extensions\.local\lib\python3.13\site-packages\higgsfield\resources\account.py", line 29, in get_balance
+    return Balance.from_dict(self._get_json("/developer/v2alpha/account/balance", **options))
+                             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "__LOCAL_HOME__\AppData\Roaming\Blender Foundation\Blender\5.3\extensions\.local\lib\python3.13\site-packages\higgsfield\resources\_base.py", line 41, in _get_json
+    return self._request("get", url, params=params, **options).json()
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "__LOCAL_HOME__\AppData\Roaming\Blender Foundation\Blender\5.3\extensions\.local\lib\python3.13\site-packages\higgsfield\resources\_base.py", line 30, in _request
+    return self._client._request(method, url, params=params, json=json, **options)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "__LOCAL_HOME__\AppData\Roaming\Blender Foundation\Blender\5.3\extensions\.local\lib\python3.13\site-packages\higgsfield\_client.py", line 173, in _request
+    raise HiggsfieldError.from_response(response)
+higgsfield._exceptions.HiggsfieldError: Request failed with status 400
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+[('JO MASTER', (1.4387500286102295, 0.5499200224876404, -0.9150000214576721), (1.0, 1.0, 1.0)), ('JO thigh1', (1.0204417705535889, 0.5773987770080566, 0.06408041715621948), (0.10000000149011612, 0.10000000149011612, 0.33000001311302185)), ('JO shin1', (1.0408174991607666, 0.6899418830871582, -0.1333707571029663), (0.07999999821186066, 0.07999999821186066, 0.32399997115135193)), ('JO tap shoe1', (1.3201199769973755, 0.7890625, -0.17990237474441528), (1.0, 1.0, 1.0))]
+[('JO thigh1', [(1.3052613735198975, 0.5626339912414551, 0.23009192943572998), (0.7356221675872803, 0.5921635627746582, -0.10193109512329102)]), ('JO shin1', [(0.7391707897186279, 0.582891583442688, -0.08311662077903748), (1.3424642086029053, 0.7969921827316284, -0.18362489342689514)])]
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

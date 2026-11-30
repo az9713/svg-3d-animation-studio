@@ -1,0 +1,66 @@
+{
+  "recorded_utc": "2026-11-30T03:14:58.719563+00:00",
+  "film": "One More Tap",
+  "candidate": "R7 single final capped candidate",
+  "status": "UNAPPROVED \u2014 STOP AFTER ROOT RENDER/REVIEW/DOCUMENTATION",
+  "native": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\One More Tap-r7-final.blend",
+  "native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+  "cached_mix": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\audio\\mix.wav",
+  "cached_mix_sha256": "0efa7fe0ef0d30513021adcd8b8cf6054ef0b14dd213c8ef8c66ad519f6a09ac",
+  "saved_native_settings": {
+    "engine": "BLENDER_EEVEE",
+    "samples": 64,
+    "resolution": [
+      1280,
+      720,
+      100
+    ],
+    "frames": [
+      1,
+      384
+    ],
+    "fps": 24,
+    "threads": 2
+  },
+  "preferred_exact_48_frame_transfer": [
+    305,
+    352
+  ],
+  "audio_excerpt_offset_s": 12.666666666666666,
+  "audio_excerpt_duration_s": 2,
+  "objects": 352,
+  "actual_workbench_evidence_frames": 58,
+  "native_and_source_integrity": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-more-tap\\checks\\r7-final\\integrity-receipt.json",
+  "svg_actual_edit_full_rebuild_control_passed": true,
+  "documents": [
+    "FINAL-CHANGELOG.md",
+    "checks/r7-final/ASSET-MANIFEST.md",
+    "checks/r7-final/FUNCTIONAL-PARTS.md"
+  ],
+  "tests": [
+    "checks/r7-final/physical-measurements.json",
+    "checks/r7-final/wholebody-measurements.json",
+    "checks/r7-final/actual-grip-surfaces.json",
+    "checks/r7-final/svg-edit-rebuild-check.json"
+  ],
+  "explicit_failures": {
+    "requested_jo_arm_reaches": 10,
+    "inherited_ada_segment_length_rows": 66,
+    "broad_body_prop_rows_including_provisional_gloves": 28,
+    "narrow_grip_provisional_rows": 4,
+    "narrow_grip_negative_control_rejected": false,
+    "earlier_actual_shin_sole_hand_controls_all_rejected": true,
+    "visible_story_failure": "JO faces away from original underside camera at frame154; transfer posture and skin deformation remain defective"
+  },
+  "archive": "One More Tap-r7-FINAL-SOURCES-LOCAL-ONLY.zip",
+  "archive_verification": "checks/r7-final/archive-verification.json",
+  "privacy": "Local-only; historical private paths retained; public-scene sanitation unverified; do not publish",
+  "builder_work_remaining": false,
+  "root_followthrough_required": [
+    "full final film render and cached-audio playback",
+    "305\u2013352 cached-sound proof playback",
+    "fresh independent five-axis scores with actual evidence hashes",
+    "append root render/playback/judge receipts and verdict to final documentation, then STOP regardless failures"
+  ],
+  "no_next_creative_iteration": true
+}

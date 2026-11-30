@@ -1,0 +1,189 @@
+{
+  "native_sha256": "19eeb9d2b525814a6791d58e69aef409de6c48139a3bbfdcc57f9c976f2cd08e",
+  "scope": "12 stated frames; every second actual evaluated JO glove vertex; actual Boolean grip apertures enabled; nearest signed surface test against individual closed convex hammer handle/rails/plank. Does not prove edge-only crossings, enclosure or continuous-time contact.",
+  "rows": [
+    {
+      "frame": 33,
+      "side": -1,
+      "prop": "Ash hammer handle",
+      "tested_glove_vertices": 5321,
+      "nearest_surface_distance_m": 0.010034020058810711,
+      "inside_vertex_count": 0,
+      "max_inside_depth_m": 0,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": false
+    },
+    {
+      "frame": 154,
+      "side": -1,
+      "prop": "Ash hammer handle",
+      "tested_glove_vertices": 5321,
+      "nearest_surface_distance_m": 0.010034020058810711,
+      "inside_vertex_count": 0,
+      "max_inside_depth_m": 0,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": false
+    },
+    {
+      "frame": 247,
+      "side": -1,
+      "prop": "Ash hammer handle",
+      "tested_glove_vertices": 5321,
+      "nearest_surface_distance_m": 0.010034020058810711,
+      "inside_vertex_count": 0,
+      "max_inside_depth_m": 0,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": false
+    },
+    {
+      "frame": 264,
+      "side": -1,
+      "prop": "Hatch ladder rail.001",
+      "tested_glove_vertices": 4970,
+      "nearest_surface_distance_m": 0.0020812731236219406,
+      "inside_vertex_count": 0,
+      "max_inside_depth_m": 0,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": false
+    },
+    {
+      "frame": 264,
+      "side": 1,
+      "prop": "Hatch ladder rail",
+      "tested_glove_vertices": 5072,
+      "nearest_surface_distance_m": 0.0020809881389141083,
+      "inside_vertex_count": 0,
+      "max_inside_depth_m": 0,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": false
+    },
+    {
+      "frame": 280,
+      "side": -1,
+      "prop": "Hatch ladder rail.001",
+      "tested_glove_vertices": 4970,
+      "nearest_surface_distance_m": 0.01443692110478878,
+      "inside_vertex_count": 0,
+      "max_inside_depth_m": 0,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": false
+    },
+    {
+      "frame": 280,
+      "side": 1,
+      "prop": "Hatch ladder rail",
+      "tested_glove_vertices": 5072,
+      "nearest_surface_distance_m": 0.0144366305321455,
+      "inside_vertex_count": 0,
+      "max_inside_depth_m": 0,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": false
+    },
+    {
+      "frame": 299,
+      "side": -1,
+      "prop": "Hatch ladder rail.001",
+      "tested_glove_vertices": 5086,
+      "nearest_surface_distance_m": 0.01966262049973011,
+      "inside_vertex_count": 909,
+      "max_inside_depth_m": 0.15875020623207092,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": true
+    },
+    {
+      "frame": 299,
+      "side": 1,
+      "prop": "Hatch ladder rail",
+      "tested_glove_vertices": 5188,
+      "nearest_surface_distance_m": 0.019662976264953613,
+      "inside_vertex_count": 1453,
+      "max_inside_depth_m": 0.1587500423192978,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": true
+    },
+    {
+      "frame": 306,
+      "side": -1,
+      "prop": "Hatch ladder rail.001",
+      "tested_glove_vertices": 5321,
+      "nearest_surface_distance_m": 1.2517723007476889e-05,
+      "inside_vertex_count": 957,
+      "max_inside_depth_m": 0.14127174019813538,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": true
+    },
+    {
+      "frame": 306,
+      "side": 1,
+      "prop": "Hatch ladder rail",
+      "tested_glove_vertices": 5423,
+      "nearest_surface_distance_m": 5.751715070800856e-05,
+      "inside_vertex_count": 1650,
+      "max_inside_depth_m": 0.14127156138420105,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": true
+    },
+    {
+      "frame": 316,
+      "side": 1,
+      "prop": "Fixed stage plank.008",
+      "tested_glove_vertices": 5423,
+      "nearest_surface_distance_m": 0.058918438851833344,
+      "inside_vertex_count": 0,
+      "max_inside_depth_m": 0,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": false
+    },
+    {
+      "frame": 323,
+      "side": 1,
+      "prop": "Fixed stage plank.008",
+      "tested_glove_vertices": 5423,
+      "nearest_surface_distance_m": 0.058918438851833344,
+      "inside_vertex_count": 0,
+      "max_inside_depth_m": 0,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": false
+    },
+    {
+      "frame": 330,
+      "side": 1,
+      "prop": "Fixed stage plank.008",
+      "tested_glove_vertices": 5423,
+      "nearest_surface_distance_m": 0.058918409049510956,
+      "inside_vertex_count": 0,
+      "max_inside_depth_m": 0,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": false
+    },
+    {
+      "frame": 344,
+      "side": -1,
+      "prop": "Ash hammer handle",
+      "tested_glove_vertices": 5321,
+      "nearest_surface_distance_m": 0.009657914750277996,
+      "inside_vertex_count": 0,
+      "max_inside_depth_m": 0,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": false
+    },
+    {
+      "frame": 378,
+      "side": -1,
+      "prop": "Ash hammer handle",
+      "tested_glove_vertices": 5321,
+      "nearest_surface_distance_m": 0.00965785887092352,
+      "inside_vertex_count": 0,
+      "max_inside_depth_m": 0,
+      "rejecting_penetration_threshold_m": 0.001,
+      "failed": false
+    }
+  ],
+  "failed_rows": 4,
+  "rejecting_control": {
+    "control": "actual lower-body mesh translated to place evaluated surface vertex at closed rung center",
+    "inside_depth_m": 0.32685044407844543,
+    "rejected": false
+  },
+  "status": "UNAPPROVED; no repair after final candidate freeze"
+}

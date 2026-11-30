@@ -1,0 +1,39 @@
+{
+  "scope": "Execution-only interruption before a persistent-data benchmark; creative native unchanged. Retain completed exact source frames. No new art iteration.",
+  "stopped_verified_owned_pid": 37080,
+  "reason": "Measured25\u201333 seconds/frame, repeated setup suspected; test official persistent-data cache without reducing quality.",
+  "last_completed_frame": 7,
+  "frames": [
+    {
+      "file": "frame-0001.jpg",
+      "sha256": "2b0cc0553414537e1ed793efc26e675dfdd6dcf8135e9811f82777ddff801e20"
+    },
+    {
+      "file": "frame-0002.jpg",
+      "sha256": "7f636b2eac146ba04c2f42d34bed6ec3e1ca99865c11be63cb2901beacdfa5c6"
+    },
+    {
+      "file": "frame-0003.jpg",
+      "sha256": "37f7a00f8dec3343d3eb7c75dbab2de612b1b5d2fd1d2c5d21996b60d5999d22"
+    },
+    {
+      "file": "frame-0004.jpg",
+      "sha256": "2e146be9e56920fab555aa75e9faf75a9f9a02b9cb63498423f2b5b9bbe8c299"
+    },
+    {
+      "file": "frame-0005.jpg",
+      "sha256": "787d88cbbddd4a85bea263c016b161c18372c8678f4d2083bd49c8df22cfbc91"
+    },
+    {
+      "file": "frame-0006.jpg",
+      "sha256": "9bebc5889e387d5b4b422e506262717effe90b6797ba512aa9bc4209b6bc48dc"
+    },
+    {
+      "file": "frame-0007.jpg",
+      "sha256": "fdd520cd70ef5b581598d853f4705582c2066477bfe78fc9f8b66a19f76f0812"
+    }
+  ],
+  "native_sha256": "ec79a61dd8b8ad0fa9b21d28f40ffba944c1ab5d22114ea9579a5d3dd101d542",
+  "precache_helper_sha256": "4521ece47f26eebb718def7a36c209ea967f46aafec1f19821375591c7751428",
+  "manual": "https://docs.blender.org/manual/en/5.3/render/cycles/render_settings/performance.html"
+}

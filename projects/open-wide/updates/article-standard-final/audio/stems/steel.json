@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "sound-generation",
+  "body": {
+    "model_id": "eleven_text_to_sound_v3",
+    "text": "A single medieval sword gently drawn from a leather scabbard, bright short steel shing, dry close foley, no voices no music.",
+    "duration_seconds": 1.4,
+    "prompt_influence": 0.65
+  },
+  "request_id": null,
+  "sha256": "00f949d9549f65303b77ff17b2c5c3ec89571dbf649c5e02fec8591255785ee9"
+}

@@ -1,0 +1,505 @@
+{
+  "scope": "Fresh independent review of exact complete delivered movie and supplied geometry diagnostics. No source, builder account, earlier scores, tests, logs or history supplied. Any uncovered construction stays explicitly unverified.",
+  "film": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\film.mp4",
+    "sha256": "c6544cfeb9b4f8495a13dc68bf72c2e29fd47e593ae7e41db6e8f0ddd83e4d69",
+    "fps": 24,
+    "frames": 288,
+    "duration_s": 12.0,
+    "size": [
+      1280,
+      720
+    ]
+  },
+  "native": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\scene.blend",
+    "sha256": "f3558616ca236c0cefb2e51a41f875a31672a60559db7306ca46bb119e92a125",
+    "access": "Hash bytes only; do not inspect source."
+  },
+  "whole_timeline_atlases": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\half-second-sequence.jpg",
+      "sha256": "d43fb1a5c1636a6f2214ffe404f3a8e3bc296647458ea6687ceee55f0bdfbf86"
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\all-frames.jpg",
+      "sha256": "56d01c8566e8fcb7ff846128db51c37ca7cb12e73b0447eaf5ab16eea8860512"
+    }
+  ],
+  "full_size_keyframes": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0001.jpg",
+      "sha256": "335bb829ab867be79882346d562a5a0d584b4b96620d6e5d80b1cd5c66d461b9",
+      "frame": 1,
+      "time_s": 0.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0025.jpg",
+      "sha256": "1c484edbe5a2291698d80ef13478bca3b639f567cb0f5687250f40a151e0d568",
+      "frame": 25,
+      "time_s": 1.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0039.jpg",
+      "sha256": "3d22705093fb6e45ac388b06b2c9806fa1bdc01b298ee5a65f2755d7ba849c3d",
+      "frame": 39,
+      "time_s": 1.5833333333333333
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0049.jpg",
+      "sha256": "7f1ee5138921145115b7fe4cba4b6d9ada1ff70db1ac3fd2e9a33d743b38d650",
+      "frame": 49,
+      "time_s": 2.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0073.jpg",
+      "sha256": "405ccfd717ca16f804cee3ddf8fad40c1b98bb056977e1808b56fcc15e6014a6",
+      "frame": 73,
+      "time_s": 3.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0097.jpg",
+      "sha256": "a465131586479f202ba579f105aa21e8ab97c43d0b07789e5c48c5b2d177e8ba",
+      "frame": 97,
+      "time_s": 4.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0121.jpg",
+      "sha256": "0c6e010d65ab015fa50b9476341614a2f380b1eca3fe09124147c4abcb3682cb",
+      "frame": 121,
+      "time_s": 5.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0145.jpg",
+      "sha256": "923e8b0f472f0703277d1f1f2b63175e1176f3b162864f026be6e28d6ad7dfe3",
+      "frame": 145,
+      "time_s": 6.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0162.jpg",
+      "sha256": "ee89fb29db1e254a20bc12569c48f8995c1eb18ffe6f89195bafe9182c3bc7a9",
+      "frame": 162,
+      "time_s": 6.708333333333333
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0169.jpg",
+      "sha256": "95d71f16864333a53100ae93101a874b5ec089c64cc0907851e05271067bcbc0",
+      "frame": 169,
+      "time_s": 7.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0181.jpg",
+      "sha256": "5088ae32cffe5e234ad79fe07419beb557b6887759f1ef30128496975b55521d",
+      "frame": 181,
+      "time_s": 7.5
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0193.jpg",
+      "sha256": "a1f97ee3cc17435e584d25a5717136b367f447cd6fbfd8946235dd6b8ccc803f",
+      "frame": 193,
+      "time_s": 8.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0204.jpg",
+      "sha256": "a09b2a1d163d270416210c66b51c0e8050a3b3de5cb5d728043438980510b27c",
+      "frame": 204,
+      "time_s": 8.458333333333334
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0217.jpg",
+      "sha256": "9cc37f960774ddbd352c7975597e175be86ff68216c5e28c20855f3f2758cd52",
+      "frame": 217,
+      "time_s": 9.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0228.jpg",
+      "sha256": "abff1813f25c904e0ed5d97f3ac5ed21e1862a05f9763b364fabce7e85d651d6",
+      "frame": 228,
+      "time_s": 9.458333333333334
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0235.jpg",
+      "sha256": "ad762508daf2f26ea56b9c3fc5fd796cf129548a921fd3f1ad8552ff87a8c54f",
+      "frame": 235,
+      "time_s": 9.75
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0241.jpg",
+      "sha256": "5c0be29d7604062e656c841889371111f800369fa710b2a7ef0a65e12e2c691d",
+      "frame": 241,
+      "time_s": 10.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0265.jpg",
+      "sha256": "5b728abc0e6c93cb3d761f91816d15cc6be7ba05b98287e822aede566b6bf29f",
+      "frame": 265,
+      "time_s": 11.0
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\frames\\frame-0288.jpg",
+      "sha256": "42cc399b2da44d2d2e3a176d6b9b5bfd201a8973a90d0ec3d25ebf67e3ea4aac",
+      "frame": 288,
+      "time_s": 11.958333333333334
+    }
+  ],
+  "neutral_geometry_renders": [
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Pip-front.png",
+      "sha256": "3836bd34c2765e4e6128f0b76e8fafa398f77626dccc447443669496863f0b5e",
+      "family": "Pip",
+      "view": "front",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Pip-oblique.png",
+      "sha256": "1e8a7596e17d163c9cf74a3a99772d433bb1d8f0f1971809b772aeac8a722baa",
+      "family": "Pip",
+      "view": "oblique",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Pip-support-detail.png",
+      "sha256": "8d5dac69b05a5aad608fc3eb795b3c60aa6a988c840dc97f05da710e2eb38ccd",
+      "family": "Pip",
+      "view": "support-detail",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Pip-underside.png",
+      "sha256": "5651e3f3e0198c9889bf9a74c84954fab3aad88c31290b2085970a5cc4558bf9",
+      "family": "Pip",
+      "view": "underside",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Dot-front.png",
+      "sha256": "19b06eb908f8036bf76bf1e63b8532ee1e27783cd4ad4a6daa04df9c46465962",
+      "family": "Dot",
+      "view": "front",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Dot-oblique.png",
+      "sha256": "d4c204adcffcab13161a1d2eb550a30d69a43decc5455d88f6a8d1447b767ccc",
+      "family": "Dot",
+      "view": "oblique",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Dot-support-detail.png",
+      "sha256": "b71a379c8b88aa57cfa9a5cadeeb6cc28bf276b8bde5affe5115392fc337093a",
+      "family": "Dot",
+      "view": "support-detail",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Dot-underside.png",
+      "sha256": "162006a6c3ee7f8eb15567c32ab09efcb3f3e211687e50193c49f13c9fb89f0d",
+      "family": "Dot",
+      "view": "underside",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Kit-front.png",
+      "sha256": "ddfc8d527bcdf672857ca2dac3462e97836e53ea86264947d89f804727cde696",
+      "family": "Kit",
+      "view": "front",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Kit-oblique.png",
+      "sha256": "8c56669a1eda8f49945b1f26202ac07bbb6ff5868a8573cbe37ff4d56c25d131",
+      "family": "Kit",
+      "view": "oblique",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Kit-support-detail.png",
+      "sha256": "851f1a9210e59c82657ff7acc3d46e448e3e8b05b978ec85d50c5fa647118e82",
+      "family": "Kit",
+      "view": "support-detail",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Kit-underside.png",
+      "sha256": "567effd0a93f84aef579496b4627f3a38b45eae2ec9207fbb1e4dead72c79919",
+      "family": "Kit",
+      "view": "underside",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Captain-front.png",
+      "sha256": "e693a1666b6c83c6be1ef9e34bd1d7ab637d0415443989c364cf451b3f289376",
+      "family": "Captain",
+      "view": "front",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Captain-oblique.png",
+      "sha256": "b018b98a0bba3df6a974c2da167154ee55f86679b29d9856ddb562b5d6f143a4",
+      "family": "Captain",
+      "view": "oblique",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Captain-support-detail.png",
+      "sha256": "8f200128877e57e4e4f36097a43296605c530cb4f0994dc649a773fc9d2343a5",
+      "family": "Captain",
+      "view": "support-detail",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Captain-underside.png",
+      "sha256": "c6296f5604bb5d07b3e71618afa49cb0ff57b36ac74360d40091dc288e99dc98",
+      "family": "Captain",
+      "view": "underside",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\bell-front.png",
+      "sha256": "2a8931fba5539b159dec029586373a4ce1532e6e590423ba862f255d13554a78",
+      "family": "bell",
+      "view": "front",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\bell-oblique.png",
+      "sha256": "68239331346df1b14a77cc81c888aa740931cc2aa32624eb41eab5aafcdc87bc",
+      "family": "bell",
+      "view": "oblique",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\bell-support-detail.png",
+      "sha256": "291573fee1cc784381541f6e33412369448c208909685df3c46e6721e2bf451e",
+      "family": "bell",
+      "view": "support-detail",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\bell-underside.png",
+      "sha256": "e78b4344d18c0f8ed7a06d6089d8b28327f07e91ad348f7e8f80a7a606e36e89",
+      "family": "bell",
+      "view": "underside",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\polar-stage-front.png",
+      "sha256": "70fa74f902a473baed12025582fa0cf9b58a2ae3c897bead5a9191e509c0dc57",
+      "family": "polar-stage",
+      "view": "front",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\polar-stage-oblique.png",
+      "sha256": "637005b936484d5929c0714ceb348595c283ec531b8909420f962ee922bbb832",
+      "family": "polar-stage",
+      "view": "oblique",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\polar-stage-support-detail.png",
+      "sha256": "a761faf441ea74253b16fedae733beb1a1cf72e3b6a17370bf9e84fce7667668",
+      "family": "polar-stage",
+      "view": "support-detail",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\polar-stage-underside.png",
+      "sha256": "61bf4404e0c46ac0a35f78328495679e0d8f5ea268aaa6a32016c612e02e023d",
+      "family": "polar-stage",
+      "view": "underside",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\seesaw-retained-front.png",
+      "sha256": "2920dadb47462f797723a238022ac927e21a17a8139f8b96dcfe80c625c7df32",
+      "family": "seesaw-retained",
+      "view": "front",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\seesaw-retained-oblique.png",
+      "sha256": "d31426e3fa110a5490459b726ad81d52e56946749bc004aa580d8fe215766a82",
+      "family": "seesaw-retained",
+      "view": "oblique",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\seesaw-retained-support-detail.png",
+      "sha256": "dc7b750413ee0c93949ca2f5602ae9784e9d74e9290346f22eaaa215ddf3bf5e",
+      "family": "seesaw-retained",
+      "view": "support-detail",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\seesaw-retained-underside.png",
+      "sha256": "ce6c5514630ac241b31f97bc93177751b7909242f7a52a6a2a21e1483f37c333",
+      "family": "seesaw-retained",
+      "view": "underside",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\film-039.png",
+      "sha256": "0435e85e0ab780156c0473d1dd3a6408024334377adbe2ef65cb6e4448680184",
+      "family": "story",
+      "view": "original-camera-clay",
+      "frame": 39
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\film-162.png",
+      "sha256": "547ed69e5baf4f5699c504583b7f9af418a22c2c553abb9de917b6f80840a993",
+      "family": "story",
+      "view": "original-camera-clay",
+      "frame": 162
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\film-204.png",
+      "sha256": "0b325242105005aa67e048f7a91cd064d5bdbb5f6e3a232ad8ab100dcb16b9a1",
+      "family": "story",
+      "view": "original-camera-clay",
+      "frame": 204
+    },
+    {
+      "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\film-235.png",
+      "sha256": "8fca1993ab36daece45a8d0d53165f52a7d0e3cf19e7eb38b61b6e03bf808488",
+      "family": "story",
+      "view": "original-camera-clay",
+      "frame": 235
+    }
+  ],
+  "construction_families": [
+    {
+      "name": "Pip",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Pip-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Pip-oblique.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Pip-support-detail.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Pip-underside.png"
+      ]
+    },
+    {
+      "name": "Dot",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Dot-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Dot-oblique.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Dot-support-detail.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Dot-underside.png"
+      ]
+    },
+    {
+      "name": "Kit",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Kit-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Kit-oblique.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Kit-support-detail.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Kit-underside.png"
+      ]
+    },
+    {
+      "name": "Captain",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Captain-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Captain-oblique.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Captain-support-detail.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\Captain-underside.png"
+      ]
+    },
+    {
+      "name": "bell",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\bell-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\bell-oblique.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\bell-support-detail.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\bell-underside.png"
+      ]
+    },
+    {
+      "name": "polar-stage",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\polar-stage-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\polar-stage-oblique.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\polar-stage-support-detail.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\polar-stage-underside.png"
+      ]
+    },
+    {
+      "name": "seesaw-retained",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\seesaw-retained-front.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\seesaw-retained-oblique.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\seesaw-retained-support-detail.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\clay\\seesaw-retained-underside.png"
+      ]
+    },
+    {
+      "name": "story",
+      "render_paths": [
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\film-039.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\film-162.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\film-204.png",
+        "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\checks\\final-r3\\film-235.png"
+      ]
+    }
+  ],
+  "scene_inventory": {
+    "path": "__WORKSPACE__\\film-atlas\\article-standard-r2\\one-counterweight-short\\final-r3\\root-inventory.json",
+    "sha256": "6f6d2ca74f26d93041b4700fca5b5fa6b54ae9589e140025d3e122cd143f6402"
+  },
+  "reference_images": [
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\woodland.webp",
+      "sha256": "b14740c5bd2edaa805eb1fcd709c9a09ea8d3a845cf97d9c47c6d61cb0d776b4"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\pelican.webp",
+      "sha256": "38dceaf22d882dd7e8213656cb3a4aa33971697f1a399935499b7869c752b7e8"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\museum-gallery.webp",
+      "sha256": "c4fc22dc433c20c75d5bf6fd7a22d073534ebc64096f07e2dd054ced5d95856a"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\storm-to-sunrise-v2.webp",
+      "sha256": "f26ad1300da801a8eb6725b7a7f442bd27650ae90914e63205bbedcb19c42801"
+    },
+    {
+      "path": "__WORKSPACE__\\article-art-direction\\volcano-wide-v2.webp",
+      "sha256": "d12d1f7475cc25cd761150779519bb4996e761832b6fc0a7d2ef0df3e43b85b5"
+    }
+  ],
+  "reference_authority": "Article exemplars calibrate craft and visual/temporal quality, not literal layout, counts, material identity or dimensions. Inspect RIGHT sculpture panels of woodland/pelican and actual timing of animated weather/volcano. Judge the delivered medium on its own coherent terms.",
+  "rubric": {
+    "path": "__WORKSPACE__\\article-art-direction\\rubric.json",
+    "sha256": "47af2f2828d114278190b9958bcd7486b1b10eca7953ea7f45f76bb3f5ee394e"
+  },
+  "axes": [
+    "Identity",
+    "Form",
+    "Composition",
+    "Surface and light",
+    "Choreography"
+  ],
+  "scale": {
+    "0": "broken",
+    "1": "generic",
+    "2": "developing",
+    "3": "resolved below strongest comparable reference",
+    "4": "matches strongest comparable article example",
+    "5": "demonstrably exceeds it with located film/reference evidence"
+  },
+  "scoring_rule": "Five independent whole-film axes, no averages or caps between axes. All-five target requires each at least5. Separately reconcile inventory and give construction appendix family scores/minimum, missing coverage and weakest3 from actual neutral renders; do not certify unseen scene construction.",
+  "stranger_questions": [
+    "What is it?",
+    "How is it built: what supports it and what joins to what?",
+    "How is it used: what does a person or organism do with it?"
+  ],
+  "review_instructions": "First record unaided visible story/payoff inference from actual movie before references. Inspect all decoded movieframes and dense every-frame proof interval(s), full-size keys, all supplied neutral views and actual references. Verify hashes, bind verdict to exact movie/native/packet, and state playback/listening and physical/anatomical coverage limits. Do not infer all-scene motion safety from visual samples or a source inventory.",
+  "proof_intervals": [
+    [
+      181,
+      228
+    ]
+  ],
+  "output": "Write only independent-review/verdict.md,verdict.json and evidence beneath this movie output directory. Do not modify source or media. Provide located evidence for each score, limitations and future discussion ideas."
+}

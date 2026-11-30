@@ -1,0 +1,16 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "text-to-speech/EXAVITQu4vr4xnSDxMaL",
+  "request": {
+    "model_id": "eleven_multilingual_v2",
+    "text": "You can fly with it down here!",
+    "voice_settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.7,
+      "style": 0.28
+    }
+  },
+  "request_id": "nIx2AX3xCVr6MBFT6xno",
+  "bytes": 26374,
+  "sha256": "302736e90021665a86505b9122db0c6d80e7b4c1af5f1516ddc6f2cc5e3d17c9"
+}

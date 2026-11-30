@@ -1,0 +1,13 @@
+{
+  "archive": "editable-source-final-r6.zip",
+  "bytes": 16492370,
+  "sha256": "1dc5202b7a9817975ce6f7c9c88044ebad6afe222ba0ebf2b29ea61200c926ef",
+  "members": 114,
+  "crc_test": "all members readable; no bad CRC",
+  "private_path_scan": "original public_scene.verify passed",
+  "working_native_sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+  "public_native_sha256": "3fc09db0cc164fcbcb2d9d77d79ca18ff4c724b4705295fb31cb5dc4e7d22cec",
+  "native_path_fields_cleaned": 25,
+  "geometry_change": "none; fixed-width path sanitation only",
+  "limits": "No credentials, environment files, private text sources, historical evidence, standalone article references or movies. Existing production reference/pigment textures and cached audio retain original rights limitations."
+}

@@ -1,0 +1,13 @@
+__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\checks\joint-orientation\rebuild-control\source-rebuild-final-v9-attempt-01\scripts\build.py:149: SyntaxWarning: invalid escape sequence '\d'
+  tokens=re.findall('[A-Za-z]|[-+]?(?:\d*\.\d+|\d+)(?:[eE][-+]?\d+)?',el.attrib['d']);i=0;cmd=None;cur=Vector((0.,0.));start=None;contours=[];contour=[]
+__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\checks\joint-orientation\rebuild-control\source-rebuild-final-v9-attempt-01\scripts\build.py:16: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.diffuse_color=(*c,1);m.use_nodes=True;b=m.node_tree.nodes.get('Principled BSDF');b.inputs['Base Color'].default_value=(*c,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;return m
+__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\checks\joint-orientation\rebuild-control\source-rebuild-final-v9-attempt-01\scripts\build.py:16: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(n);m.diffuse_color=(*c,1);m.use_nodes=True;b=m.node_tree.nodes.get('Principled BSDF');b.inputs['Base Color'].default_value=(*c,1);b.inputs['Roughness'].default_value=rough;b.inputs['Metallic'].default_value=metal;return m
+Info: Saved as "scene.blend"
+Info: No new files have been packed
+Info: Saved as "scene.blend"
+BUILD_COMPLETE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

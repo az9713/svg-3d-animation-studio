@@ -1,0 +1,322 @@
+{
+  "boat-deck": {
+    "svg_bytes": 1485,
+    "png_bytes": 5491,
+    "png_width": 1000,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "boat-landing": {
+    "svg_bytes": 1873,
+    "png_bytes": 4975,
+    "png_width": 1000,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "boat": {
+    "svg_bytes": 4871,
+    "png_bytes": 44467,
+    "png_width": 1000,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "bollard": {
+    "svg_bytes": 1301,
+    "png_bytes": 8427,
+    "png_width": 400,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "boy-arm": {
+    "svg_bytes": 1262,
+    "png_bytes": 6749,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "boy-body": {
+    "svg_bytes": 2332,
+    "png_bytes": 16497,
+    "png_width": 400,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "boy-elbow": {
+    "svg_bytes": 1326,
+    "png_bytes": 4109,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "boy-forearm": {
+    "svg_bytes": 1849,
+    "png_bytes": 9166,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "boy-hand": {
+    "svg_bytes": 1478,
+    "png_bytes": 4469,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "boy-head": {
+    "svg_bytes": 2997,
+    "png_bytes": 21668,
+    "png_width": 400,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "boy-leg": {
+    "svg_bytes": 1909,
+    "png_bytes": 8113,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "boy-sleeve": {
+    "svg_bytes": 2132,
+    "png_bytes": 8726,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "boy-thumb": {
+    "svg_bytes": 1325,
+    "png_bytes": 3090,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "boy-upper": {
+    "svg_bytes": 1505,
+    "png_bytes": 7251,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "dad-arm": {
+    "svg_bytes": 1262,
+    "png_bytes": 6694,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "dad-body": {
+    "svg_bytes": 2332,
+    "png_bytes": 16928,
+    "png_width": 400,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "dad-elbow": {
+    "svg_bytes": 1326,
+    "png_bytes": 4151,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "dad-embrace-hand": {
+    "svg_bytes": 1765,
+    "png_bytes": 6863,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "dad-forearm": {
+    "svg_bytes": 1849,
+    "png_bytes": 9201,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "dad-hand": {
+    "svg_bytes": 1583,
+    "png_bytes": 5513,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "dad-head": {
+    "svg_bytes": 3093,
+    "png_bytes": 21698,
+    "png_width": 400,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "dad-leg": {
+    "svg_bytes": 1909,
+    "png_bytes": 8113,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "dad-sleeve": {
+    "svg_bytes": 2132,
+    "png_bytes": 8982,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "dad-upper": {
+    "svg_bytes": 1505,
+    "png_bytes": 7356,
+    "png_width": 350,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "drawing": {
+    "svg_bytes": 1419,
+    "png_bytes": 10286,
+    "png_width": 400,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "fish-emblem": {
+    "svg_bytes": 1442,
+    "png_bytes": 22564,
+    "png_width": 400,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "fog": {
+    "svg_bytes": 1245,
+    "png_bytes": 9174,
+    "png_width": 1280,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "harbor": {
+    "svg_bytes": 19392,
+    "png_bytes": 94395,
+    "png_width": 1000,
+    "png_height": 700,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "lamp": {
+    "svg_bytes": 1483,
+    "png_bytes": 67262,
+    "png_width": 400,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "pier": {
+    "svg_bytes": 7509,
+    "png_bytes": 17467,
+    "png_width": 1280,
+    "png_height": 350,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "rock": {
+    "svg_bytes": 1452,
+    "png_bytes": 13188,
+    "png_width": 400,
+    "png_height": 400,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  },
+  "subtitle-bg": {
+    "svg_bytes": 1231,
+    "png_bytes": 2643,
+    "png_width": 1280,
+    "png_height": 115,
+    "dimensions_match": true,
+    "within_budget": true,
+    "passed": true,
+    "unique_ids": true
+  }
+}

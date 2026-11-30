@@ -1,0 +1,82 @@
+[
+  {
+    "actor": "Guide",
+    "rig_side": "left",
+    "anatomical_side": "right",
+    "pole_angle_rad": -1.5707963267948966,
+    "anterior_plane_cosine": 1.0000000000005898,
+    "initial_bone_tail_goal_residual_m": 9.5367431640625e-07,
+    "ik_stretch": false,
+    "iterations": 512
+  },
+  {
+    "actor": "Guide",
+    "rig_side": "right",
+    "anatomical_side": "left",
+    "pole_angle_rad": -1.5707963267948966,
+    "anterior_plane_cosine": 0.9999999999997335,
+    "initial_bone_tail_goal_residual_m": 0.0,
+    "ik_stretch": false,
+    "iterations": 512
+  },
+  {
+    "actor": "Child 1",
+    "rig_side": "left",
+    "anatomical_side": "right",
+    "pole_angle_rad": -1.5707963267948966,
+    "anterior_plane_cosine": 1.000000000000382,
+    "initial_bone_tail_goal_residual_m": 5.101335873789695e-07,
+    "ik_stretch": false,
+    "iterations": 512
+  },
+  {
+    "actor": "Child 1",
+    "rig_side": "right",
+    "anatomical_side": "left",
+    "pole_angle_rad": -1.5707963267948966,
+    "anterior_plane_cosine": 1.0,
+    "initial_bone_tail_goal_residual_m": 5.101335873789695e-07,
+    "ik_stretch": false,
+    "iterations": 512
+  },
+  {
+    "actor": "Child 2",
+    "rig_side": "left",
+    "anatomical_side": "right",
+    "pole_angle_rad": -1.5707963267948966,
+    "anterior_plane_cosine": 0.9999999404118894,
+    "initial_bone_tail_goal_residual_m": 5.960464477539063e-08,
+    "ik_stretch": false,
+    "iterations": 512
+  },
+  {
+    "actor": "Child 2",
+    "rig_side": "right",
+    "anatomical_side": "left",
+    "pole_angle_rad": -1.5707963267948966,
+    "anterior_plane_cosine": 1.0000000000160754,
+    "initial_bone_tail_goal_residual_m": 6.365778852490731e-08,
+    "ik_stretch": false,
+    "iterations": 512
+  },
+  {
+    "actor": "Child 3",
+    "rig_side": "left",
+    "anatomical_side": "right",
+    "pole_angle_rad": -1.5707963267948966,
+    "anterior_plane_cosine": 0.999999940395709,
+    "initial_bone_tail_goal_residual_m": 4.777675730550706e-07,
+    "ik_stretch": false,
+    "iterations": 512
+  },
+  {
+    "actor": "Child 3",
+    "rig_side": "right",
+    "anatomical_side": "left",
+    "pole_angle_rad": -1.5707963267948966,
+    "anterior_plane_cosine": 0.9999999403953552,
+    "initial_bone_tail_goal_residual_m": 4.2146848510894035e-08,
+    "ik_stretch": false,
+    "iterations": 512
+  }
+]

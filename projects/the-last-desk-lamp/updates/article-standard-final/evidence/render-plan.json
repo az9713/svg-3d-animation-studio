@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-30T02:23:12.890389+00:00",
+  "scope": "One final user-capped cycle. No further art/pose edits after final review.",
+  "native_sha256": "c75fb6105cfdc09e8c19caefc756d177e861eb5f3032808b1c77901183220ef5",
+  "native": "../scene.blend",
+  "frames": [
+    1,
+    288
+  ],
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "cached_audio": "../audio/mix.wav",
+  "chunks": [
+    [
+      1,
+      96
+    ],
+    [
+      97,
+      192
+    ],
+    [
+      193,
+      288
+    ]
+  ],
+  "candidate_approval": "PENDING final review; not released"
+}

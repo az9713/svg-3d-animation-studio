@@ -1,0 +1,357 @@
+{
+  "artifact_identity": {
+    "mp4_sha256": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+    "native_sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+    "manifest_sha256": "e58fa32095a83de66902a7cee6c00c7de7d995dc7495a373b4557d9f35e864f9"
+  },
+  "inventory_sha256": "0cd8702c99b6c55930c976a4249d6d2d04ca04a773130c539b084a62d014823b",
+  "rubric_sha256": "47af2f2828d114278190b9958bcd7486b1b10eca7953ea7f45f76bb3f5ee394e",
+  "scope": "Independent final actual-film review; authorized packet only; no builder story, source, logs, tests, history or earlier grades.",
+  "medium": "Flat illustrated SVG/cut-paper/woodcut relief. Photoreal PBR and hidden clinical skeletal anatomy are not requirements.",
+  "unaided_visible_plot": "Recorded before opening any comparison reference or rubric, from actual-film half-second sequence.\nA red-coated child is separated from a taller yellow-coated adult across rough harbor water. The opening caption identifies Dad on the pier. A huge glowing orange fish-shaped lantern/kite is raised by the yellow-coated figure; the ferry approaches through the sea. A looped line is thrown toward a bollard, then the ferry is alongside and its gangway lets the red-coated child descend carrying a white bag marked with a fish. They come together and overlap in an embrace on the quay. The exchange You saw my fish? / EVERYBODY saw it! turns the enormous fish signal and small fish-on-bag motif into a warm comic reunion payoff. The broad reading is a conspicuous homemade signal bringing parent and child back together. I cannot establish a distinct danger/rescue mechanism from the small atlas alone, and the initial camera/window bars partially obscure the spatial setup. No external plot explanation used.\n",
+  "axes": [
+    {
+      "axis": "Identity",
+      "score": 4,
+      "evidence": [
+        {
+          "movie": "frames 73â€“145 (3.000â€“6.000 s), 326 and 344 (13.542 and 14.292 s)",
+          "observation": "A huge orange carp lantern, yellow/red raincoats, inked seaside town and fish drawing make a specific, warm harbor fable. The little fish drawing and enormous public signal meet in the final joke."
+        },
+        {
+          "reference": "tide-pool.webp RIGHT: orange curling octopus among teal water and olive kelp; moth.png RIGHT: gold crescents and scalloped teal wings",
+          "observation": "The film matches their subject-specific ornament and restricted warm/cool identity. Its repeated fish scales carry the same kind of motif discipline as suckers or moth bands."
+        }
+      ],
+      "comparison": "Matches the strongest comparable graphic examples; narrative expansion alone does not demonstrate a stronger visual identity. The six similar ferry passengers at frames 169/241 and the closely related adult/child face designs temper individuality.",
+      "why_not_5": "No located evidence that its visual personality exceeds the Tide Pool RIGHT or Moth designs.",
+      "artifact_identity": {
+        "mp4_sha256": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+        "native_sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+        "manifest_sha256": "e58fa32095a83de66902a7cee6c00c7de7d995dc7495a373b4557d9f35e864f9"
+      }
+    },
+    {
+      "axis": "Form",
+      "score": 4,
+      "evidence": [
+        {
+          "movie": "full-size frames 110/145/250; 290/309/326; dense frames 309â€“356",
+          "observation": "Carp eye, layered fins and scalloped scales describe a coherent lantern silhouette. Ferry hull/cabin/rail and doorway/gangway read as usable graphic constructions. Raincoat shoulders, wrists, boots, drawing grip and overlapping embrace retain identifiable contours. This is designed cut-paper relief, not volumetric clinical anatomy."
+        },
+        {
+          "reference": "tide-pool.webp RIGHT: curled arms, visible sucker rows and interlocked kelp; moth.png RIGHT: antennae, wing lobes and nested bands",
+          "observation": "The film matches coherent primary shapes and secondary contour detail. pelican.webp RIGHT is a contrasting sculpture with exposed bicycle/limb contacts; its sculptural depth is not a required finish for this film."
+        }
+      ],
+      "comparison": "Whole-film delivered visible craft matches the strongest comparable graphic form. Plain faceted rock and near-duplicate crowd silhouettes are less elaborated than the hero carp; the film does not consistently exceed Tide Pool contour invention.",
+      "why_not_5": "Fine hero detail is not a whole-film demonstration of superior form. Unseen structural evidence is separately limited in the appendix, without capping this score.",
+      "artifact_identity": {
+        "mp4_sha256": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+        "native_sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+        "manifest_sha256": "e58fa32095a83de66902a7cee6c00c7de7d995dc7495a373b4557d9f35e864f9"
+      }
+    },
+    {
+      "axis": "Composition",
+      "score": 3,
+      "evidence": [
+        {
+          "movie": "frames 1â€“72 (0.000â€“2.958 s), particularly full-size 1/25/49",
+          "observation": "The teal cabin surround and broad brown sill occupy much of the image. The sill hides both figuresâ€™ grounding; yellow figure and wheel share an opening without an immediately clear spatial relationship. The caption does substantial explanatory work."
+        },
+        {
+          "movie": "frames 145/190/250 and 326/344",
+          "observation": "The huge warm fish upper-left balances the ferry on the right and the small yellow anchor on the pier. The finale keeps both faces, drawing and gangway readable, although the ferry is clipped at the right and patterned water remains busy behind the reunion."
+        },
+        {
+          "reference": "tide-pool.webp RIGHT: octopus near left-middle with curling arms linking kelp and rock margins; moth.png RIGHT: clear central silhouette; museum-gallery.webp both panels: repeated arches directing depth",
+          "observation": "These examples sustain focal hierarchy and organized surrounding space more consistently. Museum is used for spatial hierarchy, not demanded realism."
+        }
+      ],
+      "comparison": "Several strong frames, but opening obstruction and uneven allocation of frame area keep the complete film below the strongest comparable graphic composition.",
+      "why_not_4": "The openingâ€™s obscured support and low subject occupancy are visible at delivery size, whereas Tide Pool RIGHT organizes density around immediately legible forms.",
+      "artifact_identity": {
+        "mp4_sha256": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+        "native_sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+        "manifest_sha256": "e58fa32095a83de66902a7cee6c00c7de7d995dc7495a373b4557d9f35e864f9"
+      }
+    },
+    {
+      "axis": "Surface and light",
+      "score": 4,
+      "evidence": [
+        {
+          "movie": "full-size frames 73/110/145/250, 326/344",
+          "observation": "Cream foam on indigo/teal water, layered blue cloud marks and pink horizon create a persuasive printed sea. Red-orange scales and the warm mouth lamp separate the fish from the cool scene. Coat shadows, timber grain marks, window highlights and dark ink edges distinguish graphic fields."
+        },
+        {
+          "reference": "tide-pool.webp RIGHT: planar ochre rock marks, glossy-dark mussel shapes and pale currents; moth.png RIGHT: pale/gold rim contrast on deep teal",
+          "observation": "The film matches their deliberate graphic material differentiation and tonal hierarchy. woodland.webp RIGHT shows wet stone/moss/fiber scales, and museum-gallery.webp shows reflected light, but those sculptural/PBR responses are contextual contrasts, not requirements."
+        },
+        {
+          "reference": "storm-to-sunrise-v2.webp frame index 120 at 12.000 s",
+          "observation": "Rectangular patches visibly disrupt the supplied storm sky. The film does not show that particular defect in the inspected frames; merely avoiding it does not establish superiority over Tide Pool RIGHT."
+        }
+      ],
+      "comparison": "Comparable graphic surface craft. Smooth cutout architecture and figures against highly textured ocean/sky have a deliberate but less unified mark density than Tide Pool RIGHT.",
+      "why_not_5": "No demonstrated whole-film surface/light superiority over the strongest graphic reference; depth-neutral clay is not production-material evidence.",
+      "artifact_identity": {
+        "mp4_sha256": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+        "native_sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+        "manifest_sha256": "e58fa32095a83de66902a7cee6c00c7de7d995dc7495a373b4557d9f35e864f9"
+      }
+    },
+    {
+      "axis": "Choreography",
+      "score": 3,
+      "evidence": [
+        {
+          "movie": "frames 73â€“145 (3.000â€“6.000 s), 145â€“252 (6.000â€“10.458 s), 253â€“282 (10.500â€“11.708 s), 283â€“326 (11.750â€“13.542 s), 343â€“384 (14.250â€“15.958 s)",
+          "observation": "A readable chain launches the fish, reveals/approaches the ferry, places a rope loop on the bollard, shows the child descending and approaching, and resolves in the embrace and public fish joke. These are actual delivered frame states and ordered transitions."
+        },
+        {
+          "movie": "frames 145â€“252 and dense 309â€“356",
+          "observation": "The ferry reads largely as a sliding cutout against the sea with limited crest/waterline interlock. The walk-to-hug compresses into a short interval; the embrace then changes little while the line joke and crowd response play. Cut-paper articulation is appropriate, but coordinated environmental/character response is comparatively modest."
+        },
+        {
+          "reference": "storm-to-sunrise-v2.webp: 0â€“2.4 s relatively calm, 3.0â€“9.0 s larger waves/boat pitch/rain/beam, 10.2â€“14.9 s return; volcano-wide-v2.webp: about 0.75â€“1.25 s emission, 1.75â€“2.75 s fiery rise, 3.0â€“3.75 s cooling/dispersal, quiet thereafter to 6.291 s",
+          "observation": "Timed decoded reference states show concentrated transformation and coordination. Stormâ€™s rectangular patches are a separate visible appearance defect. Volcanoâ€™s contained event has distinct buildup/peak/aftermath even though its plume is compact."
+        }
+      ],
+      "comparison": "The film has a stronger narrative payoff than a single event demonstration, but its paths and response layering do not match the strongest coordinated portions of the moving-print reference across the whole film.",
+      "why_not_4": "A clear story does not by itself demonstrate equally rich timing and coordination; the long ferry translation and compressed final approach remain simpler. Frame-based judgment only; normal-speed feel and audio not accepted.",
+      "artifact_identity": {
+        "mp4_sha256": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+        "native_sha256": "b055069a089b32b70006c438d847f250c10cefbe26c582ca78832b85b50b9295",
+        "manifest_sha256": "e58fa32095a83de66902a7cee6c00c7de7d995dc7495a373b4557d9f35e864f9"
+      }
+    }
+  ],
+  "target_met": false,
+  "target_definition": "Each of the five independent integer axes must be at least 5. No averages and no cross-axis caps.",
+  "coverage": {
+    "hashes": {
+      "manifest_match": true,
+      "all_63_named_file_bindings_match": true,
+      "native_access": "SHA-256 bytes only; never opened as a scene"
+    },
+    "movie": {
+      "decoded_frames": 384,
+      "fps": 24,
+      "duration_s": 16.0,
+      "frame_size": [
+        1280,
+        720
+      ],
+      "every_decoded_frame_inspected": true,
+      "evidence": "decoded-001-032.jpg through decoded-353-384.jpg, each successive frame present",
+      "dense_interval": {
+        "frames": [
+          309,
+          356
+        ],
+        "count": 48,
+        "every_frame_inspected": true,
+        "evidence": "dense-309-316.jpg through dense-349-356.jpg at 640x360 per tile"
+      },
+      "full_size_keys": 25,
+      "provided_timeline_atlases_inspected": 2
+    },
+    "neutral": {
+      "inspected": 25,
+      "story_contexts": 8,
+      "family_views": 8,
+      "detail_contexts": 9,
+      "construction_families": [
+        "Dad",
+        "Boy",
+        "Ferry",
+        "Harbor"
+      ],
+      "story_and_detail_are_contexts_not_extra_assets": true,
+      "common_isolated_detail_frame": 345
+    },
+    "references": {
+      "still_images_inspected": [
+        "tide-pool.webp RIGHT",
+        "moth.png both themes",
+        "woodland.webp RIGHT",
+        "pelican.webp RIGHT",
+        "museum-gallery.webp both panels"
+      ],
+      "timed_animations": [
+        {
+          "file": "storm-to-sunrise-v2.webp",
+          "frames": 150,
+          "duration_ms": 15000,
+          "inspection": "Timed sequential sample atlas plus full native-size decoded indices 60 and 120; frame-based, no normal-speed playback"
+        },
+        {
+          "file": "volcano-wide-v2.webp",
+          "frames": 151,
+          "duration_ms": 6291,
+          "inspection": "Timed sequential sample atlas plus full native-size decoded indices 42 and 72; frame-based, no normal-speed playback"
+        }
+      ]
+    },
+    "playback_listening": {
+      "normal_speed_movie_playback": false,
+      "perceptual_audio_listening": false,
+      "acceptance": "Frame-based visual verdict only; no normal-speed motion-feel or perceptual audio acceptance."
+    },
+    "inventory": {
+      "entries": 4907,
+      "unique_names": 4907,
+      "types": {
+        "MESH": 4447,
+        "EMPTY": 364,
+        "ARMATURE": 36,
+        "CAMERA": 1,
+        "CURVE": 54,
+        "FONT": 5
+      },
+      "all_names_mapped_to_semantic_groups": true,
+      "semantic_groups": {
+        "Rock variants": 2,
+        "Boy instances": 266,
+        "Fish lantern, bridles, kite cords": 13,
+        "Camera": 1,
+        "Dad instances": 390,
+        "Caption assemblies": 15,
+        "Ferry instances including passenger subtrees": 1820,
+        "Fish drawing props": 6,
+        "Cabin framing": 8,
+        "Wake": 1,
+        "Mooring bollards and lines": 6,
+        "Gangway assembly": 43,
+        "Harbor pier instances": 460,
+        "Painted backdrops and fog": 15,
+        "Harbor shoreline instances": 1730,
+        "Skipper and wheel": 131
+      },
+      "missing_parent_references": 0,
+      "cycles_found": 0,
+      "interpretation": "Parent links describe logical grouping only. Vector surfaces, ink contours, controls and repeated shot instances are not independent semantic assets or proof of constructed joints."
+    }
+  },
+  "construction_appendix": {
+    "stranger_questions": [
+      "What is it?",
+      "How is it built: what supports it and what joins to what?",
+      "How is it used: what does a person or organism do with it?"
+    ],
+    "scoring_scope": "Visible illustrated assembly in supplied views only; distinct from whole-film Form and no cap on any film axis. 4 means resolved article-comparable graphic assembly; 5 would need demonstrably superior located construction evidence.",
+    "families": [
+      {
+        "family": "Dad",
+        "score": 4,
+        "answers": [
+          "A taller hooded raincoat figure serving as the pier-side parent.",
+          "Layered coat/head/limb shapes; sleeves meet coat shoulders and hands meet cuffs in the supplied front/oblique views. Boots and coat/leg contours define a supported standing graphic silhouette. The embrace detail shows the near arm crossing the child visibly.",
+          "Holds the carp line, signals and embraces the child."
+        ],
+        "evidence": [
+          "dad-neutral-front.png",
+          "dad-neutral-second-angle.png",
+          "embrace-overlap-neutral.png",
+          "context-0309.png",
+          "context-0326.png",
+          "movie frames 110,313,326"
+        ],
+        "limits": "Isolated figure is only reunion pose at frame 345. Hidden back, shoulder pivots, full launch/hero variants, changing shoe-ground contact and hand/cord depth are not fully exposed."
+      },
+      {
+        "family": "Boy",
+        "score": 4,
+        "answers": [
+          "A smaller red-coated child carrying a fish drawing.",
+          "Layered hood/face, coat, trousers and boots stay distinct; sleeve/cuff/hand layers meet and the drawing meets the holding hand. The front/oblique relief views explain assembly within the illustrated medium.",
+          "Descends the gangway, crosses the pier, carries the drawing and leans into the parent."
+        ],
+        "evidence": [
+          "boy-neutral-front.png",
+          "boy-neutral-second-angle.png",
+          "embrace-overlap-neutral.png",
+          "context-0290.png",
+          "context-0309.png",
+          "movie frames 290â€“326"
+        ],
+        "limits": "No full neutral every-pose walk/descent sequence or back view. Grip and overlapping embrace are visible graphic contacts, not proof of finger forces, full limb volume or continuous shoe contact."
+      },
+      {
+        "family": "Ferry",
+        "score": 4,
+        "answers": [
+          "A two-level passenger ferry with rail, cabin, hull and boarding doorway.",
+          "Hull bands support cabin silhouette and upper deck; posts meet the deck edge in actual-upper-deck-contact-neutral. Gangway stringers, treads, posts/clamps, lower resting end, upper threshold tongue and bent return are visible in the detail views.",
+          "Carries passengers through the channel, moors and offers a ramp from doorway to pier."
+        ],
+        "evidence": [
+          "ferry-neutral-front.png",
+          "ferry-neutral-second-angle.png",
+          "ramp-support-neutral.png",
+          "ferry-boarding-detail-neutral.png",
+          "actual-upper-deck-contact-neutral.png",
+          "far-rail-bearing-oblique-neutral.png",
+          "movie frames 190,290"
+        ],
+        "limits": "Mostly front/near-oblique, one frame 345. Cabin interior, far-side supports and underside are occluded; mooring line/bollard close-up is production-frame evidence only. Seated-looking ramp joints are visual contacts, not force or continuous-motion certification. Skipper/wheel is not independently neutrally exposed."
+      },
+      {
+        "family": "Harbor",
+        "score": 4,
+        "answers": [
+          "A waterside town front with raised walks, stair, quay wall and timber-paved pier.",
+          "Layered facades/windows/roofs, walkway slabs, pier wall bands, piles/posts and cap/bearing overlaps are visible. stair-bearing-full-neutral shows the stair strip joining the upper walk and ending on its lower leg; quay assembly shows repeated support pattern.",
+          "Provides walking/standing surfaces, mooring point and the reunion landing."
+        ],
+        "evidence": [
+          "harbor-neutral-front.png",
+          "harbor-neutral-second-angle.png",
+          "harbor-construction-detail-neutral.png",
+          "quay-construction-detail-neutral.png",
+          "quay-assembly-neutral.png",
+          "stair-bearing-full-neutral.png",
+          "movie frames 145,265,326"
+        ],
+        "limits": "Shallow facades are not full buildings. Rear faces, foundations, seabed, stair underside connections and submerged piles are not exposed. Several pier/shoreline instances have no separate isolated views."
+      }
+    ],
+    "family_minimum": 4,
+    "worst_three": {
+      "nominal": [
+        "Dad",
+        "Boy",
+        "Ferry"
+      ],
+      "tie_policy": "All four families tie at 4, including Harbor; the three listed are only a nominal display order, not a false ordinal distinction.",
+      "all_tied_families": [
+        "Dad",
+        "Boy",
+        "Ferry",
+        "Harbor"
+      ]
+    },
+    "missing_coverage": [
+      "Four family views are shallow front/near-oblique views at frame 345, augmented by story/detail contexts. Occluded backs, interiors, foundations, mechanisms and all duplicate instances remain unverified.",
+      "Carp lantern variants, bridles/cord attachments, lamp mount, cabin framing, rock/wake/backdrop/fog assemblies, skipper/wheel and independent crowd variants lack isolated neutral construction coverage. Some appear in context but that does not close the gap.",
+      "No anatomy, applied forces, buoyancy, load bearing, grasp force or continuous-time motion safety is established by the illustrated cards, inventory labels or discrete visual frames."
+    ]
+  },
+  "remaining_gaps": [
+    "Normal-speed playback and perceptual audio quality were not evaluated.",
+    "Every movie frame was visually inspected on sequential sheets; only the 25 supplied keys were inspected full-size. The 48-frame proof interval was additionally inspected at 640x360 per frame.",
+    "The complete native scene was not inspected; hash verification binds it but does not validate source construction.",
+    "Four family views are shallow front/near-oblique views at frame 345, augmented by story/detail contexts. Occluded backs, interiors, foundations, mechanisms and all duplicate instances remain unverified.",
+    "Carp lantern variants, bridles/cord attachments, lamp mount, cabin framing, rock/wake/backdrop/fog assemblies, skipper/wheel and independent crowd variants lack isolated neutral construction coverage. Some appear in context but that does not close the gap.",
+    "No anatomy, applied forces, buoyancy, load bearing, grasp force or continuous-time motion safety is established by the illustrated cards, inventory labels or discrete visual frames."
+  ],
+  "future_discussion": [
+    "Whether a more informative opening view could clarify the cabin-to-pier relation while preserving the graphic framing idea.",
+    "Whether the ferry/water response and final walk/embrace deserve more temporal emphasis within the fixed 16 seconds.",
+    "Whether intentional variation among the ferry crowd would strengthen personality and visible form without adding detail density."
+  ],
+  "publication": "Root agent owns publication. This review makes no publication changes and commissions no repairs.",
+  "post_keyframe_story_clarification": "The white fish-marked prop is a drawing/sheet rather than the provisional bag description in the preserved unaided small-atlas note. The visual reunion and giant-fish joke remain the same."
+}

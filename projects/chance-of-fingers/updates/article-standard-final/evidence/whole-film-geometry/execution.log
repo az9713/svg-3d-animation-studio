@@ -1,0 +1,23 @@
+00:02.500  blend            | Read blend: "__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\checks\joint-orientation\rebuild-control\source-rebuild-final-v9-attempt-01\scene.blend"
+00:04.093  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\final-cycle-v9\whole-film-geometry\giant-hand-palm.png'
+CURRENT_EEB_GEOMETRY_RENDER giant-hand-palm.png 15
+00:04.390  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\final-cycle-v9\whole-film-geometry\giant-hand-true-side.png'
+CURRENT_EEB_GEOMETRY_RENDER giant-hand-true-side.png 15
+00:04.703  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\final-cycle-v9\whole-film-geometry\giant-hand-dorsal.png'
+CURRENT_EEB_GEOMETRY_RENDER giant-hand-dorsal.png 15
+00:04.922  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\final-cycle-v9\whole-film-geometry\globe-container-front-opaque.png'
+CURRENT_EEB_GEOMETRY_RENDER globe-container-front-opaque.png 55
+00:05.265  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\final-cycle-v9\whole-film-geometry\globe-house-front-shell-hidden.png'
+CURRENT_EEB_GEOMETRY_RENDER globe-house-front-shell-hidden.png 327
+00:05.609  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\final-cycle-v9\whole-film-geometry\globe-house-true-side-shell-hidden.png'
+CURRENT_EEB_GEOMETRY_RENDER globe-house-true-side-shell-hidden.png 327
+00:05.953  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\final-cycle-v9\whole-film-geometry\globe-house-rear-shell-hidden.png'
+CURRENT_EEB_GEOMETRY_RENDER globe-house-rear-shell-hidden.png 327
+00:06.484  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\final-cycle-v9\whole-film-geometry\original-camera-context-shell-hidden.png'
+CURRENT_EEB_GEOMETRY_RENDER original-camera-context-shell-hidden.png 528
+00:07.015  render           | Saved: '__WORKSPACE__\film-atlas\article-standard-r2\chance-of-fingers\final-cycle-v9\whole-film-geometry\original-camera-context-shell-opaque.png'
+CURRENT_EEB_GEOMETRY_RENDER original-camera-context-shell-opaque.png 529
+CURRENT_EEB_GEOMETRY_COMPLETE 9 eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

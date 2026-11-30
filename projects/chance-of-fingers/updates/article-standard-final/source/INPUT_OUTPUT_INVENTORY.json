@@ -1,0 +1,828 @@
+{
+  "edition_native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+  "created_utc": "2026-11-30T02:49:01.422644+00:00",
+  "no_native_seed": true,
+  "file_count": 117,
+  "self_exclusion": "Inventory and its digest excluded to avoid recursion",
+  "files": [
+    {
+      "path": "actual-glass-r2/metrics-full.json",
+      "bytes": 65493150,
+      "sha256": "4e62555ee3cf3fe495c9675b26417b09d2863a4b1a5eb055e2be4fabd326b1ab",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "actual-glass-r2/summary.json",
+      "bytes": 9396,
+      "sha256": "1968e1aa72ac0d0aa1a613b60a7780d2c27e668f533248e8b0de54b8596c3aaa",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "actual-joints/metrics-full.json",
+      "bytes": 2028376,
+      "sha256": "3835e4af3efca11037432f6aa254727212b38704d2bf12dfb047ab8e9c41a527",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "actual-joints/metrics.csv",
+      "bytes": 686727,
+      "sha256": "78feac5e9322414611b548ab53f19a9a31cda9fc34109633b7c51569d0b2b0e1",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "actual-joints/motion-full.json",
+      "bytes": 1762709,
+      "sha256": "f8d3165a27a122e2a1591559797dba1b00b5955cc90bf8f8bd735617c7fa0272",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "actual-joints/summary.json",
+      "bytes": 98425,
+      "sha256": "d94bded40b0202ef69b02aaa326acfc7b609ecf08982e594ebfb8b19d4ce3334",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "audio/mix-premaster.wav",
+      "bytes": 3072044,
+      "sha256": "a7fd027c5a09d52510599ab46a74e7a2acf44dbba78c6952295ffe91d3a43cc3",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "audio/mix.wav",
+      "bytes": 3072078,
+      "sha256": "cebe1ea99c3eccf9364fdaf4616eeff8083d5374f73e86547ab59ee73bee407a",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "complete-contacts/actual-grasp-patches.json",
+      "bytes": 2015847,
+      "sha256": "aeb705bbc1a8a261d30bce0e60d99f1acc71546da3b0e75183f4522c6d0d00c8",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "complete-contacts/failures.json",
+      "bytes": 7442,
+      "sha256": "0534a1a1dec9c77a498e7cf20e4f781ab0a7f37d848c2e19d3db40e2ba16a719",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "complete-contacts/inventory.json",
+      "bytes": 6068,
+      "sha256": "32ffee80e588820e88daab6718eefb2f4f7590030c08f9796dc9fc766b4b908a",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "complete-contacts/metrics-full.json",
+      "bytes": 710,
+      "sha256": "29bf57363c810b3a8886dc7449c8eeaf19046fc246767a7b9f7464ee2fa9932a",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "complete-contacts/metrics-full.jsonl.gz",
+      "bytes": 16794437,
+      "sha256": "d5055bf210b94f9400c499fb05f95a2ee6e7026b58fb32cf04619aa3c6afe666",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "complete-contacts/metrics.csv.gz",
+      "bytes": 14901550,
+      "sha256": "d3f949533b06a7276c56089ba1ecac3aa3e0d946e6888a383859a5696fbf44d1",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "complete-contacts/parity-winding-resolutions.json",
+      "bytes": 2534968,
+      "sha256": "748ec2f816d00d14e1a569a7dd1a2eee0f6372294d33c3b2bf3f396e2ec9a227",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "complete-contacts/partial-failures.json",
+      "bytes": 7442,
+      "sha256": "0534a1a1dec9c77a498e7cf20e4f781ab0a7f37d848c2e19d3db40e2ba16a719",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "complete-contacts/shoulder-attachments.json",
+      "bytes": 740924,
+      "sha256": "4e9108616d99a3e93051dfd0d66d850568fa07dbcbec033ab628d03b9c0899fc",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "complete-contacts/summary.json",
+      "bytes": 16360,
+      "sha256": "23af7221af05830224704bed3312cd64e9732bf5011d92646b7dbdcf88541866",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "complete-contacts/topology-landmarks.json",
+      "bytes": 582007,
+      "sha256": "7b4c2a5e79f62106db8219269fae8a8d3cc12d12b9868e3a485dfec5266357d1",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "dependency-allowlist.json",
+      "bytes": 8040,
+      "sha256": "b35f4dd07f3e7cf443082f2ab3ba0083df432a1adbc814bad92f864aa8a21770",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "execution-logs/actual-body-contacts-767.log",
+      "bytes": 33483,
+      "sha256": "8c591241d6906c6aa7dc1ff7fc618a0dc173d2cd4de2af8d699bd6224bc31d5e",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-logs/actual-grasp-instrument-controls.log",
+      "bytes": 337,
+      "sha256": "5f4107bd7091677a77d3dad32f31181430be06687da2ae3bcd944662bbb069cb",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-logs/actual-inner-wall-767.log",
+      "bytes": 15454,
+      "sha256": "be4ce520aeca395b34e91b64ef33fa2de5915d311199e9f76b5ce79641182c9c",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-logs/actual-joints-767.log",
+      "bytes": 16403,
+      "sha256": "d8421935c5ed1b1fe701f498b18d38de84efba8c6bc2f20ece3650b45529bd69",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-logs/actual-support-767.log",
+      "bytes": 15454,
+      "sha256": "e3ef2fd856f593609cab83813f93f9a4b16f9c6453c803d3d824a36112754a69",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-logs/build.py.log",
+      "bytes": 1653,
+      "sha256": "24fe103a19f47a734edd49dfb8c24c94f8d71a553f19286834733839ae7a4973",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-logs/closed-solid-instrument-controls.log",
+      "bytes": 334,
+      "sha256": "941fec31757533eb56342116666e71220d9f8a5b3440e129c917c10b7b89387e",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-logs/final-diagnostics.log",
+      "bytes": 3897,
+      "sha256": "ebd28d715a515c3846a0ad5a518b790d752df8ad60be5bf35eb87830827f959f",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-logs/finalize.py.log",
+      "bytes": 2330,
+      "sha256": "fc46004ea2e0c6b81d51c5dd30df52fe7b68e437f652a36836c82652e8bfc808",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-logs/open-sheet-instrument-controls.log",
+      "bytes": 2521,
+      "sha256": "53f246e42093f25921fd0d7ba446f9de9120bc0284e63016bbe91b1bc1bb0ae3",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-logs/polish.py.log",
+      "bytes": 1130,
+      "sha256": "27a3d86693bea7416ca65daf044e6856e7fc04efb888c433cf31c8bc923f95bf",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-logs/scene_qa.py.log",
+      "bytes": 4867,
+      "sha256": "70b50c9ea84ac6b4e620666d38feb1c8311029ec3d333a1880e497fbe5e2d9e8",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-logs/sleeve.py.log",
+      "bytes": 679,
+      "sha256": "2ded948cd25ba70e2e69366159c283eb6fab829db910151151b9f62e44246fd1",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "execution-receipt.json",
+      "bytes": 17098,
+      "sha256": "1897698912f9f59fb044959682e480d8e12d042a7221e31b3c4144a6139bd0c6",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "final-review/actual-landmarks.json",
+      "bytes": 7817,
+      "sha256": "000b67e05fb0df6e0c304aea1604d4824fa785642137c1639bcef1fd11a6d4b3",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/CURRENT_REVIEW.json",
+      "bytes": 3309,
+      "sha256": "5341068ce34abbfdeb6098a6d17a60609493ab43473fd24134d87f4691cc2263",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/native-render-settings.json",
+      "bytes": 961,
+      "sha256": "dad778331369c741f67bc8291f856db953522702fe8045f7b5561e7bddc07b9e",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/renders/forecaster-12.0-front.png",
+      "bytes": 456575,
+      "sha256": "f088305e2b1796b81a70d5146ef136baa3502e95ebfe4867c90892573e09610c",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/renders/forecaster-12.0-rear.png",
+      "bytes": 418476,
+      "sha256": "5f94cb01f93b3a7eb12fa436ba7ff844319521a935a9ea2b54b86fad770952ae",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/renders/forecaster-12.0-side.png",
+      "bytes": 429483,
+      "sha256": "6fa19df72ebf755f3811ab7cb479b55c412ea8213b1d3145d2c08a0d12279f31",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/renders/forecaster-27-front.png",
+      "bytes": 461476,
+      "sha256": "5c72c9afbdf0d289d03d695b449e7b0c5124e9a22a60dc83317f18197f31dadf",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/renders/forecaster-27-rear.png",
+      "bytes": 426115,
+      "sha256": "ecd99bac87b983fbf481216a580462acd710653c3086ecb67370519a9a283730",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/renders/forecaster-27-side.png",
+      "bytes": 431593,
+      "sha256": "f6d253ea777e7ff9c2213887065971995e6506a7923a109a9216c8dd53c01a99",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/renders/forecaster-42-front.png",
+      "bytes": 456264,
+      "sha256": "591968dcf52ba863a1fcbccafd29918d912f0e78f931dd379b3d6b070220912d",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/renders/forecaster-42-rear.png",
+      "bytes": 418147,
+      "sha256": "8e8cb2dc0abe34a5efe0d8556a81b9f647f89f5fd969249cf32fdaceb1b70400",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/renders/forecaster-42-side.png",
+      "bytes": 427672,
+      "sha256": "5a9d4d0a77002d24d5e52072920f925979954927f725190eb1f76c16f7d3b2ce",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/renders/forecaster-88-front.png",
+      "bytes": 436700,
+      "sha256": "ac42ec5782fb7f6f8ca8085e5264715830c68a9a5236fc66df2209812fdf9d9a",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/renders/forecaster-88-rear.png",
+      "bytes": 402029,
+      "sha256": "e367414f61fb632b5fbcd6eccb76f9936be1c0beceae0a8ee60f49b9b7bf6f85",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-review/renders/forecaster-88-side.png",
+      "bytes": 420975,
+      "sha256": "38c6d2f9415af82aee9eedddf677a08a774f6829d78ddd86e583659c3eef36db",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "final-tool-binding.json",
+      "bytes": 2105,
+      "sha256": "86751ba2003bd7eb502b975df86f94f9def401b5283ab9c6a498eecf586930f6",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "FINAL_HANDOFF.md",
+      "bytes": 2384,
+      "sha256": "296457d4f7aedec107f0bc7e2a75944c457b57c47722d3af31aa8b827fc0eb0f",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "FINAL_RESULTS.json",
+      "bytes": 9184,
+      "sha256": "e585eae98f55e665f424a3500893353e370cc1cb11b9a2858151fb6b2d418560",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "historical-comparison/fingers-088-front-clay.png",
+      "bytes": 558009,
+      "sha256": "fb41be558b73109969e65a4b51da1c5ac29fa4b8bf3473cecd04b4a2e5daecd3",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "historical-comparison/fingers-088-rear-clay.png",
+      "bytes": 526406,
+      "sha256": "891cdcd6bc7a962ab6729068db0f977c184ffa2e0275b8fbc6d0fee68dca2d4c",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "historical-comparison/fingers-088-side-clay.png",
+      "bytes": 524857,
+      "sha256": "aed754039b55c5434b208965ac860f05c62004bb6a20821afd180253fb205a01",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "historical-comparison/hash-binding.json",
+      "bytes": 1932,
+      "sha256": "f68391a0f207adaecf0adc862ceeba2bc2a8c6554878977d2971c8e7f9c4c3f9",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "historical-comparison/index.html",
+      "bytes": 1697,
+      "sha256": "c5dd43fc9991650f5ae1c61d64c47cdba640c5281e35c796ea9b40b8a7f4f7da",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "instrument-controls/actual-grasp-channel-controls.json",
+      "bytes": 5910,
+      "sha256": "85fed668f9d82cfa5ed73d094aeea3d4bd40dc0a0262fdcd00317ced5ca688e4",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "instrument-controls/nonconvex-controls.json",
+      "bytes": 6569,
+      "sha256": "54e3794e318dfc8488d38615406c474f2bb8b7d90f9fdce9d7569075c950ed6c",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "instrument-controls/open-sheet-controls.json",
+      "bytes": 3001,
+      "sha256": "0379516206fcc78a3d773448d0845bb12b145dd0e367e3d6769b3e1afb4a8cb0",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "LOCAL_PATH_RESOLUTION.json",
+      "bytes": 1536,
+      "sha256": "49e7df14d5babd86058842f727618ec386d621e7083a27bfcfacea403ad55470",
+      "role": "validation_or_review_output",
+      "publication": "LOCAL ONLY"
+    },
+    {
+      "path": "MODELED_JOINT_COVERAGE.json",
+      "bytes": 4601,
+      "sha256": "31286c18c65a50a860bad52841a961dd162bc82ff331ade8e1f701c4b3887d98",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "published-file-guard-before.json",
+      "bytes": 5077,
+      "sha256": "968ac4f6eb2c2923f2f483eba00fddf27708cb7eace8d33928c8c5409f103dd9",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "qa/acting-reach.json",
+      "bytes": 220,
+      "sha256": "1189a73e0d425a3d193dc8789e89fd7d11c1d731a548d124defae3dff8d6604b",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "qa/build-report.json",
+      "bytes": 7429,
+      "sha256": "d28ab9f69c8ddc3f2f0c4dbb2b339c88c38671efabdd130ba009e1b3e51b42a9",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "qa/final-body-source-bake.json",
+      "bytes": 1660333,
+      "sha256": "27aa91c7708026e0a53d6f36f1e9a6ccb80e8bf601412f0f57fc60a1421df1ef",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "qa/forearm-continuity.json",
+      "bytes": 366,
+      "sha256": "df5550a68e6f449b9f423e80af11a5743e801f8188f52093ebb2b79b0bad150e",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "qa/hand-r4/physical-contact.json",
+      "bytes": 973985,
+      "sha256": "8bce6bfd6b53863407616cc9c30c4dae37e76860ab80a2998f23ed63ac980f12",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "qa/physical-tests.json",
+      "bytes": 1941,
+      "sha256": "8a9886c800857fccd7c6ea315b00e41984e9e41ff294c5a9332be3b1637b514c",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "qa/scene-qa.json",
+      "bytes": 2090,
+      "sha256": "742869dd9c1a92d8262bffbd163762b0111949efb663d4afce145d6d9ae57163",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "RENDER_READY.json",
+      "bytes": 977,
+      "sha256": "ea9c5c56ae9ad20538ec1a0c030483ed08e588477c1178e31e1f43f5a0937765",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "reproduce_final.py",
+      "bytes": 2279,
+      "sha256": "bcca97ea6151ef8d06b9df87e5774865a51541cc235be59d5effff380e08dcc3",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scene.blend",
+      "bytes": 12173244,
+      "sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+      "role": "native_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scene.blend1",
+      "bytes": 12173078,
+      "sha256": "6b45d6ad9dd315b609ff9547a314a290ae3c6026f174adff94d19f74e5581b22",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/__pycache__/body_arm_path.cpython-313.pyc",
+      "bytes": 18751,
+      "sha256": "a162c6207d85da5fd3cdccf1a7ea874c885a0a01c338ad29018bd44ee7f0f17a",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/__pycache__/body_contact_instrument.cpython-313.pyc",
+      "bytes": 22246,
+      "sha256": "711d7ade92fc4caac7266cfef5303922516bd6af14f03b60b90caf1ac3701c3e",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/__pycache__/body_grips_authored.cpython-313.pyc",
+      "bytes": 53579,
+      "sha256": "c629aa35d989675ce9f6e5be3c60669cf892e9e8a7341bf86987ae50f217efac",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/__pycache__/body_grips_surface.cpython-313.pyc",
+      "bytes": 39061,
+      "sha256": "d3bf7a0a5a8bd255388b143752e643df3ebc10c5f862c9ec418d8ab9f7ed8c3a",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/__pycache__/body_support_candidate.cpython-313.pyc",
+      "bytes": 20385,
+      "sha256": "b788e70601b6f1499828b8bce78c3869e692f24f102216baeb21ab6c8fadfc35",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/__pycache__/hand_r3.cpython-313.pyc",
+      "bytes": 15887,
+      "sha256": "78c28b470217b76d426ca34a577022813c63d05f9b6ff0cfbb66153bb4788866",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/__pycache__/hand_r3_audit.cpython-313.pyc",
+      "bytes": 14286,
+      "sha256": "d427ab0e41fd7034bfc3b05ecdb7c3d0ecc4c7e977d1b7b65df5a8291e524611",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/__pycache__/hand_r4.cpython-313.pyc",
+      "bytes": 24526,
+      "sha256": "de4b5afaf5763de42e542adcf7d33678f607f13a9884fe3c123f7fa1381af509",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/__pycache__/hand_r4_audit.cpython-313.pyc",
+      "bytes": 17169,
+      "sha256": "bc4ccfb91680b4f6a0afee286a10b94e0bd9d356764eaf141b413e0dce6761e0",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/__pycache__/joint_orientation_fix.cpython-313.pyc",
+      "bytes": 12459,
+      "sha256": "7d70b367707fef90da00b1891dcac6251e8fb161ebb335e12565d94d23d06c3c",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/__pycache__/sleeve.cpython-313.pyc",
+      "bytes": 11283,
+      "sha256": "8503d313f03c4a0013da834ece7619743ec01109a2bd770dca32813e8bb909f7",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/body_arm_path.py",
+      "bytes": 5622,
+      "sha256": "fae0accafb57cf2c6b1f454718969c75bc44f934726587fa507f1248e7c26d32",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/body_contact_instrument.py",
+      "bytes": 10103,
+      "sha256": "5b228ba509c6b92520ed920f7c7949f23dbbc577ee0604d0f1ec301387a76c75",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/body_grips_authored.py",
+      "bytes": 18995,
+      "sha256": "c43e468d882517a28c4f3bb29ae30b9eb3b7bb579f22832b8671809c497ea424",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/body_grips_surface.py",
+      "bytes": 14696,
+      "sha256": "36c535a48644bc66ac63b65ab8c7dc29d97d3390f7e3e125570c1fbb975159a1",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/body_support_candidate.py",
+      "bytes": 8176,
+      "sha256": "b575e3e8fb9e22b1c9799f09b703fbcee63d94f7fcdfa11dea33cd857089d14b",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/build.py",
+      "bytes": 27211,
+      "sha256": "8362bf4e5073e428a03f403025c3d2d0e9e7e07ec23071cee631955697fd156e",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/finalize.py",
+      "bytes": 6885,
+      "sha256": "c6978c8c2e2112d65f9136ba69e18e9b683509baff1b0920ed43a1e48b202d20",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/hand_r3.py",
+      "bytes": 8153,
+      "sha256": "45a63bcd54af4d5b2769c0d74c54c7f66f1dc6a071bd6b8e22607dfbfbe4c45a",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/hand_r3_audit.py",
+      "bytes": 6492,
+      "sha256": "633fcf465ac65028099b87fb68327373a3d3844f2385a7ef69cc76e22f0e4d8f",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/hand_r4.py",
+      "bytes": 10642,
+      "sha256": "fc08aeeedd5bf7fa9ac7ababb58ebb231415ff5ea06d35db39d69b895011162e",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/hand_r4_audit.py",
+      "bytes": 7002,
+      "sha256": "f261fc251c9063e10f2eaf02a4ddaa4d990f45c220113c862e17a8b08177cd49",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/joint_orientation_fix.py",
+      "bytes": 6462,
+      "sha256": "1ec19b9c4a6555ae03b58fd53d96bce8e1f9d5b1f3bdd250eeb3bcd3c70d0bda",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/polish.py",
+      "bytes": 8529,
+      "sha256": "60a95c548c166aed7de6141f278c41f9c1d28a6c7340dfb9522548f05c9dc48d",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/scene_qa.py",
+      "bytes": 7687,
+      "sha256": "062fd0126dfd3bd8570f0ae3a7a7b1572093859e1139f3daa4cf0744b89bb303",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "scripts/sleeve.py",
+      "bytes": 4990,
+      "sha256": "7e10d2b4c2cde088b96afa276bad3a7703870ccb56633ccc215d8515fabc8e02",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "source-rebuild-retention.json",
+      "bytes": 2137,
+      "sha256": "5f6f3086b9c49b789832ca660d69b04f76d6ab3ead7c91c8f9f540d4b39bcce0",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "support-contact/actual-support.json",
+      "bytes": 1768344,
+      "sha256": "e537634ad81a80538c20e37b7448771ea49c6b31b2c46d2b07580953ff6033dd",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "support-contact/intersections.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "support-contact/summary.json",
+      "bytes": 9171,
+      "sha256": "0fe23444fbe998cc3b3e8d8a3dc67b784ef16555ab77097825b89fed9502dffa",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "svg/dont-placard.svg",
+      "bytes": 1899,
+      "sha256": "1cd8a94df9e6edddf0b2553a5d9f294ec23d8dc90957ad1fcdac442518b794e2",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "svg/station-name.svg",
+      "bytes": 2208,
+      "sha256": "b6cedb153e4a97fc6471edbc93e051a029c310de2ef5e4161f08c06dde439bb1",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "VALIDATE.md",
+      "bytes": 1462,
+      "sha256": "58c8bb3c51cb3252e449446558b9a9e68942389c79a4ca6fa2352115db8ebae1",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "validation-tools/actual_grasp_controls.py",
+      "bytes": 2518,
+      "sha256": "d356c5ccfcbf5f7ae34e7ec6f565279132ae84c86f31d363e159b669e5c2d04b",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "validation-tools/body_actual_glass_audit.py",
+      "bytes": 2888,
+      "sha256": "1bc463475c75e684eeed94e972b3018b583adef1dde6b11ed661de08e47ccdcd",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "validation-tools/body_actual_joint_audit.py",
+      "bytes": 7720,
+      "sha256": "0c53626f3d9af28059db67a508a607d727408b2fdfaaf6090efb248910d86f9a",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "validation-tools/body_complete_contacts.py",
+      "bytes": 10838,
+      "sha256": "b782ba33400065f5293a81e386aeacf5466977ead0604a51e7dd19c31e1c94bc",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "validation-tools/body_contact_controls_v2.py",
+      "bytes": 2953,
+      "sha256": "dae2ec9719e9d2cafce92ab3d2c582c75edd5cc6fd0178213aea65998a6139d9",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "validation-tools/body_contact_instrument.py",
+      "bytes": 10103,
+      "sha256": "5b228ba509c6b92520ed920f7c7949f23dbbc577ee0604d0f1ec301387a76c75",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "validation-tools/body_support_audit.py",
+      "bytes": 4782,
+      "sha256": "e36cfe317d87d4fe8f5289879805424c3303c6da9f0453d1b9fd0b192fafeee5",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "validation-tools/final_v9_diagnostic_views.py",
+      "bytes": 3843,
+      "sha256": "318d805d8ea53afe30d52708f73842580893f6a5ba87bd0abd2c1b2500ea3e6a",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "validation-tools/sheet_contact_controls.py",
+      "bytes": 1690,
+      "sha256": "83ef6273dd71d2da67d301269ec8cc16bdc29f7f0ff1733f7ee98c2698776a3f",
+      "role": "source_input",
+      "publication": "relative artifact; inspect contents before public export"
+    },
+    {
+      "path": "validation-tools-manifest.json",
+      "bytes": 1347,
+      "sha256": "564d63530c9592b201d85e24854b9bbbb5296bce360d7a085f11b87b8d19e06d",
+      "role": "validation_or_review_output",
+      "publication": "relative artifact; inspect contents before public export"
+    }
+  ]
+}

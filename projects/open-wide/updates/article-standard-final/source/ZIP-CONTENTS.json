@@ -1,0 +1,564 @@
+{
+  "native_sha256": "e59e2e0c4b8ac71773eb1d396203416db7e9c2bc760954f3e328fca6bdf40fef",
+  "files": [
+    {
+      "path": "01-the-inconvenience.png",
+      "bytes": 770377,
+      "sha256": "42e2a62654db3a7ebdb6e3c963ff4145a5d10b435a520db04160053a10074cd2",
+      "crc32": "001e3a6e"
+    },
+    {
+      "path": "02-the-heave.png",
+      "bytes": 764237,
+      "sha256": "47271b8843902305336681cec74a74ea8a740c6c8bba7bb2f7f5ce62c20e5ca0",
+      "crc32": "9f4699cf"
+    },
+    {
+      "path": "03-the-next-patient.png",
+      "bytes": 769148,
+      "sha256": "3fb4f49490e6d11444e6409e0504ec584760a3557ae5ac69297264cb03b9a91a",
+      "crc32": "d50d9c26"
+    },
+    {
+      "path": "CURRENT_REVIEW.json",
+      "bytes": 6298,
+      "sha256": "f4c2981f9511ead43cf9e36a69fae25428ad7ee354723a8f4271403b258ffb33",
+      "crc32": "a0a14969"
+    },
+    {
+      "path": "FAMILY_RECONCILIATION.json",
+      "bytes": 21453,
+      "sha256": "3da1e5e7aac0c4401f97cdc1a6834228265297a23102cff38a015d99f4c1d797",
+      "crc32": "22788558"
+    },
+    {
+      "path": "FINAL-CHANGELOG.md",
+      "bytes": 4788,
+      "sha256": "0087fdca995769fa28fdee12fd3ec902986839ad7d5041400793af80f26e559e",
+      "crc32": "7ee68c11"
+    },
+    {
+      "path": "FINAL_RESULTS.json",
+      "bytes": 4001,
+      "sha256": "0bf3ae4805f33c85e7ce569c711bf995be8e3477a0b695061f324bcaed001061",
+      "crc32": "bdbc4ef4"
+    },
+    {
+      "path": "Open Wide, Your Majesty.blend",
+      "bytes": 4197299,
+      "sha256": "e59e2e0c4b8ac71773eb1d396203416db7e9c2bc760954f3e328fca6bdf40fef",
+      "crc32": "2645c492"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2381,
+      "sha256": "4215083f1843c55c9463ada56fef46ce5aea1e318389a75d7d469186cd098f59",
+      "crc32": "91bf2d8a"
+    },
+    {
+      "path": "REFERENCES-AND-RIGHTS.md",
+      "bytes": 1976,
+      "sha256": "d5ef37b884ad5faf78602601319df8db19cead25bbe52fb63f4271e4d6b8bec8",
+      "crc32": "217e01e3"
+    },
+    {
+      "path": "RENDER_READY.json",
+      "bytes": 898,
+      "sha256": "1757d8cc1141e4d3fe1dd5af4f18c61b4bffb9b6aa41249e400db693c06e1da7",
+      "crc32": "8a79407d"
+    },
+    {
+      "path": "SOURCE-ORIGIN-BINDING.json",
+      "bytes": 26223,
+      "sha256": "cfc8fce5f938a89df169ffa43802738fda927e08e6c512749fd1dfa806be40c8",
+      "crc32": "cbe6e2ed"
+    },
+    {
+      "path": "SOURCE_NATIVE_INVENTORY.json",
+      "bytes": 247930,
+      "sha256": "26258505e24d1bd5e04b98d321af45d0c5811ddf2dae58a19696835be61bc5d3",
+      "crc32": "34b32b99"
+    },
+    {
+      "path": "art/01-the-inconvenience.png",
+      "bytes": 106074,
+      "sha256": "96fc72b56a2c1d62208717af37126d11a60e8cb0956888725d6c4ec9b2f18fbe",
+      "crc32": "655d0b71"
+    },
+    {
+      "path": "art/01-the-inconvenience.svg",
+      "bytes": 77361,
+      "sha256": "2a8a50fec6787212b320dc3b2936efd3ada99a68596fe1386404410382737513",
+      "crc32": "5bc2eb69"
+    },
+    {
+      "path": "art/02-the-heave.png",
+      "bytes": 104828,
+      "sha256": "00ba65d141e3b94f7a2f570b0918a5f533afd3965b5a2490a5712d0b1378a4d0",
+      "crc32": "10c1c2a2"
+    },
+    {
+      "path": "art/02-the-heave.svg",
+      "bytes": 77575,
+      "sha256": "d93099966a6252baa4dd82f2bd5273c5d50a2f185a5d9f280fc3974fd290ee99",
+      "crc32": "0798f73b"
+    },
+    {
+      "path": "art/03-the-next-patient.png",
+      "bytes": 107731,
+      "sha256": "d96849eda3433a14083cd5ffd697dc69748924529f0791fd8ee77fc26d715bfa",
+      "crc32": "91c7606e"
+    },
+    {
+      "path": "art/03-the-next-patient.svg",
+      "bytes": 91087,
+      "sha256": "a210f5a4971b9d87146a33c8f0a79c2c6a33725bc3070b8c0afce33b4375551f",
+      "crc32": "0bded1ad"
+    },
+    {
+      "path": "art/master.json",
+      "bytes": 1307495,
+      "sha256": "d1c3673231194adec91f17a914baf75b2a17e8887bb197a9fc016a7c61cee1a6",
+      "crc32": "b5fdd0c7"
+    },
+    {
+      "path": "audio/armor.json",
+      "bytes": 483,
+      "sha256": "6d5a2e3e66060ce7639beac90d5fb7ad41e51024da629bc5d802d7a6c4c95add",
+      "crc32": "5eedffd0"
+    },
+    {
+      "path": "audio/armor.mp3",
+      "bytes": 26792,
+      "sha256": "41cae1ef50588401b6eab1018927c4183d602ecea264d8d67870b7b205ca22fd",
+      "crc32": "bd2971b7"
+    },
+    {
+      "path": "audio/cues.json",
+      "bytes": 949,
+      "sha256": "1ff5571d5a325c216f08c809c704e803c0ed4a16b583c3813d1abf9dd3e3c1e6",
+      "crc32": "c39567f8"
+    },
+    {
+      "path": "audio/heave.json",
+      "bytes": 517,
+      "sha256": "be8e34bf95a7f0ea7923e21fd9d1feef92ee7feb24332e06e30920b1c25d2c3d",
+      "crc32": "e331eaac"
+    },
+    {
+      "path": "audio/heave.mp3",
+      "bytes": 48944,
+      "sha256": "473d1307166418d83191b02f98a4a66f645ce2c8d1fab650662e82859d4c2c68",
+      "crc32": "b38f2afb"
+    },
+    {
+      "path": "audio/mix-measurements.json",
+      "bytes": 227,
+      "sha256": "30176568fa753a73389f529829f01adad3de210586525339a7d88de5d865338c",
+      "crc32": "0d97cd78"
+    },
+    {
+      "path": "audio/mix.wav",
+      "bytes": 3072044,
+      "sha256": "7949a8410a52baaa313f93cea1870fd9c423d17a4b3a84eadcaec036668dcf65",
+      "crc32": "f71f45cb"
+    },
+    {
+      "path": "audio/put-down.json",
+      "bytes": 442,
+      "sha256": "31b51b97411e33100b8ea2271276d29cdbd3178716042dd29e5faa6a0292ff4d",
+      "crc32": "d587eea7"
+    },
+    {
+      "path": "audio/put-down.mp3",
+      "bytes": 13835,
+      "sha256": "865433e3f457634dd29d91cd519bb6a49086fe7315fd6cb9555484fa1950def7",
+      "crc32": "3d5ec480"
+    },
+    {
+      "path": "audio/score.json",
+      "bytes": 710,
+      "sha256": "3a9662e7ad6a17e0b5b4d08e28a1afa8cd027192759bfcfd3e4685583cf6b2d9",
+      "crc32": "4f3ae34c"
+    },
+    {
+      "path": "audio/score.mp3",
+      "bytes": 384812,
+      "sha256": "d837d6c50458ba0e4e3e05f7ca722628674c93675d8606bf6e729fc456dd9d10",
+      "crc32": "d95b5a8f"
+    },
+    {
+      "path": "audio/sigh.json",
+      "bytes": 466,
+      "sha256": "98eed91be764c5d02ccb1533efb8c4350f2a807f923ce6614942b888ab5b3b43",
+      "crc32": "1679d10a"
+    },
+    {
+      "path": "audio/sigh.mp3",
+      "bytes": 29300,
+      "sha256": "39ecc9768df7e538dde7fa92bc6bfcbe1eef48130edcea8688e5c8b77ebf5297",
+      "crc32": "17271d2d"
+    },
+    {
+      "path": "audio/steel.json",
+      "bytes": 425,
+      "sha256": "4fd372f9b04307fbaba722da57b283854ea7d11881b5a089f45dc6dee9199b0b",
+      "crc32": "b2df08f7"
+    },
+    {
+      "path": "audio/steel.mp3",
+      "bytes": 23030,
+      "sha256": "00f949d9549f65303b77ff17b2c5c3ec89571dbf649c5e02fec8591255785ee9",
+      "crc32": "96eea153"
+    },
+    {
+      "path": "audio/steps.json",
+      "bytes": 440,
+      "sha256": "9792633d664ee467e8b8ba5aea0386c7529c796acf802722ce65ffcc6425faf3",
+      "crc32": "1e756fb0"
+    },
+    {
+      "path": "audio/steps.mp3",
+      "bytes": 33061,
+      "sha256": "1f5d1049cf2afa050dc33bf45e42f6ea1b646766720a581112503b8f8efe0320",
+      "crc32": "f08c892a"
+    },
+    {
+      "path": "author.py",
+      "bytes": 22954,
+      "sha256": "0f301a4e5f865fc6692c3cb284cb034dc8e7411ec618285506dd06c32929efb7",
+      "crc32": "ad2bef5e"
+    },
+    {
+      "path": "build.py",
+      "bytes": 5601,
+      "sha256": "0fd244f9edac664ee89d6f6c4c6da2a7471fa8a8abcfa7413824a0ca33477986",
+      "crc32": "17ba5bd4"
+    },
+    {
+      "path": "check_editable.py",
+      "bytes": 2557,
+      "sha256": "d6cc8d45f35c73bd53c1f3b90d3851ef904f13ff9fdc11986249026c6aaf835a",
+      "crc32": "c6ba77c9"
+    },
+    {
+      "path": "checks/joint-orientation/after-landmarks.json",
+      "bytes": 8584,
+      "sha256": "84a6cd7ea918350f62ed257dcae8e60a036bfdb6476a8353f8f1be190fa6a4fa",
+      "crc32": "eefe645e"
+    },
+    {
+      "path": "checks/joint-orientation/after-metrics.csv",
+      "bytes": 276902,
+      "sha256": "21bfb5f2854b1f6a3ca28676bc93d0540ba046c98c3295b3f2a3666555bba5e8",
+      "crc32": "3baa4a32"
+    },
+    {
+      "path": "checks/joint-orientation/after-metrics.json",
+      "bytes": 30172,
+      "sha256": "b5580c4cbc5ed2af73d45e70abf49ce9b149b7b2f2c8b5665ca8a582618f43b9",
+      "crc32": "20dd66c5"
+    },
+    {
+      "path": "checks/joint-orientation/after/renders/knight-001-front-clay.png",
+      "bytes": 445679,
+      "sha256": "0088a72f7a63598dd4c7b4fa99c146371cb16c19049f287c16823be8c9f7015b",
+      "crc32": "020ed247"
+    },
+    {
+      "path": "checks/joint-orientation/after/renders/knight-139-front-clay.png",
+      "bytes": 449876,
+      "sha256": "b6fc9aca0dfeaa3ea902be3b21041e750d83e22c53db1ab44e5242645eb1ec0c",
+      "crc32": "5cee807b"
+    },
+    {
+      "path": "checks/joint-orientation/after/renders/knight-181-front-clay.png",
+      "bytes": 452285,
+      "sha256": "f9554e888af8d15aae9ea84f5dc5fa550bfe0abab0eeda2afc1e24983949dd77",
+      "crc32": "f2166e1e"
+    },
+    {
+      "path": "checks/joint-orientation/after/renders/knight-181-rear-clay.png",
+      "bytes": 442707,
+      "sha256": "4111c25b7b561f812cc147874ef978ffa7a34c34dbcbc86688853993dffba1ee",
+      "crc32": "dbed9831"
+    },
+    {
+      "path": "checks/joint-orientation/after/renders/knight-181-side-clay.png",
+      "bytes": 309880,
+      "sha256": "4b793e545c21f9f59acf8e22e6e37fe3984d04efd571185fbfc176c885b3c573",
+      "crc32": "53f2fbae"
+    },
+    {
+      "path": "diagnostics/blue-365-angle0-neutral.png",
+      "bytes": 525381,
+      "sha256": "6ab21c52325c25aa59526744f0cd90d664bd05a3dcb0539248fa9aa748b5ab33",
+      "crc32": "b2b8578d"
+    },
+    {
+      "path": "diagnostics/blue-365-angle2-neutral.png",
+      "bytes": 523950,
+      "sha256": "2ba0d361974e3bdc1fa3993bd34801689a515d73271ea2aeb456e317f2ad7803",
+      "crc32": "d23cba31"
+    },
+    {
+      "path": "diagnostics/breath-278-angle0-neutral.png",
+      "bytes": 337639,
+      "sha256": "5d3fbc0f74e22505517c61e9ee18f58add0b2eaa8bb17ed612df5b7b454dc03d",
+      "crc32": "77aee6c4"
+    },
+    {
+      "path": "diagnostics/gate-and-ground-64-angle0-neutral.png",
+      "bytes": 658504,
+      "sha256": "9048c57d717b2092649ce2dbf2fcd40dfe04443efb1a2dfe9dac48d8d61935ba",
+      "crc32": "b46655d1"
+    },
+    {
+      "path": "diagnostics/grips-and-brace-181-angle0-neutral.png",
+      "bytes": 530627,
+      "sha256": "e8b75bfbeceba2c17706d643c870c470ea53c22ea18d4f65da42fd2730c1b575",
+      "crc32": "50ef58ee"
+    },
+    {
+      "path": "diagnostics/knight-181-angle0-neutral.png",
+      "bytes": 450317,
+      "sha256": "18fc14b4db4f80c151b3059232d91f97df6cff0b43fcc0c9d8c543a22785a3aa",
+      "crc32": "2f14df9f"
+    },
+    {
+      "path": "diagnostics/knight-181-angle2-neutral.png",
+      "bytes": 448269,
+      "sha256": "4c61e949418e9fd611498545dea2ad3dd1d805d6caa67f4369535bf3480f5d56",
+      "crc32": "f9d8d561"
+    },
+    {
+      "path": "diagnostics/knight-final-365-angle0-neutral.png",
+      "bytes": 461508,
+      "sha256": "88490029aeb729fa01ae8d83d48f5faaa6ef4ff623ffc793eea21ca74f9fc4ab",
+      "crc32": "8187a4eb"
+    },
+    {
+      "path": "diagnostics/red-181-angle0-neutral.png",
+      "bytes": 511205,
+      "sha256": "b3749631b1f7b9665dd169f58854c280ccea2a810f1a973668aa7c7b6662a9e5",
+      "crc32": "4a33f9bc"
+    },
+    {
+      "path": "diagnostics/red-181-angle2-neutral.png",
+      "bytes": 510651,
+      "sha256": "4872b07f02623058b384c0d61fe222a0838348da30b9fbdab8b952f124f42d36",
+      "crc32": "0625b4d6"
+    },
+    {
+      "path": "diagnostics/retained-failure-249.75.png",
+      "bytes": 769174,
+      "sha256": "13d5bf45adc2b518531f0ad7db2f7acd7a370369e6d422d358953423272ad3cf",
+      "crc32": "50ff42b7"
+    },
+    {
+      "path": "diagnostics/story-133.png",
+      "bytes": 762844,
+      "sha256": "7525a63e32735f84be09f04f96f918739e1472222be211917bb84a46496b4581",
+      "crc32": "63f671c2"
+    },
+    {
+      "path": "diagnostics/story-151.png",
+      "bytes": 764389,
+      "sha256": "e1abef50419c742f3a9b00e4024eeaf5015567befa7e7f16035cd03360177d8c",
+      "crc32": "579055db"
+    },
+    {
+      "path": "diagnostics/story-169.png",
+      "bytes": 762815,
+      "sha256": "ee442f3c2f52bc35a3cf1e94d999a1b7cddd22472f064aace280ce7a3224a796",
+      "crc32": "98b8c2c4"
+    },
+    {
+      "path": "diagnostics/story-212.png",
+      "bytes": 770104,
+      "sha256": "2eb2002ad6510f6b803b3bd35f8c1e66ce741abe59624a54bc13730d291643a6",
+      "crc32": "bafde012"
+    },
+    {
+      "path": "diagnostics/story-220.png",
+      "bytes": 770206,
+      "sha256": "961496f4a17588b7a63dae9c416c51dee5cf6f50c40277adc230aa678e9a0eeb",
+      "crc32": "c0e55674"
+    },
+    {
+      "path": "diagnostics/story-278.png",
+      "bytes": 764656,
+      "sha256": "2e12ef2fbaba859deab9648aec0615e1476295c173ec7865ab8f4cc3bffe60c1",
+      "crc32": "5485982d"
+    },
+    {
+      "path": "diagnostics/sword-and-scabbard-64-angle0-neutral.png",
+      "bytes": 401146,
+      "sha256": "467536d3f94730ea92a39f3138d6db4a91c5fb53a743b167dd325b65fb7f4443",
+      "crc32": "6b56b1f5"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 563,
+      "sha256": "4ab2a73584a683be42a5b31e332908a899e31d37e436118cb5efb9dfab42e61a",
+      "crc32": "e4e415d4"
+    },
+    {
+      "path": "finish.py",
+      "bytes": 1895,
+      "sha256": "839d046ebd2a0b59e14204e9e405afa4b78570176e7f25432273ebbd038a7775",
+      "crc32": "604ee946"
+    },
+    {
+      "path": "helpers/check_svg_budget.py",
+      "bytes": 2504,
+      "sha256": "6d19088f78e55c0336591a9941ad442bb57a9fd2ab4ae0ed259a6b42a76bbf16",
+      "crc32": "13c49af1"
+    },
+    {
+      "path": "joint_orientation_fix.py",
+      "bytes": 1303,
+      "sha256": "20f4d99ebf43a7c1dc1e658c4899848de6b6f923a0cfb7b38a8983b374218c78",
+      "crc32": "3a9e69bd"
+    },
+    {
+      "path": "motion.py",
+      "bytes": 8929,
+      "sha256": "ce4d85f6494713e77114e994ceb3a4effb81de9516edcb6d89fafe9281495a76",
+      "crc32": "7a3e44ef"
+    },
+    {
+      "path": "pack_scene.py",
+      "bytes": 2098,
+      "sha256": "00240c8fad578a8f2dc703a4161caf9cc60bcf422f63c7af94fe899ce6e0aad8",
+      "crc32": "70af6c5f"
+    },
+    {
+      "path": "physical_tests.py",
+      "bytes": 2270,
+      "sha256": "5089c8834bc8a534d18e17b59c39d3b3d4b1118b33d9c654255dc92628479e25",
+      "crc32": "36768ad2"
+    },
+    {
+      "path": "portable_check.py",
+      "bytes": 1073,
+      "sha256": "45a7784b122bfae80be554d5647b2c93912beb0e76674d6fcd728d6f8aa1ce92",
+      "crc32": "aed35ae2"
+    },
+    {
+      "path": "qa/editability.json",
+      "bytes": 1083,
+      "sha256": "13b60ef3f649a5c5f1197333b44e9ed150b3be9e75d95916a27df652600edfee",
+      "crc32": "1ea1be53"
+    },
+    {
+      "path": "qa/final-native-controls.json",
+      "bytes": 576803,
+      "sha256": "e523d3ed31dcbf7387c912d9df650a70b6656f46629c380b2d2912f4b2b7f31b",
+      "crc32": "afa4e048"
+    },
+    {
+      "path": "qa/packed-scene.json",
+      "bytes": 276,
+      "sha256": "8211a7932750905c04f3af38e7453cba1b8844644c981be55e6ec3fe58d5b77d",
+      "crc32": "10961e61"
+    },
+    {
+      "path": "qa/physical-tests.json",
+      "bytes": 1251,
+      "sha256": "c6283488ca658552dbc505433d77587de46867300febb43f2919f705143a6db2",
+      "crc32": "7c942690"
+    },
+    {
+      "path": "qa/portable-render.png",
+      "bytes": 764244,
+      "sha256": "3ea5355857c11a1b5e7c4c50e549778b17764ea8c83c461ad19c70e50160e339",
+      "crc32": "d986e63a"
+    },
+    {
+      "path": "qa/portable-scene.json",
+      "bytes": 314,
+      "sha256": "247ba24823dae7db0c3e8816ee95062a5e755ce0c4ae7c8feb69344f37411f1b",
+      "crc32": "8f68b95d"
+    },
+    {
+      "path": "qa/representative-edit.png",
+      "bytes": 217026,
+      "sha256": "406cb499f55ebc1605b0546c56f2757c6822e83fc8ff50b9e99e46b76d316018",
+      "crc32": "9075845b"
+    },
+    {
+      "path": "qa/svg-validation.json",
+      "bytes": 1627,
+      "sha256": "86edb3b8bbdb4dd10e7b0fc1a17c4dff6445402e8d358411ee9dd265aed1f21b",
+      "crc32": "1665fd3c"
+    },
+    {
+      "path": "qa/temporal-wrap-witness.json",
+      "bytes": 3749,
+      "sha256": "1a051c3a9d0ad66a22cafe6d3359e038dec1a05245a1b5d7c50059d69a4c13e6",
+      "crc32": "6c440746"
+    },
+    {
+      "path": "qa_video.py",
+      "bytes": 5284,
+      "sha256": "874dab017028b6d7545b82959b9e5ebfde5a2191242b1a8f7e7aeb4a5214ec8f",
+      "crc32": "82b020aa"
+    },
+    {
+      "path": "render.py",
+      "bytes": 698,
+      "sha256": "fc2e20a5819010427abd5269255b6d4c5773fff1d720f64900a7e138912aa776",
+      "crc32": "dbbb6c5c"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 2664,
+      "sha256": "cc31c3cecf67e6d2452848ef5f7a21fe1da3b12dcd36287552d88693b41bda4f",
+      "crc32": "9da7f3a3"
+    },
+    {
+      "path": "validate_svg.py",
+      "bytes": 2054,
+      "sha256": "f60aabb5acc7615f41b7ffd7369824c6d464794279c800797a5c3a3c441735ed",
+      "crc32": "7268c7a7"
+    },
+    {
+      "path": "validation-tools/final_acceptance_checks.py",
+      "bytes": 3437,
+      "sha256": "17f9a9b68cd30969236bea385e635f01a7e694460f1556f4dc7607a11cc5bc84",
+      "crc32": "311b7e94"
+    },
+    {
+      "path": "validation-tools/final_diagnostics.py",
+      "bytes": 3864,
+      "sha256": "3127933797c9f0890a41020cf0d44b9a6f984c10d9dc880cbdceb7ef076daefa",
+      "crc32": "31e6700c"
+    },
+    {
+      "path": "validation-tools/joint_orientation_audit.py",
+      "bytes": 7085,
+      "sha256": "c40b5f9f1ab4f6e2a58e223e6e3d291011c4ca307be1cf29947573b45d14b58a",
+      "crc32": "ca76df77"
+    },
+    {
+      "path": "validation-tools/joint_orientation_render.py",
+      "bytes": 3083,
+      "sha256": "dc995a9d28f935a585337d8c06cabe0878457de67d17d249b07b512bc32c3cac",
+      "crc32": "4d55a3e4"
+    },
+    {
+      "path": "validation-tools/source_native_receipt.py",
+      "bytes": 1772,
+      "sha256": "74dff91b5de5f4205e6164689f063d61a1ffb241b57c4e69f41f9f4e4c1c539b",
+      "crc32": "f4b7e66b"
+    },
+    {
+      "path": "validation-tools/temporal_wrap_witness.py",
+      "bytes": 1794,
+      "sha256": "68d9afb225e635bb51e8d9514462097d148213eacffd377424ead925374f2768",
+      "crc32": "668a6aa0"
+    }
+  ],
+  "self_excluded": true
+}

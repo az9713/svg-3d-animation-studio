@@ -1,0 +1,46 @@
+{
+  "samples": [
+    {
+      "frame": 255,
+      "lowest_evaluated_hem_z_m": 0.10199996829032898,
+      "fixed_deck_top_z_m": 0
+    },
+    {
+      "frame": 256,
+      "lowest_evaluated_hem_z_m": 0.10199996829032898,
+      "fixed_deck_top_z_m": 0
+    },
+    {
+      "frame": 257,
+      "lowest_evaluated_hem_z_m": 0.10199996829032898,
+      "fixed_deck_top_z_m": 0
+    },
+    {
+      "frame": 258,
+      "lowest_evaluated_hem_z_m": 0.10199996829032898,
+      "fixed_deck_top_z_m": 0
+    },
+    {
+      "frame": 259,
+      "lowest_evaluated_hem_z_m": 0.10199996829032898,
+      "fixed_deck_top_z_m": 0
+    },
+    {
+      "frame": 260,
+      "lowest_evaluated_hem_z_m": 0.10199996829032898,
+      "fixed_deck_top_z_m": 0
+    },
+    {
+      "frame": 261,
+      "lowest_evaluated_hem_z_m": 0.10199996829032898,
+      "fixed_deck_top_z_m": 0
+    },
+    {
+      "frame": 262,
+      "lowest_evaluated_hem_z_m": 0.10199996829032898,
+      "fixed_deck_top_z_m": 0
+    }
+  ],
+  "minimum_deck_clearance_m": 0.10199996829032898,
+  "passed": true
+}

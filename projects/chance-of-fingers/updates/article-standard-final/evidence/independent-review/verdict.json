@@ -1,0 +1,477 @@
+{
+  "review": "Fresh independent whole-film review",
+  "date": "2026-11-29T20:17:12.535454-08:00",
+  "artifact_identity": {
+    "mp4_sha256": "ded1a1514a7dc927c334efa442cf733e41f64fee756ecdc5caab28360e74c274",
+    "native_sha256": "eebc674ca9de3b6ec3ddb744fb8e4a216f69490d823faf9214039517d3926b9e",
+    "manifest_sha256": "7e298446f8294f277b7da25711b994a0c924563e9848f0c3d115956e915a8adc"
+  },
+  "unaided_story": {
+    "record": "evidence/unaided-story.md",
+    "recorded_before_references": true,
+    "inference": "Tiny inhabitant objects to a giant hand disturbing their snow-globe world.",
+    "ambiguities": [
+      "Early gesture/umbrella motivation not fully clear.",
+      "Hand age not unambiguously visible.",
+      "Initial atlas sitting impression refined at full size: stands before chair, later bends."
+    ]
+  },
+  "axes": [
+    {
+      "axis": "Identity",
+      "score": 4,
+      "evidence": "Specific coherent miniature-weather comedy: teal/ochre inhabitant, sun, umbrella, striped chair, station and refusal payoff.",
+      "movie_evidence": [
+        {
+          "frames": [
+            1,
+            12,
+            25,
+            27
+          ],
+          "time_s": "0.000-1.083",
+          "observation": "Coordinated weather-station world and protagonist."
+        },
+        {
+          "frames": [
+            276,
+            289,
+            313,
+            361,
+            384
+          ],
+          "time_s": "11.458-15.958",
+          "observation": "Refusal and umbrella reset complete the motif."
+        }
+      ],
+      "reference_evidence": [
+        {
+          "file": "pelican.webp",
+          "region": "RIGHT entire bird/bicycle/plinth",
+          "observation": "Similarly memorable collectible conceit consistently embodied in specific shapes."
+        },
+        {
+          "file": "woodland.webp",
+          "region": "RIGHT entire habitat/pool",
+          "observation": "Coherent miniature world rather than unrelated decoration."
+        }
+      ],
+      "reason_higher_score_not_awarded": "More story alone does not establish identity craft exceeding the strongest pelican; familiar round-eyed toy/cottage vocabulary supports comparable 4."
+    },
+    {
+      "axis": "Form",
+      "score": 3,
+      "evidence": "Globe/base and miniature silhouettes read, but delivered giant hand has a broad smooth slab-like palm, large rounded upper digit-root collar and uniform tubular fingers. This is an actual visible-film judgment, not a family-minimum transfer.",
+      "movie_evidence": [
+        {
+          "frames": [
+            1,
+            42,
+            71,
+            88
+          ],
+          "time_s": "0.000-3.625",
+          "observation": "Readable miniature, canopy and chair/station shapes."
+        },
+        {
+          "frames": [
+            121,
+            145,
+            169,
+            193,
+            217,
+            289
+          ],
+          "time_s": "5.000-12.000",
+          "observation": "Large exposed palm/root transition and relatively uniform digits are conspicuous.",
+          "crop": "evidence/movie-f145-hand-detail.png"
+        }
+      ],
+      "reference_evidence": [
+        {
+          "file": "pelican.webp",
+          "region": "RIGHT neck/feather layers, articulated legs, bicycle fittings/pedal contacts",
+          "observation": "More mutually explanatory primary contour, secondary articulation and fine joins."
+        }
+      ],
+      "reason_higher_score_not_awarded": "The large hand visible in the delivered movie remains below that strongest sculpture craft. Stylization is accepted; no photorealism requirement or hidden anatomical failure is inferred."
+    },
+    {
+      "axis": "Composition",
+      "score": 4,
+      "evidence": "Globe/base, dark stage, right-side hand entrance and refusal placard are clearly staged at 1280x720.",
+      "movie_evidence": [
+        {
+          "frames": [
+            1,
+            121,
+            145,
+            289,
+            313,
+            384
+          ],
+          "time_s": "0.000,5.000,6.000,12.000,13.000,15.958",
+          "observation": "Full globe retained; entrance uses negative space; sign payoff readable."
+        },
+        {
+          "frames": [
+            189,
+            192,
+            193,
+            195
+          ],
+          "time_s": "7.833-8.083",
+          "observation": "Sun disc overlaps facial/eye region, briefly weakening expression reading; not proof of a 3D collision.",
+          "crop": "evidence/movie-f192-face-prop-detail.png"
+        }
+      ],
+      "reference_evidence": [
+        {
+          "file": "museum-gallery.webp",
+          "region": "RIGHT central suspended object and repeated arch depth",
+          "observation": "Strong focal hierarchy and context."
+        },
+        {
+          "file": "woodland.webp",
+          "region": "RIGHT dark pool opening among stump/ferns",
+          "observation": "Dense detail organized around quiet focal space."
+        }
+      ],
+      "reason_higher_score_not_awarded": "Matches clear hierarchy; secondary face/prop/chair separations and spatial orchestration do not exceed references."
+    },
+    {
+      "axis": "Surface and light",
+      "score": 4,
+      "evidence": "Transparent curved glass, rim/reflection, brass seat, wood base, warm windows and painted clothing/skin are differentiated.",
+      "movie_evidence": [
+        {
+          "frames": [
+            1,
+            12,
+            145,
+            169,
+            217,
+            289,
+            384
+          ],
+          "time_s": "0.000-15.958 selected full-size keys",
+          "observation": "Changing reflected hand, broad dome highlight and warm miniature preserve tangible container and readable payoff."
+        }
+      ],
+      "reference_evidence": [
+        {
+          "file": "woodland.webp",
+          "region": "RIGHT stump fibers, moss crevices, wet rock and fern scales",
+          "observation": "Strongest local material differentiation."
+        },
+        {
+          "file": "pelican.webp",
+          "region": "RIGHT carved bill/feathers, enamel bicycle, metal fittings, wooden plinth",
+          "observation": "Material-specific articulation."
+        },
+        {
+          "file": "museum-gallery.webp",
+          "region": "RIGHT warm sunlight and floor reflection",
+          "observation": "Light reinforces depth/material response."
+        }
+      ],
+      "reason_higher_score_not_awarded": "Uniform snow strips and broadly smooth cloth/skin lack the strongest references local material articulation. Diagnostic opaque gray/shell-hidden overrides are excluded from production material scoring."
+    },
+    {
+      "axis": "Choreography",
+      "score": 4,
+      "evidence": "Ordered event: small gesture/umbrella close and lower, giant approach/grasp/lift/rock, snow redistribution, release, return, refusal, withdrawal and canopy reset.",
+      "movie_evidence": [
+        {
+          "frames": "24-71 every frame",
+          "time_s": "0.958-2.917",
+          "observation": "Dense delivered-pixel crops show gesture and folding/lowering progression."
+        },
+        {
+          "frames": "113-236 every decoded frame",
+          "time_s": "4.667-9.792",
+          "observation": "Approach, contact-shaped grasp, lift/rock and snow redistribution."
+        },
+        {
+          "frames": "237-384 every decoded frame",
+          "time_s": "9.833-15.958",
+          "observation": "Release, return, placard upright, retreat, reopening."
+        }
+      ],
+      "reference_evidence": [
+        {
+          "file": "storm-to-sunrise-v2.webp",
+          "frames": "indices 0-149 all inspected",
+          "time_s": "0.000-15.000 total",
+          "observation": "Coordinated boat/waves/weather/light cycle; storm ~3-8s, return ~9-11s. Rectangular sky patches visible by ~2s and conspicuous ~10.7-14.9s."
+        },
+        {
+          "file": "volcano-wide-v2.webp",
+          "frames": "indices 0-150 all inspected",
+          "time_s": "0.000-6.291 total",
+          "observation": "Emission ~0.8-1s, fiery plume ~1-2.5s, cooling smoke ~2.7-3.5s, quiet aftermath. Full case/base retained."
+        }
+      ],
+      "reason_higher_score_not_awarded": "More narrative stages do not prove stronger timing craft. Early gesture purpose remains ambiguous, rocking reaction restrained and holds substantial. Frame-based comparable-quality score only; no normal-speed felt pacing, perceptual audio, continuous-time contact or physical acceptance."
+    }
+  ],
+  "score_policy": "Independent INTEGER 0-5 axes; no averages/cross-axis caps. Family minimum is separate. 4 matches strongest comparable article; 5 requires demonstrable superiority with located evidence.",
+  "target_met": false,
+  "target_rule": "All five axes >=5; no axis awarded 5.",
+  "coverage": {
+    "movie": {
+      "decoded_frames": 384,
+      "inspected_frames": 384,
+      "fps": 24,
+      "duration_s": 16.0,
+      "size": [
+        1280,
+        720
+      ],
+      "all_frame_sheets": 16,
+      "dense_every_frame": [
+        24,
+        71
+      ],
+      "dense_detail_crops_opened": true,
+      "full_size_keys": [
+        1,
+        12,
+        25,
+        27,
+        42,
+        49,
+        54,
+        71,
+        73,
+        88,
+        97,
+        121,
+        145,
+        169,
+        189,
+        192,
+        193,
+        195,
+        217,
+        241,
+        265,
+        276,
+        289,
+        313,
+        337,
+        361,
+        384
+      ],
+      "special_full_size_keys": [
+        189,
+        192,
+        195
+      ],
+      "normal_speed_playback": false,
+      "perceptual_audio_acceptance": false,
+      "audio_metadata_only": {
+        "codec": "AAC",
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "duration_s": 16
+      }
+    },
+    "neutral": {
+      "total_opened": 21,
+      "Forecaster": 12,
+      "Giant CHILD hand": 3,
+      "Globe/house assembly": 4,
+      "context": 2,
+      "context_is_asset": false
+    },
+    "references": {
+      "right_panels": [
+        "pelican.webp",
+        "woodland.webp",
+        "museum-gallery.webp"
+      ],
+      "storm_frames_inspected": 150,
+      "storm_duration_ms": 15000,
+      "volcano_frames_inspected": 151,
+      "volcano_duration_ms": 6291,
+      "timing_basis": "Decoded WebP timestamp/duration after image load; evidence/reference-timing.json",
+      "normal_speed_playback": false
+    },
+    "hashes": {
+      "manifest_verified": true,
+      "supplied_asset_checks": 59,
+      "all_match": true,
+      "native_access": "Bytes for SHA256 only"
+    },
+    "inventory": {
+      "object_count": 599,
+      "type_counts": {
+        "EMPTY": 52,
+        "MESH": 521,
+        "CAMERA": 1,
+        "LIGHT": 4,
+        "CURVE": 21
+      },
+      "category_counts": {
+        "Forecaster and manipulated props": 159,
+        "Globe/house assembly and fixed staging": 209,
+        "weather rotor within Globe/house assembly": 7,
+        "Giant CHILD hand": 17,
+        "camera/light context": 5,
+        "assembly control": 1,
+        "sun suspended prop within Globe/house assembly": 15,
+        "snow particles without neutral asset isolation": 185,
+        "tabletop context": 1
+      },
+      "all_objects_mapped": true,
+      "mapping": "evidence/inventory-reconciliation.json",
+      "all_scene_construction_certified": false
+    }
+  },
+  "construction_appendix": {
+    "families": [
+      {
+        "family": "Forecaster",
+        "form_score": 4,
+        "view_count": 12,
+        "poses": [
+          12,
+          27,
+          42,
+          88
+        ],
+        "angles": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "stranger_questions": {
+          "what_is_it": "Bundled moustached toy weather presenter.",
+          "how_is_it_built": "Head/cap over parka torso, segmented sleeves/forearms, mittens meeting umbrella shaft, short trouser legs/boots on deck; striped chair on crossed supports; suspended sun; corded frontal board.",
+          "how_is_it_used": "Gestures, folds/lowers umbrella, bends, then presents refusal."
+        },
+        "evidence": [
+          "forecaster-12.0-front/side/rear.png: face/body, grip, chair/deck depth",
+          "forecaster-27-front/side/rear.png: raised gesture and prop relation",
+          "forecaster-42-front/side/rear.png: bent sleeve/forearm/cuff",
+          "forecaster-88-front/side/rear.png: bent body/arm/chair relation"
+        ],
+        "reference": "pelican.webp RIGHT articulation/contacts as craft benchmark, not literal anatomy.",
+        "gaps": [
+          "Canopy cropped above several views.",
+          "Mittens hide individual fingers, CMC and palm mechanics; clothes/chair hide internal joints.",
+          "Four poses do not certify all motion.",
+          "No dedicated neutral upright final-placard close-up."
+        ]
+      },
+      {
+        "family": "Giant CHILD hand",
+        "form_score": 3,
+        "view_count": 3,
+        "poses": [
+          154
+        ],
+        "angles": [
+          "palm",
+          "supplied true-side",
+          "dorsal"
+        ],
+        "stranger_questions": {
+          "what_is_it": "Large stylized human-like hand; CHILD is metadata and age is not visibly established.",
+          "how_is_it_built": "Broad palm narrows to cuff/sleeve and branches into rounded digits with seated nails; large upper-root collar and weakly differentiated palm are visible.",
+          "how_is_it_used": "Reaches around and lifts/rocks globe, then withdraws."
+        },
+        "evidence": [
+          "giant-hand-palm.png: palm/root/digit/cuff massing",
+          "giant-hand-dorsal.png: branch/nail seating and dorsal contour",
+          "giant-hand-true-side.png: strongly foreshortened/end-on wrist/branch overlap",
+          "movie f145/f169/f193/f217 expose corresponding delivered contour"
+        ],
+        "reference": "pelican.webp RIGHT differentiated contour, secondary articulation and readable joins.",
+        "gaps": [
+          "One neutral pose; side view does not isolate all roots/opposition.",
+          "No CMC range, all-digit joint travel, topology/internal anatomy or offscreen body coverage.",
+          "Grip-shaped pose does not establish force closure, pressure, friction, load-bearing or continuous contact."
+        ]
+      },
+      {
+        "family": "Globe/house assembly",
+        "form_score": 4,
+        "view_count": 4,
+        "poses": [
+          154
+        ],
+        "angles": [
+          "opaque container front",
+          "shell-hidden front",
+          "shell-hidden side",
+          "shell-hidden rear"
+        ],
+        "stranger_questions": {
+          "what_is_it": "Winter station on round plinth within a display globe.",
+          "how_is_it_built": "Dome/seat/plinth, foundation/deck, roof/chimney/window framing, mast/rotor, sun/chair/tree/mountain staging have readable broad relations.",
+          "how_is_it_used": "Displays and contains miniature/snow; hand manipulates the entire world."
+        },
+        "evidence": [
+          "globe-container-front-opaque.png: dome and concentric base seat",
+          "globe-house-front-shell-hidden.png: station front/deck/staging",
+          "globe-house-true-side-shell-hidden.png: house/chair/mast depth",
+          "globe-house-rear-shell-hidden.png: rear arrangement with house obscured by mountains"
+        ],
+        "reference": "pelican.webp RIGHT base/joins; museum-gallery.webp RIGHT and volcano full case for container/stage clarity.",
+        "gaps": [
+          "Opaque shell hides interior by diagnostic design; not production opacity.",
+          "Globe-shell removal is not full house-interior cutaway. Rear mountains occlude house.",
+          "Hidden walls/roof, base underside, optical wall/gasket cross-section and fine bearing/attachment details unverified.",
+          "Plain sides/diagnostic omissions do not prove missing production walls. Inventory wall-thickness labels are not measurements."
+        ]
+      }
+    ],
+    "minimum": 3,
+    "minimum_family": "Giant CHILD hand",
+    "worst_3": [
+      {
+        "rank": 1,
+        "family": "Giant CHILD hand",
+        "score": 3
+      },
+      {
+        "rank": 2,
+        "family": "Forecaster",
+        "score": 4,
+        "tie": true
+      },
+      {
+        "rank": 2,
+        "family": "Globe/house assembly",
+        "score": 4,
+        "tie": true
+      }
+    ],
+    "ties": "Forecaster and Globe/house tie at 4; display order implies no ranking. Only three defined construction families scored; unseen individual assets unverified.",
+    "context_views_inspected": [
+      "original-camera-context-shell-hidden.png",
+      "original-camera-context-shell-opaque.png"
+    ],
+    "diagnostic_warning": "Opaque glass, shell-hidden/cutaway visibility and crops are diagnostic only; do not infer production material, missing house construction or complete hidden anatomy from them."
+  },
+  "remaininggaps": [
+    "No normal-speed playback or perceptual audio/sync acceptance. Audio stream presence does not prove quality.",
+    "All raster frames inspected, but continuous-time contact/CMC/anatomical/force claims unverified.",
+    "Native read as hash bytes only; no topology/rig/source inspection.",
+    "Packet hashes associate media/diagnostics/native; native-to-media provenance not independently rerendered.",
+    "185 snow particles, camera/lights/tabletop and assembly control are inventoried without independent asset construction certification.",
+    "Broad assembly views do not certify every microjoin, weather rotor bearing, house interior, optical cross-section or underside."
+  ],
+  "futurediscussion": [
+    "Discuss giant palm/digit-root differentiation while retaining toy style if above-reference target persists.",
+    "Blind normal-speed viewer test for early gesture motivation and felt pacing.",
+    "Discuss sun/face separation through f189-195.",
+    "Dedicated CMC/contact views and house/base optical cross-sections for construction gaps, independently of film appearance scores.",
+    "Authorized normal-speed audiovisual review before timing/sound acceptance."
+  ],
+  "source_media_edited": false,
+  "repairs_commissioned": false,
+  "publication_owner": "parent/root"
+}

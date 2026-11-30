@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "music",
+  "request": {
+    "model_id": "music_v2",
+    "music_length_ms": 16000,
+    "force_instrumental": true,
+    "prompt": "Sixteen second miniature stop-motion comedy in an alpine snow globe. Soft playful chamber music: pizzicato bass, very sparse celesta and bass clarinet. First four seconds self-satisfied sunny weather. A tiny musical gasp at six seconds. Brief comic swirling flurry seven to nine seconds. Pause expectantly ten to thirteen seconds. Dry little questioning woodwind note and tender plucked final chord at fifteen seconds. Intimate warm acoustic sound, no singing, no speech, no big drums."
+  },
+  "sha256": "ee71899f995697e2b3d3ac80ab243ad6d5541a100943047b4f532d804ba3cd3f",
+  "bytes": 384812
+}

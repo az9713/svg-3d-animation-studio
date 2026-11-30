@@ -1,0 +1,12 @@
+{
+  "provider": "ElevenLabs",
+  "endpoint": "music",
+  "request": {
+    "model_id": "music_v2",
+    "prompt": "Original 16 second 1930s silver screen theatre miniature. Elegant muted clarinet, brushed string bass and sustained warm strings. Playful intrigue becomes generous warm curtain call. Very sparse musical gestures, long held notes, no percussion, no piano attacks, no footsteps, no vocals. Leave room for tap dancing foley.",
+    "music_length_ms": 16000,
+    "force_instrumental": true
+  },
+  "request_id": null,
+  "sha256": "f57012357f73864bbccd384a4f4924b29fffca193db1502b0bf8fc052a6da0bd"
+}
