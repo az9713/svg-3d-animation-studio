@@ -1,0 +1,240 @@
+{
+  "payload": "6ccaea06183d1e276189861476852b35e1b919c6",
+  "base": "c1acd6ce86ee5ca72953953b28d673f4060dd500",
+  "helper_branch": "publication-transfer-6ccaea0",
+  "original_failure": "Single 687.54-MiB push returned HTTP408; remote main remained at base.",
+  "batch_limit_mib": 32,
+  "chunks": [
+    {
+      "number": 1,
+      "commit": "7d54637de44f28245b48235a303ee9745bd84b3d",
+      "tree": "e7a97d56c5150b13def931771b23612e170efdf4",
+      "paths": 114,
+      "new_blob_bytes_upper_bound": 33067739,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 2,
+      "commit": "ae391ac891ea53dd1e745e3f46e315474ed6cf9c",
+      "tree": "0a2e5c4a5d83fad74ceb94b55185ab3bf614962a",
+      "paths": 114,
+      "new_blob_bytes_upper_bound": 30016210,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 3,
+      "commit": "491ea63a03225b501c528de2f20ae64f27d5e82c",
+      "tree": "1f0128be51cbdb83a55f47ebb7505d51d7fda94e",
+      "paths": 19,
+      "new_blob_bytes_upper_bound": 18770038,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 4,
+      "commit": "0a46c477c48637c52e15d8a93727ca36b2c1634a",
+      "tree": "ac5a60afb5f6fa1c6326bcbdcec8cc5c0b5ea9a7",
+      "paths": 1,
+      "new_blob_bytes_upper_bound": 25467695,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 5,
+      "commit": "87cbf814f282ccd8cecc3bba9aee1574929734d1",
+      "tree": "2427529da11b6c1c517851aa591a9cd9afcb7f54",
+      "paths": 90,
+      "new_blob_bytes_upper_bound": 30215434,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 6,
+      "commit": "172601d83e166ad1c6b508e01e8c660a156d6985",
+      "tree": "dd505e30735a03bd7ebbbc89e2de4925e52d24db",
+      "paths": 144,
+      "new_blob_bytes_upper_bound": 33383625,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 7,
+      "commit": "854ea529dfa21bcaeaf13cb04b174433c267075d",
+      "tree": "67a8859f341b62942d806d1224ad7392fa26c89f",
+      "paths": 45,
+      "new_blob_bytes_upper_bound": 28719505,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 8,
+      "commit": "5e227ed441f63fc7bbf9e9195c4f707765692e0e",
+      "tree": "0347172ad29dbe28b4e9537fdeef5bb6052639f7",
+      "paths": 134,
+      "new_blob_bytes_upper_bound": 32391141,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 9,
+      "commit": "c7552bad0e39ec1ff9eca93e5a9e0c138092795d",
+      "tree": "71716efa264fa1c8845e236886a18dee608eea3d",
+      "paths": 190,
+      "new_blob_bytes_upper_bound": 33435110,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 10,
+      "commit": "07f4f178954b88f0f6f59618f52a0d725e4d1fb3",
+      "tree": "b41d656c2f7d53e95914f825d8ed5772390d1df7",
+      "paths": 98,
+      "new_blob_bytes_upper_bound": 33182449,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 11,
+      "commit": "f3d735bee9666dc9587797f02ef6045c20abfc1f",
+      "tree": "41fd96caf21015bc8fcdb4976d5e0d45ef3032df",
+      "paths": 89,
+      "new_blob_bytes_upper_bound": 33450736,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 12,
+      "commit": "0feadb7c9d84d96b92b9080e1a0ec3395bdb0ba6",
+      "tree": "f30aee93443dcfe1b23173504970433694dc4a69",
+      "paths": 108,
+      "new_blob_bytes_upper_bound": 32879740,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 13,
+      "commit": "fd52a5a7f8a3876be2772b53bef1fe37b7379f82",
+      "tree": "45e646103235870ecef958041617c87f7b821cfa",
+      "paths": 303,
+      "new_blob_bytes_upper_bound": 32973122,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 14,
+      "commit": "d9b5da171ff80a77f1b89845b27c82a315e18d09",
+      "tree": "8f5bdb0d12d8237c97276ebed0d33fe83701f0c8",
+      "paths": 73,
+      "new_blob_bytes_upper_bound": 33286422,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 15,
+      "commit": "f3d6562d6118cabee83129dfe844431ba8da452e",
+      "tree": "273ed6763089fb796ccc89c513ba7c5f54d99007",
+      "paths": 140,
+      "new_blob_bytes_upper_bound": 33543728,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 16,
+      "commit": "6e934e1c3c0f6f399f35a0bdfa500c56c4c7b789",
+      "tree": "742bd45afa4efef138c93f1ade45e9c6fa2e1ea4",
+      "paths": 113,
+      "new_blob_bytes_upper_bound": 33500897,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 17,
+      "commit": "19379442a0e74c4a07318224590628fd4360ea57",
+      "tree": "0637d3978aed6834b270ca79f5d7e085c4dd77a5",
+      "paths": 64,
+      "new_blob_bytes_upper_bound": 32930753,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 18,
+      "commit": "a21210fe3083fc6b08fefc1c6bc73f85eff58d43",
+      "tree": "c188fbfcdc4e818934c3e2f8dea607bf72653ffd",
+      "paths": 117,
+      "new_blob_bytes_upper_bound": 33532766,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 19,
+      "commit": "53634ea640cacc96793821f4215f53f765253cf9",
+      "tree": "693cce2a7ac2e43181c4d6a70d95110b263a35a1",
+      "paths": 201,
+      "new_blob_bytes_upper_bound": 33464997,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 20,
+      "commit": "67a6cbd14c5e3e0acf467a4ec3b5f2f67bd7c53f",
+      "tree": "5a66951cbc98e63c3187da32aaf4d7f1b872a4f4",
+      "paths": 152,
+      "new_blob_bytes_upper_bound": 30737935,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 21,
+      "commit": "f956709bb0a6a6cdb03137d7b676af07fabf0dde",
+      "tree": "9065ddcf746673320ba0c40089044f3b9b1e4ce1",
+      "paths": 19,
+      "new_blob_bytes_upper_bound": 33432518,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 22,
+      "commit": "077cfc0c4ac71220e32c6b1f28b518011bd2b9d1",
+      "tree": "43fe1a967860ad1890732772b3a46d4d31866ad8",
+      "paths": 120,
+      "new_blob_bytes_upper_bound": 30037473,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 23,
+      "commit": "69780b1e7704201cf61b54d423bdbd9a54892764",
+      "tree": "8da0e8c99bcd59d41b774ac6277214f153b4e455",
+      "paths": 33,
+      "new_blob_bytes_upper_bound": 33445151,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 24,
+      "commit": "dfe2cd660e680d2c8cb18ab48442acb4e43dfb5c",
+      "tree": "047a7433c95044c2e22ea88fa49bdaae56086406",
+      "paths": 75,
+      "new_blob_bytes_upper_bound": 33204782,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 25,
+      "commit": "9eac67056ac581ad5a0de1df01e1300d9b0d0767",
+      "tree": "81cc3045e22d6ec272074a223723c0a4db3ddcb3",
+      "paths": 462,
+      "new_blob_bytes_upper_bound": 33434072,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 26,
+      "commit": "88f443afa7b5de9986b15796b0e494fefd047d47",
+      "tree": "d0ca2a96dd31b70c227d8c64888256010cff9e6c",
+      "paths": 148,
+      "new_blob_bytes_upper_bound": 32144964,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 27,
+      "commit": "95dfd351a78cf0503ed9fdbbedeaca33ed520fa7",
+      "tree": "38e9f6c31a5f3c9f5a59f7dc9cc4c9987f6291f4",
+      "paths": 107,
+      "new_blob_bytes_upper_bound": 33419171,
+      "remote_ref_verified": true
+    },
+    {
+      "number": 28,
+      "commit": "350258535989cf401f96d1fa494afe2a36a4eda3",
+      "tree": "526b640baa9cb41b6976b796504d75fafa1930d1",
+      "paths": 94,
+      "new_blob_bytes_upper_bound": 19761195,
+      "remote_ref_verified": true
+    }
+  ],
+  "scope": "Transport only; original commit/tree and all film/source bytes unchanged.",
+  "original_payload_on_main": true,
+  "tree_identity_verified": true,
+  "helper_remote_ref_removed_after_main_verified": true,
+  "local_helper_ref_retained_for_audit": true,
+  "final_main_push_retransmitted_full_pack_mib": 687.54,
+  "final_main_push_after_all_archive_uploads": true
+}

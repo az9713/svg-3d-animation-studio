@@ -1,5 +1,7 @@
 # Seven final film editions
 
+[Publication, privacy and transport receipts](TRANSPORT.md) document the verified GitHub delivery and the remaining dependency alerts.
+
 [Watch all seven on the studio website](https://az9713.github.io/svg-3d-animation-studio/production/final-seven/README.html) · [Complete source and evidence downloads](https://github.com/az9713/svg-3d-animation-studio/releases/tag/seven-films-final-capped)
 
 Each film received one last creative iteration, then stopped at the user's limit. **0/7 reached 5 on every axis.** The published records retain the remaining failures; delivery checks do not make a failed physical or artistic result pass. No further creative changes were made for publication.

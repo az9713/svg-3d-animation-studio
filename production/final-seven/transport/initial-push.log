@@ -1,0 +1,1722 @@
+Enumerating objects: 3005, done.
+Counting objects:   0% (1/3005)
+Counting objects:   1% (31/3005)
+Counting objects:   2% (61/3005)
+Counting objects:   3% (91/3005)
+Counting objects:   4% (121/3005)
+Counting objects:   5% (151/3005)
+Counting objects:   6% (181/3005)
+Counting objects:   7% (211/3005)
+Counting objects:   8% (241/3005)
+Counting objects:   9% (271/3005)
+Counting objects:  10% (301/3005)
+Counting objects:  11% (331/3005)
+Counting objects:  12% (361/3005)
+Counting objects:  13% (391/3005)
+Counting objects:  14% (421/3005)
+Counting objects:  15% (451/3005)
+Counting objects:  16% (481/3005)
+Counting objects:  17% (511/3005)
+Counting objects:  18% (541/3005)
+Counting objects:  19% (571/3005)
+Counting objects:  20% (601/3005)
+Counting objects:  21% (632/3005)
+Counting objects:  22% (662/3005)
+Counting objects:  23% (692/3005)
+Counting objects:  24% (722/3005)
+Counting objects:  25% (752/3005)
+Counting objects:  26% (782/3005)
+Counting objects:  27% (812/3005)
+Counting objects:  28% (842/3005)
+Counting objects:  29% (872/3005)
+Counting objects:  30% (902/3005)
+Counting objects:  31% (932/3005)
+Counting objects:  32% (962/3005)
+Counting objects:  33% (992/3005)
+Counting objects:  34% (1022/3005)
+Counting objects:  35% (1052/3005)
+Counting objects:  36% (1082/3005)
+Counting objects:  37% (1112/3005)
+Counting objects:  38% (1142/3005)
+Counting objects:  39% (1172/3005)
+Counting objects:  40% (1202/3005)
+Counting objects:  41% (1233/3005)
+Counting objects:  42% (1263/3005)
+Counting objects:  43% (1293/3005)
+Counting objects:  44% (1323/3005)
+Counting objects:  45% (1353/3005)
+Counting objects:  46% (1383/3005)
+Counting objects:  47% (1413/3005)
+Counting objects:  48% (1443/3005)
+Counting objects:  49% (1473/3005)
+Counting objects:  50% (1503/3005)
+Counting objects:  51% (1533/3005)
+Counting objects:  52% (1563/3005)
+Counting objects:  53% (1593/3005)
+Counting objects:  54% (1623/3005)
+Counting objects:  55% (1653/3005)
+Counting objects:  56% (1683/3005)
+Counting objects:  57% (1713/3005)
+Counting objects:  58% (1743/3005)
+Counting objects:  59% (1773/3005)
+Counting objects:  60% (1803/3005)
+Counting objects:  61% (1834/3005)
+Counting objects:  62% (1864/3005)
+Counting objects:  63% (1894/3005)
+Counting objects:  64% (1924/3005)
+Counting objects:  65% (1954/3005)
+Counting objects:  66% (1984/3005)
+Counting objects:  67% (2014/3005)
+Counting objects:  68% (2044/3005)
+Counting objects:  69% (2074/3005)
+Counting objects:  70% (2104/3005)
+Counting objects:  71% (2134/3005)
+Counting objects:  72% (2164/3005)
+Counting objects:  73% (2194/3005)
+Counting objects:  74% (2224/3005)
+Counting objects:  75% (2254/3005)
+Counting objects:  76% (2284/3005)
+Counting objects:  77% (2314/3005)
+Counting objects:  78% (2344/3005)
+Counting objects:  79% (2374/3005)
+Counting objects:  80% (2404/3005)
+Counting objects:  81% (2435/3005)
+Counting objects:  82% (2465/3005)
+Counting objects:  83% (2495/3005)
+Counting objects:  84% (2525/3005)
+Counting objects:  85% (2555/3005)
+Counting objects:  86% (2585/3005)
+Counting objects:  87% (2615/3005)
+Counting objects:  88% (2645/3005)
+Counting objects:  89% (2675/3005)
+Counting objects:  90% (2705/3005)
+Counting objects:  91% (2735/3005)
+Counting objects:  92% (2765/3005)
+Counting objects:  93% (2795/3005)
+Counting objects:  94% (2825/3005)
+Counting objects:  95% (2855/3005)
+Counting objects:  96% (2885/3005)
+Counting objects:  97% (2915/3005)
+Counting objects:  98% (2945/3005)
+Counting objects:  99% (2975/3005)
+Counting objects: 100% (3005/3005)
+Counting objects: 100% (3005/3005), done.
+Delta compression using up to 2 threads
+Compressing objects:   0% (1/2725)
+Compressing objects:   1% (28/2725)
+Compressing objects:   2% (55/2725)
+Compressing objects:   3% (82/2725)
+Compressing objects:   4% (109/2725)
+Compressing objects:   5% (137/2725)
+Compressing objects:   6% (164/2725)
+Compressing objects:   7% (191/2725)
+Compressing objects:   8% (218/2725)
+Compressing objects:   9% (246/2725)
+Compressing objects:  10% (273/2725)
+Compressing objects:  11% (300/2725)
+Compressing objects:  12% (327/2725)
+Compressing objects:  13% (355/2725)
+Compressing objects:  14% (382/2725)
+Compressing objects:  15% (409/2725)
+Compressing objects:  16% (436/2725)
+Compressing objects:  17% (464/2725)
+Compressing objects:  18% (491/2725)
+Compressing objects:  19% (518/2725)
+Compressing objects:  20% (545/2725)
+Compressing objects:  21% (573/2725)
+Compressing objects:  22% (600/2725)
+Compressing objects:  23% (627/2725)
+Compressing objects:  24% (654/2725)
+Compressing objects:  25% (682/2725)
+Compressing objects:  26% (709/2725)
+Compressing objects:  27% (736/2725)
+Compressing objects:  28% (763/2725)
+Compressing objects:  29% (791/2725)
+Compressing objects:  30% (818/2725)
+Compressing objects:  31% (845/2725)
+Compressing objects:  32% (872/2725)
+Compressing objects:  33% (900/2725)
+Compressing objects:  34% (927/2725)
+Compressing objects:  35% (954/2725)
+Compressing objects:  36% (981/2725)
+Compressing objects:  37% (1009/2725)
+Compressing objects:  38% (1036/2725)
+Compressing objects:  39% (1063/2725)
+Compressing objects:  40% (1090/2725)
+Compressing objects:  41% (1118/2725)
+Compressing objects:  42% (1145/2725)
+Compressing objects:  43% (1172/2725)
+Compressing objects:  44% (1199/2725)
+Compressing objects:  45% (1227/2725)
+Compressing objects:  46% (1254/2725)
+Compressing objects:  47% (1281/2725)
+Compressing objects:  48% (1308/2725)
+Compressing objects:  49% (1336/2725)
+Compressing objects:  50% (1363/2725)
+Compressing objects:  51% (1390/2725)
+Compressing objects:  52% (1417/2725)
+Compressing objects:  53% (1445/2725)
+Compressing objects:  54% (1472/2725)
+Compressing objects:  55% (1499/2725)
+Compressing objects:  56% (1526/2725)
+Compressing objects:  57% (1554/2725)
+Compressing objects:  58% (1581/2725)
+Compressing objects:  59% (1608/2725)
+Compressing objects:  60% (1635/2725)
+Compressing objects:  61% (1663/2725)
+Compressing objects:  62% (1690/2725)
+Compressing objects:  63% (1717/2725)
+Compressing objects:  64% (1744/2725)
+Compressing objects:  65% (1772/2725)
+Compressing objects:  66% (1799/2725)
+Compressing objects:  67% (1826/2725)
+Compressing objects:  68% (1853/2725)
+Compressing objects:  69% (1881/2725)
+Compressing objects:  70% (1908/2725)
+Compressing objects:  71% (1935/2725)
+Compressing objects:  72% (1962/2725)
+Compressing objects:  73% (1990/2725)
+Compressing objects:  74% (2017/2725)
+Compressing objects:  75% (2044/2725)
+Compressing objects:  76% (2071/2725)
+Compressing objects:  77% (2099/2725)
+Compressing objects:  78% (2126/2725)
+Compressing objects:  79% (2153/2725)
+Compressing objects:  80% (2180/2725)
+Compressing objects:  81% (2208/2725)
+Compressing objects:  82% (2235/2725)
+Compressing objects:  83% (2262/2725)
+Compressing objects:  84% (2289/2725)
+Compressing objects:  85% (2317/2725)
+Compressing objects:  86% (2344/2725)
+Compressing objects:  87% (2371/2725)
+Compressing objects:  88% (2398/2725)
+Compressing objects:  89% (2426/2725)
+Compressing objects:  90% (2453/2725)
+Compressing objects:  91% (2480/2725)
+Compressing objects:  92% (2507/2725)
+Compressing objects:  93% (2535/2725)
+Compressing objects:  94% (2562/2725)
+Compressing objects:  95% (2589/2725)
+Compressing objects:  96% (2616/2725)
+Compressing objects:  97% (2644/2725)
+Compressing objects:  98% (2671/2725)
+Compressing objects:  99% (2698/2725)
+Compressing objects: 100% (2725/2725)
+Compressing objects: 100% (2725/2725), done.
+Writing objects:   0% (1/2985)
+Writing objects:   0% (24/2985), 1.06 MiB | 76.00 KiB/s
+Writing objects:   0% (27/2985), 1.56 MiB | 105.00 KiB/s
+Writing objects:   0% (27/2985), 2.00 MiB | 126.00 KiB/s
+Writing objects:   0% (27/2985), 2.44 MiB | 147.00 KiB/s
+Writing objects:   0% (27/2985), 2.94 MiB | 167.00 KiB/s
+Writing objects:   0% (27/2985), 3.62 MiB | 500.00 KiB/s
+Writing objects:   0% (27/2985), 4.19 MiB | 512.00 KiB/s
+Writing objects:   0% (27/2985), 4.50 MiB | 523.00 KiB/s
+Writing objects:   0% (27/2985), 4.94 MiB | 500.00 KiB/s
+Writing objects:   0% (27/2985), 5.12 MiB | 462.00 KiB/s
+Writing objects:   0% (27/2985), 5.25 MiB | 419.00 KiB/s
+Writing objects:   0% (27/2985), 5.94 MiB | 381.00 KiB/s
+Writing objects:   0% (28/2985), 6.12 MiB | 358.00 KiB/s
+Writing objects:   0% (29/2985), 6.56 MiB | 307.00 KiB/s
+Writing objects:   0% (29/2985), 7.00 MiB | 312.00 KiB/s
+Writing objects:   0% (29/2985), 7.31 MiB | 320.00 KiB/s
+Writing objects:   1% (30/2985), 7.31 MiB | 320.00 KiB/s
+Writing objects:   1% (47/2985), 7.50 MiB | 292.00 KiB/s
+Writing objects:   1% (50/2985), 7.87 MiB | 294.00 KiB/s
+Writing objects:   1% (50/2985), 8.31 MiB | 337.00 KiB/s
+Writing objects:   1% (50/2985), 8.75 MiB | 342.00 KiB/s
+Writing objects:   1% (50/2985), 9.00 MiB | 357.00 KiB/s
+Writing objects:   1% (52/2985), 9.50 MiB | 407.00 KiB/s
+Writing objects:   1% (52/2985), 9.93 MiB | 422.00 KiB/s
+Writing objects:   1% (52/2985), 10.06 MiB | 360.00 KiB/s
+Writing objects:   1% (52/2985), 10.50 MiB | 355.00 KiB/s
+Writing objects:   1% (52/2985), 10.62 MiB | 315.00 KiB/s
+Writing objects:   1% (52/2985), 10.93 MiB | 323.00 KiB/s
+Writing objects:   1% (52/2985), 11.25 MiB | 291.00 KiB/s
+Writing objects:   1% (52/2985), 11.56 MiB | 264.00 KiB/s
+Writing objects:   1% (52/2985), 11.75 MiB | 290.00 KiB/s
+Writing objects:   2% (60/2985), 11.87 MiB | 258.00 KiB/s
+Writing objects:   2% (60/2985), 12.06 MiB | 272.00 KiB/s
+Writing objects:   2% (60/2985), 12.43 MiB | 271.00 KiB/s
+Writing objects:   2% (60/2985), 12.62 MiB | 267.00 KiB/s
+Writing objects:   2% (60/2985), 12.75 MiB | 256.00 KiB/s
+Writing objects:   2% (60/2985), 13.12 MiB | 250.00 KiB/s
+Writing objects:   2% (60/2985), 13.31 MiB | 252.00 KiB/s
+Writing objects:   2% (60/2985), 13.37 MiB | 219.00 KiB/s
+Writing objects:   2% (60/2985), 13.50 MiB | 210.00 KiB/s
+Writing objects:   2% (60/2985), 13.81 MiB | 207.00 KiB/s
+Writing objects:   2% (60/2985), 14.00 MiB | 206.00 KiB/s
+Writing objects:   2% (62/2985), 14.37 MiB | 210.00 KiB/s
+Writing objects:   2% (62/2985), 14.56 MiB | 232.00 KiB/s
+Writing objects:   2% (70/2985), 14.81 MiB | 258.00 KiB/s
+Writing objects:   2% (71/2985), 15.00 MiB | 263.00 KiB/s
+Writing objects:   2% (71/2985), 15.25 MiB | 254.00 KiB/s
+Writing objects:   2% (71/2985), 15.50 MiB | 234.00 KiB/s
+Writing objects:   2% (71/2985), 15.62 MiB | 215.00 KiB/s
+Writing objects:   2% (71/2985), 15.93 MiB | 215.00 KiB/s
+Writing objects:   2% (72/2985), 16.06 MiB | 195.00 KiB/s
+Writing objects:   2% (72/2985), 16.31 MiB | 203.00 KiB/s
+Writing objects:   2% (72/2985), 16.43 MiB | 198.00 KiB/s
+Writing objects:   2% (72/2985), 16.56 MiB | 194.00 KiB/s
+Writing objects:   2% (72/2985), 16.81 MiB | 190.00 KiB/s
+Writing objects:   2% (72/2985), 16.93 MiB | 191.00 KiB/s
+Writing objects:   2% (72/2985), 17.06 MiB | 178.00 KiB/s
+Writing objects:   2% (73/2985), 17.31 MiB | 185.00 KiB/s
+Writing objects:   2% (73/2985), 17.37 MiB | 163.00 KiB/s
+Writing objects:   2% (73/2985), 17.56 MiB | 153.00 KiB/s
+Writing objects:   2% (73/2985), 17.68 MiB | 151.00 KiB/s
+Writing objects:   2% (73/2985), 17.74 MiB | 141.00 KiB/s
+Writing objects:   2% (73/2985), 17.87 MiB | 140.00 KiB/s
+Writing objects:   2% (73/2985), 17.99 MiB | 135.00 KiB/s
+Writing objects:   2% (73/2985), 18.12 MiB | 143.00 KiB/s
+Writing objects:   2% (77/2985), 18.37 MiB | 132.00 KiB/s
+Writing objects:   2% (77/2985), 18.49 MiB | 132.00 KiB/s
+Writing objects:   2% (77/2985), 18.56 MiB | 132.00 KiB/s
+Writing objects:   2% (77/2985), 18.68 MiB | 125.00 KiB/s
+Writing objects:   2% (77/2985), 18.81 MiB | 137.00 KiB/s
+Writing objects:   2% (77/2985), 19.06 MiB | 143.00 KiB/s
+Writing objects:   2% (77/2985), 19.18 MiB | 148.00 KiB/s
+Writing objects:   2% (77/2985), 19.43 MiB | 162.00 KiB/s
+Writing objects:   2% (77/2985), 19.56 MiB | 164.00 KiB/s
+Writing objects:   2% (77/2985), 19.62 MiB | 153.00 KiB/s
+Writing objects:   2% (86/2985), 19.74 MiB | 167.00 KiB/s
+Writing objects:   3% (90/2985), 19.74 MiB | 167.00 KiB/s
+Writing objects:   3% (93/2985), 19.99 MiB | 160.00 KiB/s
+Writing objects:   3% (93/2985), 20.06 MiB | 154.00 KiB/s
+Writing objects:   3% (94/2985), 20.31 MiB | 149.00 KiB/s
+Writing objects:   3% (94/2985), 20.37 MiB | 142.00 KiB/s
+Writing objects:   3% (95/2985), 20.49 MiB | 144.00 KiB/s
+Writing objects:   3% (95/2985), 20.62 MiB | 147.00 KiB/s
+Writing objects:   3% (96/2985), 20.87 MiB | 124.00 KiB/s
+Writing objects:   3% (96/2985), 20.99 MiB | 111.00 KiB/s
+Writing objects:   3% (96/2985), 21.06 MiB | 108.00 KiB/s
+Writing objects:   3% (97/2985), 21.12 MiB | 99.00 KiB/s 
+Writing objects:   3% (97/2985), 21.18 MiB | 92.00 KiB/s
+Writing objects:   3% (97/2985), 21.31 MiB | 94.00 KiB/s
+Writing objects:   3% (98/2985), 21.43 MiB | 94.00 KiB/s
+Writing objects:   3% (98/2985), 21.56 MiB | 97.00 KiB/s
+Writing objects:   3% (98/2985), 21.68 MiB | 103.00 KiB/s
+Writing objects:   3% (98/2985), 21.74 MiB | 89.00 KiB/s 
+Writing objects:   3% (99/2985), 21.81 MiB | 79.00 KiB/s
+Writing objects:   3% (99/2985), 21.87 MiB | 67.00 KiB/s
+Writing objects:   3% (99/2985), 21.93 MiB | 64.00 KiB/s
+Writing objects:   3% (100/2985), 21.99 MiB | 59.00 KiB/s
+Writing objects:   3% (100/2985), 22.18 MiB | 56.00 KiB/s
+Writing objects:   3% (100/2985), 22.24 MiB | 55.00 KiB/s
+Writing objects:   3% (100/2985), 22.37 MiB | 61.00 KiB/s
+Writing objects:   3% (100/2985), 22.43 MiB | 65.00 KiB/s
+Writing objects:   3% (101/2985), 22.68 MiB | 101.00 KiB/s
+Writing objects:   3% (101/2985), 22.74 MiB | 102.00 KiB/s
+Writing objects:   3% (102/2985), 23.06 MiB | 124.00 KiB/s
+Writing objects:   3% (102/2985), 23.18 MiB | 132.00 KiB/s
+Writing objects:   3% (103/2985), 23.31 MiB | 134.00 KiB/s
+Writing objects:   3% (103/2985), 23.37 MiB | 124.00 KiB/s
+Writing objects:   3% (103/2985), 23.49 MiB | 130.00 KiB/s
+Writing objects:   3% (104/2985), 23.80 MiB | 146.00 KiB/s
+Writing objects:   3% (104/2985), 23.93 MiB | 170.00 KiB/s
+Writing objects:   3% (105/2985), 24.24 MiB | 172.00 KiB/s
+Writing objects:   3% (106/2985), 24.37 MiB | 169.00 KiB/s
+Writing objects:   3% (106/2985), 24.55 MiB | 203.00 KiB/s
+Writing objects:   3% (107/2985), 24.68 MiB | 191.00 KiB/s
+Writing objects:   3% (107/2985), 24.80 MiB | 164.00 KiB/s
+Writing objects:   3% (109/2985), 25.18 MiB | 192.00 KiB/s
+Writing objects:   3% (109/2985), 25.55 MiB | 188.00 KiB/s
+Writing objects:   3% (109/2985), 25.87 MiB | 201.00 KiB/s
+Writing objects:   3% (109/2985), 25.99 MiB | 200.00 KiB/s
+Writing objects:   3% (109/2985), 26.12 MiB | 190.00 KiB/s
+Writing objects:   3% (109/2985), 26.18 MiB | 174.00 KiB/s
+Writing objects:   3% (110/2985), 26.24 MiB | 158.00 KiB/s
+Writing objects:   3% (110/2985), 26.30 MiB | 166.00 KiB/s
+Writing objects:   3% (110/2985), 26.37 MiB | 131.00 KiB/s
+Writing objects:   3% (110/2985), 26.55 MiB | 119.00 KiB/s
+Writing objects:   3% (110/2985), 26.87 MiB | 107.00 KiB/s
+Writing objects:   3% (110/2985), 26.99 MiB | 115.00 KiB/s
+Writing objects:   3% (111/2985), 27.12 MiB | 139.00 KiB/s
+Writing objects:   3% (116/2985), 27.37 MiB | 201.00 KiB/s
+Writing objects:   3% (117/2985), 27.62 MiB | 221.00 KiB/s
+Writing objects:   3% (117/2985), 27.87 MiB | 211.00 KiB/s
+Writing objects:   3% (118/2985), 27.99 MiB | 201.00 KiB/s
+Writing objects:   3% (118/2985), 28.05 MiB | 179.00 KiB/s
+Writing objects:   4% (120/2985), 28.18 MiB | 179.00 KiB/s
+Writing objects:   4% (121/2985), 28.24 MiB | 167.00 KiB/s
+Writing objects:   4% (121/2985), 28.37 MiB | 154.00 KiB/s
+Writing objects:   4% (121/2985), 28.49 MiB | 147.00 KiB/s
+Writing objects:   4% (121/2985), 28.62 MiB | 143.00 KiB/s
+Writing objects:   4% (122/2985), 28.74 MiB | 128.00 KiB/s
+Writing objects:   4% (122/2985), 28.80 MiB | 103.00 KiB/s
+Writing objects:   4% (122/2985), 28.87 MiB | 100.00 KiB/s
+Writing objects:   4% (122/2985), 28.99 MiB | 93.00 KiB/s 
+Writing objects:   4% (123/2985), 29.05 MiB | 90.00 KiB/s
+Writing objects:   4% (123/2985), 29.18 MiB | 80.00 KiB/s
+Writing objects:   4% (123/2985), 29.30 MiB | 85.00 KiB/s
+Writing objects:   4% (125/2985), 29.55 MiB | 121.00 KiB/s
+Writing objects:   4% (126/2985), 29.68 MiB | 135.00 KiB/s
+Writing objects:   4% (127/2985), 29.80 MiB | 141.00 KiB/s
+Writing objects:   4% (128/2985), 29.93 MiB | 135.00 KiB/s
+Writing objects:   4% (129/2985), 30.18 MiB | 163.00 KiB/s
+Writing objects:   4% (129/2985), 30.37 MiB | 166.00 KiB/s
+Writing objects:   4% (129/2985), 30.55 MiB | 142.00 KiB/s
+Writing objects:   4% (130/2985), 30.55 MiB | 142.00 KiB/s
+Writing objects:   4% (130/2985), 30.87 MiB | 147.00 KiB/s
+Writing objects:   4% (130/2985), 30.99 MiB | 149.00 KiB/s
+Writing objects:   4% (130/2985), 31.12 MiB | 152.00 KiB/s
+Writing objects:   4% (130/2985), 31.36 MiB | 142.00 KiB/s
+Writing objects:   4% (130/2985), 31.49 MiB | 141.00 KiB/s
+Writing objects:   4% (131/2985), 31.61 MiB | 146.00 KiB/s
+Writing objects:   4% (131/2985), 31.68 MiB | 155.00 KiB/s
+Writing objects:   4% (131/2985), 31.80 MiB | 137.00 KiB/s
+Writing objects:   4% (131/2985), 31.86 MiB | 132.00 KiB/s
+Writing objects:   4% (131/2985), 32.05 MiB | 120.00 KiB/s
+Writing objects:   4% (131/2985), 32.11 MiB | 116.00 KiB/s
+Writing objects:   4% (131/2985), 32.18 MiB | 112.00 KiB/s
+Writing objects:   4% (131/2985), 32.30 MiB | 101.00 KiB/s
+Writing objects:   4% (132/2985), 32.43 MiB | 106.00 KiB/s
+Writing objects:   4% (132/2985), 32.55 MiB | 110.00 KiB/s
+Writing objects:   4% (132/2985), 32.61 MiB | 106.00 KiB/s
+Writing objects:   4% (132/2985), 32.68 MiB | 104.00 KiB/s
+Writing objects:   4% (132/2985), 32.93 MiB | 113.00 KiB/s
+Writing objects:   4% (132/2985), 32.99 MiB | 116.00 KiB/s
+Writing objects:   4% (132/2985), 33.11 MiB | 118.00 KiB/s
+Writing objects:   4% (133/2985), 33.18 MiB | 110.00 KiB/s
+Writing objects:   4% (133/2985), 33.30 MiB | 117.00 KiB/s
+Writing objects:   4% (133/2985), 33.43 MiB | 122.00 KiB/s
+Writing objects:   4% (133/2985), 33.55 MiB | 118.00 KiB/s
+Writing objects:   4% (133/2985), 33.68 MiB | 120.00 KiB/s
+Writing objects:   4% (133/2985), 33.86 MiB | 122.00 KiB/s
+Writing objects:   4% (133/2985), 33.93 MiB | 121.00 KiB/s
+Writing objects:   4% (134/2985), 34.11 MiB | 128.00 KiB/s
+Writing objects:   4% (134/2985), 34.18 MiB | 125.00 KiB/s
+Writing objects:   4% (134/2985), 34.43 MiB | 138.00 KiB/s
+Writing objects:   4% (134/2985), 34.49 MiB | 131.00 KiB/s
+Writing objects:   4% (134/2985), 34.61 MiB | 131.00 KiB/s
+Writing objects:   4% (134/2985), 34.74 MiB | 137.00 KiB/s
+Writing objects:   4% (135/2985), 34.99 MiB | 141.00 KiB/s
+Writing objects:   4% (138/2985), 35.11 MiB | 139.00 KiB/s
+Writing objects:   4% (138/2985), 35.24 MiB | 127.00 KiB/s
+Writing objects:   4% (138/2985), 35.36 MiB | 125.00 KiB/s
+Writing objects:   4% (138/2985), 35.49 MiB | 132.00 KiB/s
+Writing objects:   4% (138/2985), 35.61 MiB | 129.00 KiB/s
+Writing objects:   4% (139/2985), 35.93 MiB | 142.00 KiB/s
+Writing objects:   4% (139/2985), 36.05 MiB | 158.00 KiB/s
+Writing objects:   4% (139/2985), 36.30 MiB | 165.00 KiB/s
+Writing objects:   4% (139/2985), 36.43 MiB | 174.00 KiB/s
+Writing objects:   4% (140/2985), 36.55 MiB | 184.00 KiB/s
+Writing objects:   4% (140/2985), 36.80 MiB | 189.00 KiB/s
+Writing objects:   4% (140/2985), 36.93 MiB | 196.00 KiB/s
+Writing objects:   4% (141/2985), 37.18 MiB | 185.00 KiB/s
+Writing objects:   4% (143/2985), 37.36 MiB | 183.00 KiB/s
+Writing objects:   4% (146/2985), 37.61 MiB | 206.00 KiB/s
+Writing objects:   4% (146/2985), 37.86 MiB | 208.00 KiB/s
+Writing objects:   4% (146/2985), 37.99 MiB | 213.00 KiB/s
+Writing objects:   4% (147/2985), 38.11 MiB | 188.00 KiB/s
+Writing objects:   4% (147/2985), 38.30 MiB | 193.00 KiB/s
+Writing objects:   4% (147/2985), 38.55 MiB | 185.00 KiB/s
+Writing objects:   4% (148/2985), 38.68 MiB | 194.00 KiB/s
+Writing objects:   4% (148/2985), 38.80 MiB | 173.00 KiB/s
+Writing objects:   4% (148/2985), 39.05 MiB | 173.00 KiB/s
+Writing objects:   4% (149/2985), 39.17 MiB | 170.00 KiB/s
+Writing objects:   4% (149/2985), 39.42 MiB | 180.00 KiB/s
+Writing objects:   4% (149/2985), 39.49 MiB | 161.00 KiB/s
+Writing objects:   4% (149/2985), 39.61 MiB | 162.00 KiB/s
+Writing objects:   5% (150/2985), 39.61 MiB | 162.00 KiB/s
+Writing objects:   5% (150/2985), 39.74 MiB | 156.00 KiB/s
+Writing objects:   5% (150/2985), 39.86 MiB | 153.00 KiB/s
+Writing objects:   5% (150/2985), 39.99 MiB | 137.00 KiB/s
+Writing objects:   5% (151/2985), 40.30 MiB | 140.00 KiB/s
+Writing objects:   5% (151/2985), 40.42 MiB | 157.00 KiB/s
+Writing objects:   5% (151/2985), 40.49 MiB | 137.00 KiB/s
+Writing objects:   5% (151/2985), 40.61 MiB | 144.00 KiB/s
+Writing objects:   5% (152/2985), 40.74 MiB | 141.00 KiB/s
+Writing objects:   5% (153/2985), 40.86 MiB | 135.00 KiB/s
+Writing objects:   5% (153/2985), 40.92 MiB | 134.00 KiB/s
+Writing objects:   5% (153/2985), 41.11 MiB | 116.00 KiB/s
+Writing objects:   5% (153/2985), 41.24 MiB | 112.00 KiB/s
+Writing objects:   5% (160/2985), 41.30 MiB | 106.00 KiB/s
+Writing objects:   5% (160/2985), 41.42 MiB | 95.00 KiB/s 
+Writing objects:   5% (167/2985), 41.74 MiB | 113.00 KiB/s
+Writing objects:   5% (171/2985), 41.86 MiB | 122.00 KiB/s
+Writing objects:   5% (173/2985), 42.11 MiB | 145.00 KiB/s
+Writing objects:   5% (177/2985), 42.24 MiB | 157.00 KiB/s
+Writing objects:   6% (180/2985), 42.49 MiB | 187.00 KiB/s
+Writing objects:   6% (182/2985), 42.61 MiB | 215.00 KiB/s
+Writing objects:   6% (182/2985), 42.80 MiB | 175.00 KiB/s
+Writing objects:   6% (183/2985), 42.86 MiB | 164.00 KiB/s
+Writing objects:   6% (185/2985), 43.05 MiB | 138.00 KiB/s
+Writing objects:   6% (187/2985), 43.05 MiB | 138.00 KiB/s
+Writing objects:   6% (188/2985), 43.24 MiB | 126.00 KiB/s
+Writing objects:   6% (189/2985), 43.30 MiB | 116.00 KiB/s
+Writing objects:   6% (191/2985), 43.36 MiB | 110.00 KiB/s
+Writing objects:   6% (192/2985), 43.55 MiB | 114.00 KiB/s
+Writing objects:   6% (195/2985), 43.67 MiB | 118.00 KiB/s
+Writing objects:   6% (195/2985), 43.80 MiB | 110.00 KiB/s
+Writing objects:   6% (195/2985), 43.86 MiB | 107.00 KiB/s
+Writing objects:   6% (195/2985), 43.99 MiB | 107.00 KiB/s
+Writing objects:   6% (195/2985), 44.05 MiB | 92.00 KiB/s 
+Writing objects:   6% (196/2985), 44.11 MiB | 91.00 KiB/s
+Writing objects:   6% (196/2985), 44.30 MiB | 97.00 KiB/s
+Writing objects:   6% (196/2985), 44.42 MiB | 104.00 KiB/s
+Writing objects:   6% (197/2985), 44.55 MiB | 113.00 KiB/s
+Writing objects:   6% (197/2985), 44.67 MiB | 121.00 KiB/s
+Writing objects:   6% (198/2985), 44.80 MiB | 127.00 KiB/s
+Writing objects:   6% (198/2985), 45.05 MiB | 155.00 KiB/s
+Writing objects:   6% (198/2985), 45.17 MiB | 158.00 KiB/s
+Writing objects:   6% (199/2985), 45.55 MiB | 191.00 KiB/s
+Writing objects:   6% (200/2985), 45.80 MiB | 207.00 KiB/s
+Writing objects:   6% (200/2985), 45.86 MiB | 198.00 KiB/s
+Writing objects:   6% (201/2985), 46.24 MiB | 229.00 KiB/s
+Writing objects:   6% (201/2985), 46.36 MiB | 232.00 KiB/s
+Writing objects:   6% (202/2985), 46.49 MiB | 240.00 KiB/s
+Writing objects:   6% (202/2985), 46.80 MiB | 206.00 KiB/s
+Writing objects:   6% (202/2985), 46.92 MiB | 204.00 KiB/s
+Writing objects:   6% (203/2985), 46.98 MiB | 192.00 KiB/s
+Writing objects:   6% (203/2985), 47.17 MiB | 163.00 KiB/s
+Writing objects:   6% (203/2985), 47.36 MiB | 143.00 KiB/s
+Writing objects:   6% (204/2985), 47.55 MiB | 151.00 KiB/s
+Writing objects:   6% (204/2985), 47.67 MiB | 153.00 KiB/s
+Writing objects:   6% (205/2985), 47.80 MiB | 153.00 KiB/s
+Writing objects:   6% (205/2985), 48.05 MiB | 174.00 KiB/s
+Writing objects:   6% (206/2985), 48.30 MiB | 183.00 KiB/s
+Writing objects:   6% (206/2985), 48.42 MiB | 185.00 KiB/s
+Writing objects:   6% (206/2985), 48.55 MiB | 193.00 KiB/s
+Writing objects:   6% (207/2985), 48.67 MiB | 170.00 KiB/s
+Writing objects:   6% (207/2985), 48.80 MiB | 173.00 KiB/s
+Writing objects:   6% (207/2985), 48.86 MiB | 150.00 KiB/s
+Writing objects:   6% (207/2985), 48.98 MiB | 148.00 KiB/s
+Writing objects:   6% (207/2985), 49.05 MiB | 111.00 KiB/s
+Writing objects:   6% (207/2985), 49.17 MiB | 109.00 KiB/s
+Writing objects:   6% (208/2985), 49.30 MiB | 97.00 KiB/s 
+Writing objects:   6% (208/2985), 49.36 MiB | 92.00 KiB/s
+Writing objects:   6% (208/2985), 49.55 MiB | 83.00 KiB/s
+Writing objects:   6% (208/2985), 49.67 MiB | 77.00 KiB/s
+Writing objects:   6% (208/2985), 49.80 MiB | 107.00 KiB/s
+Writing objects:   6% (208/2985), 49.86 MiB | 97.00 KiB/s 
+Writing objects:   7% (209/2985), 49.86 MiB | 97.00 KiB/s
+Writing objects:   7% (209/2985), 50.05 MiB | 108.00 KiB/s
+Writing objects:   7% (209/2985), 50.17 MiB | 111.00 KiB/s
+Writing objects:   7% (209/2985), 50.30 MiB | 114.00 KiB/s
+Writing objects:   7% (209/2985), 50.42 MiB | 124.00 KiB/s
+Writing objects:   7% (210/2985), 50.67 MiB | 140.00 KiB/s
+Writing objects:   7% (210/2985), 50.80 MiB | 153.00 KiB/s
+Writing objects:   7% (210/2985), 50.92 MiB | 147.00 KiB/s
+Writing objects:   7% (210/2985), 51.05 MiB | 156.00 KiB/s
+Writing objects:   7% (211/2985), 51.23 MiB | 155.00 KiB/s
+Writing objects:   7% (211/2985), 51.42 MiB | 166.00 KiB/s
+Writing objects:   7% (211/2985), 51.55 MiB | 163.00 KiB/s
+Writing objects:   7% (211/2985), 51.80 MiB | 174.00 KiB/s
+Writing objects:   7% (212/2985), 52.11 MiB | 183.00 KiB/s
+Writing objects:   7% (212/2985), 52.23 MiB | 186.00 KiB/s
+Writing objects:   7% (212/2985), 52.36 MiB | 187.00 KiB/s
+Writing objects:   7% (212/2985), 52.61 MiB | 188.00 KiB/s
+Writing objects:   7% (213/2985), 52.73 MiB | 197.00 KiB/s
+Writing objects:   7% (213/2985), 52.98 MiB | 192.00 KiB/s
+Writing objects:   7% (213/2985), 53.11 MiB | 194.00 KiB/s
+Writing objects:   7% (213/2985), 53.30 MiB | 192.00 KiB/s
+Writing objects:   7% (214/2985), 53.42 MiB | 183.00 KiB/s
+Writing objects:   7% (214/2985), 53.61 MiB | 167.00 KiB/s
+Writing objects:   7% (214/2985), 53.73 MiB | 162.00 KiB/s
+Writing objects:   7% (214/2985), 53.80 MiB | 153.00 KiB/s
+Writing objects:   7% (214/2985), 53.92 MiB | 131.00 KiB/s
+Writing objects:   7% (214/2985), 54.05 MiB | 132.00 KiB/s
+Writing objects:   7% (214/2985), 54.11 MiB | 112.00 KiB/s
+Writing objects:   7% (215/2985), 54.30 MiB | 113.00 KiB/s
+Writing objects:   7% (215/2985), 54.42 MiB | 112.00 KiB/s
+Writing objects:   7% (215/2985), 54.48 MiB | 110.00 KiB/s
+Writing objects:   7% (215/2985), 54.55 MiB | 109.00 KiB/s
+Writing objects:   7% (215/2985), 54.67 MiB | 110.00 KiB/s
+Writing objects:   7% (215/2985), 54.79 MiB | 121.00 KiB/s
+Writing objects:   7% (215/2985), 54.92 MiB | 116.00 KiB/s
+Writing objects:   7% (228/2985), 55.17 MiB | 137.00 KiB/s
+Writing objects:   7% (228/2985), 55.29 MiB | 141.00 KiB/s
+Writing objects:   7% (228/2985), 55.48 MiB | 128.00 KiB/s
+Writing objects:   7% (228/2985), 55.73 MiB | 142.00 KiB/s
+Writing objects:   7% (228/2985), 55.79 MiB | 140.00 KiB/s
+Writing objects:   7% (228/2985), 55.92 MiB | 144.00 KiB/s
+Writing objects:   7% (228/2985), 56.17 MiB | 137.00 KiB/s
+Writing objects:   7% (228/2985), 56.29 MiB | 137.00 KiB/s
+Writing objects:   7% (228/2985), 56.42 MiB | 136.00 KiB/s
+Writing objects:   7% (228/2985), 56.54 MiB | 162.00 KiB/s
+Writing objects:   7% (228/2985), 56.73 MiB | 157.00 KiB/s
+Writing objects:   7% (228/2985), 56.79 MiB | 142.00 KiB/s
+Writing objects:   7% (228/2985), 56.98 MiB | 154.00 KiB/s
+Writing objects:   7% (228/2985), 57.17 MiB | 151.00 KiB/s
+Writing objects:   7% (228/2985), 57.23 MiB | 143.00 KiB/s
+Writing objects:   7% (228/2985), 57.54 MiB | 153.00 KiB/s
+Writing objects:   7% (228/2985), 57.67 MiB | 157.00 KiB/s
+Writing objects:   7% (228/2985), 57.79 MiB | 155.00 KiB/s
+Writing objects:   7% (228/2985), 57.92 MiB | 156.00 KiB/s
+Writing objects:   7% (228/2985), 57.98 MiB | 139.00 KiB/s
+Writing objects:   7% (228/2985), 58.11 MiB | 123.00 KiB/s
+Writing objects:   7% (228/2985), 58.23 MiB | 128.00 KiB/s
+Writing objects:   7% (228/2985), 58.48 MiB | 121.00 KiB/s
+Writing objects:   7% (228/2985), 58.61 MiB | 121.00 KiB/s
+Writing objects:   7% (228/2985), 58.79 MiB | 119.00 KiB/s
+Writing objects:   7% (228/2985), 58.92 MiB | 125.00 KiB/s
+Writing objects:   7% (228/2985), 59.04 MiB | 135.00 KiB/s
+Writing objects:   7% (228/2985), 59.29 MiB | 167.00 KiB/s
+Writing objects:   7% (228/2985), 59.42 MiB | 164.00 KiB/s
+Writing objects:   7% (229/2985), 59.67 MiB | 158.00 KiB/s
+Writing objects:   7% (229/2985), 59.98 MiB | 168.00 KiB/s
+Writing objects:   7% (229/2985), 60.11 MiB | 161.00 KiB/s
+Writing objects:   7% (229/2985), 60.29 MiB | 173.00 KiB/s
+Writing objects:   7% (229/2985), 60.42 MiB | 167.00 KiB/s
+Writing objects:   7% (229/2985), 60.54 MiB | 164.00 KiB/s
+Writing objects:   7% (233/2985), 60.73 MiB | 161.00 KiB/s
+Writing objects:   7% (234/2985), 60.86 MiB | 173.00 KiB/s
+Writing objects:   7% (236/2985), 61.04 MiB | 162.00 KiB/s
+Writing objects:   7% (237/2985), 61.11 MiB | 162.00 KiB/s
+Writing objects:   7% (238/2985), 61.23 MiB | 144.00 KiB/s
+Writing objects:   8% (239/2985), 61.23 MiB | 144.00 KiB/s
+Writing objects:   8% (241/2985), 61.54 MiB | 161.00 KiB/s
+Writing objects:   8% (242/2985), 61.67 MiB | 160.00 KiB/s
+Writing objects:   8% (244/2985), 61.92 MiB | 168.00 KiB/s
+Writing objects:   8% (244/2985), 62.17 MiB | 177.00 KiB/s
+Writing objects:   8% (249/2985), 62.29 MiB | 190.00 KiB/s
+Writing objects:   8% (249/2985), 62.54 MiB | 185.00 KiB/s
+Writing objects:   8% (249/2985), 62.67 MiB | 192.00 KiB/s
+Writing objects:   8% (249/2985), 62.73 MiB | 163.00 KiB/s
+Writing objects:   8% (249/2985), 62.92 MiB | 179.00 KiB/s
+Writing objects:   8% (249/2985), 63.04 MiB | 142.00 KiB/s
+Writing objects:   8% (249/2985), 63.29 MiB | 135.00 KiB/s
+Writing objects:   8% (249/2985), 63.42 MiB | 129.00 KiB/s
+Writing objects:   8% (249/2985), 63.48 MiB | 127.00 KiB/s
+Writing objects:   8% (249/2985), 63.60 MiB | 120.00 KiB/s
+Writing objects:   8% (249/2985), 63.85 MiB | 131.00 KiB/s
+Writing objects:   8% (249/2985), 63.92 MiB | 127.00 KiB/s
+Writing objects:   8% (249/2985), 64.10 MiB | 151.00 KiB/s
+Writing objects:   8% (249/2985), 64.23 MiB | 144.00 KiB/s
+Writing objects:   8% (249/2985), 64.35 MiB | 149.00 KiB/s
+Writing objects:   8% (249/2985), 64.60 MiB | 158.00 KiB/s
+Writing objects:   8% (249/2985), 64.67 MiB | 149.00 KiB/s
+Writing objects:   8% (249/2985), 64.79 MiB | 139.00 KiB/s
+Writing objects:   8% (249/2985), 64.92 MiB | 127.00 KiB/s
+Writing objects:   8% (249/2985), 65.04 MiB | 121.00 KiB/s
+Writing objects:   8% (249/2985), 65.17 MiB | 124.00 KiB/s
+Writing objects:   8% (249/2985), 65.42 MiB | 119.00 KiB/s
+Writing objects:   8% (249/2985), 65.54 MiB | 119.00 KiB/s
+Writing objects:   8% (249/2985), 65.67 MiB | 120.00 KiB/s
+Writing objects:   8% (249/2985), 65.73 MiB | 120.00 KiB/s
+Writing objects:   8% (249/2985), 65.85 MiB | 123.00 KiB/s
+Writing objects:   8% (249/2985), 66.04 MiB | 137.00 KiB/s
+Writing objects:   8% (249/2985), 66.10 MiB | 131.00 KiB/s
+Writing objects:   8% (249/2985), 66.42 MiB | 147.00 KiB/s
+Writing objects:   8% (249/2985), 66.54 MiB | 148.00 KiB/s
+Writing objects:   8% (249/2985), 66.73 MiB | 167.00 KiB/s
+Writing objects:   8% (249/2985), 66.92 MiB | 171.00 KiB/s
+Writing objects:   8% (249/2985), 67.04 MiB | 171.00 KiB/s
+Writing objects:   8% (249/2985), 67.29 MiB | 191.00 KiB/s
+Writing objects:   8% (249/2985), 67.42 MiB | 183.00 KiB/s
+Writing objects:   8% (249/2985), 67.67 MiB | 189.00 KiB/s
+Writing objects:   8% (249/2985), 67.79 MiB | 179.00 KiB/s
+Writing objects:   8% (249/2985), 67.92 MiB | 177.00 KiB/s
+Writing objects:   8% (249/2985), 68.04 MiB | 163.00 KiB/s
+Writing objects:   8% (249/2985), 68.17 MiB | 161.00 KiB/s
+Writing objects:   8% (249/2985), 68.29 MiB | 149.00 KiB/s
+Writing objects:   8% (249/2985), 68.35 MiB | 144.00 KiB/s
+Writing objects:   8% (249/2985), 68.48 MiB | 133.00 KiB/s
+Writing objects:   8% (249/2985), 68.60 MiB | 129.00 KiB/s
+Writing objects:   8% (249/2985), 68.73 MiB | 115.00 KiB/s
+Writing objects:   8% (249/2985), 68.79 MiB | 111.00 KiB/s
+Writing objects:   8% (249/2985), 68.92 MiB | 107.00 KiB/s
+Writing objects:   8% (249/2985), 68.98 MiB | 107.00 KiB/s
+Writing objects:   8% (249/2985), 69.10 MiB | 96.00 KiB/s 
+Writing objects:   8% (249/2985), 69.17 MiB | 91.00 KiB/s
+Writing objects:   8% (249/2985), 69.23 MiB | 86.00 KiB/s
+Writing objects:   8% (249/2985), 69.29 MiB | 82.00 KiB/s
+Writing objects:   8% (249/2985), 69.42 MiB | 82.00 KiB/s
+Writing objects:   8% (249/2985), 69.48 MiB | 78.00 KiB/s
+Writing objects:   8% (249/2985), 69.54 MiB | 80.00 KiB/s
+Writing objects:   8% (249/2985), 69.60 MiB | 78.00 KiB/s
+Writing objects:   8% (249/2985), 69.73 MiB | 83.00 KiB/s
+Writing objects:   8% (249/2985), 69.85 MiB | 91.00 KiB/s
+Writing objects:   8% (249/2985), 69.98 MiB | 96.00 KiB/s
+Writing objects:   8% (249/2985), 70.04 MiB | 98.00 KiB/s
+Writing objects:   8% (249/2985), 70.29 MiB | 122.00 KiB/s
+Writing objects:   8% (249/2985), 70.41 MiB | 134.00 KiB/s
+Writing objects:   8% (249/2985), 70.54 MiB | 140.00 KiB/s
+Writing objects:   8% (249/2985), 70.73 MiB | 151.00 KiB/s
+Writing objects:   8% (249/2985), 70.85 MiB | 156.00 KiB/s
+Writing objects:   8% (249/2985), 71.10 MiB | 166.00 KiB/s
+Writing objects:   8% (249/2985), 71.23 MiB | 168.00 KiB/s
+Writing objects:   8% (249/2985), 71.35 MiB | 154.00 KiB/s
+Writing objects:   8% (249/2985), 71.48 MiB | 155.00 KiB/s
+Writing objects:   8% (249/2985), 71.66 MiB | 156.00 KiB/s
+Writing objects:   8% (249/2985), 71.79 MiB | 157.00 KiB/s
+Writing objects:   8% (249/2985), 72.04 MiB | 165.00 KiB/s
+Writing objects:   8% (249/2985), 72.16 MiB | 158.00 KiB/s
+Writing objects:   8% (249/2985), 72.29 MiB | 159.00 KiB/s
+Writing objects:   8% (249/2985), 72.41 MiB | 163.00 KiB/s
+Writing objects:   8% (249/2985), 72.66 MiB | 165.00 KiB/s
+Writing objects:   8% (249/2985), 72.79 MiB | 164.00 KiB/s
+Writing objects:   8% (249/2985), 72.85 MiB | 155.00 KiB/s
+Writing objects:   8% (249/2985), 73.10 MiB | 159.00 KiB/s
+Writing objects:   8% (249/2985), 73.23 MiB | 158.00 KiB/s
+Writing objects:   8% (249/2985), 73.35 MiB | 156.00 KiB/s
+Writing objects:   8% (249/2985), 73.60 MiB | 166.00 KiB/s
+Writing objects:   8% (261/2985), 73.85 MiB | 174.00 KiB/s
+Writing objects:   8% (263/2985), 73.98 MiB | 183.00 KiB/s
+Writing objects:   8% (267/2985), 74.04 MiB | 183.00 KiB/s
+Writing objects:   9% (269/2985), 74.04 MiB | 183.00 KiB/s
+Writing objects:   9% (270/2985), 74.23 MiB | 169.00 KiB/s
+Writing objects:   9% (270/2985), 74.29 MiB | 132.00 KiB/s
+Writing objects:   9% (270/2985), 74.41 MiB | 129.00 KiB/s
+Writing objects:   9% (270/2985), 74.66 MiB | 119.00 KiB/s
+Writing objects:   9% (270/2985), 74.79 MiB | 117.00 KiB/s
+Writing objects:   9% (270/2985), 74.85 MiB | 109.00 KiB/s
+Writing objects:   9% (270/2985), 74.98 MiB | 113.00 KiB/s
+Writing objects:   9% (270/2985), 75.10 MiB | 102.00 KiB/s
+Writing objects:   9% (270/2985), 75.23 MiB | 105.00 KiB/s
+Writing objects:   9% (270/2985), 75.29 MiB | 123.00 KiB/s
+Writing objects:   9% (270/2985), 75.48 MiB | 129.00 KiB/s
+Writing objects:   9% (270/2985), 75.60 MiB | 128.00 KiB/s
+Writing objects:   9% (270/2985), 75.73 MiB | 129.00 KiB/s
+Writing objects:   9% (270/2985), 75.85 MiB | 126.00 KiB/s
+Writing objects:   9% (270/2985), 75.98 MiB | 131.00 KiB/s
+Writing objects:   9% (270/2985), 76.16 MiB | 132.00 KiB/s
+Writing objects:   9% (270/2985), 76.41 MiB | 140.00 KiB/s
+Writing objects:   9% (270/2985), 76.54 MiB | 133.00 KiB/s
+Writing objects:   9% (270/2985), 76.60 MiB | 131.00 KiB/s
+Writing objects:   9% (270/2985), 76.85 MiB | 130.00 KiB/s
+Writing objects:   9% (270/2985), 76.91 MiB | 128.00 KiB/s
+Writing objects:   9% (270/2985), 77.04 MiB | 130.00 KiB/s
+Writing objects:   9% (270/2985), 77.16 MiB | 113.00 KiB/s
+Writing objects:   9% (270/2985), 77.29 MiB | 114.00 KiB/s
+Writing objects:   9% (270/2985), 77.41 MiB | 112.00 KiB/s
+Writing objects:   9% (270/2985), 77.60 MiB | 113.00 KiB/s
+Writing objects:   9% (270/2985), 77.66 MiB | 109.00 KiB/s
+Writing objects:   9% (270/2985), 77.79 MiB | 114.00 KiB/s
+Writing objects:   9% (270/2985), 77.91 MiB | 115.00 KiB/s
+Writing objects:   9% (270/2985), 78.22 MiB | 151.00 KiB/s
+Writing objects:   9% (270/2985), 78.35 MiB | 161.00 KiB/s
+Writing objects:   9% (270/2985), 78.60 MiB | 166.00 KiB/s
+Writing objects:   9% (270/2985), 78.79 MiB | 184.00 KiB/s
+Writing objects:   9% (270/2985), 78.91 MiB | 188.00 KiB/s
+Writing objects:   9% (270/2985), 79.04 MiB | 185.00 KiB/s
+Writing objects:   9% (270/2985), 79.29 MiB | 189.00 KiB/s
+Writing objects:   9% (270/2985), 79.41 MiB | 183.00 KiB/s
+Writing objects:   9% (270/2985), 79.54 MiB | 177.00 KiB/s
+Writing objects:   9% (270/2985), 79.79 MiB | 193.00 KiB/s
+Writing objects:   9% (270/2985), 80.04 MiB | 167.00 KiB/s
+Writing objects:   9% (270/2985), 80.16 MiB | 165.00 KiB/s
+Writing objects:   9% (270/2985), 80.22 MiB | 158.00 KiB/s
+Writing objects:   9% (270/2985), 80.41 MiB | 153.00 KiB/s
+Writing objects:   9% (270/2985), 80.60 MiB | 161.00 KiB/s
+Writing objects:   9% (270/2985), 80.72 MiB | 152.00 KiB/s
+Writing objects:   9% (270/2985), 80.85 MiB | 149.00 KiB/s
+Writing objects:   9% (270/2985), 80.97 MiB | 149.00 KiB/s
+Writing objects:   9% (270/2985), 81.16 MiB | 151.00 KiB/s
+Writing objects:   9% (270/2985), 81.22 MiB | 150.00 KiB/s
+Writing objects:   9% (270/2985), 81.47 MiB | 140.00 KiB/s
+Writing objects:   9% (270/2985), 81.72 MiB | 150.00 KiB/s
+Writing objects:   9% (270/2985), 81.91 MiB | 160.00 KiB/s
+Writing objects:   9% (270/2985), 82.04 MiB | 159.00 KiB/s
+Writing objects:   9% (270/2985), 82.54 MiB | 217.00 KiB/s
+Writing objects:   9% (270/2985), 82.72 MiB | 229.00 KiB/s
+Writing objects:   9% (270/2985), 83.16 MiB | 283.00 KiB/s
+Writing objects:   9% (270/2985), 83.54 MiB | 312.00 KiB/s
+Writing objects:   9% (270/2985), 83.79 MiB | 335.00 KiB/s
+Writing objects:   9% (270/2985), 84.16 MiB | 359.00 KiB/s
+Writing objects:   9% (270/2985), 84.60 MiB | 355.00 KiB/s
+Writing objects:   9% (270/2985), 84.97 MiB | 355.00 KiB/s
+Writing objects:   9% (270/2985), 85.16 MiB | 351.00 KiB/s
+Writing objects:   9% (270/2985), 85.54 MiB | 336.00 KiB/s
+Writing objects:   9% (270/2985), 85.97 MiB | 338.00 KiB/s
+Writing objects:   9% (270/2985), 86.10 MiB | 317.00 KiB/s
+Writing objects:   9% (270/2985), 86.41 MiB | 323.00 KiB/s
+Writing objects:   9% (270/2985), 86.60 MiB | 291.00 KiB/s
+Writing objects:   9% (270/2985), 87.10 MiB | 298.00 KiB/s
+Writing objects:   9% (270/2985), 87.28 MiB | 282.00 KiB/s
+Writing objects:   9% (270/2985), 87.53 MiB | 286.00 KiB/s
+Writing objects:   9% (270/2985), 87.85 MiB | 268.00 KiB/s
+Writing objects:   9% (270/2985), 88.03 MiB | 272.00 KiB/s
+Writing objects:   9% (270/2985), 88.22 MiB | 259.00 KiB/s
+Writing objects:   9% (270/2985), 88.60 MiB | 263.00 KiB/s
+Writing objects:   9% (270/2985), 88.78 MiB | 266.00 KiB/s
+Writing objects:   9% (270/2985), 88.91 MiB | 228.00 KiB/s
+Writing objects:   9% (270/2985), 89.03 MiB | 199.00 KiB/s
+Writing objects:   9% (270/2985), 89.16 MiB | 202.00 KiB/s
+Writing objects:   9% (270/2985), 89.28 MiB | 181.00 KiB/s
+Writing objects:   9% (270/2985), 89.78 MiB | 198.00 KiB/s
+Writing objects:   9% (270/2985), 89.97 MiB | 197.00 KiB/s
+Writing objects:   9% (270/2985), 90.10 MiB | 192.00 KiB/s
+Writing objects:   9% (270/2985), 90.60 MiB | 243.00 KiB/s
+Writing objects:   9% (270/2985), 90.78 MiB | 273.00 KiB/s
+Writing objects:   9% (270/2985), 91.16 MiB | 307.00 KiB/s
+Writing objects:   9% (270/2985), 91.35 MiB | 267.00 KiB/s
+Writing objects:   9% (270/2985), 91.60 MiB | 277.00 KiB/s
+Writing objects:   9% (270/2985), 91.85 MiB | 276.00 KiB/s
+Writing objects:   9% (270/2985), 91.97 MiB | 252.00 KiB/s
+Writing objects:   9% (270/2985), 92.22 MiB | 241.00 KiB/s
+Writing objects:   9% (270/2985), 92.47 MiB | 214.00 KiB/s
+Writing objects:   9% (270/2985), 92.66 MiB | 224.00 KiB/s
+Writing objects:   9% (270/2985), 92.78 MiB | 209.00 KiB/s
+Writing objects:   9% (270/2985), 92.91 MiB | 189.00 KiB/s
+Writing objects:   9% (270/2985), 93.03 MiB | 172.00 KiB/s
+Writing objects:   9% (270/2985), 93.22 MiB | 180.00 KiB/s
+Writing objects:   9% (270/2985), 93.53 MiB | 185.00 KiB/s
+Writing objects:   9% (270/2985), 93.66 MiB | 179.00 KiB/s
+Writing objects:   9% (270/2985), 93.91 MiB | 185.00 KiB/s
+Writing objects:   9% (271/2985), 94.03 MiB | 188.00 KiB/s
+Writing objects:   9% (271/2985), 94.28 MiB | 218.00 KiB/s
+Writing objects:   9% (271/2985), 94.41 MiB | 202.00 KiB/s
+Writing objects:   9% (271/2985), 94.59 MiB | 163.00 KiB/s
+Writing objects:   9% (271/2985), 94.78 MiB | 160.00 KiB/s
+Writing objects:   9% (271/2985), 94.91 MiB | 134.00 KiB/s
+Writing objects:   9% (271/2985), 95.03 MiB | 135.00 KiB/s
+Writing objects:   9% (271/2985), 95.22 MiB | 128.00 KiB/s
+Writing objects:   9% (271/2985), 95.34 MiB | 132.00 KiB/s
+Writing objects:   9% (271/2985), 95.47 MiB | 134.00 KiB/s
+Writing objects:   9% (271/2985), 95.53 MiB | 116.00 KiB/s
+Writing objects:   9% (271/2985), 95.59 MiB | 117.00 KiB/s
+Writing objects:   9% (271/2985), 95.84 MiB | 132.00 KiB/s
+Writing objects:   9% (271/2985), 95.97 MiB | 130.00 KiB/s
+Writing objects:   9% (271/2985), 96.09 MiB | 140.00 KiB/s
+Writing objects:   9% (271/2985), 96.34 MiB | 137.00 KiB/s
+Writing objects:   9% (271/2985), 96.41 MiB | 139.00 KiB/s
+Writing objects:   9% (271/2985), 96.53 MiB | 157.00 KiB/s
+Writing objects:   9% (271/2985), 96.72 MiB | 155.00 KiB/s
+Writing objects:   9% (271/2985), 96.91 MiB | 166.00 KiB/s
+Writing objects:   9% (271/2985), 97.22 MiB | 179.00 KiB/s
+Writing objects:   9% (271/2985), 97.41 MiB | 205.00 KiB/s
+Writing objects:   9% (271/2985), 97.72 MiB | 225.00 KiB/s
+Writing objects:   9% (271/2985), 97.84 MiB | 225.00 KiB/s
+Writing objects:   9% (271/2985), 98.22 MiB | 251.00 KiB/s
+Writing objects:   9% (271/2985), 98.34 MiB | 225.00 KiB/s
+Writing objects:   9% (271/2985), 98.53 MiB | 231.00 KiB/s
+Writing objects:   9% (271/2985), 98.72 MiB | 205.00 KiB/s
+Writing objects:   9% (271/2985), 98.84 MiB | 180.00 KiB/s
+Writing objects:   9% (271/2985), 99.03 MiB | 165.00 KiB/s
+Writing objects:   9% (271/2985), 99.09 MiB | 147.00 KiB/s
+Writing objects:   9% (271/2985), 99.22 MiB | 131.00 KiB/s
+Writing objects:   9% (271/2985), 99.28 MiB | 113.00 KiB/s
+Writing objects:   9% (271/2985), 99.41 MiB | 101.00 KiB/s
+Writing objects:   9% (271/2985), 99.47 MiB | 100.00 KiB/s
+Writing objects:   9% (271/2985), 99.53 MiB | 91.00 KiB/s 
+Writing objects:   9% (271/2985), 99.72 MiB | 90.00 KiB/s
+Writing objects:   9% (271/2985), 99.84 MiB | 91.00 KiB/s
+Writing objects:   9% (271/2985), 99.91 MiB | 91.00 KiB/s
+Writing objects:   9% (271/2985), 100.16 MiB | 107.00 KiB/s
+Writing objects:   9% (271/2985), 100.28 MiB | 118.00 KiB/s
+Writing objects:   9% (271/2985), 100.41 MiB | 123.00 KiB/s
+Writing objects:   9% (271/2985), 100.59 MiB | 138.00 KiB/s
+Writing objects:   9% (271/2985), 100.72 MiB | 143.00 KiB/s
+Writing objects:   9% (271/2985), 100.91 MiB | 157.00 KiB/s
+Writing objects:   9% (271/2985), 101.16 MiB | 157.00 KiB/s
+Writing objects:   9% (271/2985), 101.40 MiB | 153.00 KiB/s
+Writing objects:   9% (271/2985), 101.53 MiB | 159.00 KiB/s
+Writing objects:   9% (271/2985), 101.59 MiB | 152.00 KiB/s
+Writing objects:   9% (271/2985), 101.72 MiB | 149.00 KiB/s
+Writing objects:   9% (271/2985), 101.78 MiB | 128.00 KiB/s
+Writing objects:   9% (271/2985), 101.84 MiB | 102.00 KiB/s
+Writing objects:   9% (271/2985), 101.97 MiB | 103.00 KiB/s
+Writing objects:   9% (271/2985), 102.03 MiB | 81.00 KiB/s 
+Writing objects:   9% (271/2985), 102.09 MiB | 81.00 KiB/s
+Writing objects:   9% (271/2985), 102.22 MiB | 72.00 KiB/s
+Writing objects:   9% (271/2985), 102.28 MiB | 71.00 KiB/s
+Writing objects:   9% (271/2985), 102.34 MiB | 69.00 KiB/s
+Writing objects:   9% (271/2985), 102.40 MiB | 69.00 KiB/s
+Writing objects:   9% (271/2985), 102.47 MiB | 78.00 KiB/s
+Writing objects:   9% (271/2985), 102.59 MiB | 84.00 KiB/s
+Writing objects:   9% (271/2985), 102.78 MiB | 92.00 KiB/s
+Writing objects:   9% (271/2985), 102.84 MiB | 88.00 KiB/s
+Writing objects:   9% (271/2985), 102.97 MiB | 88.00 KiB/s
+Writing objects:   9% (271/2985), 103.03 MiB | 86.00 KiB/s
+Writing objects:   9% (271/2985), 103.09 MiB | 86.00 KiB/s
+Writing objects:   9% (271/2985), 103.15 MiB | 84.00 KiB/s
+Writing objects:   9% (271/2985), 103.22 MiB | 76.00 KiB/s
+Writing objects:   9% (271/2985), 103.28 MiB | 73.00 KiB/s
+Writing objects:   9% (271/2985), 103.34 MiB | 68.00 KiB/s
+Writing objects:   9% (271/2985), 103.40 MiB | 68.00 KiB/s
+Writing objects:   9% (271/2985), 103.47 MiB | 64.00 KiB/s
+Writing objects:   9% (271/2985), 103.65 MiB | 74.00 KiB/s
+Writing objects:   9% (271/2985), 103.78 MiB | 81.00 KiB/s
+Writing objects:   9% (271/2985), 103.90 MiB | 82.00 KiB/s
+Writing objects:   9% (271/2985), 104.03 MiB | 92.00 KiB/s
+Writing objects:   9% (271/2985), 104.15 MiB | 99.00 KiB/s
+Writing objects:   9% (271/2985), 104.22 MiB | 104.00 KiB/s
+Writing objects:   9% (271/2985), 104.34 MiB | 115.00 KiB/s
+Writing objects:   9% (271/2985), 104.40 MiB | 108.00 KiB/s
+Writing objects:   9% (271/2985), 104.59 MiB | 105.00 KiB/s
+Writing objects:   9% (271/2985), 104.72 MiB | 111.00 KiB/s
+Writing objects:   9% (271/2985), 104.78 MiB | 102.00 KiB/s
+Writing objects:   9% (271/2985), 104.90 MiB | 108.00 KiB/s
+Writing objects:   9% (271/2985), 104.97 MiB | 110.00 KiB/s
+Writing objects:   9% (271/2985), 105.22 MiB | 121.00 KiB/s
+Writing objects:   9% (271/2985), 105.34 MiB | 127.00 KiB/s
+Writing objects:   9% (271/2985), 105.40 MiB | 123.00 KiB/s
+Writing objects:   9% (271/2985), 105.59 MiB | 142.00 KiB/s
+Writing objects:   9% (271/2985), 105.84 MiB | 166.00 KiB/s
+Writing objects:   9% (271/2985), 105.97 MiB | 166.00 KiB/s
+Writing objects:   9% (271/2985), 106.22 MiB | 177.00 KiB/s
+Writing objects:   9% (271/2985), 106.34 MiB | 182.00 KiB/s
+Writing objects:   9% (271/2985), 106.53 MiB | 172.00 KiB/s
+Writing objects:   9% (271/2985), 106.59 MiB | 135.00 KiB/s
+Writing objects:   9% (271/2985), 106.78 MiB | 143.00 KiB/s
+Writing objects:   9% (271/2985), 106.90 MiB | 139.00 KiB/s
+Writing objects:   9% (271/2985), 107.09 MiB | 126.00 KiB/s
+Writing objects:   9% (271/2985), 107.22 MiB | 124.00 KiB/s
+Writing objects:   9% (271/2985), 107.34 MiB | 121.00 KiB/s
+Writing objects:   9% (271/2985), 107.47 MiB | 118.00 KiB/s
+Writing objects:   9% (271/2985), 107.59 MiB | 144.00 KiB/s
+Writing objects:   9% (271/2985), 107.65 MiB | 128.00 KiB/s
+Writing objects:   9% (271/2985), 107.84 MiB | 129.00 KiB/s
+Writing objects:   9% (271/2985), 107.97 MiB | 129.00 KiB/s
+Writing objects:   9% (271/2985), 108.03 MiB | 121.00 KiB/s
+Writing objects:   9% (271/2985), 108.22 MiB | 133.00 KiB/s
+Writing objects:   9% (271/2985), 108.34 MiB | 125.00 KiB/s
+Writing objects:   9% (271/2985), 108.47 MiB | 130.00 KiB/s
+Writing objects:   9% (271/2985), 108.53 MiB | 90.00 KiB/s 
+Writing objects:   9% (271/2985), 108.59 MiB | 82.00 KiB/s
+Writing objects:   9% (271/2985), 108.65 MiB | 79.00 KiB/s
+Writing objects:   9% (271/2985), 108.72 MiB | 74.00 KiB/s
+Writing objects:   9% (271/2985), 108.78 MiB | 73.00 KiB/s
+Writing objects:   9% (271/2985), 108.84 MiB | 61.00 KiB/s
+Writing objects:   9% (271/2985), 108.90 MiB | 59.00 KiB/s
+Writing objects:   9% (271/2985), 108.97 MiB | 58.00 KiB/s
+Writing objects:   9% (271/2985), 109.03 MiB | 51.00 KiB/s
+Writing objects:   9% (271/2985), 109.09 MiB | 70.00 KiB/s
+Writing objects:   9% (271/2985), 109.21 MiB | 72.00 KiB/s
+Writing objects:   9% (271/2985), 109.28 MiB | 70.00 KiB/s
+Writing objects:   9% (271/2985), 109.34 MiB | 72.00 KiB/s
+Writing objects:   9% (271/2985), 109.40 MiB | 67.00 KiB/s
+Writing objects:   9% (271/2985), 109.46 MiB | 67.00 KiB/s
+Writing objects:   9% (271/2985), 109.53 MiB | 64.00 KiB/s
+Writing objects:   9% (272/2985), 109.65 MiB | 70.00 KiB/s
+Writing objects:   9% (272/2985), 109.71 MiB | 67.00 KiB/s
+Writing objects:  10% (299/2985), 109.71 MiB | 67.00 KiB/s
+Writing objects:  10% (300/2985), 109.84 MiB | 73.00 KiB/s
+Writing objects:  10% (300/2985), 109.90 MiB | 74.00 KiB/s
+Writing objects:  10% (300/2985), 110.03 MiB | 77.00 KiB/s
+Writing objects:  10% (300/2985), 110.09 MiB | 82.00 KiB/s
+Writing objects:  10% (300/2985), 110.15 MiB | 83.00 KiB/s
+Writing objects:  10% (300/2985), 110.28 MiB | 89.00 KiB/s
+Writing objects:  10% (301/2985), 110.34 MiB | 82.00 KiB/s
+Writing objects:  10% (301/2985), 110.46 MiB | 72.00 KiB/s
+Writing objects:  10% (301/2985), 110.53 MiB | 75.00 KiB/s
+Writing objects:  10% (301/2985), 110.59 MiB | 75.00 KiB/s
+Writing objects:  10% (301/2985), 110.78 MiB | 83.00 KiB/s
+Writing objects:  10% (302/2985), 110.84 MiB | 84.00 KiB/s
+Writing objects:  10% (302/2985), 110.96 MiB | 92.00 KiB/s
+Writing objects:  10% (302/2985), 111.09 MiB | 111.00 KiB/s
+Writing objects:  10% (302/2985), 111.28 MiB | 118.00 KiB/s
+Writing objects:  10% (313/2985), 111.46 MiB | 131.00 KiB/s
+Writing objects:  10% (317/2985), 111.46 MiB | 131.00 KiB/s
+Writing objects:  11% (329/2985), 111.46 MiB | 131.00 KiB/s
+Writing objects:  12% (359/2985), 111.59 MiB | 136.00 KiB/s
+Writing objects:  12% (361/2985), 111.71 MiB | 144.00 KiB/s
+Writing objects:  12% (361/2985), 111.96 MiB | 159.00 KiB/s
+Writing objects:  12% (361/2985), 112.15 MiB | 170.00 KiB/s
+Writing objects:  12% (361/2985), 112.40 MiB | 189.00 KiB/s
+Writing objects:  12% (361/2985), 112.53 MiB | 209.00 KiB/s
+Writing objects:  12% (361/2985), 112.84 MiB | 214.00 KiB/s
+Writing objects:  12% (361/2985), 112.96 MiB | 215.00 KiB/s
+Writing objects:  12% (361/2985), 113.21 MiB | 206.00 KiB/s
+Writing objects:  12% (361/2985), 113.46 MiB | 228.00 KiB/s
+Writing objects:  12% (361/2985), 113.65 MiB | 209.00 KiB/s
+Writing objects:  12% (361/2985), 113.84 MiB | 222.00 KiB/s
+Writing objects:  12% (361/2985), 114.09 MiB | 217.00 KiB/s
+Writing objects:  12% (362/2985), 114.21 MiB | 216.00 KiB/s
+Writing objects:  12% (363/2985), 114.46 MiB | 216.00 KiB/s
+Writing objects:  12% (363/2985), 114.53 MiB | 182.00 KiB/s
+Writing objects:  12% (363/2985), 114.84 MiB | 203.00 KiB/s
+Writing objects:  12% (363/2985), 115.09 MiB | 196.00 KiB/s
+Writing objects:  12% (363/2985), 115.21 MiB | 199.00 KiB/s
+Writing objects:  12% (363/2985), 115.46 MiB | 206.00 KiB/s
+Writing objects:  12% (363/2985), 115.65 MiB | 216.00 KiB/s
+Writing objects:  12% (363/2985), 115.90 MiB | 218.00 KiB/s
+Writing objects:  12% (363/2985), 116.15 MiB | 214.00 KiB/s
+Writing objects:  12% (363/2985), 116.28 MiB | 200.00 KiB/s
+Writing objects:  12% (363/2985), 116.46 MiB | 210.00 KiB/s
+Writing objects:  12% (363/2985), 116.71 MiB | 202.00 KiB/s
+Writing objects:  12% (366/2985), 116.84 MiB | 194.00 KiB/s
+Writing objects:  12% (378/2985), 117.02 MiB | 193.00 KiB/s
+Writing objects:  12% (385/2985), 117.15 MiB | 192.00 KiB/s
+Writing objects:  12% (386/2985), 117.40 MiB | 186.00 KiB/s
+Writing objects:  12% (386/2985), 117.52 MiB | 192.00 KiB/s
+Writing objects:  13% (389/2985), 117.52 MiB | 192.00 KiB/s
+Writing objects:  13% (408/2985), 117.65 MiB | 175.00 KiB/s
+Writing objects:  14% (418/2985), 117.65 MiB | 175.00 KiB/s
+Writing objects:  14% (432/2985), 117.90 MiB | 175.00 KiB/s
+Writing objects:  14% (432/2985), 118.02 MiB | 170.00 KiB/s
+Writing objects:  14% (432/2985), 118.21 MiB | 172.00 KiB/s
+Writing objects:  14% (432/2985), 118.34 MiB | 169.00 KiB/s
+Writing objects:  14% (432/2985), 118.59 MiB | 168.00 KiB/s
+Writing objects:  14% (432/2985), 118.71 MiB | 168.00 KiB/s
+Writing objects:  14% (432/2985), 118.84 MiB | 163.00 KiB/s
+Writing objects:  14% (432/2985), 118.96 MiB | 162.00 KiB/s
+Writing objects:  14% (432/2985), 119.15 MiB | 163.00 KiB/s
+Writing objects:  14% (432/2985), 119.27 MiB | 150.00 KiB/s
+Writing objects:  14% (432/2985), 119.40 MiB | 148.00 KiB/s
+Writing objects:  14% (432/2985), 119.52 MiB | 146.00 KiB/s
+Writing objects:  14% (432/2985), 119.65 MiB | 143.00 KiB/s
+Writing objects:  14% (432/2985), 119.77 MiB | 135.00 KiB/s
+Writing objects:  14% (432/2985), 120.02 MiB | 138.00 KiB/s
+Writing objects:  14% (432/2985), 120.15 MiB | 133.00 KiB/s
+Writing objects:  14% (432/2985), 120.21 MiB | 134.00 KiB/s
+Writing objects:  14% (432/2985), 120.34 MiB | 136.00 KiB/s
+Writing objects:  14% (432/2985), 120.46 MiB | 137.00 KiB/s
+Writing objects:  14% (432/2985), 120.65 MiB | 135.00 KiB/s
+Writing objects:  14% (432/2985), 120.77 MiB | 143.00 KiB/s
+Writing objects:  14% (432/2985), 120.90 MiB | 138.00 KiB/s
+Writing objects:  14% (439/2985), 121.09 MiB | 149.00 KiB/s
+Writing objects:  14% (439/2985), 121.15 MiB | 140.00 KiB/s
+Writing objects:  15% (448/2985), 121.46 MiB | 172.00 KiB/s
+Writing objects:  15% (451/2985), 121.59 MiB | 182.00 KiB/s
+Writing objects:  15% (451/2985), 121.77 MiB | 189.00 KiB/s
+Writing objects:  15% (451/2985), 121.96 MiB | 197.00 KiB/s
+Writing objects:  15% (452/2985), 122.27 MiB | 224.00 KiB/s
+Writing objects:  15% (452/2985), 122.52 MiB | 232.00 KiB/s
+Writing objects:  15% (452/2985), 122.65 MiB | 251.00 KiB/s
+Writing objects:  15% (452/2985), 122.71 MiB | 208.00 KiB/s
+Writing objects:  15% (453/2985), 122.96 MiB | 209.00 KiB/s
+Writing objects:  15% (453/2985), 123.15 MiB | 213.00 KiB/s
+Writing objects:  15% (453/2985), 123.40 MiB | 199.00 KiB/s
+Writing objects:  15% (454/2985), 123.52 MiB | 195.00 KiB/s
+Writing objects:  15% (454/2985), 123.84 MiB | 207.00 KiB/s
+Writing objects:  15% (454/2985), 124.09 MiB | 207.00 KiB/s
+Writing objects:  15% (454/2985), 124.21 MiB | 190.00 KiB/s
+Writing objects:  15% (454/2985), 124.34 MiB | 187.00 KiB/s
+Writing objects:  15% (454/2985), 124.46 MiB | 179.00 KiB/s
+Writing objects:  15% (455/2985), 124.59 MiB | 177.00 KiB/s
+Writing objects:  15% (455/2985), 124.77 MiB | 172.00 KiB/s
+Writing objects:  15% (455/2985), 124.96 MiB | 152.00 KiB/s
+Writing objects:  15% (455/2985), 125.02 MiB | 147.00 KiB/s
+Writing objects:  15% (455/2985), 125.21 MiB | 143.00 KiB/s
+Writing objects:  15% (455/2985), 125.40 MiB | 156.00 KiB/s
+Writing objects:  15% (455/2985), 125.52 MiB | 151.00 KiB/s
+Writing objects:  15% (456/2985), 125.65 MiB | 154.00 KiB/s
+Writing objects:  15% (456/2985), 125.83 MiB | 146.00 KiB/s
+Writing objects:  15% (456/2985), 125.96 MiB | 149.00 KiB/s
+Writing objects:  15% (456/2985), 126.02 MiB | 145.00 KiB/s
+Writing objects:  15% (456/2985), 126.15 MiB | 139.00 KiB/s
+Writing objects:  15% (456/2985), 126.27 MiB | 144.00 KiB/s
+Writing objects:  15% (456/2985), 126.40 MiB | 124.00 KiB/s
+Writing objects:  15% (456/2985), 126.52 MiB | 113.00 KiB/s
+Writing objects:  15% (456/2985), 126.58 MiB | 111.00 KiB/s
+Writing objects:  15% (457/2985), 126.71 MiB | 112.00 KiB/s
+Writing objects:  15% (457/2985), 126.83 MiB | 115.00 KiB/s
+Writing objects:  15% (457/2985), 126.90 MiB | 108.00 KiB/s
+Writing objects:  15% (457/2985), 127.08 MiB | 115.00 KiB/s
+Writing objects:  15% (457/2985), 127.15 MiB | 115.00 KiB/s
+Writing objects:  15% (457/2985), 127.27 MiB | 120.00 KiB/s
+Writing objects:  15% (457/2985), 127.40 MiB | 104.00 KiB/s
+Writing objects:  15% (457/2985), 127.52 MiB | 75.00 KiB/s 
+Writing objects:  15% (457/2985), 127.58 MiB | 72.00 KiB/s
+Writing objects:  15% (457/2985), 127.65 MiB | 71.00 KiB/s
+Writing objects:  15% (457/2985), 127.71 MiB | 68.00 KiB/s
+Writing objects:  15% (458/2985), 127.83 MiB | 71.00 KiB/s
+Writing objects:  15% (458/2985), 128.08 MiB | 79.00 KiB/s
+Writing objects:  15% (458/2985), 128.21 MiB | 83.00 KiB/s
+Writing objects:  15% (458/2985), 128.40 MiB | 136.00 KiB/s
+Writing objects:  15% (458/2985), 128.65 MiB | 167.00 KiB/s
+Writing objects:  15% (459/2985), 128.90 MiB | 176.00 KiB/s
+Writing objects:  15% (459/2985), 129.15 MiB | 185.00 KiB/s
+Writing objects:  15% (459/2985), 129.40 MiB | 185.00 KiB/s
+Writing objects:  15% (459/2985), 129.52 MiB | 181.00 KiB/s
+Writing objects:  15% (459/2985), 129.65 MiB | 188.00 KiB/s
+Writing objects:  15% (460/2985), 129.90 MiB | 170.00 KiB/s
+Writing objects:  15% (460/2985), 130.02 MiB | 186.00 KiB/s
+Writing objects:  15% (460/2985), 130.27 MiB | 187.00 KiB/s
+Writing objects:  15% (460/2985), 130.33 MiB | 179.00 KiB/s
+Writing objects:  15% (460/2985), 130.52 MiB | 144.00 KiB/s
+Writing objects:  15% (460/2985), 130.65 MiB | 146.00 KiB/s
+Writing objects:  15% (461/2985), 130.90 MiB | 147.00 KiB/s
+Writing objects:  15% (461/2985), 131.02 MiB | 147.00 KiB/s
+Writing objects:  15% (461/2985), 131.27 MiB | 145.00 KiB/s
+Writing objects:  15% (461/2985), 131.40 MiB | 150.00 KiB/s
+Writing objects:  15% (461/2985), 131.52 MiB | 144.00 KiB/s
+Writing objects:  15% (461/2985), 131.65 MiB | 168.00 KiB/s
+Writing objects:  15% (462/2985), 131.83 MiB | 172.00 KiB/s
+Writing objects:  15% (462/2985), 132.08 MiB | 175.00 KiB/s
+Writing objects:  15% (462/2985), 132.21 MiB | 172.00 KiB/s
+Writing objects:  15% (462/2985), 132.52 MiB | 183.00 KiB/s
+Writing objects:  15% (462/2985), 132.58 MiB | 175.00 KiB/s
+Writing objects:  15% (463/2985), 132.89 MiB | 197.00 KiB/s
+Writing objects:  15% (463/2985), 133.08 MiB | 195.00 KiB/s
+Writing objects:  15% (463/2985), 133.21 MiB | 198.00 KiB/s
+Writing objects:  15% (463/2985), 133.33 MiB | 186.00 KiB/s
+Writing objects:  15% (464/2985), 133.58 MiB | 169.00 KiB/s
+Writing objects:  15% (464/2985), 133.64 MiB | 151.00 KiB/s
+Writing objects:  15% (464/2985), 133.89 MiB | 170.00 KiB/s
+Writing objects:  15% (464/2985), 134.02 MiB | 158.00 KiB/s
+Writing objects:  15% (465/2985), 134.02 MiB | 158.00 KiB/s
+Writing objects:  15% (465/2985), 134.33 MiB | 161.00 KiB/s
+Writing objects:  15% (465/2985), 134.46 MiB | 157.00 KiB/s
+Writing objects:  15% (465/2985), 134.71 MiB | 164.00 KiB/s
+Writing objects:  15% (466/2985), 134.71 MiB | 164.00 KiB/s
+Writing objects:  15% (466/2985), 135.08 MiB | 203.00 KiB/s
+Writing objects:  15% (466/2985), 135.33 MiB | 206.00 KiB/s
+Writing objects:  15% (466/2985), 135.58 MiB | 216.00 KiB/s
+Writing objects:  15% (467/2985), 135.83 MiB | 226.00 KiB/s
+Writing objects:  15% (467/2985), 135.96 MiB | 232.00 KiB/s
+Writing objects:  15% (467/2985), 136.14 MiB | 206.00 KiB/s
+Writing objects:  15% (468/2985), 136.46 MiB | 204.00 KiB/s
+Writing objects:  15% (468/2985), 136.64 MiB | 212.00 KiB/s
+Writing objects:  15% (468/2985), 136.89 MiB | 217.00 KiB/s
+Writing objects:  15% (468/2985), 137.02 MiB | 215.00 KiB/s
+Writing objects:  15% (473/2985), 137.14 MiB | 192.00 KiB/s
+Writing objects:  15% (473/2985), 137.27 MiB | 194.00 KiB/s
+Writing objects:  15% (473/2985), 137.33 MiB | 150.00 KiB/s
+Writing objects:  15% (473/2985), 137.46 MiB | 140.00 KiB/s
+Writing objects:  15% (473/2985), 137.64 MiB | 116.00 KiB/s
+Writing objects:  15% (473/2985), 137.71 MiB | 107.00 KiB/s
+Writing objects:  15% (473/2985), 137.83 MiB | 96.00 KiB/s 
+Writing objects:  15% (473/2985), 137.89 MiB | 94.00 KiB/s
+Writing objects:  16% (478/2985), 137.96 MiB | 90.00 KiB/s
+Writing objects:  16% (478/2985), 138.02 MiB | 97.00 KiB/s
+Writing objects:  16% (478/2985), 138.14 MiB | 102.00 KiB/s
+Writing objects:  16% (478/2985), 138.21 MiB | 95.00 KiB/s 
+Writing objects:  16% (478/2985), 138.27 MiB | 95.00 KiB/s
+Writing objects:  16% (478/2985), 138.52 MiB | 105.00 KiB/s
+Writing objects:  16% (478/2985), 138.64 MiB | 115.00 KiB/s
+Writing objects:  16% (479/2985), 138.71 MiB | 120.00 KiB/s
+Writing objects:  16% (479/2985), 138.83 MiB | 128.00 KiB/s
+Writing objects:  16% (479/2985), 138.89 MiB | 73.00 KiB/s 
+Writing objects:  16% (479/2985), 139.02 MiB | 78.00 KiB/s
+Writing objects:  16% (479/2985), 139.27 MiB | 81.00 KiB/s
+Writing objects:  16% (480/2985), 139.27 MiB | 81.00 KiB/s
+Writing objects:  16% (480/2985), 139.52 MiB | 84.00 KiB/s
+Writing objects:  16% (480/2985), 139.64 MiB | 88.00 KiB/s
+Writing objects:  16% (480/2985), 139.89 MiB | 99.00 KiB/s
+Writing objects:  16% (485/2985), 140.08 MiB | 163.00 KiB/s
+Writing objects:  16% (485/2985), 140.27 MiB | 180.00 KiB/s
+Writing objects:  16% (485/2985), 140.45 MiB | 182.00 KiB/s
+Writing objects:  16% (485/2985), 140.70 MiB | 197.00 KiB/s
+Writing objects:  16% (485/2985), 140.95 MiB | 195.00 KiB/s
+Writing objects:  16% (494/2985), 141.08 MiB | 194.00 KiB/s
+Writing objects:  16% (495/2985), 141.14 MiB | 172.00 KiB/s
+Writing objects:  16% (495/2985), 141.20 MiB | 155.00 KiB/s
+Writing objects:  16% (498/2985), 141.64 MiB | 180.00 KiB/s
+Writing objects:  16% (500/2985), 141.83 MiB | 190.00 KiB/s
+Writing objects:  16% (501/2985), 142.20 MiB | 191.00 KiB/s
+Writing objects:  16% (502/2985), 142.58 MiB | 218.00 KiB/s
+Writing objects:  16% (503/2985), 142.77 MiB | 254.00 KiB/s
+Writing objects:  16% (504/2985), 143.02 MiB | 288.00 KiB/s
+Writing objects:  16% (505/2985), 143.33 MiB | 263.00 KiB/s
+Writing objects:  16% (506/2985), 143.64 MiB | 276.00 KiB/s
+Writing objects:  16% (507/2985), 143.83 MiB | 277.00 KiB/s
+Writing objects:  17% (508/2985), 143.83 MiB | 277.00 KiB/s
+Writing objects:  17% (509/2985), 144.20 MiB | 279.00 KiB/s
+Writing objects:  17% (510/2985), 144.39 MiB | 272.00 KiB/s
+Writing objects:  17% (511/2985), 144.64 MiB | 268.00 KiB/s
+Writing objects:  17% (513/2985), 144.77 MiB | 258.00 KiB/s
+Writing objects:  17% (515/2985), 145.08 MiB | 264.00 KiB/s
+Writing objects:  17% (516/2985), 145.27 MiB | 267.00 KiB/s
+Writing objects:  17% (517/2985), 145.70 MiB | 249.00 KiB/s
+Writing objects:  17% (518/2985), 145.95 MiB | 253.00 KiB/s
+Writing objects:  17% (520/2985), 146.02 MiB | 243.00 KiB/s
+Writing objects:  17% (520/2985), 146.52 MiB | 257.00 KiB/s
+Writing objects:  17% (520/2985), 146.64 MiB | 254.00 KiB/s
+Writing objects:  17% (521/2985), 146.95 MiB | 254.00 KiB/s
+Writing objects:  17% (521/2985), 147.14 MiB | 258.00 KiB/s
+Writing objects:  17% (522/2985), 147.33 MiB | 260.00 KiB/s
+Writing objects:  17% (522/2985), 147.70 MiB | 255.00 KiB/s
+Writing objects:  17% (522/2985), 147.95 MiB | 258.00 KiB/s
+Writing objects:  17% (522/2985), 148.20 MiB | 254.00 KiB/s
+Writing objects:  17% (523/2985), 148.39 MiB | 239.00 KiB/s
+Writing objects:  17% (523/2985), 148.58 MiB | 245.00 KiB/s
+Writing objects:  17% (523/2985), 148.83 MiB | 218.00 KiB/s
+Writing objects:  17% (523/2985), 148.95 MiB | 233.00 KiB/s
+Writing objects:  17% (524/2985), 149.01 MiB | 199.00 KiB/s
+Writing objects:  17% (524/2985), 149.26 MiB | 163.00 KiB/s
+Writing objects:  17% (524/2985), 149.45 MiB | 164.00 KiB/s
+Writing objects:  17% (524/2985), 149.58 MiB | 165.00 KiB/s
+Writing objects:  17% (524/2985), 149.70 MiB | 150.00 KiB/s
+Writing objects:  17% (524/2985), 149.83 MiB | 150.00 KiB/s
+Writing objects:  17% (525/2985), 149.89 MiB | 149.00 KiB/s
+Writing objects:  17% (525/2985), 150.08 MiB | 140.00 KiB/s
+Writing objects:  17% (525/2985), 150.14 MiB | 136.00 KiB/s
+Writing objects:  17% (525/2985), 150.26 MiB | 140.00 KiB/s
+Writing objects:  17% (525/2985), 150.58 MiB | 149.00 KiB/s
+Writing objects:  17% (525/2985), 150.70 MiB | 150.00 KiB/s
+Writing objects:  17% (525/2985), 150.83 MiB | 150.00 KiB/s
+Writing objects:  17% (526/2985), 150.95 MiB | 152.00 KiB/s
+Writing objects:  17% (526/2985), 151.14 MiB | 153.00 KiB/s
+Writing objects:  17% (526/2985), 151.20 MiB | 152.00 KiB/s
+Writing objects:  17% (526/2985), 151.33 MiB | 144.00 KiB/s
+Writing objects:  17% (526/2985), 151.58 MiB | 144.00 KiB/s
+Writing objects:  17% (526/2985), 151.70 MiB | 143.00 KiB/s
+Writing objects:  17% (526/2985), 151.83 MiB | 145.00 KiB/s
+Writing objects:  17% (527/2985), 151.95 MiB | 146.00 KiB/s
+Writing objects:  17% (527/2985), 152.20 MiB | 156.00 KiB/s
+Writing objects:  17% (527/2985), 152.33 MiB | 148.00 KiB/s
+Writing objects:  17% (527/2985), 152.51 MiB | 161.00 KiB/s
+Writing objects:  17% (527/2985), 152.64 MiB | 165.00 KiB/s
+Writing objects:  17% (527/2985), 152.76 MiB | 161.00 KiB/s
+Writing objects:  17% (528/2985), 152.95 MiB | 151.00 KiB/s
+Writing objects:  17% (528/2985), 153.08 MiB | 156.00 KiB/s
+Writing objects:  17% (528/2985), 153.14 MiB | 124.00 KiB/s
+Writing objects:  17% (528/2985), 153.20 MiB | 120.00 KiB/s
+Writing objects:  17% (528/2985), 153.45 MiB | 118.00 KiB/s
+Writing objects:  17% (528/2985), 153.58 MiB | 112.00 KiB/s
+Writing objects:  17% (529/2985), 153.58 MiB | 112.00 KiB/s
+Writing objects:  17% (529/2985), 153.83 MiB | 120.00 KiB/s
+Writing objects:  17% (529/2985), 154.14 MiB | 134.00 KiB/s
+Writing objects:  17% (529/2985), 154.26 MiB | 162.00 KiB/s
+Writing objects:  17% (529/2985), 154.45 MiB | 180.00 KiB/s
+Writing objects:  17% (530/2985), 154.70 MiB | 189.00 KiB/s
+Writing objects:  17% (530/2985), 154.83 MiB | 189.00 KiB/s
+Writing objects:  17% (530/2985), 154.95 MiB | 189.00 KiB/s
+Writing objects:  17% (530/2985), 155.14 MiB | 185.00 KiB/s
+Writing objects:  17% (530/2985), 155.26 MiB | 174.00 KiB/s
+Writing objects:  17% (530/2985), 155.33 MiB | 143.00 KiB/s
+Writing objects:  17% (530/2985), 155.45 MiB | 154.00 KiB/s
+Writing objects:  17% (531/2985), 155.64 MiB | 134.00 KiB/s
+Writing objects:  17% (531/2985), 155.70 MiB | 125.00 KiB/s
+Writing objects:  17% (531/2985), 155.83 MiB | 114.00 KiB/s
+Writing objects:  17% (531/2985), 155.89 MiB | 109.00 KiB/s
+Writing objects:  17% (531/2985), 155.95 MiB | 87.00 KiB/s 
+Writing objects:  17% (531/2985), 156.01 MiB | 89.00 KiB/s
+Writing objects:  17% (531/2985), 156.20 MiB | 84.00 KiB/s
+Writing objects:  17% (531/2985), 156.26 MiB | 80.00 KiB/s
+Writing objects:  17% (531/2985), 156.39 MiB | 80.00 KiB/s
+Writing objects:  17% (532/2985), 156.51 MiB | 83.00 KiB/s
+Writing objects:  17% (532/2985), 156.57 MiB | 86.00 KiB/s
+Writing objects:  17% (532/2985), 156.64 MiB | 104.00 KiB/s
+Writing objects:  17% (532/2985), 156.95 MiB | 129.00 KiB/s
+Writing objects:  17% (532/2985), 157.01 MiB | 124.00 KiB/s
+Writing objects:  17% (532/2985), 157.20 MiB | 135.00 KiB/s
+Writing objects:  17% (532/2985), 157.32 MiB | 137.00 KiB/s
+Writing objects:  17% (533/2985), 157.45 MiB | 141.00 KiB/s
+Writing objects:  17% (533/2985), 157.64 MiB | 145.00 KiB/s
+Writing objects:  17% (533/2985), 157.76 MiB | 137.00 KiB/s
+Writing objects:  17% (533/2985), 157.82 MiB | 125.00 KiB/s
+Writing objects:  17% (533/2985), 157.95 MiB | 138.00 KiB/s
+Writing objects:  17% (533/2985), 158.01 MiB | 126.00 KiB/s
+Writing objects:  17% (533/2985), 158.20 MiB | 126.00 KiB/s
+Writing objects:  17% (533/2985), 158.26 MiB | 121.00 KiB/s
+Writing objects:  17% (534/2985), 158.45 MiB | 127.00 KiB/s
+Writing objects:  17% (534/2985), 158.51 MiB | 125.00 KiB/s
+Writing objects:  17% (534/2985), 158.76 MiB | 125.00 KiB/s
+Writing objects:  17% (534/2985), 158.95 MiB | 125.00 KiB/s
+Writing objects:  17% (534/2985), 159.07 MiB | 134.00 KiB/s
+Writing objects:  17% (534/2985), 159.20 MiB | 135.00 KiB/s
+Writing objects:  17% (535/2985), 159.32 MiB | 136.00 KiB/s
+Writing objects:  17% (535/2985), 159.57 MiB | 150.00 KiB/s
+Writing objects:  17% (535/2985), 159.82 MiB | 165.00 KiB/s
+Writing objects:  17% (535/2985), 159.95 MiB | 170.00 KiB/s
+Writing objects:  17% (535/2985), 160.14 MiB | 171.00 KiB/s
+Writing objects:  17% (535/2985), 160.20 MiB | 174.00 KiB/s
+Writing objects:  17% (536/2985), 160.32 MiB | 167.00 KiB/s
+Writing objects:  17% (536/2985), 160.39 MiB | 142.00 KiB/s
+Writing objects:  17% (536/2985), 160.45 MiB | 125.00 KiB/s
+Writing objects:  17% (536/2985), 160.82 MiB | 140.00 KiB/s
+Writing objects:  17% (536/2985), 160.95 MiB | 139.00 KiB/s
+Writing objects:  17% (536/2985), 161.14 MiB | 133.00 KiB/s
+Writing objects:  17% (537/2985), 161.39 MiB | 147.00 KiB/s
+Writing objects:  17% (537/2985), 161.51 MiB | 165.00 KiB/s
+Writing objects:  17% (537/2985), 161.64 MiB | 176.00 KiB/s
+Writing objects:  17% (537/2985), 161.82 MiB | 153.00 KiB/s
+Writing objects:  17% (537/2985), 161.95 MiB | 151.00 KiB/s
+Writing objects:  17% (537/2985), 162.07 MiB | 151.00 KiB/s
+Writing objects:  18% (538/2985), 162.14 MiB | 155.00 KiB/s
+Writing objects:  18% (538/2985), 162.39 MiB | 152.00 KiB/s
+Writing objects:  18% (538/2985), 162.57 MiB | 149.00 KiB/s
+Writing objects:  18% (538/2985), 162.64 MiB | 138.00 KiB/s
+Writing objects:  18% (538/2985), 162.76 MiB | 142.00 KiB/s
+Writing objects:  18% (538/2985), 162.89 MiB | 90.00 KiB/s 
+Writing objects:  18% (538/2985), 162.95 MiB | 84.00 KiB/s
+Writing objects:  18% (538/2985), 163.01 MiB | 77.00 KiB/s
+Writing objects:  18% (538/2985), 163.07 MiB | 69.00 KiB/s
+Writing objects:  18% (538/2985), 163.14 MiB | 67.00 KiB/s
+Writing objects:  18% (539/2985), 163.32 MiB | 66.00 KiB/s
+Writing objects:  18% (539/2985), 163.39 MiB | 58.00 KiB/s
+Writing objects:  18% (539/2985), 163.51 MiB | 64.00 KiB/s
+Writing objects:  18% (539/2985), 163.64 MiB | 93.00 KiB/s
+Writing objects:  18% (539/2985), 163.76 MiB | 107.00 KiB/s
+Writing objects:  18% (539/2985), 164.01 MiB | 128.00 KiB/s
+Writing objects:  18% (539/2985), 164.07 MiB | 131.00 KiB/s
+Writing objects:  18% (540/2985), 164.32 MiB | 149.00 KiB/s
+Writing objects:  18% (540/2985), 164.45 MiB | 162.00 KiB/s
+Writing objects:  18% (540/2985), 164.57 MiB | 161.00 KiB/s
+Writing objects:  18% (540/2985), 164.76 MiB | 156.00 KiB/s
+Writing objects:  18% (540/2985), 164.95 MiB | 166.00 KiB/s
+Writing objects:  18% (541/2985), 165.13 MiB | 174.00 KiB/s
+Writing objects:  18% (541/2985), 165.26 MiB | 176.00 KiB/s
+Writing objects:  18% (541/2985), 165.51 MiB | 184.00 KiB/s
+Writing objects:  18% (541/2985), 165.63 MiB | 176.00 KiB/s
+Writing objects:  18% (541/2985), 165.76 MiB | 181.00 KiB/s
+Writing objects:  18% (542/2985), 165.95 MiB | 166.00 KiB/s
+Writing objects:  18% (542/2985), 166.01 MiB | 159.00 KiB/s
+Writing objects:  18% (542/2985), 166.13 MiB | 143.00 KiB/s
+Writing objects:  18% (542/2985), 166.20 MiB | 128.00 KiB/s
+Writing objects:  18% (542/2985), 166.32 MiB | 138.00 KiB/s
+Writing objects:  18% (542/2985), 166.57 MiB | 131.00 KiB/s
+Writing objects:  18% (542/2985), 166.70 MiB | 131.00 KiB/s
+Writing objects:  18% (543/2985), 166.95 MiB | 143.00 KiB/s
+Writing objects:  18% (543/2985), 167.07 MiB | 157.00 KiB/s
+Writing objects:  18% (543/2985), 167.26 MiB | 177.00 KiB/s
+Writing objects:  18% (543/2985), 167.38 MiB | 171.00 KiB/s
+Writing objects:  18% (543/2985), 167.51 MiB | 171.00 KiB/s
+Writing objects:  18% (543/2985), 167.63 MiB | 150.00 KiB/s
+Writing objects:  18% (544/2985), 167.63 MiB | 150.00 KiB/s
+Writing objects:  18% (544/2985), 167.95 MiB | 152.00 KiB/s
+Writing objects:  18% (544/2985), 168.20 MiB | 154.00 KiB/s
+Writing objects:  18% (544/2985), 168.32 MiB | 162.00 KiB/s
+Writing objects:  18% (544/2985), 168.57 MiB | 173.00 KiB/s
+Writing objects:  18% (544/2985), 168.70 MiB | 117.00 KiB/s
+Writing objects:  18% (544/2985), 168.82 MiB | 120.00 KiB/s
+Writing objects:  18% (544/2985), 168.88 MiB | 105.00 KiB/s
+Writing objects:  18% (549/2985), 168.95 MiB | 98.00 KiB/s 
+Writing objects:  18% (549/2985), 169.01 MiB | 86.00 KiB/s
+Writing objects:  18% (549/2985), 169.07 MiB | 79.00 KiB/s
+Writing objects:  18% (549/2985), 169.13 MiB | 72.00 KiB/s
+Writing objects:  18% (549/2985), 169.20 MiB | 65.00 KiB/s
+Writing objects:  18% (549/2985), 169.26 MiB | 59.00 KiB/s
+Writing objects:  18% (549/2985), 169.32 MiB | 71.00 KiB/s
+Writing objects:  18% (549/2985), 169.38 MiB | 67.00 KiB/s
+Writing objects:  18% (549/2985), 169.51 MiB | 72.00 KiB/s
+Writing objects:  18% (549/2985), 169.57 MiB | 76.00 KiB/s
+Writing objects:  18% (549/2985), 169.63 MiB | 67.00 KiB/s
+Writing objects:  18% (549/2985), 169.76 MiB | 69.00 KiB/s
+Writing objects:  18% (549/2985), 169.82 MiB | 70.00 KiB/s
+Writing objects:  18% (549/2985), 169.95 MiB | 75.00 KiB/s
+Writing objects:  18% (549/2985), 170.01 MiB | 73.00 KiB/s
+Writing objects:  18% (549/2985), 170.07 MiB | 73.00 KiB/s
+Writing objects:  18% (549/2985), 170.13 MiB | 72.00 KiB/s
+Writing objects:  18% (549/2985), 170.20 MiB | 80.00 KiB/s
+Writing objects:  18% (549/2985), 170.32 MiB | 85.00 KiB/s
+Writing objects:  18% (549/2985), 170.45 MiB | 88.00 KiB/s
+Writing objects:  18% (549/2985), 170.51 MiB | 88.00 KiB/s
+Writing objects:  18% (549/2985), 170.63 MiB | 92.00 KiB/s
+Writing objects:  18% (549/2985), 170.70 MiB | 93.00 KiB/s
+Writing objects:  18% (549/2985), 170.76 MiB | 93.00 KiB/s
+Writing objects:  18% (549/2985), 170.88 MiB | 92.00 KiB/s
+Writing objects:  18% (549/2985), 170.95 MiB | 90.00 KiB/s
+Writing objects:  18% (549/2985), 171.07 MiB | 89.00 KiB/s
+Writing objects:  18% (549/2985), 171.13 MiB | 88.00 KiB/s
+Writing objects:  18% (549/2985), 171.26 MiB | 92.00 KiB/s
+Writing objects:  18% (549/2985), 171.32 MiB | 88.00 KiB/s
+Writing objects:  18% (549/2985), 171.57 MiB | 109.00 KiB/s
+Writing objects:  18% (549/2985), 171.69 MiB | 117.00 KiB/s
+Writing objects:  18% (549/2985), 171.82 MiB | 124.00 KiB/s
+Writing objects:  18% (549/2985), 172.01 MiB | 134.00 KiB/s
+Writing objects:  18% (549/2985), 172.13 MiB | 139.00 KiB/s
+Writing objects:  18% (549/2985), 172.26 MiB | 141.00 KiB/s
+Writing objects:  18% (549/2985), 172.38 MiB | 157.00 KiB/s
+Writing objects:  18% (549/2985), 172.63 MiB | 149.00 KiB/s
+Writing objects:  18% (549/2985), 172.69 MiB | 145.00 KiB/s
+Writing objects:  18% (549/2985), 172.82 MiB | 149.00 KiB/s
+Writing objects:  18% (549/2985), 172.94 MiB | 138.00 KiB/s
+Writing objects:  18% (549/2985), 173.13 MiB | 150.00 KiB/s
+Writing objects:  18% (549/2985), 173.26 MiB | 148.00 KiB/s
+Writing objects:  18% (549/2985), 173.38 MiB | 139.00 KiB/s
+Writing objects:  18% (549/2985), 173.44 MiB | 124.00 KiB/s
+Writing objects:  18% (549/2985), 173.57 MiB | 116.00 KiB/s
+Writing objects:  18% (549/2985), 173.63 MiB | 114.00 KiB/s
+Writing objects:  18% (549/2985), 173.69 MiB | 114.00 KiB/s
+Writing objects:  18% (549/2985), 173.82 MiB | 93.00 KiB/s 
+Writing objects:  18% (549/2985), 173.94 MiB | 84.00 KiB/s
+Writing objects:  18% (549/2985), 174.07 MiB | 79.00 KiB/s
+Writing objects:  18% (549/2985), 174.13 MiB | 74.00 KiB/s
+Writing objects:  18% (549/2985), 174.19 MiB | 76.00 KiB/s
+Writing objects:  18% (549/2985), 174.32 MiB | 79.00 KiB/s
+Writing objects:  18% (549/2985), 174.51 MiB | 82.00 KiB/s
+Writing objects:  18% (549/2985), 174.63 MiB | 83.00 KiB/s
+Writing objects:  18% (549/2985), 174.69 MiB | 88.00 KiB/s
+Writing objects:  18% (549/2985), 174.82 MiB | 106.00 KiB/s
+Writing objects:  18% (549/2985), 174.88 MiB | 111.00 KiB/s
+Writing objects:  18% (549/2985), 175.01 MiB | 115.00 KiB/s
+Writing objects:  18% (549/2985), 175.07 MiB | 109.00 KiB/s
+Writing objects:  18% (549/2985), 175.19 MiB | 102.00 KiB/s
+Writing objects:  18% (549/2985), 175.32 MiB | 104.00 KiB/s
+Writing objects:  18% (549/2985), 175.38 MiB | 103.00 KiB/s
+Writing objects:  18% (549/2985), 175.44 MiB | 104.00 KiB/s
+Writing objects:  18% (549/2985), 175.57 MiB | 99.00 KiB/s 
+Writing objects:  18% (549/2985), 175.63 MiB | 90.00 KiB/s
+Writing objects:  18% (550/2985), 175.69 MiB | 90.00 KiB/s
+Writing objects:  18% (550/2985), 175.82 MiB | 96.00 KiB/s
+Writing objects:  18% (550/2985), 175.94 MiB | 90.00 KiB/s
+Writing objects:  18% (550/2985), 176.01 MiB | 90.00 KiB/s
+Writing objects:  18% (550/2985), 176.07 MiB | 86.00 KiB/s
+Writing objects:  18% (550/2985), 176.13 MiB | 80.00 KiB/s
+Writing objects:  18% (550/2985), 176.19 MiB | 67.00 KiB/s
+Writing objects:  18% (550/2985), 176.26 MiB | 61.00 KiB/s
+Writing objects:  18% (550/2985), 176.32 MiB | 47.00 KiB/s
+Writing objects:  18% (550/2985), 176.44 MiB | 51.00 KiB/s
+Writing objects:  18% (550/2985), 176.57 MiB | 55.00 KiB/s
+Writing objects:  18% (550/2985), 176.69 MiB | 57.00 KiB/s
+Writing objects:  18% (550/2985), 176.94 MiB | 66.00 KiB/s
+Writing objects:  18% (550/2985), 177.07 MiB | 72.00 KiB/s
+Writing objects:  18% (550/2985), 177.19 MiB | 85.00 KiB/s
+Writing objects:  18% (550/2985), 177.38 MiB | 105.00 KiB/s
+Writing objects:  18% (550/2985), 177.51 MiB | 158.00 KiB/s
+Writing objects:  18% (550/2985), 177.76 MiB | 164.00 KiB/s
+Writing objects:  18% (552/2985), 177.88 MiB | 167.00 KiB/s
+Writing objects:  18% (552/2985), 178.01 MiB | 168.00 KiB/s
+Writing objects:  18% (553/2985), 178.26 MiB | 175.00 KiB/s
+Writing objects:  18% (554/2985), 178.38 MiB | 179.00 KiB/s
+Writing objects:  18% (554/2985), 178.57 MiB | 166.00 KiB/s
+Writing objects:  18% (555/2985), 178.63 MiB | 156.00 KiB/s
+Writing objects:  18% (555/2985), 178.76 MiB | 155.00 KiB/s
+Writing objects:  18% (556/2985), 179.07 MiB | 161.00 KiB/s
+Writing objects:  18% (556/2985), 179.19 MiB | 160.00 KiB/s
+Writing objects:  18% (557/2985), 179.32 MiB | 161.00 KiB/s
+Writing objects:  18% (557/2985), 179.44 MiB | 160.00 KiB/s
+Writing objects:  18% (558/2985), 179.63 MiB | 161.00 KiB/s
+Writing objects:  18% (559/2985), 179.82 MiB | 163.00 KiB/s
+Writing objects:  18% (559/2985), 179.88 MiB | 138.00 KiB/s
+Writing objects:  18% (560/2985), 180.07 MiB | 148.00 KiB/s
+Writing objects:  18% (560/2985), 180.13 MiB | 136.00 KiB/s
+Writing objects:  18% (561/2985), 180.19 MiB | 134.00 KiB/s
+Writing objects:  18% (561/2985), 180.44 MiB | 142.00 KiB/s
+Writing objects:  18% (562/2985), 180.57 MiB | 142.00 KiB/s
+Writing objects:  18% (562/2985), 180.82 MiB | 150.00 KiB/s
+Writing objects:  18% (562/2985), 180.94 MiB | 168.00 KiB/s
+Writing objects:  18% (562/2985), 181.19 MiB | 183.00 KiB/s
+Writing objects:  18% (566/2985), 181.50 MiB | 201.00 KiB/s
+Writing objects:  18% (566/2985), 181.69 MiB | 219.00 KiB/s
+Writing objects:  18% (566/2985), 181.94 MiB | 223.00 KiB/s
+Writing objects:  18% (566/2985), 182.32 MiB | 246.00 KiB/s
+Writing objects:  18% (566/2985), 182.44 MiB | 240.00 KiB/s
+Writing objects:  18% (566/2985), 182.69 MiB | 243.00 KiB/s
+Writing objects:  18% (566/2985), 182.88 MiB | 245.00 KiB/s
+Writing objects:  18% (566/2985), 183.19 MiB | 240.00 KiB/s
+Writing objects:  18% (566/2985), 183.32 MiB | 243.00 KiB/s
+Writing objects:  18% (566/2985), 183.63 MiB | 243.00 KiB/s
+Writing objects:  18% (566/2985), 183.88 MiB | 249.00 KiB/s
+Writing objects:  18% (566/2985), 184.07 MiB | 253.00 KiB/s
+Writing objects:  18% (566/2985), 184.32 MiB | 235.00 KiB/s
+Writing objects:  18% (566/2985), 184.63 MiB | 241.00 KiB/s
+Writing objects:  18% (566/2985), 184.75 MiB | 232.00 KiB/s
+Writing objects:  18% (566/2985), 185.00 MiB | 219.00 KiB/s
+Writing objects:  18% (566/2985), 185.13 MiB | 208.00 KiB/s
+Writing objects:  18% (566/2985), 185.32 MiB | 209.00 KiB/s
+Writing objects:  18% (566/2985), 185.57 MiB | 202.00 KiB/s
+Writing objects:  18% (566/2985), 185.69 MiB | 191.00 KiB/s
+Writing objects:  18% (566/2985), 185.94 MiB | 193.00 KiB/s
+Writing objects:  18% (566/2985), 186.07 MiB | 194.00 KiB/s
+Writing objects:  18% (566/2985), 186.32 MiB | 196.00 KiB/s
+Writing objects:  18% (566/2985), 186.38 MiB | 171.00 KiB/s
+Writing objects:  18% (566/2985), 186.57 MiB | 177.00 KiB/s
+Writing objects:  18% (566/2985), 186.69 MiB | 164.00 KiB/s
+Writing objects:  18% (566/2985), 186.88 MiB | 164.00 KiB/s
+Writing objects:  18% (566/2985), 186.94 MiB | 129.00 KiB/s
+Writing objects:  18% (566/2985), 187.07 MiB | 129.00 KiB/s
+Writing objects:  18% (566/2985), 187.19 MiB | 123.00 KiB/s
+Writing objects:  18% (566/2985), 187.31 MiB | 126.00 KiB/s
+Writing objects:  18% (566/2985), 187.56 MiB | 132.00 KiB/s
+Writing objects:  18% (566/2985), 187.69 MiB | 127.00 KiB/s
+Writing objects:  18% (566/2985), 188.00 MiB | 140.00 KiB/s
+Writing objects:  18% (566/2985), 188.13 MiB | 186.00 KiB/s
+Writing objects:  18% (566/2985), 188.50 MiB | 208.00 KiB/s
+Writing objects:  18% (566/2985), 188.63 MiB | 216.00 KiB/s
+Writing objects:  18% (566/2985), 188.88 MiB | 216.00 KiB/s
+Writing objects:  18% (566/2985), 189.06 MiB | 231.00 KiB/s
+Writing objects:  18% (566/2985), 189.31 MiB | 228.00 KiB/s
+Writing objects:  18% (566/2985), 189.44 MiB | 228.00 KiB/s
+Writing objects:  18% (566/2985), 189.69 MiB | 214.00 KiB/s
+Writing objects:  18% (567/2985), 189.75 MiB | 192.00 KiB/s
+Writing objects:  19% (568/2985), 189.75 MiB | 192.00 KiB/s
+Writing objects:  20% (597/2985), 189.75 MiB | 192.00 KiB/s
+Writing objects:  20% (626/2985), 190.00 MiB | 165.00 KiB/s
+Writing objects:  21% (627/2985), 190.00 MiB | 165.00 KiB/s
+Writing objects:  21% (630/2985), 190.19 MiB | 161.00 KiB/s
+Writing objects:  21% (631/2985), 190.44 MiB | 166.00 KiB/s
+Writing objects:  21% (631/2985), 190.63 MiB | 169.00 KiB/s
+Writing objects:  21% (631/2985), 190.88 MiB | 172.00 KiB/s
+Writing objects:  21% (631/2985), 191.25 MiB | 204.00 KiB/s
+Writing objects:  21% (631/2985), 191.63 MiB | 268.00 KiB/s
+Writing objects:  21% (631/2985), 191.81 MiB | 281.00 KiB/s
+Writing objects:  21% (631/2985), 191.94 MiB | 267.00 KiB/s
+Writing objects:  21% (631/2985), 192.44 MiB | 301.00 KiB/s
+Writing objects:  21% (631/2985), 192.81 MiB | 314.00 KiB/s
+Writing objects:  21% (631/2985), 192.94 MiB | 302.00 KiB/s
+Writing objects:  21% (638/2985), 193.38 MiB | 327.00 KiB/s
+Writing objects:  21% (640/2985), 193.75 MiB | 342.00 KiB/s
+Writing objects:  21% (640/2985), 193.94 MiB | 316.00 KiB/s
+Writing objects:  21% (640/2985), 194.31 MiB | 333.00 KiB/s
+Writing objects:  21% (640/2985), 194.69 MiB | 342.00 KiB/s
+Writing objects:  21% (640/2985), 195.06 MiB | 313.00 KiB/s
+Writing objects:  21% (640/2985), 195.25 MiB | 321.00 KiB/s
+Writing objects:  21% (640/2985), 195.62 MiB | 333.00 KiB/s
+Writing objects:  21% (642/2985), 196.00 MiB | 324.00 KiB/s
+Writing objects:  21% (642/2985), 196.19 MiB | 290.00 KiB/s
+Writing objects:  21% (642/2985), 196.50 MiB | 312.00 KiB/s
+Writing objects:  21% (642/2985), 196.87 MiB | 324.00 KiB/s
+Writing objects:  21% (642/2985), 197.00 MiB | 291.00 KiB/s
+Writing objects:  21% (642/2985), 197.37 MiB | 260.00 KiB/s
+Writing objects:  21% (642/2985), 197.50 MiB | 251.00 KiB/s
+Writing objects:  21% (642/2985), 197.62 MiB | 236.00 KiB/s
+Writing objects:  21% (642/2985), 197.87 MiB | 215.00 KiB/s
+Writing objects:  21% (642/2985), 198.00 MiB | 198.00 KiB/s
+Writing objects:  21% (642/2985), 198.19 MiB | 179.00 KiB/s
+Writing objects:  21% (642/2985), 198.25 MiB | 143.00 KiB/s
+Writing objects:  21% (642/2985), 198.37 MiB | 166.00 KiB/s
+Writing objects:  21% (653/2985), 198.50 MiB | 152.00 KiB/s
+Writing objects:  22% (657/2985), 198.50 MiB | 152.00 KiB/s
+Writing objects:  22% (657/2985), 198.62 MiB | 119.00 KiB/s
+Writing objects:  22% (657/2985), 198.81 MiB | 115.00 KiB/s
+Writing objects:  22% (657/2985), 198.87 MiB | 115.00 KiB/s
+Writing objects:  22% (657/2985), 199.06 MiB | 120.00 KiB/s
+Writing objects:  22% (657/2985), 199.31 MiB | 134.00 KiB/s
+Writing objects:  22% (657/2985), 199.69 MiB | 216.00 KiB/s
+Writing objects:  22% (657/2985), 199.87 MiB | 238.00 KiB/s
+Writing objects:  22% (657/2985), 200.06 MiB | 231.00 KiB/s
+Writing objects:  22% (657/2985), 200.37 MiB | 256.00 KiB/s
+Writing objects:  22% (657/2985), 200.69 MiB | 266.00 KiB/s
+Writing objects:  22% (657/2985), 200.87 MiB | 275.00 KiB/s
+Writing objects:  22% (660/2985), 201.37 MiB | 290.00 KiB/s
+Writing objects:  22% (663/2985), 201.62 MiB | 322.00 KiB/s
+Writing objects:  23% (687/2985), 201.62 MiB | 322.00 KiB/s
+Writing objects:  24% (717/2985), 201.87 MiB | 362.00 KiB/s
+Writing objects:  24% (743/2985), 201.94 MiB | 346.00 KiB/s
+Writing objects:  25% (747/2985), 201.94 MiB | 346.00 KiB/s
+Writing objects:  25% (754/2985), 202.56 MiB | 396.00 KiB/s
+Writing objects:  25% (755/2985), 202.93 MiB | 414.00 KiB/s
+Writing objects:  25% (756/2985), 203.56 MiB | 422.00 KiB/s
+Writing objects:  25% (756/2985), 203.81 MiB | 425.00 KiB/s
+Writing objects:  25% (757/2985), 204.18 MiB | 442.00 KiB/s
+Writing objects:  25% (757/2985), 204.37 MiB | 264.00 KiB/s
+Writing objects:  25% (758/2985), 204.93 MiB | 287.00 KiB/s
+Writing objects:  25% (759/2985), 205.18 MiB | 302.00 KiB/s
+Writing objects:  25% (759/2985), 205.81 MiB | 238.00 KiB/s
+Writing objects:  25% (760/2985), 206.00 MiB | 242.00 KiB/s
+Writing objects:  25% (760/2985), 206.25 MiB | 316.00 KiB/s
+Writing objects:  25% (760/2985), 206.37 MiB | 260.00 KiB/s
+Writing objects:  25% (760/2985), 206.56 MiB | 244.00 KiB/s
+Writing objects:  25% (761/2985), 206.81 MiB | 197.00 KiB/s
+Writing objects:  25% (761/2985), 206.93 MiB | 188.00 KiB/s
+Writing objects:  25% (761/2985), 207.18 MiB | 179.00 KiB/s
+Writing objects:  25% (761/2985), 207.31 MiB | 176.00 KiB/s
+Writing objects:  25% (761/2985), 207.37 MiB | 163.00 KiB/s
+Writing objects:  25% (762/2985), 207.62 MiB | 170.00 KiB/s
+Writing objects:  25% (762/2985), 207.75 MiB | 164.00 KiB/s
+Writing objects:  25% (762/2985), 207.87 MiB | 165.00 KiB/s
+Writing objects:  25% (762/2985), 208.06 MiB | 154.00 KiB/s
+Writing objects:  25% (762/2985), 208.18 MiB | 152.00 KiB/s
+Writing objects:  25% (763/2985), 208.31 MiB | 149.00 KiB/s
+Writing objects:  25% (763/2985), 208.56 MiB | 159.00 KiB/s
+Writing objects:  25% (763/2985), 208.75 MiB | 165.00 KiB/s
+Writing objects:  25% (763/2985), 208.87 MiB | 132.00 KiB/s
+Writing objects:  25% (763/2985), 208.93 MiB | 129.00 KiB/s
+Writing objects:  25% (764/2985), 209.06 MiB | 134.00 KiB/s
+Writing objects:  25% (764/2985), 209.18 MiB | 127.00 KiB/s
+Writing objects:  25% (764/2985), 209.25 MiB | 112.00 KiB/s
+Writing objects:  25% (764/2985), 209.31 MiB | 102.00 KiB/s
+Writing objects:  25% (764/2985), 209.43 MiB | 103.00 KiB/s
+Writing objects:  25% (764/2985), 209.68 MiB | 129.00 KiB/s
+Writing objects:  25% (765/2985), 210.06 MiB | 169.00 KiB/s
+Writing objects:  25% (766/2985), 210.31 MiB | 198.00 KiB/s
+Writing objects:  25% (766/2985), 210.81 MiB | 271.00 KiB/s
+Writing objects:  25% (766/2985), 210.99 MiB | 289.00 KiB/s
+Writing objects:  25% (767/2985), 211.62 MiB | 356.00 KiB/s
+Writing objects:  25% (768/2985), 211.81 MiB | 367.00 KiB/s
+Writing objects:  25% (768/2985), 212.24 MiB | 359.00 KiB/s
+Writing objects:  25% (769/2985), 212.74 MiB | 386.00 KiB/s
+Writing objects:  25% (769/2985), 212.93 MiB | 364.00 KiB/s
+Writing objects:  25% (771/2985), 213.31 MiB | 336.00 KiB/s
+Writing objects:  25% (771/2985), 213.37 MiB | 307.00 KiB/s
+Writing objects:  25% (773/2985), 213.68 MiB | 312.00 KiB/s
+Writing objects:  25% (775/2985), 214.12 MiB | 308.00 KiB/s
+Writing objects:  25% (776/2985), 214.24 MiB | 288.00 KiB/s
+Writing objects:  26% (777/2985), 214.43 MiB | 284.00 KiB/s
+Writing objects:  26% (782/2985), 214.56 MiB | 271.00 KiB/s
+Writing objects:  26% (785/2985), 214.81 MiB | 256.00 KiB/s
+Writing objects:  26% (786/2985), 214.81 MiB | 256.00 KiB/s
+Writing objects:  26% (786/2985), 215.37 MiB | 254.00 KiB/s
+Writing objects:  26% (787/2985), 215.56 MiB | 249.00 KiB/s
+Writing objects:  26% (787/2985), 215.68 MiB | 242.00 KiB/s
+Writing objects:  26% (788/2985), 216.06 MiB | 259.00 KiB/s
+Writing objects:  26% (788/2985), 216.31 MiB | 257.00 KiB/s
+Writing objects:  26% (789/2985), 216.43 MiB | 236.00 KiB/s
+Writing objects:  26% (789/2985), 216.62 MiB | 220.00 KiB/s
+Writing objects:  26% (790/2985), 216.93 MiB | 240.00 KiB/s
+Writing objects:  26% (790/2985), 217.06 MiB | 206.00 KiB/s
+Writing objects:  26% (790/2985), 217.24 MiB | 208.00 KiB/s
+Writing objects:  26% (791/2985), 217.43 MiB | 193.00 KiB/s
+Writing objects:  26% (791/2985), 217.62 MiB | 197.00 KiB/s
+Writing objects:  26% (791/2985), 217.74 MiB | 185.00 KiB/s
+Writing objects:  26% (792/2985), 217.93 MiB | 170.00 KiB/s
+Writing objects:  26% (792/2985), 217.99 MiB | 154.00 KiB/s
+Writing objects:  26% (792/2985), 218.12 MiB | 156.00 KiB/s
+Writing objects:  26% (793/2985), 218.24 MiB | 145.00 KiB/s
+Writing objects:  26% (793/2985), 218.49 MiB | 145.00 KiB/s
+Writing objects:  26% (793/2985), 218.62 MiB | 134.00 KiB/s
+Writing objects:  26% (793/2985), 218.68 MiB | 132.00 KiB/s
+Writing objects:  26% (794/2985), 218.80 MiB | 129.00 KiB/s
+Writing objects:  26% (794/2985), 218.93 MiB | 133.00 KiB/s
+Writing objects:  26% (794/2985), 219.12 MiB | 138.00 KiB/s
+Writing objects:  26% (795/2985), 219.30 MiB | 150.00 KiB/s
+Writing objects:  26% (795/2985), 219.55 MiB | 162.00 KiB/s
+Writing objects:  26% (796/2985), 219.62 MiB | 162.00 KiB/s
+Writing objects:  26% (796/2985), 219.87 MiB | 167.00 KiB/s
+Writing objects:  26% (796/2985), 219.93 MiB | 154.00 KiB/s
+Writing objects:  26% (796/2985), 219.99 MiB | 123.00 KiB/s
+Writing objects:  26% (796/2985), 220.12 MiB | 127.00 KiB/s
+Writing objects:  26% (797/2985), 220.37 MiB | 120.00 KiB/s
+Writing objects:  26% (797/2985), 220.49 MiB | 118.00 KiB/s
+Writing objects:  26% (798/2985), 220.62 MiB | 126.00 KiB/s
+Writing objects:  26% (798/2985), 220.87 MiB | 132.00 KiB/s
+Writing objects:  26% (798/2985), 221.05 MiB | 154.00 KiB/s
+Writing objects:  26% (799/2985), 221.43 MiB | 212.00 KiB/s
+Writing objects:  26% (800/2985), 221.43 MiB | 212.00 KiB/s
+Writing objects:  26% (800/2985), 221.80 MiB | 230.00 KiB/s
+Writing objects:  26% (801/2985), 222.12 MiB | 230.00 KiB/s
+Writing objects:  26% (801/2985), 222.30 MiB | 247.00 KiB/s
+Writing objects:  26% (801/2985), 222.55 MiB | 246.00 KiB/s
+Writing objects:  26% (801/2985), 222.74 MiB | 247.00 KiB/s
+Writing objects:  26% (802/2985), 222.99 MiB | 141.00 KiB/s
+Writing objects:  26% (802/2985), 223.12 MiB | 138.00 KiB/s
+Writing objects:  26% (802/2985), 223.18 MiB | 122.00 KiB/s
+Writing objects:  26% (802/2985), 223.24 MiB | 118.00 KiB/s
+Writing objects:  26% (802/2985), 223.30 MiB | 102.00 KiB/s
+Writing objects:  26% (802/2985), 223.55 MiB | 98.00 KiB/s 
+Writing objects:  26% (802/2985), 223.68 MiB | 92.00 KiB/s
+Writing objects:  26% (805/2985), 223.74 MiB | 79.00 KiB/s
+Writing objects:  26% (805/2985), 223.80 MiB | 95.00 KiB/s
+Writing objects:  26% (805/2985), 223.87 MiB | 83.00 KiB/s
+Writing objects:  26% (805/2985), 223.99 MiB | 94.00 KiB/s
+Writing objects:  26% (805/2985), 224.24 MiB | 109.00 KiB/s
+Writing objects:  27% (806/2985), 224.24 MiB | 109.00 KiB/s
+Writing objects:  27% (806/2985), 224.37 MiB | 108.00 KiB/s
+Writing objects:  27% (806/2985), 224.49 MiB | 107.00 KiB/s
+Writing objects:  27% (806/2985), 224.62 MiB | 104.00 KiB/s
+Writing objects:  27% (812/2985), 224.68 MiB | 114.00 KiB/s
+Writing objects:  27% (816/2985), 224.74 MiB | 122.00 KiB/s
+Writing objects:  27% (816/2985), 224.87 MiB | 129.00 KiB/s
+Writing objects:  27% (816/2985), 224.99 MiB | 120.00 KiB/s
+Writing objects:  27% (816/2985), 225.05 MiB | 110.00 KiB/s
+Writing objects:  27% (816/2985), 225.12 MiB | 106.00 KiB/s
+Writing objects:  27% (816/2985), 225.24 MiB | 96.00 KiB/s 
+Writing objects:  27% (816/2985), 225.30 MiB | 89.00 KiB/s
+Writing objects:  27% (822/2985), 225.43 MiB | 98.00 KiB/s
+Writing objects:  27% (822/2985), 225.49 MiB | 98.00 KiB/s
+Writing objects:  27% (824/2985), 225.68 MiB | 98.00 KiB/s
+Writing objects:  27% (826/2985), 225.99 MiB | 116.00 KiB/s
+Writing objects:  27% (827/2985), 226.12 MiB | 124.00 KiB/s
+Writing objects:  27% (828/2985), 226.24 MiB | 133.00 KiB/s
+Writing objects:  27% (831/2985), 226.36 MiB | 140.00 KiB/s
+Writing objects:  27% (832/2985), 226.68 MiB | 162.00 KiB/s
+Writing objects:  27% (834/2985), 226.86 MiB | 172.00 KiB/s
+Writing objects:  28% (836/2985), 226.99 MiB | 197.00 KiB/s
+Writing objects:  28% (837/2985), 227.30 MiB | 213.00 KiB/s
+Writing objects:  28% (840/2985), 227.43 MiB | 217.00 KiB/s
+Writing objects:  28% (841/2985), 227.80 MiB | 238.00 KiB/s
+Writing objects:  28% (843/2985), 227.99 MiB | 220.00 KiB/s
+Writing objects:  28% (845/2985), 228.24 MiB | 237.00 KiB/s
+Writing objects:  28% (848/2985), 228.43 MiB | 246.00 KiB/s
+Writing objects:  28% (850/2985), 228.80 MiB | 269.00 KiB/s
+Writing objects:  28% (850/2985), 228.99 MiB | 249.00 KiB/s
+Writing objects:  28% (851/2985), 229.43 MiB | 271.00 KiB/s
+Writing objects:  28% (851/2985), 229.68 MiB | 286.00 KiB/s
+Writing objects:  28% (852/2985), 229.86 MiB | 267.00 KiB/s
+Writing objects:  28% (853/2985), 229.99 MiB | 258.00 KiB/s
+Writing objects:  28% (853/2985), 230.36 MiB | 254.00 KiB/s
+Writing objects:  28% (853/2985), 230.49 MiB | 251.00 KiB/s
+Writing objects:  28% (855/2985), 230.80 MiB | 265.00 KiB/s
+Writing objects:  28% (855/2985), 231.18 MiB | 269.00 KiB/s
+Writing objects:  28% (856/2985), 231.36 MiB | 256.00 KiB/s
+Writing objects:  28% (856/2985), 231.68 MiB | 224.00 KiB/s
+Writing objects:  28% (857/2985), 231.86 MiB | 220.00 KiB/s
+Writing objects:  28% (857/2985), 231.93 MiB | 203.00 KiB/s
+Writing objects:  28% (857/2985), 232.05 MiB | 171.00 KiB/s
+Writing objects:  28% (858/2985), 232.18 MiB | 139.00 KiB/s
+Writing objects:  28% (858/2985), 232.30 MiB | 132.00 KiB/s
+Writing objects:  28% (858/2985), 232.43 MiB | 130.00 KiB/s
+Writing objects:  28% (859/2985), 232.55 MiB | 108.00 KiB/s
+Writing objects:  28% (859/2985), 232.61 MiB | 118.00 KiB/s
+Writing objects:  28% (859/2985), 232.74 MiB | 114.00 KiB/s
+Writing objects:  28% (859/2985), 232.86 MiB | 113.00 KiB/s
+Writing objects:  28% (860/2985), 232.99 MiB | 116.00 KiB/s
+Writing objects:  28% (860/2985), 233.05 MiB | 116.00 KiB/s
+Writing objects:  28% (860/2985), 233.18 MiB | 113.00 KiB/s
+Writing objects:  28% (860/2985), 233.30 MiB | 110.00 KiB/s
+Writing objects:  28% (861/2985), 233.36 MiB | 106.00 KiB/s
+Writing objects:  28% (861/2985), 233.49 MiB | 95.00 KiB/s 
+Writing objects:  28% (861/2985), 233.61 MiB | 87.00 KiB/s
+Writing objects:  28% (861/2985), 233.68 MiB | 84.00 KiB/s
+Writing objects:  28% (862/2985), 233.80 MiB | 86.00 KiB/s
+Writing objects:  28% (862/2985), 233.86 MiB | 85.00 KiB/s
+Writing objects:  28% (862/2985), 234.05 MiB | 86.00 KiB/s
+Writing objects:  28% (863/2985), 234.24 MiB | 97.00 KiB/s
+Writing objects:  28% (863/2985), 234.49 MiB | 113.00 KiB/s
+Writing objects:  28% (864/2985), 234.55 MiB | 115.00 KiB/s
+Writing objects:  28% (864/2985), 234.67 MiB | 117.00 KiB/s
+Writing objects:  28% (864/2985), 234.74 MiB | 114.00 KiB/s
+Writing objects:  28% (865/2985), 234.99 MiB | 129.00 KiB/s
+Writing objects:  28% (865/2985), 235.11 MiB | 144.00 KiB/s
+Writing objects:  28% (865/2985), 235.24 MiB | 138.00 KiB/s
+Writing objects:  29% (866/2985), 235.24 MiB | 138.00 KiB/s
+Writing objects:  29% (866/2985), 235.36 MiB | 138.00 KiB/s
+Writing objects:  29% (866/2985), 235.49 MiB | 137.00 KiB/s
+Writing objects:  29% (866/2985), 235.67 MiB | 145.00 KiB/s
+error: RPC failed; HTTP 408 curl 22 The requested URL returned error: 408
+send-pack: unexpected disconnect while reading sideband packet
+Writing objects:  29% (867/2985), 235.74 MiB | 61.00 KiB/s 
+Writing objects:  30% (896/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  31% (926/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  32% (956/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  33% (986/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  34% (1015/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  35% (1045/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  36% (1075/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  37% (1105/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  38% (1135/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  39% (1165/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  40% (1194/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  41% (1224/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  42% (1254/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  43% (1284/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  44% (1314/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  45% (1344/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  46% (1374/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  47% (1403/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  48% (1433/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  49% (1463/2985), 235.74 MiB | 61.00 KiB/s
+Writing objects:  50% (1493/2985), 374.13 MiB | 8.57 MiB/s 
+Writing objects:  51% (1523/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  51% (1525/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  52% (1553/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  53% (1583/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  54% (1612/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  55% (1642/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  56% (1672/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  57% (1702/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  58% (1732/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  59% (1762/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  60% (1791/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  61% (1821/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  62% (1851/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  63% (1881/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  64% (1911/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  65% (1941/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  66% (1971/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  67% (2000/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  68% (2030/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  69% (2060/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  70% (2090/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  71% (2120/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  72% (2150/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  73% (2181/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  74% (2209/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  75% (2239/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  76% (2269/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  77% (2299/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  78% (2329/2985), 374.13 MiB | 8.57 MiB/s
+Writing objects:  79% (2359/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  80% (2388/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  81% (2418/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  82% (2448/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  83% (2478/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  84% (2508/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  85% (2538/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  86% (2568/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  87% (2597/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  88% (2627/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  89% (2657/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  90% (2687/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  91% (2717/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  92% (2747/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  93% (2777/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  94% (2806/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  95% (2836/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  96% (2866/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  97% (2896/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  98% (2926/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects:  99% (2956/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects: 100% (2985/2985), 563.01 MiB | 20.24 MiB/s
+Writing objects: 100% (2985/2985), 687.54 MiB | 460.00 KiB/s, done.
+Total 2985 (delta 243), reused 2950 (delta 220), pack-reused 0 (from 0)
+fatal: the remote end hung up unexpectedly
+Everything up-to-date

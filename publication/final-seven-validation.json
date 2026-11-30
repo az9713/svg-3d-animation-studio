@@ -8,8 +8,8 @@
   "earlier_story_films_verified": 2,
   "earlier_anthology_verified": 10,
   "site": {
-    "html_documents": 120,
-    "local_links_and_assets": 1803,
+    "html_documents": 121,
+    "local_links_and_assets": 1815,
     "passed": true
   },
   "privacy": {
@@ -19,6 +19,8 @@
     "git_payload_bytes_scanned": 1103977052,
     "native_blend_files_decompressed_and_scanned": 28,
     "compressed_metric_records_scanned": 8831239,
+    "compressed_scan_window_bytes": 4194304,
+    "compressed_scan_overlap_bytes": 4096,
     "email_contact_literals_found": 0,
     "python_matrix_operator_literals_preserved": 4,
     "known_workstation_identities_absent": true,
@@ -37,5 +39,8 @@
     "the-last-desk-lamp": "1934b4630e09781c7c9032c307e38197eb8587c8c4d2e2281ee714840408be86",
     "one-counterweight-short": "c6544cfeb9b4f8495a13dc68bf72c2e29fd47e593ae7e41db6e8f0ddd83e4d69"
   },
-  "scope": "Publication validation of exact final movies and sanitized source copies. No new creative work, full source rebuild, perceptual audio acceptance or universal physics pass is claimed."
+  "scope": "Publication validation of exact final movies and sanitized source copies. No new creative work, full source rebuild, perceptual audio acceptance or universal physics pass is claimed.",
+  "publication_remote_checks": "final-seven-remote.json",
+  "transport_recovery": "final-seven-transfer.json",
+  "dependency_alerts": "final-seven-dependency-alerts.json"
 }

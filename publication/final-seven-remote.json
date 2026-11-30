@@ -1,0 +1,89 @@
+{
+  "payload_commit": "6ccaea06183d1e276189861476852b35e1b919c6",
+  "release_tag": "seven-films-final-capped",
+  "release_url": "https://github.com/az9713/svg-3d-animation-studio/releases/tag/seven-films-final-capped",
+  "release_target_verified": true,
+  "successful_pages_run": "https://github.com/az9713/svg-3d-animation-studio/actions/runs/46375588376",
+  "projects": [
+    {
+      "project": "lantern-shoal",
+      "player_url": "https://az9713.github.io/svg-3d-animation-studio/projects/lantern-shoal/updates/article-standard-final/",
+      "film_sha256": "ba404422e048e6583544930ae056f8f28e1d9cd33f7eacd5c807a1ba676be923",
+      "served_movie_sha256_verified": true,
+      "source_archive_url": "https://github.com/az9713/svg-3d-animation-studio/releases/download/seven-films-final-capped/lantern-shoal-final-source-and-evidence.zip",
+      "source_archive_bytes": 180390966,
+      "source_archive_sha256": "6ceae4df6b12dc5ffca0c12650c6df1918d3a987ac58dac7ad3407a8f9b72959",
+      "github_archive_digest_verified": true,
+      "anonymous_archive_signature_verified": true
+    },
+    {
+      "project": "ocean-downstairs",
+      "player_url": "https://az9713.github.io/svg-3d-animation-studio/projects/ocean-downstairs/updates/article-standard-final/",
+      "film_sha256": "6dd9e776375d9b07b780a42b5a87d8c8154e71af8ceb1301d6dfc4641671cd77",
+      "served_movie_sha256_verified": true,
+      "source_archive_url": "https://github.com/az9713/svg-3d-animation-studio/releases/download/seven-films-final-capped/ocean-downstairs-final-source-and-evidence.zip",
+      "source_archive_bytes": 587031828,
+      "source_archive_sha256": "fd14f9c7ac3972b3ce491b2c4d33fd82d05a805f8aafa72cf72412fe45e5bdcd",
+      "github_archive_digest_verified": true,
+      "anonymous_archive_signature_verified": true
+    },
+    {
+      "project": "open-wide",
+      "player_url": "https://az9713.github.io/svg-3d-animation-studio/projects/open-wide/updates/article-standard-final/",
+      "film_sha256": "fb0b60e3cd391f3168ceab66b87e837ae65e42823eb1fe724a56114cc37ca3b1",
+      "served_movie_sha256_verified": true,
+      "source_archive_url": "https://github.com/az9713/svg-3d-animation-studio/releases/download/seven-films-final-capped/open-wide-final-source-and-evidence.zip",
+      "source_archive_bytes": 570776468,
+      "source_archive_sha256": "9d604a6cf68177a3e40d302d1be67d7afa93958ae6fdc6131db283a47fc2ecc8",
+      "github_archive_digest_verified": true,
+      "anonymous_archive_signature_verified": true
+    },
+    {
+      "project": "one-more-tap",
+      "player_url": "https://az9713.github.io/svg-3d-animation-studio/projects/one-more-tap/updates/article-standard-final/",
+      "film_sha256": "1ce4b6d59ed95e7d70c6b59b8a769ad27b3c91c5162bbfb7d5569e3656b0b9ea",
+      "served_movie_sha256_verified": true,
+      "source_archive_url": "https://github.com/az9713/svg-3d-animation-studio/releases/download/seven-films-final-capped/one-more-tap-final-source-and-evidence.zip",
+      "source_archive_bytes": 680404839,
+      "source_archive_sha256": "513270b3fae39c487f86f4b0b1465981ea64ae400215bef686aea6f539405ff0",
+      "github_archive_digest_verified": true,
+      "anonymous_archive_signature_verified": true
+    },
+    {
+      "project": "chance-of-fingers",
+      "player_url": "https://az9713.github.io/svg-3d-animation-studio/projects/chance-of-fingers/updates/article-standard-final/",
+      "film_sha256": "ded1a1514a7dc927c334efa442cf733e41f64fee756ecdc5caab28360e74c274",
+      "served_movie_sha256_verified": true,
+      "source_archive_url": "https://github.com/az9713/svg-3d-animation-studio/releases/download/seven-films-final-capped/chance-of-fingers-final-source-and-evidence.zip",
+      "source_archive_bytes": 202077740,
+      "source_archive_sha256": "afbcb3e309bad75709d591582d14bab9e4df3bdc00cba5e5a75a6237985c6e97",
+      "github_archive_digest_verified": true,
+      "anonymous_archive_signature_verified": true
+    },
+    {
+      "project": "the-last-desk-lamp",
+      "player_url": "https://az9713.github.io/svg-3d-animation-studio/projects/the-last-desk-lamp/updates/article-standard-final/",
+      "film_sha256": "1934b4630e09781c7c9032c307e38197eb8587c8c4d2e2281ee714840408be86",
+      "served_movie_sha256_verified": true,
+      "source_archive_url": "https://github.com/az9713/svg-3d-animation-studio/releases/download/seven-films-final-capped/the-last-desk-lamp-final-source-and-evidence.zip",
+      "source_archive_bytes": 98291797,
+      "source_archive_sha256": "1e2a745aefbd2078309848dc53c8e649666943263fcd7b674674cbf35bf2b3ad",
+      "github_archive_digest_verified": true,
+      "anonymous_archive_signature_verified": true
+    },
+    {
+      "project": "one-counterweight-short",
+      "player_url": "https://az9713.github.io/svg-3d-animation-studio/projects/one-counterweight-short/updates/article-standard-final/",
+      "film_sha256": "c6544cfeb9b4f8495a13dc68bf72c2e29fd47e593ae7e41db6e8f0ddd83e4d69",
+      "served_movie_sha256_verified": true,
+      "source_archive_url": "https://github.com/az9713/svg-3d-animation-studio/releases/download/seven-films-final-capped/one-counterweight-short-final-source-and-evidence.zip",
+      "source_archive_bytes": 139332468,
+      "source_archive_sha256": "af6e476fb9abaaaf0b91b7344ab85a25f9f75ef895e3d11f97b232c83b17aac9",
+      "github_archive_digest_verified": true,
+      "anonymous_archive_signature_verified": true
+    }
+  ],
+  "passed": true,
+  "privacy_report": "final-seven-privacy.json",
+  "scope": "Exact served movie hashes, GitHub archive SHA-256/size and anonymous ZIP signatures. This receipt does not include its own future commit identity."
+}

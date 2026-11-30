@@ -5,6 +5,8 @@
   "git_payload_bytes_scanned": 1103977052,
   "native_blend_files_decompressed_and_scanned": 28,
   "compressed_metric_records_scanned": 8831239,
+  "compressed_scan_window_bytes": 4194304,
+  "compressed_scan_overlap_bytes": 4096,
   "email_contact_literals_found": 0,
   "python_matrix_operator_literals_preserved": 4,
   "known_workstation_identities_absent": true,

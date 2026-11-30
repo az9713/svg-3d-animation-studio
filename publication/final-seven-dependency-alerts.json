@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-11-30T07:44:06.376578+00:00",
+  "open_manifest_alerts": 286,
+  "unique_advisories": 58,
+  "severity": {
+    "medium": 86,
+    "high": 175,
+    "critical": 25
+  },
+  "packages": {
+    "Pillow": 175,
+    "pillow": 105,
+    "requests": 6
+  },
+  "source": "https://github.com/az9713/svg-3d-animation-studio/security/dependabot",
+  "scope": "Read-only snapshot of dependency alerts across current and archived source manifests; repeated manifests can produce multiple alerts for one advisory. Separate from film/transport/privacy checks. Dependency pins were retained for provenance; no vulnerability-free claim is made."
+}
