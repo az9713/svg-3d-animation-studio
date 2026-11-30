@@ -6,7 +6,7 @@ Twenty-two peer animation projects document how the studio moved from a scored c
 
 | Project | Film | Sources and development |
 | --- | --- | --- |
-| [The Hollow Year - Autumn Flight](projects/the-hollow-year/) | [Watch the 16-second film](https://az9713.github.io/svg-3d-animation-studio/projects/the-hollow-year/) | One continuous Blender camera follows a miniature woodland through four seasons. |
+| [The Hollow Year - Autumn Flight](projects/the-hollow-year/) | [Watch the 16-second film](https://az9713.github.io/svg-3d-animation-studio/projects/the-hollow-year/) | [Editable woodland, scripts, audio and verification](projects/the-hollow-year/downloads/the-hollow-year-autumn-flight-source.zip) · [Change log](projects/the-hollow-year/production/CHANGELOG.md) |
 | [Papilio butterfly](projects/butterfly/) | Twelve-second silent kinetic-sculpture loop | Editable Blender scene, SVG wing profiles, source release 1.1.1 and retained reliability receipts. |
 | [The Tooth That Didn’t Sing](projects/tooth/) | Accepted sixteen-second film with sound | SVG pin score, Blender layers, character plates, ElevenLabs audio, scripted edit, prior cuts and acceptance evidence. |
 | [A Crack of Daylight](projects/a-crack-of-daylight/) | [Watch the 15-second film](https://az9713.github.io/svg-3d-animation-studio/projects/a-crack-of-daylight/) | Script, approved artwork, editable Blender scenes, sound, production history and verification. |

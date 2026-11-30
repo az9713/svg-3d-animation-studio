@@ -1,0 +1,25 @@
+{
+  "metric": "Adjacent-frame mean absolute RGB difference after scaling to 240 x 135, range 0..255",
+  "all_383_pairs_median": 1.6842592592592593,
+  "all_383_pairs_max": 3.0377057613168725,
+  "new_at_old_cuts": [
+    1.6671707818930042,
+    1.7569341563786007,
+    2.2765843621399178
+  ],
+  "peak_pair": [
+    233,
+    234
+  ],
+  "local_boundary_to_median_ratios": [
+    1.0093555158302554,
+    0.9841038422197571,
+    0.9864921493977193
+  ],
+  "largest_pair_local_ratio": 1.1166615781731384,
+  "prior_at_old_cuts": [
+    24.767119341563784,
+    28.158055555555556,
+    61.05456790123457
+  ]
+}

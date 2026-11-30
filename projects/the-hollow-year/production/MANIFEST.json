@@ -1,0 +1,162 @@
+{
+  "CHANGELOG.md": {
+    "bytes": 1971,
+    "sha256": "90e34ea3371405f00e28aa2f5602115fc58796b14c9a5b2ddef1aee34e07f0e3"
+  },
+  "proofs/autumn-departure.jpg": {
+    "bytes": 239538,
+    "sha256": "8839c2185c9342635b73910ca445068afb96556b745c8a3f1ab60179bd4b1a2e"
+  },
+  "proofs/continuity.json": {
+    "bytes": 595,
+    "sha256": "93226c3a7d6b71f65d6cb90b6d5e0163512b02913d44ebbec79874f8b52dfc57"
+  },
+  "proofs/early/proof-149.jpg": {
+    "bytes": 205127,
+    "sha256": "1d2f9e1ffb1ffb2f39f649b7d5981a2a0c85093532b8ee71f3d6d8870ecbd295"
+  },
+  "proofs/early/proof-239.jpg": {
+    "bytes": 153454,
+    "sha256": "f961783635657551135a23302c47459002981b6469d7c8655970e21fb3f7f5c3"
+  },
+  "proofs/early/proof-339.jpg": {
+    "bytes": 200798,
+    "sha256": "eca3ae5bdca1490bfb60dc0820265a90f74f95bfece12f02b28c429b6dc31532"
+  },
+  "proofs/early/proof-62.jpg": {
+    "bytes": 144177,
+    "sha256": "5ba93d3928b127e93035cd4ac2f35561d0bf2faf0b056f8993410a5a1ba5d6a4"
+  },
+  "proofs/early/second-pass-summer.jpg": {
+    "bytes": 370321,
+    "sha256": "38011487e1fe8825676f3edecc0f065f570f1f76ad7875ad94a4b905606475ce"
+  },
+  "proofs/final-062.png": {
+    "bytes": 1245806,
+    "sha256": "a48d21bcdf865cbebdc90bc3c36cc7296ed6a60113885ecff5fa14d1454cd443"
+  },
+  "proofs/final-149.png": {
+    "bytes": 1438636,
+    "sha256": "2a2630283c4e027558c1ee676b359e494fec32711ecdca60ed34e6912c946a0a"
+  },
+  "proofs/final-239.png": {
+    "bytes": 1508352,
+    "sha256": "090ad33f619ba142cfc02b4d3947c15cfd68d02a7351dbaff87f43157c9bd576"
+  },
+  "proofs/final-339.png": {
+    "bytes": 1146546,
+    "sha256": "0d8ea1fc6861b3c01d666064378f138ebffb1a617c50d91cda8999c3393d0bd3"
+  },
+  "proofs/flight-check.json": {
+    "bytes": 3197,
+    "sha256": "00ae649388f001e3da6d24351e645855acaf0e8b085c4c55285c04052d50a4bd"
+  },
+  "proofs/flight-render-review.jpg": {
+    "bytes": 99536,
+    "sha256": "d25757a3661804b8fc0932ca1de7844723020788e46931ee4ea50b89f55f2b6a"
+  },
+  "proofs/native-check.json": {
+    "bytes": 350,
+    "sha256": "7935e04b69797fa93440db6ae34e7c3915ab2506f648fa84413e5d9d8b1661e9"
+  },
+  "proofs/native-equivalence.json": {
+    "bytes": 2432,
+    "sha256": "3d288edd967c48aee777a8392a31bc4f0042b019b73aabff7780d391494be421"
+  },
+  "proofs/playback-check.json": {
+    "bytes": 359,
+    "sha256": "5a1d702a0be5c86d1def226dc46bc4092fcec35d00ab438e27096348fbf9db35"
+  },
+  "proofs/publication.json": {
+    "bytes": 1525,
+    "sha256": "c6153a948ca1f75147798582efe787aafc52ec1c81f624beb52e6273e0ab1df9"
+  },
+  "proofs/season-boundaries.jpg": {
+    "bytes": 215658,
+    "sha256": "1c6c51c6c0fb77334f16a5ba41d42338d084f6019666f74ed63b8cec884ceec6"
+  },
+  "README.md": {
+    "bytes": 2728,
+    "sha256": "9dd9e6234698a2abc874e58ce1db9017857f3c43e3c6af35eb88519d4cf7308a"
+  },
+  "source/assemble.py": {
+    "bytes": 251,
+    "sha256": "b48795a90272532671f0b7085eb115f966dc8c5e5a186cd1caba72230bedb11d"
+  },
+  "source/botanical-plates.svg": {
+    "bytes": 1306,
+    "sha256": "9cf7940dfa8ea590c0ff0be3aeab2c17c58bdf3ad7ad0f7e136479d193009cf7"
+  },
+  "source/build.py": {
+    "bytes": 13242,
+    "sha256": "265875bc3aef727f881028899d12cf0c89aa1c626c4ad0cf74fbad82e17db421"
+  },
+  "source/check_continuity.py": {
+    "bytes": 1894,
+    "sha256": "b6630ecc73c10e959f75f0f5977276f97e9a67b394d90bc5257a6e42a7252ffc"
+  },
+  "source/check_flight.py": {
+    "bytes": 1959,
+    "sha256": "1e9db08093644e5999719164c3405686c7cc7e4b6ad19ec2d327a4c1d41f72a3"
+  },
+  "source/check_scene.py": {
+    "bytes": 1759,
+    "sha256": "194cb6bbb6d7f175dbc6a1ad80607b60659e76fd1b13d3cfeb0d2995b04714e5"
+  },
+  "source/finish.py": {
+    "bytes": 4930,
+    "sha256": "49e9e1f543d452ae99e5e529105c00d1d08aca424107c23e9635dab72217708a"
+  },
+  "source/flight.py": {
+    "bytes": 2938,
+    "sha256": "33b26025cbb72b3cbf4abbeb61e93aae952af06b174a7f53a31bac8ca1616e96"
+  },
+  "source/flight_sheet.py": {
+    "bytes": 1011,
+    "sha256": "6081d7e70db119a2c5ef361cfe6849e789f47ab4155a573c26d3c3efd1bc4c04"
+  },
+  "source/life.py": {
+    "bytes": 9945,
+    "sha256": "54bc9979e099d532c735e959745a85ac7611533f6eb42a90fc4c6589b7a95cd9"
+  },
+  "source/photography.py": {
+    "bytes": 1944,
+    "sha256": "4213d0e6c58e6d1924bc484ba53904b63804113e380daa2f9a5df7ae7d204c4a"
+  },
+  "source/playback_check.py": {
+    "bytes": 2791,
+    "sha256": "79292ec52f5cf15e98a48728f00b1465d329c7ef919a1802dcee97094782364a"
+  },
+  "source/render.py": {
+    "bytes": 1124,
+    "sha256": "a9e9cea4548b699f493507ab9d0bc51234d9477c102da3779d80a070e5b19c28"
+  },
+  "source/sound.py": {
+    "bytes": 2629,
+    "sha256": "6902cde147300d1f125422ba4a061bd2665a8997073796291fa9b1e9e88d1478"
+  },
+  "source/understory.py": {
+    "bytes": 3746,
+    "sha256": "01258dc09e8daa6b9133522307e10f6f3ee4422bf56fcb3cf089d3227e313686"
+  },
+  "source/weather.py": {
+    "bytes": 6672,
+    "sha256": "e8b4f7beb081b665ac60a3cb79e6ad0e0872220b47cbbd48f813cb32f3d559bf"
+  },
+  "The four seasons.jpg": {
+    "bytes": 338536,
+    "sha256": "d179d8908b07eb5a6398d4fe8916541d1ff144aee4edbaba38faa2285dda3b10"
+  },
+  "The Hollow Year.blend": {
+    "bytes": 18487216,
+    "sha256": "ea66b34e83b812a17db92d4f5d05865fbefb3d756b074d6834ddadb415cae35a"
+  },
+  "verification.json": {
+    "bytes": 28734,
+    "sha256": "befe8c098fa233018aaeaabfa04a31d6f3a5d5a3adf2976b081dc44ffff12bbd"
+  },
+  "Woodland soundscape.wav": {
+    "bytes": 3072044,
+    "sha256": "e5486d750e9f07a023b37edda78cea151a88140ff92544dce92e516bb8a51d30"
+  }
+}

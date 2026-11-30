@@ -1,0 +1,11 @@
+{
+  "camera": "Year-long dolly",
+  "evaluated_frames": 384,
+  "camera_cuts": 0,
+  "animated_visibility_switches": [],
+  "max_translation_per_frame": 0.025613047277911402,
+  "max_change_in_velocity_per_frame": 0.00033109671454651757,
+  "max_area_light_energy_change_per_frame": 8.21533203125,
+  "mesh_faces": 425186,
+  "packed_audio_bytes": 3072044
+}

@@ -1,0 +1,9 @@
+# The Hollow Year — change log
+
+| Edition | What changed | Evidence |
+| --- | --- | --- |
+| Woodland study | Built the stump, pool, basking stone and fern bank as one editable woodland. Four camera and lighting proofs established the seasonal views. | [Spring](proofs/early/proof-62.jpg), [summer](proofs/early/proof-149.jpg), [autumn](proofs/early/proof-239.jpg), [winter](proofs/early/proof-339.jpg) |
+| Surface detail | Rounded the newt’s head, animated its tail, broadened fern pinnae, softened the rain rings, and lengthened the robin’s bill. Added lichen scales, peat crumbs, folded sorrel leaves, moss spore capsules and dorsal spots on the newt. | [Intermediate summer frame](proofs/early/second-pass-summer.jpg) |
+| Continuous seasons | Replaced the seasonal cuts with one camera arc. Flowers close at staggered times, leaves settle on the bank, snow accumulates, and frost moves across the pond. The newt slips from its rock as the weather turns. | [Transition frames](proofs/season-boundaries.jpg) and [adjacent-frame measurements](proofs/continuity.json) |
+| Autumn Flight | Moved the robin's last call to autumn. Animated its crouch, push-off and wingbeats. The first flight path intersected the stump. The revised bird moves forward before its wings fully open, then flies left. Its bounds leave the frame by frame 249. The winter perch stays empty. Frames 1–198 reuse the pre-action images from the continuous edition. Frames 199–384 were rendered from the revised scene. | [Departure frames](proofs/autumn-departure.jpg), [flight geometry check](proofs/flight-check.json), and [playback receipt](proofs/playback-check.json) |
+| Public source edition | Replaced the workstation path in the distribution copy of the Blender scene. Reviewed the SVG, scripts, audio and evidence for public distribution and preserved original film provenance. | [Scene equivalence](proofs/native-equivalence.json) and [publication checks](proofs/publication.json) |

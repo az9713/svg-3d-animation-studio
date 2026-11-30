@@ -1,0 +1,31 @@
+{
+  "edition": "Autumn Flight",
+  "original_scene_sha256": "b58d3cd0de564d4700c0a795d9e149805b677bf4de669d0af641ccab624d4b24",
+  "distributed_scene_sha256": "ea66b34e83b812a17db92d4f5d05865fbefb3d756b074d6834ddadb415cae35a",
+  "film_sha256": "5e0fc4b8b3da3f70706028b8be2f14617f7e8a7a0420184d318f846328acbb81",
+  "source_rebuild": {
+    "outside_git": true,
+    "geometry_materials_and_seven_pose_samples_equal": true,
+    "signature": "9d32441fbdfa8f07e55bad88ed41e48894f1f69d69c8ca0cfbb3834ce2b212e8",
+    "native_camera_check_equal": true,
+    "robin_flight_check_equal": true,
+    "regenerated_audio_sha256": "e5486d750e9f07a023b37edda78cea151a88140ff92544dce92e516bb8a51d30",
+    "re_rendered_frames": {
+      "223": {
+        "mean_absolute_RGB_difference_0_to_255": 0.2655,
+        "identical_decoded_pixels": false
+      },
+      "339": {
+        "mean_absolute_RGB_difference_0_to_255": 0.24737,
+        "identical_decoded_pixels": false
+      }
+    }
+  },
+  "privacy_review": [
+    "Private workstation path replaced in decompressed Blender data.",
+    "Image text and EXIF fields stripped.",
+    "WAV has only PCM format and sample-data chunks.",
+    "Public project text, native data, media and ZIP checked for known workstation identifiers, private home paths, private account references and credential patterns."
+  ],
+  "verification_scope": "The public build reproduced the sampled native features and rendered two comparison frames. The 384-frame playback and continuity receipts describe the released MP4."
+}
